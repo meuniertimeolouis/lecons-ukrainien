@@ -1,0 +1,260 @@
+{
+ "id": "006-genre",
+ "date": "2027-01-07",
+ "titre": "Reconnaître le genre et dire « mon, ma »",
+ "but": "Trouver le genre d’un nom et accorder le possessif et l’adjectif.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "Le genre se lit à la fin du mot"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Genre",
+    "Terminaison",
+    "Exemples"
+   ],
+   "l": [
+    [
+     "Masculin",
+     "consonne, -й",
+     "друг (ami), стіл (table), чай (thé)"
+    ],
+    [
+     "Féminin",
+     "-а, -я",
+     "кни́га (livre), пі́сня (chanson)"
+    ],
+    [
+     "Neutre",
+     "-о, -е",
+     "мі́сто (ville), мо́ре (mer)"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Exceptions fréquentes : та́то (papa) est masculin malgré -о, ім’я́ (prénom) est neutre malgré -я, ніч (nuit) est féminin malgré sa consonne finale, соба́ка (chien) est masculin malgré -а. Les noms en -ь sont masculins, comme день (jour), ou féminins, comme сіль (sel) : apprends-les avec leur genre."
+  },
+  {
+   "t": "titre",
+   "x": "Mon, ton, notre, votre"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "",
+    "Masculin",
+    "Féminin",
+    "Neutre",
+    "Pluriel"
+   ],
+   "l": [
+    [
+     "mon",
+     "мій",
+     "моя́",
+     "моє́",
+     "мої́"
+    ],
+    [
+     "ton",
+     "твій",
+     "твоя́",
+     "твоє́",
+     "твої́"
+    ],
+    [
+     "notre",
+     "наш",
+     "на́ша",
+     "на́ше",
+     "на́ші"
+    ],
+    [
+     "votre",
+     "ваш",
+     "ва́ша",
+     "ва́ше",
+     "ва́ші"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Його́ (son, à lui) et її́ (son, à elle) ne s’accordent pas : його́ кни́га, його́ друг. Ici, c’est le possesseur qui compte, comme « his » et « her » en anglais."
+  },
+  {
+   "t": "titre",
+   "x": "L’adjectif s’accorde aussi"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Masculin",
+    "Féminin",
+    "Neutre",
+    "Pluriel"
+   ],
+   "l": [
+    [
+     "нови́й",
+     "нова́",
+     "нове́",
+     "нові́"
+    ],
+    [
+     "до́брий",
+     "до́бра",
+     "до́бре",
+     "до́брі"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "мій друг",
+     "mon ami"
+    ],
+    [
+     "моя́ найкра́ща по́друга",
+     "ma meilleure amie"
+    ],
+    [
+     "моє́ ім’я́",
+     "mon prénom"
+    ],
+    [
+     "мої́ дру́зі",
+     "mes amis"
+    ],
+    [
+     "нова́ кни́га",
+     "un nouveau livre"
+    ],
+    [
+     "вели́ке мі́сто",
+     "une grande ville"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Люк",
+     "Це моя́ найкра́ща по́друга.",
+     "C’est ma meilleure amie."
+    ],
+    [
+     "Марко́",
+     "Як її́ ім’я́?",
+     "Quel est son prénom ?"
+    ],
+    [
+     "Люк",
+     "Її́ зва́ти Оле́на.",
+     "Elle s’appelle Olena."
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "En manuscrit"
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "моя подруга",
+    "мій друг"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "___ по́друга",
+   "r": [
+    "моя́",
+    "мій",
+    "моє́",
+    "мої́"
+   ],
+   "e": "По́друга est féminin."
+  },
+  {
+   "t": "choix",
+   "q": "___ мі́сто",
+   "r": [
+    "моє́",
+    "мій",
+    "моя́",
+    "мої́"
+   ],
+   "e": "Мі́сто finit en -о : neutre."
+  },
+  {
+   "t": "choix",
+   "q": "Quel est le genre de та́то ?",
+   "r": [
+    "Masculin",
+    "Féminin",
+    "Neutre"
+   ],
+   "e": "Le sens l’emporte sur la terminaison : та́то désigne un homme."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « ma meilleure amie ».",
+   "rep": [
+    "моя найкраща подруга"
+   ],
+   "e": "Le possessif et l’adjectif sont tous deux au féminin."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « mes amis ».",
+   "rep": [
+    "мої друзі"
+   ],
+   "e": "Le pluriel de друг est irrégulier : дру́зі."
+  },
+  {
+   "t": "choix",
+   "q": "« Un nouveau livre »",
+   "r": [
+    "нова́ кни́га",
+    "нови́й кни́га",
+    "нове́ кни́га",
+    "нові́ кни́га"
+   ],
+   "e": "Кни́га est féminin en ukrainien."
+  },
+  {
+   "t": "choix",
+   "q": "« Son ami (à elle) »",
+   "r": [
+    "її́ друг",
+    "його́ друг",
+    "її́й друг",
+    "твій друг"
+   ],
+   "e": "Її́ renvoie à une femme et ne s’accorde pas avec друг."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "подруга",
+   "fr": "amie",
+   "e": "Le п manuscrit ressemble à un n, le д à un g et le г à un petit trait courbe."
+  }
+ ],
+ "version": 1
+}

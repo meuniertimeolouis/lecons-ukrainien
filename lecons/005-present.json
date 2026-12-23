@@ -1,0 +1,239 @@
+{
+ "id": "005-present",
+ "date": "2027-01-04",
+ "titre": "Conjuguer au présent",
+ "but": "Former le présent des deux conjugaisons et dire ce qu’on aime.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "Un seul présent"
+  },
+  {
+   "t": "texte",
+   "x": "Чита́ю veut dire « je lis » et « je suis en train de lire ». La terminaison indique la personne, si bien que le pronom peut tomber."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "",
+    "чита́ти (lire)",
+    "говори́ти (parler)"
+   ],
+   "l": [
+    [
+     "я",
+     "чита́ю",
+     "говорю́"
+    ],
+    [
+     "ти",
+     "чита́єш",
+     "гово́риш"
+    ],
+    [
+     "він, вона́",
+     "чита́є",
+     "гово́рить"
+    ],
+    [
+     "ми",
+     "чита́ємо",
+     "гово́римо"
+    ],
+    [
+     "ви",
+     "чита́єте",
+     "гово́рите"
+    ],
+    [
+     "вони́",
+     "чита́ють",
+     "гово́рять"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Première conjugaison : -єш, -є, -ють. Deuxième : -иш, -ить, -ять. Repère la forme de ти, elle donne la conjugaison."
+  },
+  {
+   "t": "attention",
+   "x": "Dans la deuxième conjugaison, l’accent peut reculer après я : говорю́ mais гово́риш, люблю́ mais лю́биш."
+  },
+  {
+   "t": "titre",
+   "x": "Verbes à connaître"
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "я зна́ю",
+     "je sais, je connais"
+    ],
+    [
+     "я розумі́ю",
+     "je comprends"
+    ],
+    [
+     "я слу́хаю",
+     "j’écoute"
+    ],
+    [
+     "я працю́ю",
+     "je travaille"
+    ],
+    [
+     "я ма́ю",
+     "j’ai"
+    ],
+    [
+     "я ду́маю",
+     "je pense"
+    ],
+    [
+     "я люблю́",
+     "j’aime"
+    ],
+    [
+     "ти лю́биш",
+     "tu aimes"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Люби́ти intercale un л à la première personne du singulier et à la troisième du pluriel : люблю́, лю́блять. Les autres formes n’en ont pas."
+  },
+  {
+   "t": "titre",
+   "x": "Le complément : féminin en -у"
+  },
+  {
+   "t": "texte",
+   "x": "Un nom féminin en -а passe à -у quand il est complément d’objet : c’est l’accusatif. Му́зика devient му́зику, ка́ва devient ка́ву, кни́га devient кни́гу."
+  },
+  {
+   "t": "titre",
+   "x": "Poser une question"
+  },
+  {
+   "t": "texte",
+   "x": "La question peut commencer par чи, équivalent de « est-ce que » : Чи ти лю́биш ка́ву? À l’oral, l’intonation seule suffit souvent : Ти лю́биш ка́ву?"
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Оле́на",
+     "Ти лю́биш му́зику?",
+     "Tu aimes la musique ?"
+    ],
+    [
+     "Люк",
+     "Так, ду́же люблю́. А ти?",
+     "Oui, j’aime beaucoup. Et toi ?"
+    ],
+    [
+     "Оле́на",
+     "Я теж. Я слу́хаю украї́нську му́зику.",
+     "Moi aussi. J’écoute de la musique ukrainienne."
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "En manuscrit"
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Я люблю музику",
+    "Ти читаєш"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Conjugue чита́ти avec ти.",
+   "rep": [
+    "читаєш",
+    "ти читаєш"
+   ],
+   "e": "Première conjugaison : чита́єш, avec є."
+  },
+  {
+   "t": "saisie",
+   "q": "Conjugue говори́ти avec вони́.",
+   "rep": [
+    "говорять",
+    "вони говорять"
+   ],
+   "e": "Deuxième conjugaison : -ять."
+  },
+  {
+   "t": "choix",
+   "q": "« J’aime. »",
+   "r": [
+    "Я люблю́.",
+    "Я любю́.",
+    "Я лю́бю.",
+    "Я лю́биш."
+   ],
+   "e": "Un л s’intercale entre б et ю."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : Я люблю́ ___.",
+   "r": [
+    "ка́ву",
+    "ка́ва",
+    "ка́ви",
+    "ка́вою"
+   ],
+   "e": "Complément d’objet : le féminin en -а passe à -у."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Nous comprenons. »",
+   "rep": [
+    "Ми розуміємо",
+    "Розуміємо"
+   ],
+   "e": "Розумі́ти est de la première conjugaison : -ємо."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Est-ce que tu aimes la musique ? »",
+   "rep": [
+    "Чи ти любиш музику",
+    "Чи любиш ти музику"
+   ],
+   "e": "Чи ouvre la question ; му́зику est à l’accusatif."
+  },
+  {
+   "t": "choix",
+   "q": "Вони́ чита́ють ou вони́ чита́ять ?",
+   "r": [
+    "Вони́ чита́ють",
+    "Вони́ чита́ять",
+    "Les deux",
+    "Aucun des deux"
+   ],
+   "e": "Чита́ти est de la première conjugaison : -ють. La terminaison -ять est celle de la deuxième."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "читаєш",
+   "fr": "tu lis",
+   "e": "т a ses jambages arrondis en haut, ш les a arrondis en bas."
+  }
+ ],
+ "version": 1
+}

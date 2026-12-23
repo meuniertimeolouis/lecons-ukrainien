@@ -1,0 +1,257 @@
+{
+ "id": "003-se-presenter",
+ "date": "2026-12-28",
+ "titre": "Se présenter",
+ "but": "Dire son nom, son origine, ce qu’on fait.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "Donner son nom"
+  },
+  {
+   "t": "texte",
+   "x": "Мене́ зва́ти veut dire mot à mot « on m’appelle ». Мене́ est l’accusatif de я."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Як тебе́ зва́ти?",
+     "Comment t’appelles-tu ?"
+    ],
+    [
+     "Як вас зва́ти?",
+     "Comment vous appelez-vous ?"
+    ],
+    [
+     "Мене́ зва́ти Люк.",
+     "Je m’appelle Luc."
+    ],
+    [
+     "Ду́же приє́мно!",
+     "Enchanté !"
+    ],
+    [
+     "Зві́дки ти?",
+     "D’où viens-tu ?"
+    ],
+    [
+     "Я з Фра́нції.",
+     "Je viens de France."
+    ],
+    [
+     "Я з Украї́ни.",
+     "Je viens d’Ukraine."
+    ],
+    [
+     "Це моя́ по́друга.",
+     "C’est mon amie."
+    ],
+    [
+     "Я вивча́ю украї́нську.",
+     "J’apprends l’ukrainien."
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Les pronoms sujets"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Singulier",
+    "",
+    "Pluriel",
+    ""
+   ],
+   "l": [
+    [
+     "я",
+     "je",
+     "ми",
+     "nous"
+    ],
+    [
+     "ти",
+     "tu",
+     "ви",
+     "vous"
+    ],
+    [
+     "він",
+     "il",
+     "вони́",
+     "ils, elles"
+    ],
+    [
+     "вона́",
+     "elle",
+     "",
+     ""
+    ],
+    [
+     "воно́",
+     "neutre",
+     "",
+     ""
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Pas de verbe « être », pas d’article"
+  },
+  {
+   "t": "texte",
+   "x": "Au présent, « être » ne se dit pas en général : Я студе́нт signifie « je suis étudiant ». Il n’y a ni « un » ni « le »."
+  },
+  {
+   "t": "texte",
+   "x": "Entre deux noms, on écrit un tiret : Оле́на — студе́нтка. Après un pronom, on ne le met pas d’ordinaire. La négation est не : Я не студе́нт."
+  },
+  {
+   "t": "titre",
+   "x": "Masculin et féminin"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Un homme",
+    "Une femme",
+    "Sens"
+   ],
+   "l": [
+    [
+     "францу́з",
+     "францу́женка",
+     "Français, Française"
+    ],
+    [
+     "украї́нець",
+     "украї́нка",
+     "Ukrainien, Ukrainienne"
+    ],
+    [
+     "студе́нт",
+     "студе́нтка",
+     "étudiant, étudiante"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Les nationalités prennent une minuscule, même quand elles désignent une personne : украї́нка, « une Ukrainienne »."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Оле́на",
+     "До́брий день! Як вас зва́ти?",
+     "Bonjour ! Comment vous appelez-vous ?"
+    ],
+    [
+     "Люк",
+     "Мене́ зва́ти Люк. Я францу́з. А вас?",
+     "Je m’appelle Luc. Je suis français. Et vous ?"
+    ],
+    [
+     "Оле́на",
+     "Мене́ зва́ти Оле́на. Я з Украї́ни. Ду́же приє́мно!",
+     "Je m’appelle Olena. Je viens d’Ukraine. Enchantée !"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "En manuscrit"
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Мене звати",
+    "Я з Франції"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Écris « Je viens de France. »",
+   "rep": [
+    "Я з Франції"
+   ],
+   "e": "З + génitif : Фра́нція devient Фра́нції."
+  },
+  {
+   "t": "choix",
+   "q": "Traduis « Je suis étudiant. »",
+   "r": [
+    "Я студе́нт.",
+    "Я — є студе́нт.",
+    "Мене́ студе́нт.",
+    "Мій студе́нт."
+   ],
+   "e": "Le verbe « être » ne se dit pas ici au présent."
+  },
+  {
+   "t": "choix",
+   "q": "« Elle est ukrainienne. »",
+   "r": [
+    "Вона́ украї́нка.",
+    "Вона́ украї́нець.",
+    "Він украї́нка.",
+    "Воно́ украї́нка."
+   ],
+   "e": "Украї́нка est la forme féminine, вона́ veut dire « elle »."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Comment t’appelles-tu ? »",
+   "rep": [
+    "Як тебе звати"
+   ],
+   "e": "Mot à mot : comment on t’appelle."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Enchanté ! ».",
+   "rep": [
+    "Дуже приємно"
+   ],
+   "e": "Attention au є de приє́мно."
+  },
+  {
+   "t": "choix",
+   "q": "Que veut dire Зві́дки ти? ?",
+   "r": [
+    "D’où viens-tu ?",
+    "Où vas-tu ?",
+    "Qui es-tu ?",
+    "Où es-tu ?"
+   ],
+   "e": "Зві́дки marque l’origine. « Où » (sans mouvement) se dit де."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Je ne suis pas étudiant. »",
+   "rep": [
+    "Я не студент"
+   ],
+   "e": "Не se place devant ce qu’on nie."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "звати",
+   "fr": "appeler",
+   "e": "т minuscule ressemble à un m, и à un u."
+  }
+ ],
+ "version": 1
+}

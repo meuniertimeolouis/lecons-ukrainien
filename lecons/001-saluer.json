@@ -1,0 +1,228 @@
+{
+ "id": "001-saluer",
+ "date": "2026-12-23",
+ "titre": "Saluer et prendre congé",
+ "but": "Dire bonjour selon le moment, demander des nouvelles, partir poliment.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "Tutoyer ou vouvoyer"
+  },
+  {
+   "t": "texte",
+   "x": "L’ukrainien distingue ти (tu) et ви (vous), comme le français. Приві́т va avec ти. Avec un inconnu, une personne âgée ou un professeur, dis До́брий день."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Приві́т!",
+     "Salut ! (en arrivant)"
+    ],
+    [
+     "До́брого ра́нку!",
+     "Bonjour ! (le matin)"
+    ],
+    [
+     "До́брий день!",
+     "Bonjour ! (en journée)"
+    ],
+    [
+     "До́брий ве́чір!",
+     "Bonsoir !"
+    ],
+    [
+     "Як спра́ви?",
+     "Comment ça va ?"
+    ],
+    [
+     "До́бре, дя́кую.",
+     "Bien, merci."
+    ],
+    [
+     "А в те́бе?",
+     "Et toi ?"
+    ],
+    [
+     "А у вас?",
+     "Et vous ?"
+    ],
+    [
+     "До поба́чення!",
+     "Au revoir !"
+    ],
+    [
+     "Бува́й!",
+     "Salut ! (en partant, à une personne qu’on tutoie)"
+    ],
+    [
+     "На добра́ніч!",
+     "Bonne nuit !"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "L’accent aigu marque la syllabe accentuée. Il sert aux élèves : les Ukrainiens ne l’écrivent pas. L’accent se retient mot par mot, car aucune règle simple ne le donne."
+  },
+  {
+   "t": "titre",
+   "x": "Appeler quelqu’un : le vocatif"
+  },
+  {
+   "t": "texte",
+   "x": "Quand tu t’adresses à quelqu’un, son nom change de terminaison. C’est le vocatif, un cas vivant en ukrainien, y compris avec les prénoms."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Nom",
+    "Vocatif",
+    "Modèle"
+   ],
+   "l": [
+    [
+     "по́друга (amie)",
+     "по́друго!",
+     "féminin en -а : -о"
+    ],
+    [
+     "Оле́на",
+     "Оле́но!",
+     "féminin en -а : -о"
+    ],
+    [
+     "Марі́я",
+     "Марі́є!",
+     "féminin en -ія : -іє"
+    ],
+    [
+     "друг (ami)",
+     "дру́же!",
+     "masculin : -е, et г devient ж"
+    ],
+    [
+     "Андрі́й",
+     "Андрі́ю!",
+     "masculin en -й : -ю"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Люк",
+     "Приві́т, Оле́но! Як спра́ви?",
+     "Salut, Olena ! Comment ça va ?"
+    ],
+    [
+     "Оле́на",
+     "Приві́т! До́бре, дя́кую. А в те́бе?",
+     "Salut ! Bien, merci. Et toi ?"
+    ],
+    [
+     "Люк",
+     "Теж до́бре. До поба́чення!",
+     "Bien aussi. Au revoir !"
+    ],
+    [
+     "Оле́на",
+     "Бува́й!",
+     "Salut !"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "En manuscrit"
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Привіт",
+    "Добрий день",
+    "Як справи?"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Il est 9 heures du matin et tu croises ton professeur. Que dis-tu ?",
+   "r": [
+    "До́брого ра́нку!",
+    "Приві́т!",
+    "Бува́й!",
+    "На добра́ніч!"
+   ],
+   "e": "Приві́т est réservé aux personnes qu’on tutoie. Бува́й se dit en partant et На добра́ніч avant de dormir."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Salut ! » (en arrivant).",
+   "rep": [
+    "Привіт"
+   ],
+   "e": "Приві́т, avec и puis і : deux lettres différentes, deux sons différents."
+  },
+  {
+   "t": "choix",
+   "q": "Tu appelles ton amie Оле́на. Quelle forme ?",
+   "r": [
+    "Оле́но!",
+    "Оле́на!",
+    "Оле́не!",
+    "Оле́ну!"
+   ],
+   "e": "Un féminin en -а prend -о au vocatif. Оле́ну est l’accusatif."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets по́друга au vocatif.",
+   "rep": [
+    "подруго"
+   ],
+   "e": "Féminin en -а : le vocatif est en -о, по́друго."
+  },
+  {
+   "t": "choix",
+   "q": "Quel est le vocatif de друг ?",
+   "r": [
+    "дру́же",
+    "дру́ге",
+    "дру́го",
+    "дру́гу"
+   ],
+   "e": "Le г devient ж devant la terminaison -е : дру́же."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Bien, merci. Et toi ? »",
+   "rep": [
+    "Добре дякую а в тебе"
+   ],
+   "e": "До́бре, дя́кую. А в те́бе?"
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Comment ça va ? ».",
+   "rep": [
+    "Як справи"
+   ],
+   "e": "Як (comment) + спра́ви (les affaires). Il n’y a pas de verbe."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "добрий",
+   "fr": "bon",
+   "e": "En manuscrit, д minuscule ressemble à un g et и à un u."
+  }
+ ],
+ "version": 1
+}

@@ -1,0 +1,239 @@
+{
+ "id": "004-politesse",
+ "date": "2026-12-31",
+ "titre": "Remercier, s’excuser, se faire répéter",
+ "but": "Rester poli et ne pas rester bloqué dans une conversation.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "Merci, s’il te plaît"
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Дя́кую!",
+     "Merci !"
+    ],
+    [
+     "Ду́же дя́кую!",
+     "Merci beaucoup !"
+    ],
+    [
+     "Будь ла́ска.",
+     "S’il te plaît. / De rien."
+    ],
+    [
+     "Про́шу.",
+     "De rien. / Je vous en prie."
+    ],
+    [
+     "Ви́бач!",
+     "Pardon ! (à une personne qu’on tutoie)"
+    ],
+    [
+     "Ви́бачте!",
+     "Pardon ! (vous)"
+    ],
+    [
+     "Нічо́го страшно́го.",
+     "Ce n’est pas grave."
+    ],
+    [
+     "Так.",
+     "Oui."
+    ],
+    [
+     "Ні.",
+     "Non."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Про́шу accentué sur о veut dire « de rien ». Прошу́ accentué sur у veut dire « je demande »."
+  },
+  {
+   "t": "titre",
+   "x": "Le datif après дя́кую"
+  },
+  {
+   "t": "texte",
+   "x": "On remercie « à » quelqu’un : дя́кую + datif. « Je te remercie » est Дя́кую тобі́, et « je vous remercie » Дя́кую вам. Дя́кую тебе́ est une faute. Même construction avec ви́бач : Ви́бач мені́ (pardonne-moi)."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Nominatif",
+    "Accusatif",
+    "Datif"
+   ],
+   "l": [
+    [
+     "я",
+     "мене́",
+     "мені́"
+    ],
+    [
+     "ти",
+     "тебе́",
+     "тобі́"
+    ],
+    [
+     "ви",
+     "вас",
+     "вам"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Quand tu ne comprends pas"
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Я не розумі́ю.",
+     "Je ne comprends pas."
+    ],
+    [
+     "Повтори́, будь ла́ска.",
+     "Répète, s’il te plaît."
+    ],
+    [
+     "Що це?",
+     "Qu’est-ce que c’est ?"
+    ],
+    [
+     "Як це бу́де украї́нською?",
+     "Comment dit-on cela en ukrainien ?"
+    ],
+    [
+     "Ти гово́риш францу́зькою?",
+     "Tu parles français ?"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "« Parler une langue » demande l’instrumental, sans préposition : говори́ти украї́нською, францу́зькою."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Люк",
+     "Ви́бач, я не розумі́ю. Повтори́, будь ла́ска.",
+     "Pardon, je ne comprends pas. Répète, s’il te plaît."
+    ],
+    [
+     "Оле́на",
+     "Це кутя́.",
+     "C’est de la koutia."
+    ],
+    [
+     "Люк",
+     "Дя́кую тобі́!",
+     "Je te remercie !"
+    ],
+    [
+     "Оле́на",
+     "Про́шу!",
+     "De rien !"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "En manuscrit"
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Дякую тобі",
+    "Будь ласка"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Je te remercie. »",
+   "r": [
+    "Дя́кую тобі́.",
+    "Дя́кую тебе́.",
+    "Дя́кую ти.",
+    "Дя́кую твій."
+   ],
+   "e": "Дя́кувати demande le datif : тобі́."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « S’il te plaît ».",
+   "rep": [
+    "Будь ласка"
+   ],
+   "e": "Deux mots, sans virgule entre eux, et un ь à будь."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Je ne comprends pas. »",
+   "rep": [
+    "Я не розумію",
+    "Не розумію"
+   ],
+   "e": "Не est un mot séparé devant le verbe."
+  },
+  {
+   "t": "choix",
+   "q": "Tu bouscules un inconnu dans la rue. Que dis-tu ?",
+   "r": [
+    "Ви́бачте!",
+    "Ви́бач!",
+    "Про́шу!",
+    "Дя́кую!"
+   ],
+   "e": "La terminaison -те marque le vouvoiement ou le pluriel."
+  },
+  {
+   "t": "choix",
+   "q": "Où est l’accent quand про́шу veut dire « de rien » ?",
+   "r": [
+    "Sur о",
+    "Sur у",
+    "Sur les deux",
+    "Il n’y en a pas"
+   ],
+   "e": "Прошу́, accentué sur у, veut dire « je demande »."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Comment dit-on cela en ukrainien ? »",
+   "rep": [
+    "Як це буде українською"
+   ],
+   "e": "Mot à mot : comment cela sera en ukrainien."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Merci beaucoup ! ».",
+   "rep": [
+    "Дуже дякую"
+   ],
+   "e": "Ду́же veut dire « très, beaucoup »."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "дякую",
+   "fr": "merci",
+   "e": "Le д minuscule descend sous la ligne comme un g."
+  }
+ ],
+ "version": 1
+}
