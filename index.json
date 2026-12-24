@@ -2,27 +2,27 @@
  "lecons": [
   {
    "id": "001-saluer",
-   "version": 2
+   "version": 3
   },
   {
    "id": "002-noel",
-   "version": 2
+   "version": 3
   },
   {
    "id": "003-se-presenter",
-   "version": 2
+   "version": 3
   },
   {
    "id": "004-politesse",
-   "version": 2
+   "version": 3
   },
   {
    "id": "005-present",
-   "version": 2
+   "version": 3
   },
   {
    "id": "006-genre",
-   "version": 2
+   "version": 3
   }
  ]
 }
