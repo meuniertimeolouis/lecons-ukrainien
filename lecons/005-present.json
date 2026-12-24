@@ -2,124 +2,334 @@
  "id": "005-present",
  "date": "2027-01-04",
  "titre": "Conjuguer au présent",
- "but": "Former le présent des deux conjugaisons et dire ce qu’on aime.",
+ "but": "Former le présent des verbes courants et dire ce qu’on aime.",
  "cours": [
+  {
+   "t": "titre",
+   "x": "Le mot du jour, lettre par lettre"
+  },
+  {
+   "t": "epeler",
+   "mot": "люблю"
+  },
+  {
+   "t": "lettres",
+   "l": [
+    "л",
+    "м",
+    "б",
+    "ж"
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Л a une pointe, м en a deux : les deux commencent par un petit crochet. Dans люблю́, chaque ю est un trait relié à un rond."
+  },
   {
    "t": "titre",
    "x": "Un seul présent"
   },
   {
    "t": "texte",
-   "x": "Чита́ю veut dire « je lis » et « je suis en train de lire ». La terminaison indique la personne, si bien que le pronom peut tomber."
+   "x": "Чита́ю veut dire « je lis » et « je suis en train de lire ». La terminaison donne la personne, si bien que le pronom peut tomber."
+  },
+  {
+   "t": "decoupe",
+   "fr": "Je lis un livre.",
+   "l": [
+    [
+     "чита́",
+     "lire",
+     "radical"
+    ],
+    [
+     "ю",
+     "je",
+     "terminaison"
+    ],
+    [
+     "кни́гу",
+     "un livre",
+     "accusatif"
+    ]
+   ],
+   "son": "Чита́ю кни́гу."
   },
   {
    "t": "tableau",
    "tete": [
     "",
-    "чита́ти (lire)",
-    "говори́ти (parler)"
+    "чита́ти, lire",
+    "писа́ти, écrire",
+    "говори́ти, parler"
    ],
    "l": [
     [
      "я",
-     "чита́ю",
-     "говорю́"
+     "чита́**ю**",
+     "пиш**у́**",
+     "говор**ю́**"
     ],
     [
      "ти",
-     "чита́єш",
-     "гово́риш"
+     "чита́**єш**",
+     "пи́ш**еш**",
+     "гово́р**иш**"
     ],
     [
      "він, вона́",
-     "чита́є",
-     "гово́рить"
+     "чита́**є**",
+     "пи́ш**е**",
+     "гово́р**ить**"
     ],
     [
      "ми",
-     "чита́ємо",
-     "гово́римо"
+     "чита́**ємо**",
+     "пи́ш**емо**",
+     "гово́р**имо**"
     ],
     [
      "ви",
-     "чита́єте",
-     "гово́рите"
+     "чита́**єте**",
+     "пи́ш**ете**",
+     "гово́р**ите**"
     ],
     [
      "вони́",
-     "чита́ють",
-     "гово́рять"
+     "чита́**ють**",
+     "пи́ш**уть**",
+     "гово́р**ять**"
+    ]
+   ]
+  },
+  {
+   "t": "arbre",
+   "q": "Quelle est la forme de ти ?",
+   "l": [
+    [
+     "Elle finit en -єш ou -еш",
+     "вони́ чита́ють",
+     "1re conjugaison : -ють, -уть"
+    ],
+    [
+     "Elle finit en -иш",
+     "вони́ гово́рять",
+     "2e conjugaison : -ять, -ать"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Apprends chaque verbe avec deux formes : я et ти. Я donne l’accent et les changements de consonne, ти donne la conjugaison."
+  },
+  {
+   "t": "texte",
+   "x": "L’accent recule souvent après я : пишу́ mais пи́шеш, говорю́ mais гово́риш, люблю́ mais лю́биш."
+  },
+  {
+   "t": "titre",
+   "x": "Douze verbes utiles"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Infinitif",
+    "я",
+    "ти",
+    "Sens"
+   ],
+   "l": [
+    [
+     "зна́ти",
+     "зна́ю",
+     "зна́єш",
+     "savoir, connaître"
+    ],
+    [
+     "розумі́ти",
+     "розумі́ю",
+     "розумі́єш",
+     "comprendre"
+    ],
+    [
+     "ма́ти",
+     "ма́ю",
+     "ма́єш",
+     "avoir"
+    ],
+    [
+     "ду́мати",
+     "ду́маю",
+     "ду́маєш",
+     "penser"
+    ],
+    [
+     "слу́хати",
+     "слу́хаю",
+     "слу́хаєш",
+     "écouter"
+    ],
+    [
+     "працюва́ти",
+     "працю́ю",
+     "працю́єш",
+     "travailler"
+    ],
+    [
+     "вивча́ти",
+     "вивча́ю",
+     "вивча́єш",
+     "étudier"
+    ],
+    [
+     "жи́ти",
+     "живу́",
+     "живе́ш",
+     "vivre, habiter"
+    ],
+    [
+     "люби́ти",
+     "люблю́",
+     "лю́биш",
+     "aimer"
+    ],
+    [
+     "роби́ти",
+     "роблю́",
+     "ро́биш",
+     "faire"
+    ],
+    [
+     "ба́чити",
+     "ба́чу",
+     "ба́чиш",
+     "voir"
+    ],
+    [
+     "ходи́ти",
+     "ходжу́",
+     "хо́диш",
+     "aller, fréquenter"
     ]
    ]
   },
   {
    "t": "texte",
-   "x": "Première conjugaison : -єш, -є, -ють. Deuxième : -иш, -ить, -ять. Repère la forme de ти, elle donne la conjugaison."
-  },
-  {
-   "t": "attention",
-   "x": "Dans la deuxième conjugaison, l’accent peut reculer après я : говорю́ mais гово́риш, люблю́ mais лю́биш."
+   "x": "Les verbes en -увати perdent -ува- au présent : працюва́ти donne працю́ю. Les verbes en -бити intercalent un л avec я et вони́ : люблю́, лю́блять."
   },
   {
    "t": "titre",
-   "x": "Verbes à connaître"
+   "x": "Dire « ne… pas » et poser une question"
+  },
+  {
+   "t": "texte",
+   "x": "Не se place devant le verbe : Я не зна́ю. Pour une question en oui ou non, garde l’ordre de la phrase et monte la voix, ou commence par чи : Чи ти лю́биш ка́ву?"
   },
   {
    "t": "mots",
    "l": [
     [
-     "я зна́ю",
-     "je sais, je connais"
+     "що",
+     "que, quoi"
     ],
     [
-     "я розумі́ю",
-     "je comprends"
+     "хто",
+     "qui"
     ],
     [
-     "я слу́хаю",
-     "j’écoute"
+     "де",
+     "où"
     ],
     [
-     "я працю́ю",
-     "je travaille"
+     "куди́",
+     "vers où"
     ],
     [
-     "я ма́ю",
-     "j’ai"
+     "коли́",
+     "quand"
     ],
     [
-     "я ду́маю",
-     "je pense"
-    ],
-    [
-     "я люблю́",
-     "j’aime"
-    ],
-    [
-     "ти лю́биш",
-     "tu aimes"
+     "чому́",
+     "pourquoi"
     ]
    ]
   },
   {
-   "t": "texte",
-   "x": "Люби́ти intercale un л à la première personne du singulier et à la troisième du pluriel : люблю́, лю́блять. Les autres formes n’en ont pas."
+   "t": "titre",
+   "x": "Le complément d’objet : l’accusatif"
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "му́зик**а**",
+     "му́зик**у**",
+     "féminin en -а : -у"
+    ],
+    [
+     "пі́сн**я**",
+     "пі́сн**ю**",
+     "féminin en -я : -ю"
+    ],
+    [
+     "чай",
+     "чай",
+     "masculin, chose : rien ne change"
+    ],
+    [
+     "брат",
+     "бра́т**а**",
+     "masculin, être vivant : -а"
+    ]
+   ]
   },
   {
    "t": "titre",
-   "x": "Le complément : féminin en -у"
+   "x": "Dire à quelle fréquence"
   },
   {
-   "t": "texte",
-   "x": "Un nom féminin en -а passe à -у quand il est complément d’objet : c’est l’accusatif. Му́зика devient му́зику, ка́ва devient ка́ву, кни́га devient кни́гу."
+   "t": "tableau",
+   "tete": [
+    "Mot",
+    "Sens",
+    "Exemple"
+   ],
+   "l": [
+    [
+     "за́раз",
+     "maintenant",
+     "За́раз я чита́ю."
+    ],
+    [
+     "щодня́",
+     "chaque jour",
+     "Я працю́ю щодня́."
+    ],
+    [
+     "ча́сто",
+     "souvent",
+     "Ми ча́сто гово́римо."
+    ],
+    [
+     "і́ноді",
+     "parfois",
+     "І́ноді я пишу́ їй."
+    ],
+    [
+     "ніко́ли",
+     "jamais",
+     "Він ніко́ли не слу́хає."
+    ]
+   ]
   },
   {
-   "t": "titre",
-   "x": "Poser une question"
+   "t": "attention",
+   "x": "Ніко́ли demande aussi не : Він ніко́ли не слу́хає. L’ukrainien garde les deux négations."
   },
   {
-   "t": "texte",
-   "x": "La question peut commencer par чи, équivalent de « est-ce que » : Чи ти лю́биш ка́ву? À l’oral, l’intonation seule suffit souvent : Ти лю́биш ка́ву?"
+   "t": "culture",
+   "titre": "Aimer : trois verbes",
+   "x": "Люби́ти vaut pour les choses, la famille et les amis. Коха́ти ne se dit qu’à la personne dont on est amoureux : Я тебе́ коха́ю est une déclaration. Мені́ подо́бається (« cela me plaît ») convient pour une chanson ou un film."
   },
   {
    "t": "titre",
@@ -129,35 +339,62 @@
    "t": "dialogue",
    "l": [
     [
-     "Оле́на",
-     "Ти лю́биш му́зику?",
-     "Tu aimes la musique ?"
+     "Olena",
+     "f",
+     "Приві́т! Що ти ро́биш?",
+     "Salut ! Que fais-tu ?"
     ],
     [
-     "Люк",
-     "Так, ду́же люблю́. А ти?",
-     "Oui, j’aime beaucoup. Et toi ?"
+     "Luc",
+     "m",
+     "Я слу́хаю украї́нську му́зику.",
+     "J’écoute de la musique ukrainienne."
     ],
     [
-     "Оле́на",
-     "Я теж. Я слу́хаю украї́нську му́зику.",
-     "Moi aussi. J’écoute de la musique ukrainienne."
+     "Olena",
+     "f",
+     "Ти розумі́єш слова́?",
+     "Tu comprends les paroles ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Не все, але́ мені́ подо́бається. А ти що ро́биш?",
+     "Pas tout, mais ça me plaît. Et toi, que fais-tu ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Я пишу́ листа́. Я люблю́ писа́ти.",
+     "J’écris une lettre. J’aime écrire."
     ]
    ]
   },
   {
    "t": "titre",
-   "x": "En manuscrit"
+   "x": "À lire à la main"
   },
   {
    "t": "manuscrit",
    "l": [
-    "Я люблю музику",
-    "Ти читаєш"
+    "Я люблю́ му́зику",
+    "Ти чита́єш",
+    "Що ти ро́биш?",
+    "Я не зна́ю"
    ]
   }
  ],
  "test": [
+  {
+   "t": "paires",
+   "q": "Relie chaque mot imprimé à sa forme manuscrite.",
+   "l": [
+    "читаю",
+    "люблю",
+    "пишу",
+    "знаю"
+   ]
+  },
   {
    "t": "saisie",
    "q": "Conjugue чита́ти avec ти.",
@@ -182,10 +419,22 @@
    "r": [
     "Я люблю́.",
     "Я любю́.",
-    "Я лю́бю.",
+    "Я лю́бить.",
     "Я лю́биш."
    ],
    "e": "Un л s’intercale entre б et ю."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Що ти ро́биш?",
+   "r": [
+    "Que fais-tu ?",
+    "Où vas-tu ?",
+    "Que lis-tu ?",
+    "Que sais-tu ?"
+   ],
+   "e": "Роби́ти : faire. Я роблю́, ти ро́биш."
   },
   {
    "t": "choix",
@@ -199,41 +448,65 @@
    "e": "Complément d’objet : le féminin en -а passe à -у."
   },
   {
-   "t": "saisie",
-   "q": "Écris « Nous comprenons. »",
-   "rep": [
-    "Ми розуміємо",
-    "Розуміємо"
+   "t": "choix",
+   "q": "Quelle phrase veut dire « Il n’écoute jamais » ?",
+   "r": [
+    "Він ніко́ли не слу́хає.",
+    "Він ніко́ли слу́хає.",
+    "Він не слу́хає.",
+    "Він слу́хає ніко́ли."
    ],
-   "e": "Розумі́ти est de la première conjugaison : -ємо."
+   "e": "Ніко́ли s’accompagne toujours de не devant le verbe."
   },
   {
    "t": "ordre",
    "q": "Remets dans l’ordre : « Est-ce que tu aimes la musique ? »",
    "rep": [
     "Чи ти любиш музику",
-    "Чи любиш ти музику"
+    "Чи любиш ти музику",
+    "Чи любиш музику ти"
    ],
    "e": "Чи ouvre la question ; му́зику est à l’accusatif."
   },
   {
-   "t": "choix",
-   "q": "Вони́ чита́ють ou вони́ чита́ять ?",
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "Я не зна́ю.",
    "r": [
-    "Вони́ чита́ють",
-    "Вони́ чита́ять",
-    "Les deux",
-    "Aucun des deux"
+    "Я не знаю.",
+    "Я не читаю.",
+    "Я не пишу.",
+    "Я не маю."
    ],
-   "e": "Чита́ти est de la première conjugaison : -ють. La terminaison -ять est celle de la deuxième."
+   "cursif": true,
+   "e": "З descend sous la ligne ; н garde sa barre au milieu."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « je travaille ».",
+   "rep": [
+    "працюю",
+    "я працюю"
+   ],
+   "e": "Працюва́ти perd -ува- : працю́ю."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Я люблю́ му́зику.",
+   "rep": [
+    "Я люблю музику"
+   ],
+   "fr": "j’aime la musique",
+   "e": "Му́зика passe à му́зику."
   },
   {
    "t": "manuscrit",
    "q": "Recopie ce mot manuscrit en caractères imprimés.",
    "mot": "читаєш",
    "fr": "tu lis",
-   "e": "т a ses jambages arrondis en haut, ш les a arrondis en bas."
+   "e": "т est arrondi en haut, ш est arrondi en bas."
   }
  ],
- "version": 1
+ "version": 2
 }

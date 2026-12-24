@@ -6,7 +6,49 @@
  "cours": [
   {
    "t": "titre",
-   "x": "Merci, s’il te plaît"
+   "x": "Le mot du jour, lettre par lettre"
+  },
+  {
+   "t": "epeler",
+   "mot": "Дякую"
+  },
+  {
+   "t": "lettres",
+   "l": [
+    "ш",
+    "щ",
+    "ч",
+    "ц",
+    "ь"
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Compare ш, щ et ц à la main : même base arrondie en bas, mais щ et ц ont une petite queue. Le т manuscrit, lui, est arrondi en haut."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Sans ь",
+    "Avec ь",
+    "Ce qui change"
+   ],
+   "l": [
+    [
+     "стан",
+     "стань",
+     "état, puis « deviens » : le н se mouille"
+    ],
+    [
+     "рис",
+     "рись",
+     "riz, puis lynx : le с se mouille"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Merci et ses réponses"
   },
   {
    "t": "mots",
@@ -20,6 +62,10 @@
      "Merci beaucoup !"
     ],
     [
+     "Щи́ро дя́кую!",
+     "Merci du fond du cœur !"
+    ],
+    [
      "Будь ла́ска.",
      "S’il te plaît. / De rien."
     ],
@@ -28,16 +74,8 @@
      "De rien. / Je vous en prie."
     ],
     [
-     "Ви́бач!",
-     "Pardon ! (à une personne qu’on tutoie)"
-    ],
-    [
-     "Ви́бачте!",
-     "Pardon ! (vous)"
-    ],
-    [
-     "Нічо́го страшно́го.",
-     "Ce n’est pas grave."
+     "Нема́ за що.",
+     "Il n’y a pas de quoi."
     ],
     [
      "Так.",
@@ -46,45 +84,124 @@
     [
      "Ні.",
      "Non."
+    ],
+    [
+     "Звича́йно!",
+     "Bien sûr !"
     ]
    ]
   },
   {
+   "t": "decoupe",
+   "fr": "S’il te plaît",
+   "l": [
+    [
+     "будь",
+     "sois"
+    ],
+    [
+     "ла́ска",
+     "bienveillance"
+    ]
+   ],
+   "son": "будь ла́ска."
+  },
+  {
    "t": "attention",
-   "x": "Про́шу accentué sur о veut dire « de rien ». Прошу́ accentué sur у veut dire « je demande »."
+   "x": "Про́шу accentué sur о veut dire « de rien ». Прошу́ accentué sur у veut dire « je demande ». Ici, l’accent change le sens."
+  },
+  {
+   "t": "culture",
+   "titre": "Dire merci",
+   "x": "Дя́кую a la même origine que danke : le mot est venu de l’allemand par le polonais. Tu entendras aussi спаси́бі, plus familier, né de « que Dieu sauve »."
   },
   {
    "t": "titre",
-   "x": "Le datif après дя́кую"
+   "x": "On remercie « à » quelqu’un : le datif"
   },
   {
-   "t": "texte",
-   "x": "On remercie « à » quelqu’un : дя́кую + datif. « Je te remercie » est Дя́кую тобі́, et « je vous remercie » Дя́кую вам. Дя́кую тебе́ est une faute. Même construction avec ви́бач : Ви́бач мені́ (pardonne-moi)."
+   "t": "decoupe",
+   "fr": "Je te remercie.",
+   "l": [
+    [
+     "Дя́кую",
+     "je remercie"
+    ],
+    [
+     "тобі́",
+     "à toi",
+     "datif"
+    ]
+   ],
+   "son": "Дя́кую тобі́."
   },
   {
    "t": "tableau",
    "tete": [
-    "Nominatif",
+    "Sujet",
     "Accusatif",
-    "Datif"
+    "Datif",
+    "Exemple"
    ],
    "l": [
     [
      "я",
      "мене́",
-     "мені́"
+     "мені́",
+     "Ви́бач мені́."
     ],
     [
      "ти",
      "тебе́",
-     "тобі́"
+     "тобі́",
+     "Дя́кую тобі́."
+    ],
+    [
+     "ми",
+     "нас",
+     "нам",
+     "Допоможи́ нам."
     ],
     [
      "ви",
      "вас",
-     "вам"
+     "вам",
+     "Дя́кую вам."
     ]
    ]
+  },
+  {
+   "t": "attention",
+   "x": "Дя́кую тебе́ est une faute. Le français dit « je te remercie » avec un complément direct, l’ukrainien dit « je remercie à toi »."
+  },
+  {
+   "t": "titre",
+   "x": "S’excuser"
+  },
+  {
+   "t": "arbre",
+   "q": "Pourquoi t’excuses-tu ?",
+   "l": [
+    [
+     "Tu as fait une erreur, avec un ami",
+     "Ви́бач!",
+     "singulier"
+    ],
+    [
+     "Tu bouscules un inconnu",
+     "Ви́бачте!",
+     "vouvoiement"
+    ],
+    [
+     "Tu veux poser une question dans la rue",
+     "Перепро́шую!",
+     "« excusez-moi »"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Réponses possibles : Нічо́го страшно́го (ce n’est pas grave) ou Усе́ гара́зд (tout va bien)."
   },
   {
    "t": "titre",
@@ -98,26 +215,100 @@
      "Je ne comprends pas."
     ],
     [
+     "Я не зна́ю.",
+     "Je ne sais pas."
+    ],
+    [
      "Повтори́, будь ла́ска.",
      "Répète, s’il te plaît."
+    ],
+    [
+     "Говори́ пові́льніше.",
+     "Parle plus lentement."
+    ],
+    [
+     "Напиши́, будь ла́ска.",
+     "Écris-le, s’il te plaît."
     ],
     [
      "Що це?",
      "Qu’est-ce que c’est ?"
     ],
     [
-     "Як це бу́де украї́нською?",
-     "Comment dit-on cela en ukrainien ?"
+     "Що означа́є це сло́во?",
+     "Que veut dire ce mot ?"
     ],
     [
-     "Ти гово́риш францу́зькою?",
-     "Tu parles français ?"
+     "Як це бу́де украї́нською?",
+     "Comment dit-on cela en ukrainien ?"
     ]
    ]
   },
   {
+   "t": "titre",
+   "x": "De « répète » à « répétez »"
+  },
+  {
    "t": "texte",
-   "x": "« Parler une langue » demande l’instrumental, sans préposition : говори́ти украї́нською, францу́зькою."
+   "x": "Pour vouvoyer ou parler à plusieurs, l’impératif accentué en -и́ passe à -і́ть. Ви́бач prend -те."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "повтори́",
+     "повтор**і́ть**",
+     "répète, répétez"
+    ],
+    [
+     "говори́",
+     "говор**і́ть**",
+     "parle, parlez"
+    ],
+    [
+     "напиши́",
+     "напиш**і́ть**",
+     "écris, écrivez"
+    ],
+    [
+     "скажи́",
+     "скаж**і́ть**",
+     "dis, dites"
+    ],
+    [
+     "ви́бач",
+     "ви́бач**те**",
+     "excuse, excusez"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Parler une langue"
+  },
+  {
+   "t": "decoupe",
+   "fr": "Tu parles français ?",
+   "l": [
+    [
+     "Ти",
+     "tu"
+    ],
+    [
+     "гово́риш",
+     "parles"
+    ],
+    [
+     "францу́зькою",
+     "en français",
+     "instrumental"
+    ]
+   ],
+   "son": "Ти гово́риш францу́зькою?"
+  },
+  {
+   "t": "texte",
+   "x": "La langue est à l’instrumental, sans préposition : францу́зькою, украї́нською, англі́йською."
   },
   {
    "t": "titre",
@@ -127,22 +318,38 @@
    "t": "dialogue",
    "l": [
     [
-     "Люк",
+     "Luc",
+     "m",
      "Ви́бач, я не розумі́ю. Повтори́, будь ла́ска.",
      "Pardon, je ne comprends pas. Répète, s’il te plaît."
     ],
     [
-     "Оле́на",
-     "Це кутя́.",
-     "C’est de la koutia."
+     "Olena",
+     "f",
+     "Звича́йно! Це узва́р.",
+     "Bien sûr ! C’est de l’ouzvar."
     ],
     [
-     "Люк",
-     "Дя́кую тобі́!",
-     "Je te remercie !"
+     "Luc",
+     "m",
+     "Що означа́є це сло́во?",
+     "Que veut dire ce mot ?"
     ],
     [
-     "Оле́на",
+     "Olena",
+     "f",
+     "Це напі́й з фру́ктів. Смачно́го!",
+     "C’est une boisson aux fruits. Bon appétit !"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ду́же дя́кую тобі́!",
+     "Merci beaucoup à toi !"
+    ],
+    [
+     "Olena",
+     "f",
      "Про́шу!",
      "De rien !"
     ]
@@ -150,17 +357,29 @@
   },
   {
    "t": "titre",
-   "x": "En manuscrit"
+   "x": "À lire à la main"
   },
   {
    "t": "manuscrit",
    "l": [
-    "Дякую тобі",
-    "Будь ласка"
+    "Дя́кую тобі́",
+    "Будь ла́ска",
+    "Ви́бач мені́",
+    "Що це?"
    ]
   }
  ],
  "test": [
+  {
+   "t": "paires",
+   "q": "Relie chaque mot imprimé à sa forme manuscrite.",
+   "l": [
+    "дякую",
+    "вибач",
+    "прошу",
+    "слово"
+   ]
+  },
   {
    "t": "choix",
    "q": "« Je te remercie. »",
@@ -178,7 +397,19 @@
    "rep": [
     "Будь ласка"
    ],
-   "e": "Deux mots, sans virgule entre eux, et un ь à будь."
+   "e": "Deux mots, sans virgule entre eux, et un ь à la fin de будь."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Нема́ за що.",
+   "r": [
+    "Il n’y a pas de quoi.",
+    "Ce n’est pas grave.",
+    "Je ne sais pas.",
+    "Non merci."
+   ],
+   "e": "Нема́ за що répond à un merci. À une excuse, on répond Нічо́го страшно́го."
   },
   {
    "t": "saisie",
@@ -212,6 +443,19 @@
    "e": "Прошу́, accentué sur у, veut dire « je demande »."
   },
   {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "Що це?",
+   "r": [
+    "Що це?",
+    "Що це буде?",
+    "Так",
+    "Ні"
+   ],
+   "cursif": true,
+   "e": "Щ et ц ont chacun une petite queue sous la ligne."
+  },
+  {
    "t": "ordre",
    "q": "Remets dans l’ordre : « Comment dit-on cela en ukrainien ? »",
    "rep": [
@@ -221,10 +465,20 @@
   },
   {
    "t": "saisie",
-   "q": "Écris « Merci beaucoup ! ».",
+   "q": "Transforme повтори́ pour vouvoyer.",
+   "rep": [
+    "повторіть"
+   ],
+   "e": "Le и devient і devant -ть : повторі́ть."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Ду́же дя́кую!",
    "rep": [
     "Дуже дякую"
    ],
+   "fr": "merci beaucoup",
    "e": "Ду́же veut dire « très, beaucoup »."
   },
   {
@@ -235,5 +489,5 @@
    "e": "Le д minuscule descend sous la ligne comme un g."
   }
  ],
- "version": 1
+ "version": 2
 }

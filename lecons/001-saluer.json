@@ -6,11 +6,86 @@
  "cours": [
   {
    "t": "titre",
-   "x": "Tutoyer ou vouvoyer"
+   "x": "Le mot du jour, lettre par lettre"
   },
   {
    "t": "texte",
-   "x": "L’ukrainien distingue ти (tu) et ви (vous), comme le français. Приві́т va avec ти. Avec un inconnu, une personne âgée ou un professeur, dis До́брий день."
+   "x": "Chaque colonne relie trois choses : la lettre imprimée, la même lettre à la main, et son son. Touche une colonne pour l’entendre dans un mot."
+  },
+  {
+   "t": "epeler",
+   "mot": "Привіт"
+  },
+  {
+   "t": "lettres",
+   "l": [
+    "п",
+    "и",
+    "в",
+    "т"
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Привіт contient quatre des lettres manuscrites les plus trompeuses. Un lecteur français y voit « npubim ». Lis-le plusieurs fois en suivant les colonnes, puis cache la ligne du haut."
+  },
+  {
+   "t": "titre",
+   "x": "Quel salut à quelle heure"
+  },
+  {
+   "t": "frise",
+   "l": [
+    [
+     "Matin",
+     "До́брого ра́нку!",
+     "Bonjour !"
+    ],
+    [
+     "Journée",
+     "До́брий день!",
+     "Bonjour !"
+    ],
+    [
+     "Soir",
+     "До́брий ве́чір!",
+     "Bonsoir !"
+    ],
+    [
+     "Au coucher",
+     "На добра́ніч!",
+     "Bonne nuit !"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "До́брий день et До́брий ве́чір sont au nominatif : « bon jour », « bon soir ». До́брого ра́нку est au génitif, car on sous-entend « je te souhaite ». C’est pour cela que la terminaison change."
+  },
+  {
+   "t": "titre",
+   "x": "Tutoyer ou vouvoyer"
+  },
+  {
+   "t": "arbre",
+   "q": "À qui parles-tu ?",
+   "l": [
+    [
+     "Un ami, un parent, un enfant",
+     "Приві́т!",
+     "On se dit ти."
+    ],
+    [
+     "Un inconnu, un professeur, une personne âgée",
+     "До́брий день!",
+     "On se dit ви."
+    ],
+    [
+     "Plusieurs personnes",
+     "Віта́ю!",
+     "On dit ви, même entre amis."
+    ]
+   ]
   },
   {
    "t": "mots",
@@ -20,32 +95,8 @@
      "Salut ! (en arrivant)"
     ],
     [
-     "До́брого ра́нку!",
-     "Bonjour ! (le matin)"
-    ],
-    [
-     "До́брий день!",
-     "Bonjour ! (en journée)"
-    ],
-    [
-     "До́брий ве́чір!",
-     "Bonsoir !"
-    ],
-    [
-     "Як спра́ви?",
-     "Comment ça va ?"
-    ],
-    [
-     "До́бре, дя́кую.",
-     "Bien, merci."
-    ],
-    [
-     "А в те́бе?",
-     "Et toi ?"
-    ],
-    [
-     "А у вас?",
-     "Et vous ?"
+     "Віта́ю!",
+     "Bonjour ! (neutre, à toute heure)"
     ],
     [
      "До поба́чення!",
@@ -53,17 +104,110 @@
     ],
     [
      "Бува́й!",
-     "Salut ! (en partant, à une personne qu’on tutoie)"
+     "Salut ! (en partant, à une personne)"
     ],
     [
-     "На добра́ніч!",
-     "Bonne nuit !"
+     "Бува́йте!",
+     "Au revoir ! (à plusieurs, ou en vouvoyant)"
+    ],
+    [
+     "До за́втра!",
+     "À demain !"
+    ],
+    [
+     "Га́рного дня!",
+     "Bonne journée !"
+    ],
+    [
+     "На все до́бре!",
+     "Bonne continuation !"
     ]
    ]
   },
   {
    "t": "attention",
-   "x": "L’accent aigu marque la syllabe accentuée. Il sert aux élèves : les Ukrainiens ne l’écrivent pas. L’accent se retient mot par mot, car aucune règle simple ne le donne."
+   "x": "Приві́т ne sert qu’en arrivant. En partant, « salut » se dit Бува́й. Le français emploie le même mot pour les deux, d’où l’erreur."
+  },
+  {
+   "t": "titre",
+   "x": "Demander des nouvelles"
+  },
+  {
+   "t": "decoupe",
+   "fr": "Comment ça va ?",
+   "l": [
+    [
+     "Як",
+     "comment"
+    ],
+    [
+     "спра́ви",
+     "les affaires"
+    ]
+   ],
+   "son": "Як спра́ви?"
+  },
+  {
+   "t": "decoupe",
+   "fr": "Et toi ?",
+   "l": [
+    [
+     "А",
+     "et"
+    ],
+    [
+     "в",
+     "chez"
+    ],
+    [
+     "те́бе",
+     "toi"
+    ]
+   ],
+   "son": "А в те́бе?"
+  },
+  {
+   "t": "texte",
+   "x": "La question est « comment vont les affaires ? », sans verbe. La relance est « et chez toi ? ». Pour vouvoyer, dis А у вас?"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Réponse",
+    "Sens",
+    "Humeur"
+   ],
+   "l": [
+    [
+     "Чудо́во!",
+     "Super !",
+     "très bien"
+    ],
+    [
+     "До́бре.",
+     "Bien.",
+     "bien"
+    ],
+    [
+     "Норма́льно.",
+     "Ça va.",
+     "moyen, plutôt bien"
+    ],
+    [
+     "Так собі́.",
+     "Couci-couça.",
+     "moyen, plutôt mal"
+    ],
+    [
+     "Пога́но.",
+     "Mal.",
+     "mal"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "L’accent aigu marque la syllabe accentuée. Les manuels l’écrivent, les Ukrainiens non. Il se retient avec le mot, car il peut tomber sur n’importe quelle syllabe et se déplacer : тебе́, mais в те́бе."
   },
   {
    "t": "titre",
@@ -71,86 +215,139 @@
   },
   {
    "t": "texte",
-   "x": "Quand tu t’adresses à quelqu’un, son nom change de terminaison. C’est le vocatif, un cas vivant en ukrainien, y compris avec les prénoms."
+   "x": "Quand tu t’adresses à quelqu’un, son nom change de terminaison. C’est le vocatif. On l’emploie tous les jours, y compris avec les prénoms : écrire Приві́т, Оле́на! est une faute."
   },
   {
-   "t": "tableau",
-   "tete": [
-    "Nom",
-    "Vocatif",
-    "Modèle"
-   ],
+   "t": "transfo",
    "l": [
     [
-     "по́друга (amie)",
-     "по́друго!",
-     "féminin en -а : -о"
+     "Оле́н**а**",
+     "Оле́н**о**!",
+     "féminin en -а"
     ],
     [
-     "Оле́на",
-     "Оле́но!",
-     "féminin en -а : -о"
+     "по́друг**а**",
+     "по́друг**о**!",
+     "féminin en -а"
     ],
     [
-     "Марі́я",
-     "Марі́є!",
-     "féminin en -ія : -іє"
+     "Марі́**я**",
+     "Марі́**є**!",
+     "féminin en -ія"
     ],
     [
-     "друг (ami)",
-     "дру́же!",
-     "masculin : -е, et г devient ж"
+     "Іва́н",
+     "Іва́н**е**!",
+     "masculin, consonne dure"
     ],
     [
-     "Андрі́й",
-     "Андрі́ю!",
-     "masculin en -й : -ю"
+     "дру**г**",
+     "дру́**же**!",
+     "г devient ж"
+    ],
+    [
+     "Андрі́**й**",
+     "Андрі́**ю**!",
+     "masculin en -й"
     ]
    ]
   },
   {
    "t": "titre",
-   "x": "Dialogue"
+   "x": "Dialogue entre amis"
   },
   {
    "t": "dialogue",
    "l": [
     [
-     "Люк",
+     "Luc",
+     "m",
      "Приві́т, Оле́но! Як спра́ви?",
      "Salut, Olena ! Comment ça va ?"
     ],
     [
-     "Оле́на",
-     "Приві́т! До́бре, дя́кую. А в те́бе?",
-     "Salut ! Bien, merci. Et toi ?"
+     "Olena",
+     "f",
+     "Приві́т! Чудо́во, дя́кую. А в те́бе?",
+     "Salut ! Super, merci. Et toi ?"
     ],
     [
-     "Люк",
-     "Теж до́бре. До поба́чення!",
-     "Bien aussi. Au revoir !"
+     "Luc",
+     "m",
+     "Теж до́бре.",
+     "Bien aussi."
     ],
     [
-     "Оле́на",
-     "Бува́й!",
-     "Salut !"
+     "Olena",
+     "f",
+     "До за́втра! Бува́й!",
+     "À demain ! Salut !"
     ]
    ]
   },
   {
    "t": "titre",
-   "x": "En manuscrit"
+   "x": "Dialogue poli"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "До́брий день, па́ні Марі́є! Як ва́ші спра́ви?",
+     "Bonjour, madame Maria ! Comment allez-vous ?"
+    ],
+    [
+     "Maria",
+     "f",
+     "До́бре, дя́кую. А у вас?",
+     "Bien, merci. Et vous ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Тако́ж до́бре. Га́рного дня!",
+     "Bien aussi. Bonne journée !"
+    ],
+    [
+     "Maria",
+     "f",
+     "Дя́кую! До поба́чення!",
+     "Merci ! Au revoir !"
+    ]
+   ]
+  },
+  {
+   "t": "culture",
+   "titre": "Madame, monsieur",
+   "x": "On s’adresse poliment avec пан (monsieur) et па́ні (madame), suivis du prénom ou de la fonction : па́ні Марі́є, па́не профе́соре. Les deux mots passent au vocatif. Па́ні ne change pas de forme."
+  },
+  {
+   "t": "titre",
+   "x": "À lire à la main"
   },
   {
    "t": "manuscrit",
    "l": [
-    "Привіт",
-    "Добрий день",
-    "Як справи?"
+    "Приві́т, по́друго!",
+    "До́брий ве́чір",
+    "Як спра́ви?",
+    "До поба́чення"
    ]
   }
  ],
  "test": [
+  {
+   "t": "paires",
+   "q": "Relie chaque mot imprimé à sa forme manuscrite.",
+   "l": [
+    "Привіт",
+    "Добре",
+    "Вітаю",
+    "Бувай"
+   ]
+  },
   {
    "t": "choix",
    "q": "Il est 9 heures du matin et tu croises ton professeur. Que dis-tu ?",
@@ -160,7 +357,19 @@
     "Бува́й!",
     "На добра́ніч!"
    ],
-   "e": "Приві́т est réservé aux personnes qu’on tutoie. Бува́й se dit en partant et На добра́ніч avant de dormir."
+   "e": "Приві́т est réservé aux personnes qu’on tutoie. Бува́й se dit en partant."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "До поба́чення!",
+   "r": [
+    "Au revoir !",
+    "Bonne nuit !",
+    "Bonjour !",
+    "À demain !"
+   ],
+   "e": "До поба́чення : « jusqu’à la prochaine vue », comme « au revoir »."
   },
   {
    "t": "saisie",
@@ -168,7 +377,20 @@
    "rep": [
     "Привіт"
    ],
-   "e": "Приві́т, avec и puis і : deux lettres différentes, deux sons différents."
+   "e": "Приві́т a un и puis un і : deux lettres, deux sons."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "До́брий ве́чір!",
+   "r": [
+    "Добрий вечір!",
+    "Добрий день!",
+    "Доброго ранку!",
+    "На добраніч!"
+   ],
+   "cursif": true,
+   "e": "Ве́чір, le soir. Le в manuscrit ressemble à un b."
   },
   {
    "t": "choix",
@@ -187,7 +409,7 @@
    "rep": [
     "подруго"
    ],
-   "e": "Féminin en -а : le vocatif est en -о, по́друго."
+   "e": "Féminin en -а, donc vocatif en -о : по́друго."
   },
   {
    "t": "choix",
@@ -198,7 +420,7 @@
     "дру́го",
     "дру́гу"
    ],
-   "e": "Le г devient ж devant la terminaison -е : дру́же."
+   "e": "Le г devient ж devant -е : дру́же."
   },
   {
    "t": "ordre",
@@ -209,20 +431,34 @@
    "e": "До́бре, дя́кую. А в те́бе?"
   },
   {
-   "t": "saisie",
-   "q": "Écris « Comment ça va ? ».",
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Так собі́.",
+   "r": [
+    "Couci-couça.",
+    "Super !",
+    "Mal.",
+    "Bien aussi."
+   ],
+   "e": "Так собі́ dit une humeur moyenne, plutôt basse."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Як спра́ви?",
    "rep": [
     "Як справи"
    ],
-   "e": "Як (comment) + спра́ви (les affaires). Il n’y a pas de verbe."
+   "fr": "comment ça va ?",
+   "e": "Як (comment) + спра́ви (les affaires)."
   },
   {
    "t": "manuscrit",
    "q": "Recopie ce mot manuscrit en caractères imprimés.",
    "mot": "добрий",
    "fr": "bon",
-   "e": "En manuscrit, д minuscule ressemble à un g et и à un u."
+   "e": "En manuscrit, д a la forme d’un g et и celle d’un u."
   }
  ],
- "version": 1
+ "version": 2
 }

@@ -2,40 +2,97 @@
  "id": "006-genre",
  "date": "2027-01-07",
  "titre": "Reconnaître le genre et dire « mon, ma »",
- "but": "Trouver le genre d’un nom et accorder le possessif et l’adjectif.",
+ "but": "Trouver le genre d’un nom, accorder le possessif et l’adjectif, décrire une amie.",
  "cours": [
+  {
+   "t": "titre",
+   "x": "Le mot du jour, lettre par lettre"
+  },
+  {
+   "t": "epeler",
+   "mot": "подруга"
+  },
+  {
+   "t": "lettres",
+   "l": [
+    "п",
+    "о",
+    "д",
+    "р",
+    "г"
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Trois lettres ont une queue ou un trait qui descend : д, р et у. Repère-les d’abord, le mot se découpe tout seul."
+  },
   {
    "t": "titre",
    "x": "Le genre se lit à la fin du mot"
   },
   {
-   "t": "tableau",
-   "tete": [
-    "Genre",
-    "Terminaison",
-    "Exemples"
-   ],
+   "t": "arbre",
+   "q": "Par quoi finit le nom au nominatif ?",
    "l": [
     [
-     "Masculin",
-     "consonne, -й",
-     "друг (ami), стіл (table), чай (thé)"
+     "Une consonne ou -й",
+     "стіл",
+     "masculin"
     ],
     [
-     "Féminin",
-     "-а, -я",
-     "кни́га (livre), пі́сня (chanson)"
+     "-а ou -я",
+     "кни́га",
+     "féminin"
     ],
     [
-     "Neutre",
-     "-о, -е",
-     "мі́сто (ville), мо́ре (mer)"
+     "-о ou -е",
+     "мі́сто",
+     "neutre"
+    ],
+    [
+     "-ь",
+     "день",
+     "à apprendre"
     ]
    ]
   },
   {
+   "t": "tableau",
+   "tete": [
+    "Masculin",
+    "Féminin",
+    "Neutre"
+   ],
+   "l": [
+    [
+     "друг, ami",
+     "по́друга, amie",
+     "мі́сто, ville"
+    ],
+    [
+     "чай, thé",
+     "пі́сня, chanson",
+     "мо́ре, mer"
+    ],
+    [
+     "хліб, pain",
+     "вода́, eau",
+     "со́нце, soleil"
+    ],
+    [
+     "день, jour",
+     "сіль, sel",
+     "життя́, vie"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Le genre ne suit pas le français : кни́га (livre) est féminin, стіл (table) est masculin, со́нце (soleil) est neutre."
+  },
+  {
    "t": "attention",
-   "x": "Exceptions fréquentes : та́то (papa) est masculin malgré -о, ім’я́ (prénom) est neutre malgré -я, ніч (nuit) est féminin malgré sa consonne finale, соба́ка (chien) est masculin malgré -а. Les noms en -ь sont masculins, comme день (jour), ou féminins, comme сіль (sel) : apprends-les avec leur genre."
+   "x": "Exceptions fréquentes. Та́то (papa) est masculin : le sens l’emporte. Соба́ка (chien) est masculin malgré -а. Ніч (nuit) est féminin malgré sa consonne finale. Ім’я́ (prénom) et життя́ (vie) sont neutres malgré -я."
   },
   {
    "t": "titre",
@@ -54,40 +111,57 @@
     [
      "mon",
      "мій",
-     "моя́",
-     "моє́",
-     "мої́"
+     "мо**я́**",
+     "мо**є́**",
+     "мо**ї́**"
     ],
     [
      "ton",
      "твій",
-     "твоя́",
-     "твоє́",
-     "твої́"
+     "тво**я́**",
+     "тво**є́**",
+     "тво**ї́**"
     ],
     [
      "notre",
      "наш",
-     "на́ша",
-     "на́ше",
-     "на́ші"
+     "на́ш**а**",
+     "на́ш**е**",
+     "на́ш**і**"
     ],
     [
      "votre",
      "ваш",
-     "ва́ша",
-     "ва́ше",
-     "ва́ші"
+     "ва́ш**а**",
+     "ва́ш**е**",
+     "ва́ш**і**"
     ]
    ]
   },
   {
    "t": "texte",
-   "x": "Його́ (son, à lui) et її́ (son, à elle) ne s’accordent pas : його́ кни́га, його́ друг. Ici, c’est le possesseur qui compte, comme « his » et « her » en anglais."
+   "x": "Його́ (à lui), її́ (à elle) et ї́хній (à eux) se choisissent selon le possesseur, pas selon la chose. Його́ et її́ ne changent jamais : його́ кни́га, його́ друг, його́ мі́сто."
+  },
+  {
+   "t": "decoupe",
+   "fr": "son amie (à lui)",
+   "l": [
+    [
+     "його́",
+     "de lui",
+     "invariable"
+    ],
+    [
+     "по́друга",
+     "amie",
+     "féminin"
+    ]
+   ],
+   "son": "його́ по́друга."
   },
   {
    "t": "titre",
-   "x": "L’adjectif s’accorde aussi"
+   "x": "Ce, cette"
   },
   {
    "t": "tableau",
@@ -99,47 +173,182 @@
    ],
    "l": [
     [
-     "нови́й",
-     "нова́",
-     "нове́",
-     "нові́"
-    ],
-    [
-     "до́брий",
-     "до́бра",
-     "до́бре",
-     "до́брі"
+     "цей день",
+     "ця кни́га",
+     "це мі́сто",
+     "ці лю́ди"
     ]
    ]
+  },
+  {
+   "t": "titre",
+   "x": "L’adjectif s’accorde"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Masculin",
+    "Féminin",
+    "Neutre",
+    "Pluriel",
+    "Sens"
+   ],
+   "l": [
+    [
+     "нов**и́й**",
+     "нов**а́**",
+     "нов**е́**",
+     "нов**і́**",
+     "nouveau"
+    ],
+    [
+     "до́бр**ий**",
+     "до́бр**а**",
+     "до́бр**е**",
+     "до́бр**і**",
+     "bon, gentil"
+    ],
+    [
+     "вели́к**ий**",
+     "вели́к**а**",
+     "вели́к**е**",
+     "вели́к**і**",
+     "grand"
+    ],
+    [
+     "га́рн**ий**",
+     "га́рн**а**",
+     "га́рн**е**",
+     "га́рн**і**",
+     "beau"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "L’adjectif se place devant le nom, comme le possessif : моя́ нова́ кни́га. Les trois mots portent la marque du féminin."
+  },
+  {
+   "t": "titre",
+   "x": "Décrire une amie"
   },
   {
    "t": "mots",
    "l": [
     [
-     "мій друг",
-     "mon ami"
+     "весе́ла",
+     "joyeuse"
+    ],
+    [
+     "розу́мна",
+     "intelligente"
+    ],
+    [
+     "ціка́ва",
+     "intéressante"
+    ],
+    [
+     "смі́лива",
+     "courageuse"
+    ],
+    [
+     "ще́дра",
+     "généreuse"
     ],
     [
      "моя́ найкра́ща по́друга",
      "ma meilleure amie"
     ],
     [
-     "моє́ ім’я́",
-     "mon prénom"
-    ],
-    [
      "мої́ дру́зі",
      "mes amis"
     ],
     [
-     "нова́ кни́га",
-     "un nouveau livre"
-    ],
-    [
-     "вели́ке мі́сто",
-     "une grande ville"
+     "моє́ ім’я́",
+     "mon prénom"
     ]
    ]
+  },
+  {
+   "t": "decoupe",
+   "fr": "meilleure",
+   "l": [
+    [
+     "най",
+     "le plus"
+    ],
+    [
+     "кра́щ",
+     "mieux"
+    ],
+    [
+     "а",
+     "féminin"
+    ]
+   ],
+   "son": "найкра́ща"
+  },
+  {
+   "t": "texte",
+   "x": "Най- devant un comparatif donne le superlatif : кра́щий (meilleur que), найкра́щий (le meilleur)."
+  },
+  {
+   "t": "titre",
+   "x": "Les couleurs"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Masculin",
+    "Féminin",
+    "Sens"
+   ],
+   "l": [
+    [
+     "бі́лий",
+     "бі́ла",
+     "blanc"
+    ],
+    [
+     "чо́рний",
+     "чо́рна",
+     "noir"
+    ],
+    [
+     "черво́ний",
+     "черво́на",
+     "rouge"
+    ],
+    [
+     "жо́втий",
+     "жо́вта",
+     "jaune"
+    ],
+    [
+     "зеле́ний",
+     "зеле́на",
+     "vert"
+    ],
+    [
+     "блаки́тний",
+     "блаки́тна",
+     "bleu ciel"
+    ],
+    [
+     "си́ній",
+     "си́ня",
+     "bleu foncé"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Си́ній suit un modèle mouillé : си́ня, си́нє, си́ні. L’ukrainien a deux mots pour « bleu », comme deux couleurs distinctes."
+  },
+  {
+   "t": "culture",
+   "titre": "Le drapeau",
+   "x": "Les deux bandes, bleue en haut et jaune en bas, sont lues d’ordinaire comme le ciel au-dessus d’un champ de blé."
   },
   {
    "t": "titre",
@@ -149,35 +358,62 @@
    "t": "dialogue",
    "l": [
     [
-     "Люк",
+     "Ivan",
+     "m",
+     "Хто це?",
+     "Qui est-ce ?"
+    ],
+    [
+     "Luc",
+     "m",
      "Це моя́ найкра́ща по́друга.",
      "C’est ma meilleure amie."
     ],
     [
-     "Марко́",
-     "Як її́ ім’я́?",
-     "Quel est son prénom ?"
+     "Ivan",
+     "m",
+     "Як її́ зва́ти?",
+     "Comment s’appelle-t-elle ?"
     ],
     [
-     "Люк",
-     "Її́ зва́ти Оле́на.",
-     "Elle s’appelle Olena."
+     "Luc",
+     "m",
+     "Оле́на. Вона́ ду́же весе́ла і розу́мна.",
+     "Olena. Elle est très joyeuse et intelligente."
+    ],
+    [
+     "Olena",
+     "f",
+     "Дя́кую! А це мій брат Іва́н.",
+     "Merci ! Et voici mon frère Ivan."
     ]
    ]
   },
   {
    "t": "titre",
-   "x": "En manuscrit"
+   "x": "À lire à la main"
   },
   {
    "t": "manuscrit",
    "l": [
-    "моя подруга",
-    "мій друг"
+    "моя́ найкра́ща по́друга",
+    "мій друг",
+    "нова́ кни́га",
+    "моє́ ім’я́"
    ]
   }
  ],
  "test": [
+  {
+   "t": "paires",
+   "q": "Relie chaque mot imprimé à sa forme manuscrite.",
+   "l": [
+    "подруга",
+    "друзі",
+    "книга",
+    "місто"
+   ]
+  },
   {
    "t": "choix",
    "q": "___ по́друга",
@@ -211,20 +447,24 @@
    "e": "Le sens l’emporte sur la terminaison : та́то désigne un homme."
   },
   {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "мої́ дру́зі",
+   "r": [
+    "mes amis",
+    "mon ami",
+    "mon amie",
+    "tes amis"
+   ],
+   "e": "Le pluriel de друг est irrégulier : дру́зі."
+  },
+  {
    "t": "saisie",
    "q": "Écris « ma meilleure amie ».",
    "rep": [
     "моя найкраща подруга"
    ],
    "e": "Le possessif et l’adjectif sont tous deux au féminin."
-  },
-  {
-   "t": "saisie",
-   "q": "Écris « mes amis ».",
-   "rep": [
-    "мої друзі"
-   ],
-   "e": "Le pluriel de друг est irrégulier : дру́зі."
   },
   {
    "t": "choix",
@@ -243,18 +483,52 @@
    "r": [
     "її́ друг",
     "його́ друг",
-    "її́й друг",
-    "твій друг"
+    "твій друг",
+    "моя́ друг"
    ],
    "e": "Її́ renvoie à une femme et ne s’accorde pas avec друг."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "вели́ке мі́сто",
+   "r": [
+    "велике місто",
+    "велика книга",
+    "великий стіл",
+    "великі друзі"
+   ],
+   "cursif": true,
+   "e": "Мі́сто commence par un м à deux pointes et contient un т en forme de m."
+  },
+  {
+   "t": "choix",
+   "q": "Quel nom est féminin ?",
+   "r": [
+    "ніч",
+    "день",
+    "соба́ка",
+    "ім’я́"
+   ],
+   "e": "Ніч est féminin malgré sa consonne finale. Соба́ка est masculin, ім’я́ neutre."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "моя́ нова́ кни́га",
+   "rep": [
+    "моя нова книга"
+   ],
+   "fr": "mon nouveau livre",
+   "e": "Trois marques du féminin : я, а, а."
   },
   {
    "t": "manuscrit",
    "q": "Recopie ce mot manuscrit en caractères imprimés.",
    "mot": "подруга",
    "fr": "amie",
-   "e": "Le п manuscrit ressemble à un n, le д à un g et le г à un petit trait courbe."
+   "e": "п a la forme d’un n, д celle d’un g, г celle d’un petit trait courbe."
   }
  ],
- "version": 1
+ "version": 2
 }

@@ -2,19 +2,99 @@
  "id": "002-noel",
  "date": "2026-12-24",
  "titre": "Souhaiter Noël et la nouvelle année",
- "but": "Envoyer des vœux corrects à une amie ukrainienne.",
+ "but": "Écrire et dire des vœux corrects à une amie ukrainienne.",
  "cours": [
   {
    "t": "titre",
-   "x": "À quelle date"
+   "x": "Le mot du jour, lettre par lettre"
+  },
+  {
+   "t": "epeler",
+   "mot": "Різдво"
+  },
+  {
+   "t": "lettres",
+   "l": [
+    "р",
+    "з",
+    "д",
+    "в"
+   ]
   },
   {
    "t": "texte",
-   "x": "Le jour férié de Noël est le 25 décembre depuis une loi de juillet 2023. Avant, c’était le 7 janvier, date du calendrier julien. Certaines familles gardent encore cette date."
+   "x": "Р se lit r, pas p. À la main, з et д descendent sous la ligne, et в monte au-dessus : repère la hauteur avant la forme."
+  },
+  {
+   "t": "titre",
+   "x": "Les fêtes d’hiver"
+  },
+  {
+   "t": "frise",
+   "l": [
+    [
+     "6 décembre",
+     "День свято́го Микола́я",
+     "Saint-Nicolas"
+    ],
+    [
+     "24 décembre",
+     "Святве́чір",
+     "veille de Noël"
+    ],
+    [
+     "25 décembre",
+     "Різдво́",
+     "Noël"
+    ],
+    [
+     "1er janvier",
+     "Нови́й рік",
+     "Nouvel An"
+    ]
+   ]
   },
   {
    "t": "texte",
-   "x": "La veille s’appelle Святве́чір. La tradition veut douze plats sans viande, dont la кутя́, du blé cuit avec du miel, du pavot et des noix."
+   "x": "Le jour férié de Noël est le 25 décembre depuis une loi de juillet 2023. Avant, c’était le 7 janvier, date du calendrier julien. Certaines familles gardent l’ancienne date."
+  },
+  {
+   "t": "culture",
+   "titre": "La table de Святве́чір",
+   "x": "Le 24 au soir, la tradition veut douze plats sans viande. Le premier est la кутя́ : du blé cuit, du miel, du pavot et des noix. On boit aussi de l’ouzvar (узва́р), une infusion de fruits séchés. Une gerbe de blé, le діду́х, représente les ancêtres."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "яли́нка",
+     "le sapin de Noël"
+    ],
+    [
+     "подару́нок",
+     "le cadeau"
+    ],
+    [
+     "зі́рка",
+     "l’étoile"
+    ],
+    [
+     "сніг",
+     "la neige"
+    ],
+    [
+     "свя́то",
+     "la fête"
+    ],
+    [
+     "коля́дка",
+     "le chant de Noël"
+    ],
+    [
+     "варе́ники",
+     "les ravioles ukrainiennes"
+    ]
+   ]
   },
   {
    "t": "titre",
@@ -49,7 +129,7 @@
     ],
     [
      "Славі́мо Його́!",
-     "Glorifions-le ! (réponse au salut de Noël)"
+     "Glorifions-le ! (réponse)"
     ]
    ]
   },
@@ -62,90 +142,228 @@
    "x": "Pourquoi Різдво́м et ро́ком"
   },
   {
+   "t": "decoupe",
+   "fr": "(Je te félicite) avec le Nouvel An !",
+   "l": [
+    [
+     "З",
+     "avec"
+    ],
+    [
+     "Нови́м",
+     "nouveau",
+     "instrumental"
+    ],
+    [
+     "ро́ком",
+     "an",
+     "instrumental"
+    ]
+   ],
+   "son": "З Нови́м ро́ком."
+  },
+  {
    "t": "texte",
-   "x": "Ces vœux sous-entendent віта́ю (je félicite). Віта́ти se construit avec з + l’instrumental, le cas en -ом ou -ем pour beaucoup de noms."
+   "x": "Le verbe віта́ю (je félicite) est sous-entendu. On félicite « avec » une fête : з + instrumental."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "Різдв**о́**",
+     "з Різдв**о́м**",
+     "neutre en -о : -ом"
+    ],
+    [
+     "рік",
+     "з ро́к**ом**",
+     "masculin : -ом"
+    ],
+    [
+     "свя́т**о**",
+     "зі свя́т**ом**",
+     "neutre en -о : -ом"
+    ],
+    [
+     "перемо́г**а**",
+     "з перемо́г**ою**",
+     "féminin en -а : -ою"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Deux détails. Рік donne ро́ком : le і devient о quand la syllabe s’ouvre, comme dans ніч, но́чі (nuit, nuits). Et з devient зі devant certains groupes de consonnes, pour rester prononçable."
+  },
+  {
+   "t": "titre",
+   "x": "Souhaiter quelque chose à quelqu’un"
+  },
+  {
+   "t": "decoupe",
+   "fr": "Je te souhaite la paix.",
+   "l": [
+    [
+     "Бажа́ю",
+     "je souhaite"
+    ],
+    [
+     "тобі́",
+     "à toi",
+     "datif"
+    ],
+    [
+     "ми́ру",
+     "de la paix",
+     "génitif"
+    ]
+   ],
+   "son": "Бажа́ю тобі́ ми́ру."
   },
   {
    "t": "tableau",
    "tete": [
     "Nominatif",
-    "з + instrumental"
+    "Après бажа́ю (génitif)",
+    "Sens"
    ],
    "l": [
     [
-     "Різдво́ (Noël)",
-     "з Різдво́м"
+     "ща́стя",
+     "ща́ст**я**",
+     "bonheur"
     ],
     [
-     "Нови́й рік (Nouvel An)",
-     "з Нови́м ро́ком"
+     "здоро́в’я",
+     "здоро́в’**я**",
+     "santé"
     ],
     [
-     "свя́то (fête)",
-     "зі свя́том"
+     "мир",
+     "ми́р**у**",
+     "paix"
+    ],
+    [
+     "ра́дість",
+     "ра́дост**і**",
+     "joie"
+    ],
+    [
+     "любо́в",
+     "любо́в**і**",
+     "amour"
+    ],
+    [
+     "у́спіхи",
+     "у́спіх**ів**",
+     "réussites"
     ]
    ]
   },
   {
-   "t": "attention",
-   "x": "Рік donne ро́ком : le і devient о quand la syllabe s’ouvre. Cette alternance revient partout, par exemple ніч (nuit), но́чі (nuits). Devant св-, з devient зі."
-  },
-  {
    "t": "titre",
-   "x": "Souhaiter quelque chose"
+   "x": "Compose ton message"
   },
   {
    "t": "texte",
-   "x": "Бажа́ю + personne au datif + chose au génitif. « Je te souhaite » : Бажа́ю тобі́."
+   "x": "Prends une case par colonne, de gauche à droite."
   },
   {
-   "t": "mots",
+   "t": "tableau",
+   "tete": [
+    "1. Appel",
+    "2. Fête",
+    "3. Souhait",
+    "4. Fin"
+   ],
    "l": [
     [
+     "Дорога́ по́друго!",
+     "З Різдво́м!",
      "Бажа́ю тобі́ ща́стя.",
-     "Je te souhaite du bonheur."
+     "Обійма́ю!"
     ],
     [
-     "Бажа́ю тобі́ здоро́в’я.",
-     "Je te souhaite la santé."
+     "Лю́ба Оле́но!",
+     "З Нови́м ро́ком!",
+     "Бажа́ю тобі́ здоро́в’я і ра́дості.",
+     "З любо́в’ю"
     ],
     [
+     "Приві́т!",
+     "Весе́лих свят!",
      "Бажа́ю тобі́ ми́ру.",
-     "Je te souhaite la paix."
+     "До зу́стрічі!"
     ]
    ]
   },
   {
+   "t": "texte",
+   "x": "Обійма́ю veut dire « je serre dans mes bras » : chaleureux et courant entre amis. До зу́стрічі : « à bientôt », mot à mot « jusqu’à la rencontre »."
+  },
+  {
    "t": "titre",
-   "x": "Un message prêt à recopier"
+   "x": "Dialogue"
   },
   {
    "t": "dialogue",
    "l": [
     [
-     "Message",
-     "Дорога́ по́друго! З Різдво́м і Нови́м ро́ком! Бажа́ю тобі́ ща́стя, здоро́в’я і ми́ру. Обійма́ю!",
-     "Chère amie ! Joyeux Noël et bonne année ! Je te souhaite du bonheur, la santé et la paix. Je t’embrasse !"
+     "Luc",
+     "m",
+     "З Різдво́м, Оле́но! Бажа́ю тобі́ ща́стя.",
+     "Joyeux Noël, Olena ! Je te souhaite du bonheur."
+    ],
+    [
+     "Olena",
+     "f",
+     "Дя́кую, і тобі́! Що ти ро́биш на Різдво́?",
+     "Merci, à toi aussi ! Que fais-tu à Noël ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Я вдо́ма з роди́ною. А ти?",
+     "Je suis à la maison, en famille. Et toi ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Ми готу́ємо кутю́ і співа́ємо коля́дки.",
+     "Nous préparons la koutia et nous chantons des chants de Noël."
     ]
    ]
   },
   {
-   "t": "texte",
-   "x": "Обійма́ю veut dire « je serre dans mes bras ». C’est chaleureux et courant entre amis."
+   "t": "culture",
+   "titre": "Une mélodie que tu connais",
+   "x": "Carol of the Bells vient d’un chant ukrainien, Ще́дрик, arrangé par Mykola Leontovytch et créé à Kyiv en 1916. Le texte parle d’une hirondelle qui annonce une bonne année."
   },
   {
    "t": "titre",
-   "x": "En manuscrit"
+   "x": "À lire à la main"
   },
   {
    "t": "manuscrit",
    "l": [
-    "З Різдвом!",
-    "З Новим роком!"
+    "З Різдво́м!",
+    "З Нови́м ро́ком!",
+    "Бажа́ю тобі́ ща́стя",
+    "Обійма́ю"
    ]
   }
  ],
  "test": [
+  {
+   "t": "paires",
+   "q": "Relie chaque mot imprimé à sa forme manuscrite.",
+   "l": [
+    "Різдво",
+    "рік",
+    "мир",
+    "щастя"
+   ]
+  },
   {
    "t": "choix",
    "q": "On te dit Христо́с народи́вся! Que réponds-tu ?",
@@ -166,6 +384,18 @@
    "e": "З + instrumental : Нови́м ро́ком. Рік devient ро́ком."
   },
   {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Весе́лих свят!",
+   "r": [
+    "Joyeuses fêtes !",
+    "Bonne année !",
+    "Joyeux Noël !",
+    "Bonne nuit !"
+   ],
+   "e": "Свят est le génitif pluriel de свя́то, la fête."
+  },
+  {
    "t": "choix",
    "q": "Complète : З ___!",
    "r": [
@@ -177,24 +407,37 @@
    "e": "З demande ici l’instrumental, en -ом. Різдва́ est le génitif, comme dans Щасли́вого Різдва́."
   },
   {
+   "t": "choix",
+   "q": "Pourquoi dit-on бажа́ю тобі́ et non бажа́ю тебе́ ?",
+   "r": [
+    "On souhaite « à » quelqu’un : datif",
+    "Тебе́ est du vouvoiement",
+    "Тобі́ est le sujet",
+    "Les deux sont corrects"
+   ],
+   "e": "La personne est au datif (тобі́), la chose souhaitée au génitif."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "подару́нок",
+   "r": [
+    "подарунок",
+    "подруга",
+    "ялинка",
+    "зірка"
+   ],
+   "cursif": true,
+   "e": "Le п manuscrit ressemble à un n, le д à un g."
+  },
+  {
    "t": "ordre",
    "q": "Remets dans l’ordre : « Je te souhaite du bonheur. »",
    "rep": [
     "Бажаю тобі щастя",
     "Я бажаю тобі щастя"
    ],
-   "e": "Бажа́ю + datif (тобі́) + génitif (ща́стя)."
-  },
-  {
-   "t": "choix",
-   "q": "Quel est le jour férié de Noël en Ukraine depuis 2023 ?",
-   "r": [
-    "Le 25 décembre",
-    "Le 7 janvier",
-    "Le 6 janvier",
-    "Le 24 décembre"
-   ],
-   "e": "La loi de juillet 2023 a déplacé le jour férié du 7 janvier au 25 décembre."
+   "e": "Бажа́ю + datif + génitif."
   },
   {
    "t": "saisie",
@@ -203,26 +446,36 @@
     "Бажаю тобі миру",
     "Я бажаю тобі миру"
    ],
-   "e": "Мир (paix) est au génitif : ми́ру."
+   "e": "Мир est au génitif : ми́ру."
   },
   {
    "t": "choix",
-   "q": "Que veut dire Весе́лих свят! ?",
+   "q": "Quel jour est férié pour Noël en Ukraine depuis la loi de 2023 ?",
    "r": [
-    "Joyeuses fêtes !",
-    "Bonne année !",
-    "Bon voyage !",
-    "Bonne nuit !"
+    "Le 25 décembre",
+    "Le 7 janvier",
+    "Le 6 janvier",
+    "Le 24 décembre"
    ],
-   "e": "Свят est le génitif pluriel de свя́то, la fête."
+   "e": "La loi a remplacé le 7 janvier par le 25 décembre."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "сніг",
+   "rep": [
+    "сніг"
+   ],
+   "fr": "la neige",
+   "e": "Le г final se prononce : un h soufflé avec la voix."
   },
   {
    "t": "manuscrit",
    "q": "Recopie ce mot manuscrit en caractères imprimés.",
    "mot": "миру",
    "fr": "de la paix",
-   "e": "и s’écrit comme un u. Le м commence par un petit crochet."
+   "e": "и a la forme d’un u. м commence par un petit crochet et a deux pointes."
   }
  ],
- "version": 1
+ "version": 2
 }

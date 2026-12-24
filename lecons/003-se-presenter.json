@@ -2,46 +2,146 @@
  "id": "003-se-presenter",
  "date": "2026-12-28",
  "titre": "Se présenter",
- "but": "Dire son nom, son origine, ce qu’on fait.",
+ "but": "Dire son nom, d’où l’on vient et ce qu’on fait.",
  "cours": [
+  {
+   "t": "titre",
+   "x": "Le mot du jour, lettre par lettre"
+  },
+  {
+   "t": "epeler",
+   "mot": "Україна"
+  },
+  {
+   "t": "lettres",
+   "l": [
+    "у",
+    "ї",
+    "є",
+    "ю",
+    "я"
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Les voyelles qui contiennent un y"
+  },
+  {
+   "t": "texte",
+   "x": "Я, ю, є ont deux valeurs. En début de mot, après une voyelle ou après l’apostrophe, elles valent y + voyelle. Après une consonne, elles la mouillent et il ne reste que la voyelle. Ї vaut toujours yi."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Lettre",
+    "Avec y",
+    "Après consonne"
+   ],
+   "l": [
+    [
+     "я",
+     "я́блуко",
+     "дя́кую"
+    ],
+    [
+     "ю",
+     "юна́к",
+     "люблю́"
+    ],
+    [
+     "є",
+     "Євро́па",
+     "си́нє"
+    ],
+    [
+     "ї",
+     "ї́жа",
+     "jamais"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "L’apostrophe sépare la consonne de la voyelle : ім’я́ se dit im-ya. Sans elle, le м serait mouillé. Elle s’entend, donc elle s’écrit."
+  },
   {
    "t": "titre",
    "x": "Donner son nom"
   },
   {
+   "t": "decoupe",
+   "fr": "Je m’appelle Luc.",
+   "l": [
+    [
+     "Мене́",
+     "moi",
+     "accusatif"
+    ],
+    [
+     "зва́ти",
+     "appeler"
+    ],
+    [
+     "Люк",
+     "Luc"
+    ]
+   ],
+   "son": "Мене́ зва́ти Люк."
+  },
+  {
    "t": "texte",
-   "x": "Мене́ зва́ти veut dire mot à mot « on m’appelle ». Мене́ est l’accusatif de я."
+   "x": "Mot à mot : « moi, on appelle Luc ». Pour parler d’une autre personne, change seulement le pronom."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Pronom",
+    "À l’accusatif",
+    "Exemple"
+   ],
+   "l": [
+    [
+     "я",
+     "мене́",
+     "Мене́ зва́ти Люк."
+    ],
+    [
+     "ти",
+     "тебе́",
+     "Як тебе́ зва́ти?"
+    ],
+    [
+     "він",
+     "його́",
+     "Його́ зва́ти Іва́н."
+    ],
+    [
+     "вона́",
+     "її́",
+     "Її́ зва́ти Оле́на."
+    ],
+    [
+     "ви",
+     "вас",
+     "Як вас зва́ти?"
+    ],
+    [
+     "вони́",
+     "їх",
+     "Як їх зва́ти?"
+    ]
+   ]
   },
   {
    "t": "mots",
    "l": [
     [
-     "Як тебе́ зва́ти?",
-     "Comment t’appelles-tu ?"
-    ],
-    [
-     "Як вас зва́ти?",
-     "Comment vous appelez-vous ?"
-    ],
-    [
-     "Мене́ зва́ти Люк.",
-     "Je m’appelle Luc."
-    ],
-    [
      "Ду́же приє́мно!",
      "Enchanté !"
     ],
     [
-     "Зві́дки ти?",
-     "D’où viens-tu ?"
-    ],
-    [
-     "Я з Фра́нції.",
-     "Je viens de France."
-    ],
-    [
-     "Я з Украї́ни.",
-     "Je viens d’Ukraine."
+     "Мені́ теж!",
+     "Moi de même !"
     ],
     [
      "Це моя́ по́друга.",
@@ -50,51 +150,10 @@
     [
      "Я вивча́ю украї́нську.",
      "J’apprends l’ukrainien."
-    ]
-   ]
-  },
-  {
-   "t": "titre",
-   "x": "Les pronoms sujets"
-  },
-  {
-   "t": "tableau",
-   "tete": [
-    "Singulier",
-    "",
-    "Pluriel",
-    ""
-   ],
-   "l": [
-    [
-     "я",
-     "je",
-     "ми",
-     "nous"
     ],
     [
-     "ти",
-     "tu",
-     "ви",
-     "vous"
-    ],
-    [
-     "він",
-     "il",
-     "вони́",
-     "ils, elles"
-    ],
-    [
-     "вона́",
-     "elle",
-     "",
-     ""
-    ],
-    [
-     "воно́",
-     "neutre",
-     "",
-     ""
+     "Я тро́хи розумі́ю.",
+     "Je comprends un peu."
     ]
    ]
   },
@@ -103,12 +162,90 @@
    "x": "Pas de verbe « être », pas d’article"
   },
   {
-   "t": "texte",
-   "x": "Au présent, « être » ne se dit pas en général : Я студе́нт signifie « je suis étudiant ». Il n’y a ni « un » ni « le »."
+   "t": "decoupe",
+   "fr": "Je suis étudiant.",
+   "l": [
+    [
+     "Я",
+     "je"
+    ],
+    [
+     "студе́нт",
+     "étudiant"
+    ]
+   ],
+   "son": "Я студе́нт."
   },
   {
    "t": "texte",
-   "x": "Entre deux noms, on écrit un tiret : Оле́на — студе́нтка. Après un pronom, on ne le met pas d’ordinaire. La négation est не : Я не студе́нт."
+   "x": "Au présent, « être » ne se dit pas en général. Il n’y a ni « un » ni « le ». Entre deux noms, on écrit un tiret : Оле́на — студе́нтка. La négation est не, devant le mot qu’on nie : Я не студе́нт."
+  },
+  {
+   "t": "titre",
+   "x": "Dire d’où l’on vient"
+  },
+  {
+   "t": "texte",
+   "x": "Зві́дки ти? demande l’origine. La réponse est з + génitif, et la fin du nom change."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "Фра́нці**я**",
+     "з Фра́нці**ї**",
+     "féminin en -ія"
+    ],
+    [
+     "Украї́н**а**",
+     "з Украї́н**и**",
+     "féminin en -а"
+    ],
+    [
+     "Оде́с**а**",
+     "з Оде́с**и**",
+     "féminin en -а"
+    ],
+    [
+     "Пари́ж",
+     "з Пари́ж**а**",
+     "masculin"
+    ],
+    [
+     "Ки́їв",
+     "з Ки́єв**а**",
+     "ї devient є"
+    ],
+    [
+     "Львів",
+     "зі Льво́в**а**",
+     "і devient о"
+    ]
+   ]
+  },
+  {
+   "t": "decoupe",
+   "fr": "J’habite à Paris.",
+   "l": [
+    [
+     "Я",
+     "je"
+    ],
+    [
+     "живу́",
+     "habite"
+    ],
+    [
+     "в",
+     "à"
+    ],
+    [
+     "Пари́жі",
+     "Paris",
+     "locatif"
+    ]
+   ],
+   "son": "Я живу́ в Пари́жі."
   },
   {
    "t": "titre",
@@ -124,24 +261,39 @@
    "l": [
     [
      "францу́з",
-     "францу́женка",
+     "францу́жен**ка**",
      "Français, Française"
     ],
     [
      "украї́нець",
-     "украї́нка",
+     "украї́н**ка**",
      "Ukrainien, Ukrainienne"
     ],
     [
      "студе́нт",
-     "студе́нтка",
+     "студе́нт**ка**",
      "étudiant, étudiante"
+    ],
+    [
+     "вчи́тель",
+     "вчи́тель**ка**",
+     "enseignant, enseignante"
+    ],
+    [
+     "лі́кар",
+     "лі́кар**ка**",
+     "médecin"
+    ],
+    [
+     "юри́ст",
+     "юри́ст**ка**",
+     "juriste"
     ]
    ]
   },
   {
    "t": "attention",
-   "x": "Les nationalités prennent une minuscule, même quand elles désignent une personne : украї́нка, « une Ukrainienne »."
+   "x": "Les nationalités prennent une minuscule, même pour une personne : украї́нка, « une Ukrainienne ». Le pays garde sa majuscule."
   },
   {
    "t": "titre",
@@ -151,35 +303,73 @@
    "t": "dialogue",
    "l": [
     [
-     "Оле́на",
+     "Olena",
+     "f",
      "До́брий день! Як вас зва́ти?",
      "Bonjour ! Comment vous appelez-vous ?"
     ],
     [
-     "Люк",
-     "Мене́ зва́ти Люк. Я францу́з. А вас?",
-     "Je m’appelle Luc. Je suis français. Et vous ?"
+     "Luc",
+     "m",
+     "Мене́ зва́ти Люк. А вас?",
+     "Je m’appelle Luc. Et vous ?"
     ],
     [
-     "Оле́на",
-     "Мене́ зва́ти Оле́на. Я з Украї́ни. Ду́же приє́мно!",
-     "Je m’appelle Olena. Je viens d’Ukraine. Enchantée !"
+     "Olena",
+     "f",
+     "Оле́на. Ду́же приє́мно! Зві́дки ви?",
+     "Olena. Enchantée ! D’où venez-vous ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Я з Фра́нції. Я живу́ в Пари́жі.",
+     "Je viens de France. J’habite à Paris."
+    ],
+    [
+     "Olena",
+     "f",
+     "А я з Украї́ни, зі Льво́ва.",
+     "Et moi d’Ukraine, de Lviv."
+    ],
+    [
+     "Luc",
+     "m",
+     "Чудо́во! Я вивча́ю украї́нську.",
+     "Super ! J’apprends l’ukrainien."
     ]
    ]
   },
   {
+   "t": "culture",
+   "titre": "Kyiv, pas Kiev",
+   "x": "« Kiev » transcrit la forme russe. L’ukrainien écrit Ки́їв, d’où la transcription Kyiv. De même Lviv pour Львів et Odessa, ou Odesa, pour Оде́са."
+  },
+  {
    "t": "titre",
-   "x": "En manuscrit"
+   "x": "À lire à la main"
   },
   {
    "t": "manuscrit",
    "l": [
-    "Мене звати",
-    "Я з Франції"
+    "Мене́ зва́ти Люк",
+    "Я з Фра́нції",
+    "Ду́же приє́мно",
+    "Як тебе́ зва́ти?"
    ]
   }
  ],
  "test": [
+  {
+   "t": "paires",
+   "q": "Relie chaque mot imprimé à sa forme manuscrite.",
+   "l": [
+    "Україна",
+    "Франція",
+    "Київ",
+    "Львів"
+   ]
+  },
   {
    "t": "saisie",
    "q": "Écris « Je viens de France. »",
@@ -193,11 +383,23 @@
    "q": "Traduis « Je suis étudiant. »",
    "r": [
     "Я студе́нт.",
-    "Я — є студе́нт.",
     "Мене́ студе́нт.",
-    "Мій студе́нт."
+    "Мій студе́нт.",
+    "Мені́ студе́нт."
    ],
-   "e": "Le verbe « être » ne se dit pas ici au présent."
+   "e": "Le verbe « être » ne se dit pas ici. Le sujet reste я."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Зві́дки ти?",
+   "r": [
+    "D’où viens-tu ?",
+    "Où es-tu ?",
+    "Qui es-tu ?",
+    "Comment vas-tu ?"
+   ],
+   "e": "Зві́дки marque l’origine. « Où » sans mouvement se dit де."
   },
   {
    "t": "choix",
@@ -211,6 +413,17 @@
    "e": "Украї́нка est la forme féminine, вона́ veut dire « elle »."
   },
   {
+   "t": "choix",
+   "q": "« Il s’appelle Ivan. »",
+   "r": [
+    "Його́ зва́ти Іва́н.",
+    "Він зва́ти Іва́н.",
+    "Її́ зва́ти Іва́н.",
+    "Йому́ зва́ти Іва́н."
+   ],
+   "e": "Зва́ти prend l’accusatif : його́."
+  },
+  {
    "t": "ordre",
    "q": "Remets dans l’ordre : « Comment t’appelles-tu ? »",
    "rep": [
@@ -219,39 +432,55 @@
    "e": "Mot à mot : comment on t’appelle."
   },
   {
-   "t": "saisie",
-   "q": "Écris « Enchanté ! ».",
-   "rep": [
-    "Дуже приємно"
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "Ду́же приє́мно!",
+   "r": [
+    "Дуже приємно!",
+    "Дуже дякую!",
+    "Добрий день!",
+    "До побачення!"
    ],
-   "e": "Attention au є de приє́мно."
+   "cursif": true,
+   "e": "Cherche le є, ouvert à droite, au milieu du second mot."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets au génitif : з + Ки́їв.",
+   "rep": [
+    "з Києва",
+    "Києва"
+   ],
+   "e": "Le ї de Ки́їв devient є : Ки́єва."
   },
   {
    "t": "choix",
-   "q": "Que veut dire Зві́дки ти? ?",
+   "q": "Dans quel mot я se prononce-t-il ya ?",
    "r": [
-    "D’où viens-tu ?",
-    "Où vas-tu ?",
-    "Qui es-tu ?",
-    "Où es-tu ?"
+    "я́блуко",
+    "дя́кую",
+    "пі́сня",
+    "свя́то"
    ],
-   "e": "Зві́дки marque l’origine. « Où » (sans mouvement) se dit де."
+   "e": "En début de mot, я vaut ya. Après une consonne, il la mouille."
   },
   {
-   "t": "saisie",
-   "q": "Écris « Je ne suis pas étudiant. »",
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Я не студе́нт.",
    "rep": [
     "Я не студент"
    ],
-   "e": "Не se place devant ce qu’on nie."
+   "fr": "je ne suis pas étudiant",
+   "e": "Не est un mot séparé."
   },
   {
    "t": "manuscrit",
    "q": "Recopie ce mot manuscrit en caractères imprimés.",
    "mot": "звати",
    "fr": "appeler",
-   "e": "т minuscule ressemble à un m, и à un u."
+   "e": "т a la forme d’un m, и celle d’un u."
   }
  ],
- "version": 1
+ "version": 2
 }
