@@ -59,6 +59,8 @@ Object.defineProperty(lecteur, "src", {
 });
 
 /* ---------- Hors connexion et mises à jour ---------- */
+// Une nouvelle version s’affiche aussitôt si l’on est sur l’accueil, sinon à la prochaine ouverture.
+if (navigator.serviceWorker?.controller) navigator.serviceWorker.addEventListener("controllerchange", () => { if (location.hash.length <= 2) location.reload(); }, { once: true });
 navigator.serviceWorker?.register("sw.js").catch((e) => console.warn("hors connexion", e));
 navigator.storage?.persist?.().catch(() => {});
 // Sur iPhone l’appli reste ouverte en arrière-plan pendant des jours : on cherche aussi au retour.

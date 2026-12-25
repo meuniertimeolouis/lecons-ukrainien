@@ -99,3 +99,6 @@ nav a{gap:6px}@media(max-width:480px){nav a{font-size:15px}}
 .fiche+p{margin-top:14px}
 .ac{position:relative}.ac::after{content:"´";position:absolute;inset:0;text-align:center;pointer-events:none}.ac.haut::after{top:-.2em}
 td{vertical-align:baseline}@media(max-width:480px){th,td{padding:8px 8px}th:first-child,td:first-child{padding-left:14px}}
+.liste .reprendre .num{background:none;border:3px solid var(--jaune)}
+.module{margin:12px 0}.module summary{cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:46px;padding:8px 4px;border-bottom:1px solid var(--trait)}.module summary::before{content:"▸";color:var(--bleu)}.module[open] summary::before{content:"▾"}.module summary strong{flex:1;line-height:1.3}.module summary small{color:var(--doux);white-space:nowrap}.module summary::-webkit-details-marker{display:none}
+.video{border:1px solid var(--trait);border-radius:14px;padding:13px 16px;margin:14px 0;background:var(--carte);overflow-wrap:anywhere}.video ol{padding-left:22px}.video textarea{width:100%;font:inherit;color:inherit;background:var(--fond);border:1px solid var(--trait);border-radius:10px;padding:10px;resize:vertical}
