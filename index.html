@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Ukrainien</title>
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="web.css">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="icone-512.png">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Ukrainien">
+<meta name="theme-color" content="#f4f6fa" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#101723" media="(prefers-color-scheme: dark)">
+<meta name="robots" content="noindex">
+</head>
+<body>
+<nav id="nav" aria-label="Navigation principale">
+  <a href="#/" data-onglet="lecons">Leçons</a>
+  <a href="#/lettres" data-onglet="lettres">Lettres</a>
+  <a href="#/revisions" data-onglet="revisions">Révisions <span id="dues" hidden></span></a>
+  <a href="#/reglages" data-onglet="reglages">Réglages</a>
+</nav>
+<aside id="installer" hidden>
+  <strong>Installer l’appli sur ton iPhone</strong>
+  <ol>
+    <li>Dans Safari, touche « ••• » s’il est affiché, puis Partager.</li>
+    <li>Choisis « Sur l’écran d’accueil ». Active « Ouvrir comme app web » si l’option apparaît, puis touche Ajouter.</li>
+    <li>Ouvre l’appli avec sa nouvelle icône, une première fois avec internet.</li>
+  </ol>
+  <p>Commence les leçons après l’installation : tes résultats dans Safari ne suivent pas.</p>
+</aside>
+<main id="vue" tabindex="-1"></main>
+<script src="lecons.js"></script>
+<script src="alphabet.js"></script>
+<script src="sons.js"></script>
+<script src="app.js"></script>
+<script src="opus.js"></script>
+<script src="web.js"></script>
+</body>
+</html>

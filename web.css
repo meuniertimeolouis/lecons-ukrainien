@@ -1,0 +1,5 @@
+#installer{max-width:724px;margin:calc(16px + env(safe-area-inset-top)) auto -8px;padding:14px 16px;background:var(--note);border-radius:14px}
+#installer ol{margin:6px 0;padding-left:22px}#installer p{margin:0}
+@media(max-width:759px){#installer{margin-left:18px;margin-right:18px}}
+@media(hover:none){.dit,button,nav a{touch-action:manipulation}}
+nav,button{-webkit-user-select:none;user-select:none}
