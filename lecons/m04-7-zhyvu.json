@@ -1,0 +1,263 @@
+{
+ "id": "m04-7-zhyvu",
+ "module": "4. Se présenter",
+ "titre": "Habiter : живу́ в + lieu",
+ "but": "Dire où l’on vit.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "decoupe",
+   "fr": "J’habite à Paris.",
+   "l": [
+    [
+     "Я",
+     "je"
+    ],
+    [
+     "живу́",
+     "habite"
+    ],
+    [
+     "в",
+     "à"
+    ],
+    [
+     "Пари́жі",
+     "Paris"
+    ]
+   ],
+   "son": "Я живу́ в Пари́жі."
+  },
+  {
+   "t": "texte",
+   "x": "Pour dire où l’on est, в + le lieu avec une nouvelle fin. Pour les villes et pays courants, c’est -і. Les noms en -ія font -ії."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "Пари́ж",
+     "в Пари́ж**і**",
+     "ville : -і"
+    ],
+    [
+     "Ки́їв",
+     "в Ки́єв**і**",
+     "ville : -і"
+    ],
+    [
+     "Львів",
+     "у Льво́в**і**",
+     "ville : -і"
+    ],
+    [
+     "Украї́н**а**",
+     "в Украї́н**і**",
+     "-а : -і"
+    ],
+    [
+     "Оде́с**а**",
+     "в Оде́с**і**",
+     "-а : -і"
+    ],
+    [
+     "Фра́нці**я**",
+     "у Фра́нці**ї**",
+     "-ія : -ії"
+    ]
+   ]
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Personne",
+    "Forme"
+   ],
+   "l": [
+    [
+     "я",
+     "живу́"
+    ],
+    [
+     "ти",
+     "живе́ш"
+    ],
+    [
+     "він, вона́",
+     "живе́"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Де ти живе́ш?",
+     "Où habites-tu ?"
+    ],
+    [
+     "Я живу́ у Фра́нції.",
+     "J’habite en France."
+    ],
+    [
+     "Вона́ живе́ в Ки́єві.",
+     "Elle habite à Kyiv."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Compare : з Ки́єва (de Kyiv), в Ки́єві (à Kyiv). Une lettre change, et le sens avec elle. В et у veulent dire la même chose : у se met devant в, ф ou un groupe de consonnes, pour que ça se prononce."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Де? appelle -і. Зві́дки? appelle -а, -и. Les noms en -ія font -ії dans les deux cas."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Де ти живе́ш?",
+     "Où habites-tu ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Я живу́ в Пари́жі. А ти?",
+     "J’habite à Paris. Et toi ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Я живу́ у Льво́ві.",
+     "J’habite à Lviv."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Де ти живе́ш?",
+    "Я живу́ у Фра́нції"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Écris « J’habite à Paris. »",
+   "rep": [
+    "Я живу в Парижі",
+    "Живу в Парижі",
+    "Я живу у Парижі"
+   ],
+   "e": "Пари́ж devient Пари́жі."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : Вона́ живе́ в ___.",
+   "r": [
+    "Ки́єві",
+    "Ки́єва",
+    "Ки́їв",
+    "Ки́їві"
+   ],
+   "e": "Де? : -і, et ї devient є."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Où habites-tu ? »",
+   "rep": [
+    "Де ти живеш",
+    "Де живеш"
+   ],
+   "e": "Де : où."
+  },
+  {
+   "t": "choix",
+   "q": "« J’habite en Ukraine. »",
+   "r": [
+    "Я живу́ в Украї́ні.",
+    "Я живу́ в Украї́ни.",
+    "Я живу́ в Украї́на.",
+    "Я живу́ з Украї́ни."
+   ],
+   "e": "-а devient -і."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Вона́ живе́ в Оде́сі.",
+   "r": [
+    "Elle habite à Odesa.",
+    "Elle vient d’Odesa.",
+    "Elle va à Odesa.",
+    "J’habite à Odesa."
+   ],
+   "e": "В + -і : le lieu où l’on est."
+  },
+  {
+   "t": "choix",
+   "q": "Quelle paire est juste ?",
+   "r": [
+    "з Ки́єва, в Ки́єві",
+    "з Ки́єві, в Ки́єва",
+    "з Ки́їв, в Ки́єві",
+    "з Ки́єва, в Ки́єва"
+   ],
+   "e": "Origine : -а. Lieu : -і."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : ти ___ (жи́ти).",
+   "rep": [
+    "живеш",
+    "ти живеш"
+   ],
+   "e": "Живу́, живе́ш, живе́."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « J’habite en France. »",
+   "rep": [
+    "Я живу у Франції"
+   ],
+   "e": "Фра́нція devient Фра́нції."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "Де ти живе́ш?",
+   "r": [
+    "Де ти живеш?",
+    "Де він живе?",
+    "Звідки ти?",
+    "Як тебе звати?"
+   ],
+   "cursif": true,
+   "e": "Ж : deux courbes adossées à un trait central. Ш : trois jambages."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Я живу́ у Льво́ві.",
+   "rep": [
+    "Я живу у Львові"
+   ],
+   "fr": "j’habite à Lviv",
+   "e": "Льво́ві : le і du nom est devenu о."
+  }
+ ],
+ "date": "2026-01-26",
+ "version": 1
+}

@@ -1,0 +1,186 @@
+{
+ "id": "m01-2-h-ch",
+ "module": "1. Lire l’écriture manuscrite",
+ "titre": "г et ч à la main",
+ "but": "Séparer г et ч, deux petites lettres faciles à confondre.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Г est une simple vague, comme un s à l’envers. Ч commence par un creux, puis descend : on dirait un 4 ouvert, et un r français quand on écrit vite. Г se prononce h soufflé avec la voix, ч se prononce tch."
+  },
+  {
+   "t": "lettres",
+   "l": [
+    "г",
+    "ч"
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À lire et à écouter"
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "гість",
+     "invité"
+    ],
+    [
+     "нога́",
+     "jambe, pied"
+    ],
+    [
+     "га́рний",
+     "beau"
+    ],
+    [
+     "час",
+     "temps"
+    ],
+    [
+     "ніч",
+     "nuit"
+    ],
+    [
+     "чай",
+     "thé"
+    ],
+    [
+     "ру́чка",
+     "stylo"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Si tu crois voir un r français, ce n’est jamais le son r : c’est un ч écrit vite, ou plus rarement un ґ. Le r ukrainien, c’est р, avec sa jambe sous la ligne."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Un creux en haut, puis un trait qui descend ? Dis tch. Une vague ? Dis h."
+  },
+  {
+   "t": "titre",
+   "x": "À lire à la main"
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "га́рна ніч",
+    "чай і час"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Quel mot est « час » (temps) ?",
+   "r": [
+    "час",
+    "гас",
+    "рис",
+    "нас"
+   ],
+   "cursif": true,
+   "e": "Ч a un creux en haut, comme un 4 ouvert."
+  },
+  {
+   "t": "choix",
+   "q": "Le petit signe en forme de s inversé se prononce…",
+   "r": [
+    "h soufflé avec la voix",
+    "s",
+    "tch",
+    "g de « gare »"
+   ],
+   "e": "C’est г. Le g de « gare » s’écrit ґ."
+  },
+  {
+   "t": "paires",
+   "q": "Relie chaque mot imprimé à sa forme manuscrite.",
+   "l": [
+    "ніч",
+    "нога",
+    "чай",
+    "гарний"
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "чай",
+   "fr": "thé",
+   "e": "Ч, а, й : le petit arc est sur le й."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "ніч",
+   "r": [
+    "ніч",
+    "ніг",
+    "ніс",
+    "нас"
+   ],
+   "cursif": true,
+   "e": "Le son final est tch : ч."
+  },
+  {
+   "t": "choix",
+   "q": "Quel mot est « нога » (jambe) ?",
+   "r": [
+    "нога",
+    "ноча",
+    "нора",
+    "нова"
+   ],
+   "cursif": true,
+   "e": "Г est une vague, sans plateau ni jambe."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "ручка",
+   "fr": "stylo",
+   "e": "Р descend sous la ligne, ч reste dessus."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "час",
+   "r": [
+    "le temps",
+    "le thé",
+    "la nuit",
+    "l’invité"
+   ],
+   "e": "Час : tch-a-s."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "гарна",
+   "fr": "belle",
+   "e": "Г au début : une vague."
+  },
+  {
+   "t": "choix",
+   "q": "Quelle lettre manuscrite ressemble à un 4 ouvert ?",
+   "r": [
+    "ч",
+    "г",
+    "р",
+    "т"
+   ],
+   "e": "Ч : un creux, puis un trait qui descend jusqu’à la ligne."
+  }
+ ],
+ "date": "2026-01-02",
+ "version": 1
+}

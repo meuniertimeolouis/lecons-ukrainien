@@ -1,0 +1,307 @@
+{
+ "id": "m06-4-yak-tse-bude",
+ "module": "6. Rester poli et se débrouiller",
+ "titre": "Demander un mot",
+ "but": "Apprendre un mot nouveau sans passer par le français.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Trois questions couvrent presque tout : ce que c’est, comment ça se dit, ce que ça veut dire."
+  },
+  {
+   "t": "decoupe",
+   "fr": "Comment dit-on ça en ukrainien ?",
+   "l": [
+    [
+     "Як",
+     "comment"
+    ],
+    [
+     "це",
+     "ça"
+    ],
+    [
+     "бу́де",
+     "sera"
+    ],
+    [
+     "украї́нською",
+     "en ukrainien"
+    ]
+   ],
+   "son": "Як це бу́де украї́нською?"
+  },
+  {
+   "t": "frise",
+   "l": [
+    [
+     "Tu montres un objet",
+     "Що це?",
+     "Qu’est-ce que c’est ?"
+    ],
+    [
+     "Tu veux le mot",
+     "Як це бу́де украї́нською?",
+     "Comment ça se dit ?"
+    ],
+    [
+     "Tu as entendu un mot",
+     "Що означа́є це сло́во?",
+     "Que veut dire ce mot ?"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Що це?",
+     "Qu’est-ce que c’est ?"
+    ],
+    [
+     "Як це бу́де украї́нською?",
+     "Comment dit-on ça en ukrainien ?"
+    ],
+    [
+     "Що означа́є це сло́во?",
+     "Que veut dire ce mot ?"
+    ],
+    [
+     "Як це пи́шеться?",
+     "Comment ça s’écrit ?"
+    ],
+    [
+     "Це пра́вильно?",
+     "C’est juste ?"
+    ],
+    [
+     "сло́во",
+     "mot"
+    ],
+    [
+     "францу́зькою",
+     "en français"
+    ],
+    [
+     "ло́жка",
+     "cuillère"
+    ],
+    [
+     "виде́лка",
+     "fourchette"
+    ],
+    [
+     "ніж",
+     "couteau"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Ne traduis pas « comment on dit » mot à mot. La phrase ukrainienne est « comment ça sera en ukrainien ». Et pas de préposition pour « en » : украї́нською suffit."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Montre du doigt et demande en ukrainien : Як це бу́де украї́нською? Tu gagnes un mot, et tu ne sors pas de la langue."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Оле́но, як це бу́де украї́нською?",
+     "Olena, comment dit-on ça en ukrainien ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Це ло́жка.",
+     "C’est une cuillère."
+    ],
+    [
+     "Luc",
+     "m",
+     "А що означа́є сло́во «ніж»?",
+     "Et que veut dire le mot « ніж » ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Ось це. Це ніж.",
+     "Ceci. C’est un couteau."
+    ],
+    [
+     "Luc",
+     "m",
+     "Розумі́ю. Як це пи́шеться?",
+     "Je comprends. Comment ça s’écrit ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Ен, і, же.",
+     "N, i, j (le nom des lettres)."
+    ],
+    [
+     "Luc",
+     "m",
+     "Це пра́вильно?",
+     "C’est juste ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Так, пра́вильно!",
+     "Oui, c’est juste !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Як це бу́де украї́нською?",
+    "Що означа́є це сло́во?"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Comment dit-on ça en ukrainien ? »",
+   "rep": [
+    "Як це буде українською",
+    "Як буде це українською"
+   ],
+   "e": "Comment ça sera en ukrainien."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Що означа́є це сло́во?",
+   "r": [
+    "Que veut dire ce mot ?",
+    "Comment s’écrit ce mot ?",
+    "Où est ce mot ?",
+    "Qui dit ce mot ?"
+   ],
+   "e": "Означа́є : signifie."
+  },
+  {
+   "t": "saisie",
+   "q": "Tu montres un objet. Écris « Qu’est-ce que c’est ? »",
+   "rep": [
+    "Що це"
+   ],
+   "e": "Що : quoi. Pas de verbe."
+  },
+  {
+   "t": "choix",
+   "q": "Tu connais l’objet, mais pas son nom ukrainien. Que demandes-tu ?",
+   "r": [
+    "Як це бу́де украї́нською?",
+    "Що означа́є це сло́во?",
+    "Де це?",
+    "Хто це?"
+   ],
+   "e": "Tu cherches le mot. Що означа́є sert quand tu as déjà le mot."
+  },
+  {
+   "t": "choix",
+   "q": "Tu entends un mot inconnu. Que demandes-tu ?",
+   "r": [
+    "Що означа́є це сло́во?",
+    "Як це бу́де украї́нською?",
+    "Як вас зва́ти?",
+    "Зві́дки це?"
+   ],
+   "e": "Tu as le mot, il te manque le sens."
+  },
+  {
+   "t": "choix",
+   "q": "« En ukrainien » se dit…",
+   "r": [
+    "украї́нською",
+    "в украї́нською",
+    "украї́нка",
+    "Украї́на"
+   ],
+   "e": "Pas de préposition : украї́нською."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « le mot ».",
+   "rep": [
+    "слово"
+   ],
+   "e": "С, л, о, в, о."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Як це пи́шеться?",
+   "r": [
+    "Comment ça s’écrit ?",
+    "Comment ça se dit ?",
+    "Comment ça va ?",
+    "C’est écrit où ?"
+   ],
+   "e": "Пи́шеться : s’écrit."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Що це?",
+   "rep": [
+    "Що це"
+   ],
+   "fr": "qu’est-ce que c’est ?",
+   "e": "Щ se dit chtch."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « la cuillère ».",
+   "rep": [
+    "ложка"
+   ],
+   "e": "Ж se dit comme j dans « jour »."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Que veut dire ce mot ? »",
+   "rep": [
+    "Що означає це слово",
+    "Що це слово означає"
+   ],
+   "e": "Що ouvre la question."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "ніж",
+   "fr": "couteau",
+   "e": "Ж : deux courbes adossées à un trait central."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Це пра́вильно?",
+   "rep": [
+    "Це правильно"
+   ],
+   "fr": "c’est juste ?",
+   "e": "Un ь après le л."
+  }
+ ],
+ "date": "2026-02-05",
+ "version": 1
+}

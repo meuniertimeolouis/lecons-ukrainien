@@ -1,0 +1,262 @@
+{
+ "id": "m02-4-nouvelles",
+ "module": "2. Saluer et appeler",
+ "titre": "Demander des nouvelles et relancer",
+ "but": "Tenir le premier échange sans blanc.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "decoupe",
+   "fr": "Comment ça va ?",
+   "l": [
+    [
+     "Як",
+     "comment"
+    ],
+    [
+     "спра́ви",
+     "les affaires"
+    ]
+   ],
+   "son": "Як спра́ви?"
+  },
+  {
+   "t": "decoupe",
+   "fr": "Et toi ?",
+   "l": [
+    [
+     "А",
+     "et"
+    ],
+    [
+     "в",
+     "chez"
+    ],
+    [
+     "те́бе",
+     "toi"
+    ]
+   ],
+   "son": "А в те́бе?"
+  },
+  {
+   "t": "texte",
+   "x": "On demande comment vont « les affaires ». On relance donc par « et chez toi ? », et non par « et toi ? » tout court. Avec ви : А у вас?"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Réponse",
+    "Sens"
+   ],
+   "l": [
+    [
+     "Чудо́во!",
+     "Super !"
+    ],
+    [
+     "До́бре.",
+     "Bien."
+    ],
+    [
+     "Норма́льно.",
+     "Ça va."
+    ],
+    [
+     "Так собі́.",
+     "Couci-couça."
+    ],
+    [
+     "Пога́но.",
+     "Mal."
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Як спра́ви?",
+     "Comment ça va ?"
+    ],
+    [
+     "А в те́бе?",
+     "Et toi ?"
+    ],
+    [
+     "А у вас?",
+     "Et vous ?"
+    ],
+    [
+     "До́бре, дя́кую.",
+     "Bien, merci."
+    ],
+    [
+     "Теж до́бре.",
+     "Bien aussi."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "А ти? est juste après une question sur la personne (« Je suis étudiant. Et toi ? »). Après Як спра́ви, c’est А в те́бе?"
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Une réponse en trois temps, toujours les mêmes : До́бре, дя́кую. А в те́бе? Récite-la d’un seul souffle."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Приві́т! Як спра́ви?",
+     "Salut ! Comment ça va ?"
+    ],
+    [
+     "Ivan",
+     "m",
+     "До́бре, дя́кую. А в те́бе?",
+     "Bien, merci. Et toi ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Теж до́бре!",
+     "Bien aussi !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Як спра́ви?",
+    "А в те́бе?"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Écris « Comment ça va ? »",
+   "rep": [
+    "Як справи",
+    "Як твої справи",
+    "Як у тебе справи",
+    "Як в тебе справи",
+    "Як ти",
+    "Як ся маєш"
+   ],
+   "e": "Як + спра́ви, sans verbe."
+  },
+  {
+   "t": "choix",
+   "q": "On te demande Як спра́ви? Tu réponds, puis tu relances par…",
+   "r": [
+    "А в те́бе?",
+    "А ти?",
+    "А тебе́?",
+    "А твій?"
+   ],
+   "e": "« Et chez toi ? » : в + те́бе."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Так собі́.",
+   "r": [
+    "Couci-couça.",
+    "Super !",
+    "Mal.",
+    "Très bien."
+   ],
+   "e": "Une humeur moyenne."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Bien, merci. Et toi ? »",
+   "rep": [
+    "Добре дякую а в тебе"
+   ],
+   "e": "La réponse, le merci, la relance."
+  },
+  {
+   "t": "choix",
+   "q": "Tu vouvoies. Comment relances-tu ?",
+   "r": [
+    "А у вас?",
+    "А в те́бе?",
+    "А ви?",
+    "А вам?"
+   ],
+   "e": "Вас est la forme de ви après у."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Чудо́во!",
+   "r": [
+    "Super !",
+    "Bien.",
+    "Ça va.",
+    "Mal."
+   ],
+   "e": "Чудо́во vient de чу́до, le miracle."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Et toi ? » pour relancer après Як спра́ви?",
+   "rep": [
+    "А в тебе",
+    "А у тебе",
+    "А як у тебе",
+    "А як в тебе"
+   ],
+   "e": "Trois mots : а, в, те́бе."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "Як спра́ви?",
+   "r": [
+    "Як справи?",
+    "А в тебе?",
+    "Теж добре.",
+    "Дякую!"
+   ],
+   "cursif": true,
+   "e": "П a deux jambages, р descend, в monte."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Bien, merci. »",
+   "rep": [
+    "Добре дякую",
+    "Дякую добре",
+    "Все добре дякую"
+   ],
+   "e": "До́бре, puis дя́кую."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "А в те́бе?",
+   "rep": [
+    "А в тебе"
+   ],
+   "fr": "et toi ?",
+   "e": "On entend « aou tébé » d’une traite. Entre une voyelle et une consonne, в se dit comme un « ou » bref."
+  }
+ ],
+ "date": "2026-01-13",
+ "version": 1
+}

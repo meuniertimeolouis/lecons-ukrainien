@@ -1,0 +1,218 @@
+{
+ "id": "m01-7-bilan",
+ "module": "1. Lire l’écriture manuscrite",
+ "titre": "Bilan : lire un vrai message",
+ "but": "Lire un message manuscrit entier, sans l’imprimé.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La méthode en trois passages"
+  },
+  {
+   "t": "texte",
+   "x": "Premier passage : les queues et les boucles, qui découpent chaque mot. Deuxième passage : les lettres à traits, т, п, и, ш. Troisième passage : tu lis à voix haute."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Tu crois voir",
+    "Tu lis"
+   ],
+   "l": [
+    [
+     "m",
+     "т"
+    ],
+    [
+     "n",
+     "п"
+    ],
+    [
+     "u",
+     "и"
+    ],
+    [
+     "g",
+     "д"
+    ],
+    [
+     "b",
+     "в"
+    ],
+    [
+     "un 4 ouvert, ou r",
+     "ч"
+    ],
+    [
+     "y",
+     "у"
+    ],
+    [
+     "p",
+     "р"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Le message"
+  },
+  {
+   "t": "texte",
+   "x": "Cache la ligne imprimée avec ta main, lis, puis vérifie."
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Приві́т, дру́же!",
+    "Я вже тут.",
+    "Чай чи ка́ва?",
+    "Пиши́!"
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "дру́же",
+     "mon ami (quand on l’appelle)"
+    ],
+    [
+     "вже",
+     "déjà"
+    ],
+    [
+     "чи",
+     "ou bien"
+    ],
+    [
+     "ка́ва",
+     "café"
+    ],
+    [
+     "пиши́",
+     "écris"
+    ]
+   ]
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Si un mot résiste, passe au suivant. Le sens de la phrase te rendra souvent les deux lettres qui manquent."
+  }
+ ],
+ "test": [
+  {
+   "t": "paires",
+   "q": "Relie chaque mot imprimé à sa forme manuscrite.",
+   "l": [
+    "привіт",
+    "друже",
+    "кава",
+    "пиши"
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "привіт",
+   "fr": "salut",
+   "e": "П, р, и, в, і, т : п a deux jambages, р descend, в monte, т a trois jambages."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "тут",
+   "fr": "ici",
+   "e": "Trois jambages de chaque côté."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "чи",
+   "fr": "ou bien",
+   "e": "La forme d’un 4 ouvert, puis celle d’un u."
+  },
+  {
+   "t": "choix",
+   "q": "Quel mot est « пиши » (écris) ?",
+   "r": [
+    "пиши",
+    "пити",
+    "типи",
+    "шити"
+   ],
+   "cursif": true,
+   "e": "П a deux jambages reliés par le haut, ш en a trois reliés par le bas."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "кава",
+   "fr": "café",
+   "e": "В monte entre les deux а."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "Чай чи ка́ва?",
+   "r": [
+    "Чай чи кава?",
+    "Чай і кава.",
+    "Час чи кава?",
+    "Це чай?"
+   ],
+   "cursif": true,
+   "e": "Чи veut dire « ou bien » dans une question."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "вже",
+   "fr": "déjà",
+   "e": "В monte. Ж : deux courbes adossées à un trait central."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "друже",
+   "fr": "mon ami",
+   "e": "Trois queues au début : д, р, у."
+  },
+  {
+   "t": "choix",
+   "q": "Tu crois lire « gim ». Quel mot est-ce ?",
+   "r": [
+    "дім",
+    "гім",
+    "рім",
+    "тім"
+   ],
+   "e": "Le g est un д : дім, la maison."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "дякую",
+   "fr": "merci",
+   "e": "Д descend, я a sa boucle à gauche, ю est un trait relié à un rond."
+  }
+ ],
+ "date": "2026-01-09",
+ "version": 1,
+ "videos": [
+  {
+   "id": "hi6-qANr0lA",
+   "titre": "What Ukrainian Handwriting Looks Like (Real Examples)",
+   "chaine": "Ukrainian with Maksym",
+   "duree": "02:19",
+   "langue": "anglais",
+   "regarder": "Compare la même lettre écrite à la main par plusieurs Ukrainiens, et repère ceux qui ne relient pas toutes les lettres.",
+   "compte_rendu": [
+    "Quel est l’inconvénient de relier toutes les lettres d’un mot ?",
+    "Quelles lettres Maksym cite-t-il parce qu’elles créent beaucoup de traits verticaux ?",
+    "D’après lui, existe-t-il un style manuscrit plus beau que tous les autres ? Pourquoi ?"
+   ]
+  }
+ ]
+}

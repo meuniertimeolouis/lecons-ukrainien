@@ -1,0 +1,336 @@
+{
+ "id": "m05-4-naholos",
+ "module": "5. Bien prononcer",
+ "titre": "L’accent bouge et change le sens",
+ "but": "Placer l’accent, et savoir ce qu’il décide.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "En français, l’accent tombe à la fin du groupe de mots, et personne n’y pense. En ukrainien, il tombe sur n’importe quelle syllabe et il fait partie du mot. Il peut changer le sens."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Accent au début",
+    "Sens",
+    "Accent plus loin",
+    "Sens"
+   ],
+   "l": [
+    [
+     "за́мок",
+     "château",
+     "замо́к",
+     "serrure, cadenas"
+    ],
+    [
+     "о́рган",
+     "organe",
+     "орга́н",
+     "orgue"
+    ],
+    [
+     "доро́га",
+     "route",
+     "дорога́",
+     "chère"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Il peut aussi changer de place quand le mot change de forme."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Un seul",
+    "Plusieurs",
+    "« de la… »"
+   ],
+   "l": [
+    [
+     "рука́, la main",
+     "ру́ки, les mains",
+     "руки́, de la main"
+    ],
+    [
+     "голова́, la tête",
+     "го́лови, les têtes",
+     "голови́, de la tête"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "за́мок",
+     "château"
+    ],
+    [
+     "замо́к",
+     "serrure, cadenas"
+    ],
+    [
+     "о́рган",
+     "organe"
+    ],
+    [
+     "орга́н",
+     "orgue"
+    ],
+    [
+     "доро́га",
+     "route"
+    ],
+    [
+     "дорога́",
+     "chère"
+    ],
+    [
+     "рука́",
+     "main"
+    ],
+    [
+     "голова́",
+     "tête"
+    ],
+    [
+     "ї́жа",
+     "nourriture"
+    ],
+    [
+     "яйце́",
+     "œuf"
+    ],
+    [
+     "молоко́",
+     "lait"
+    ],
+    [
+     "Де на́голос?",
+     "Où est l’accent ?"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Par habitude, tu appuies sur la dernière syllabe : за́мок devient замо́к, et tu visites une serrure. Autre point : sans accent, о reste un vrai o. Молоко́ a trois o clairs."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Pour chaque mot nouveau, frappe la table sur la syllabe forte en le disant. Si tu doutes, demande à ton amie : Де на́голос?"
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Ivan",
+     "m",
+     "Лю́ку, де замо́к?",
+     "Luc, où est le cadenas ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "За́мок? За́мок у Льво́ві.",
+     "Le château ? Le château est à Lviv."
+    ],
+    [
+     "Ivan",
+     "m",
+     "Ні! Не за́мок, а замо́к!",
+     "Non ! Pas le château, le cadenas !"
+    ],
+    [
+     "Luc",
+     "m",
+     "А, замо́к! Він тут.",
+     "Ah, le cadenas ! Il est ici."
+    ],
+    [
+     "Ivan",
+     "m",
+     "Дя́кую! А що там?",
+     "Merci ! Et là-bas, qu’est-ce que c’est ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Там ї́жа: хліб і молоко́.",
+     "Là-bas, c’est la nourriture : du pain et du lait."
+    ]
+   ]
+  },
+  {
+   "t": "culture",
+   "titre": "Un château sans château",
+   "x": "À Lviv, le Haut Château, Висо́кий за́мок, est aujourd’hui une colline qui domine la ville. De la forteresse, il ne reste presque rien."
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Де на́голос?",
+    "молоко́",
+    "За́мок у Льво́ві"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "замо́к",
+   "r": [
+    "une serrure",
+    "un château",
+    "un orgue",
+    "une route"
+   ],
+   "e": "Accent sur о : la serrure. Accent sur а : le château."
+  },
+  {
+   "t": "choix",
+   "q": "« Le château est à Lviv. »",
+   "r": [
+    "За́мок у Льво́ві.",
+    "Замо́к у Льво́ві.",
+    "За́мок у Львів.",
+    "За́мок зі Льво́ва."
+   ],
+   "e": "За́мок : château. У Льво́ві : à Lviv."
+  },
+  {
+   "t": "choix",
+   "q": "Comment dit-on « les mains » ?",
+   "r": [
+    "ру́ки",
+    "руки́",
+    "рука́",
+    "ру́ка"
+   ],
+   "e": "Au pluriel, l’accent recule. Руки́ veut dire « de la main »."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "доро́га",
+   "r": [
+    "une route",
+    "chère",
+    "une main",
+    "une tête"
+   ],
+   "e": "Accent au milieu : la route. À la fin : дорога́, chère."
+  },
+  {
+   "t": "choix",
+   "q": "Une lettre commence par Дорога́ Оле́но! Que lis-tu ?",
+   "r": [
+    "Chère Olena !",
+    "La route d’Olena !",
+    "Olena, en route !",
+    "Olena est chère."
+   ],
+   "e": "Дорога́, accent à la fin : chère. Оле́но : on s’adresse à elle."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « la nourriture ».",
+   "rep": [
+    "їжа"
+   ],
+   "e": "Ї au début : yi."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « l’œuf ».",
+   "rep": [
+    "яйце"
+   ],
+   "e": "Й après я, puis це. L’accent est à la fin."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « la route ».",
+   "rep": [
+    "дорога"
+   ],
+   "e": "Mêmes lettres que « chère » : à l’oral, seul l’accent les sépare."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "молоко́",
+   "rep": [
+    "молоко"
+   ],
+   "fr": "le lait",
+   "e": "Trois о : on les entend tous les trois."
+  },
+  {
+   "t": "choix",
+   "q": "Comment se disent les deux premiers о de молоко́ ?",
+   "r": [
+    "Comme des o",
+    "Comme des a",
+    "Comme des ou",
+    "On ne les dit pas"
+   ],
+   "e": "Sans accent, о reste о."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Le château n’est pas à Lviv. »",
+   "rep": [
+    "Замок не у Львові"
+   ],
+   "e": "Не se place devant ce qu’on nie : у Льво́ві."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "голова",
+   "fr": "tête",
+   "e": "Г : une vague. Л : une pointe. В monte."
+  },
+  {
+   "t": "choix",
+   "q": "Un ami t’envoie un message. Où l’accent est-il écrit ?",
+   "r": [
+    "Nulle part",
+    "Sur chaque mot",
+    "Sur les mots longs",
+    "Sur les noms"
+   ],
+   "e": "Les manuels et les dictionnaires l’écrivent, pas les gens."
+  }
+ ],
+ "date": "2026-01-31",
+ "version": 1,
+ "videos": [
+  {
+   "id": "6Je8sdEPnDk",
+   "titre": "Ukrainian Word Stress: Ho to Stress Words Correctly",
+   "chaine": "Speak Ukrainian",
+   "duree": "15:33",
+   "langue": "anglais",
+   "regarder": "De 4:11 à 8:31, écoute l’accent passer d’une syllabe à l’autre au pluriel, puis changer le sens d’un mot.",
+   "compte_rendu": [
+    "Que se passe-t-il pour l’accent quand рука́ passe au pluriel ?",
+    "Que veut dire за́мок, et que veut dire замо́к ?",
+    "Quels sont les trois conseils d’Inna pour retenir l’accent d’un mot ?"
+   ]
+  }
+ ]
+}

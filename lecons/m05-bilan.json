@@ -1,0 +1,378 @@
+{
+ "id": "m05-bilan",
+ "module": "5. Bien prononcer",
+ "titre": "Bilan du module",
+ "but": "Reconnaître et écrire un mot à l’oreille.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La fiche"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Tu vois",
+    "Tu dis",
+    "Exemple"
+   ],
+   "l": [
+    [
+     "и",
+     "entre i et é",
+     "кит"
+    ],
+    [
+     "і",
+     "i, et la consonne d’avant devient molle",
+     "кіт"
+    ],
+    [
+     "ь",
+     "rien : la consonne d’avant devient molle",
+     "кінь"
+    ],
+    [
+     "’",
+     "consonne dure, puis y",
+     "м’яч"
+    ],
+    [
+     "г",
+     "h avec la voix",
+     "го́лос"
+    ],
+    [
+     "х",
+     "jota",
+     "хліб"
+    ],
+    [
+     "ґ",
+     "g de « gare »",
+     "ґа́нок"
+    ],
+    [
+     "дж",
+     "un seul son, « jazz »",
+     "джи́нси"
+    ],
+    [
+     "дз",
+     "un seul son, d et z",
+     "дзе́ркало"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Sans accent, е et и se ressemblent : cherche une forme accentuée. À la fin du mot, б, д, з gardent la voix."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "го́лос",
+     "voix"
+    ],
+    [
+     "звук",
+     "son"
+    ],
+    [
+     "лі́тера",
+     "lettre (de l’alphabet)"
+    ],
+    [
+     "на́голос",
+     "accent"
+    ],
+    [
+     "Яка́ тут лі́тера?",
+     "Quelle lettre est-ce, ici ?"
+    ],
+    [
+     "Тут м’яки́й знак.",
+     "Ici, il y a un signe mou."
+    ]
+   ]
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Une dictée se fait en deux écoutes. La première pour les consonnes, la seconde pour choisir entre и, і et е."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Оле́но, хто це? Лис?",
+     "Olena, qui est-ce ? Un renard ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Ні, це не лис, а ліс.",
+     "Non, ce n’est pas un renard, mais une forêt."
+    ],
+    [
+     "Luc",
+     "m",
+     "А тут за́мок чи замо́к?",
+     "Et ici, château ou serrure ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Тут за́мок. Він у Льво́ві.",
+     "Ici, château. Il est à Lviv."
+    ],
+    [
+     "Luc",
+     "m",
+     "До́бре. А це? Рис?",
+     "Bien. Et ça ? Du riz ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Ні, рись! Тут м’яки́й знак.",
+     "Non, un lynx ! Ici, il y a un signe mou."
+    ],
+    [
+     "Luc",
+     "m",
+     "Рись. А де на́голос тут?",
+     "Un lynx. Et là, où est l’accent ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Тут: молоко́.",
+     "Ici : moloKO."
+    ],
+    [
+     "Luc",
+     "m",
+     "Молоко́. Дя́кую!",
+     "Le lait. Merci !"
+    ],
+    [
+     "Olena",
+     "f",
+     "Чудо́во, дру́же!",
+     "Super, mon ami !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Тут м’яки́й знак",
+    "Де на́голос?",
+    "лис, ліс, лист"
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À voix haute"
+  },
+  {
+   "t": "texte",
+   "x": "L’appli ne t’entend pas : fais cette partie seul à voix haute, puis avec ton amie."
+  },
+  {
+   "t": "texte",
+   "x": "Lis chaque paire deux fois, en exagérant la différence : кит, кіт ; бик, бік ; лис, ліс ; рис, рись ; гриб, грип ; за́мок, замо́к. Puis écoute les mots dans les leçons et compare."
+  },
+  {
+   "t": "texte",
+   "x": "Avec ton amie : lis-lui un mot de chaque paire, au hasard. Elle te dit lequel elle a entendu. Puis elle lit et tu écris."
+  }
+ ],
+ "test": [
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Це мій кіт.",
+   "rep": [
+    "Це мій кіт"
+   ],
+   "fr": "c’est mon chat",
+   "e": "І franc : кіт. Кит serait la baleine."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "бик",
+   "r": [
+    "un taureau",
+    "un côté",
+    "un chat",
+    "une maison"
+   ],
+   "e": "И : entre i et é. Le côté se dit бік."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "ліс",
+   "rep": [
+    "ліс"
+   ],
+   "fr": "la forêt",
+   "e": "Л mou, puis і."
+  },
+  {
+   "t": "choix",
+   "q": "Comment s’écrit « le dîner » ?",
+   "r": [
+    "вече́ря",
+    "виче́ря",
+    "віче́ря",
+    "вечє́ря"
+   ],
+   "e": "Le premier е, sans accent, s’entend presque и. Il s’écrit е."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « l’hiver ».",
+   "rep": [
+    "зима"
+   ],
+   "e": "И, comme dans зи́ми, les hivers."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "рис",
+   "r": [
+    "du riz",
+    "un lynx",
+    "un renard",
+    "une forêt"
+   ],
+   "e": "С dur : рис. С mou : рись."
+  },
+  {
+   "t": "choix",
+   "q": "Comment s’écrit le nombre « cinq » ?",
+   "r": [
+    "п’ять",
+    "пять",
+    "пьять",
+    "пйать"
+   ],
+   "e": "П dur, puis ya : apostrophe."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Це моя́ сім’я́.",
+   "rep": [
+    "Це моя сім’я"
+   ],
+   "fr": "c’est ma famille",
+   "e": "Apostrophe entre м et я."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "грип",
+   "r": [
+    "la grippe",
+    "un champignon",
+    "du pain",
+    "un grand-père"
+   ],
+   "e": "П final, sans la voix. Avec б : гриб, le champignon."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "го́лос",
+   "r": [
+    "голос",
+    "колос",
+    "холод",
+    "голова"
+   ],
+   "cursif": true,
+   "e": "Г au début, с à la fin."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « froid », pour un thé.",
+   "rep": [
+    "холодний"
+   ],
+   "e": "Х, sans la voix. Avec г : голо́дний, qui a faim."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "дзе́ркало",
+   "rep": [
+    "дзеркало"
+   ],
+   "fr": "le miroir",
+   "e": "Un seul son au début, deux lettres : дз."
+  },
+  {
+   "t": "choix",
+   "q": "« Où est la serrure ? »",
+   "r": [
+    "Де замо́к?",
+    "Де за́мок?",
+    "Зві́дки замо́к?",
+    "Що замо́к?"
+   ],
+   "e": "Accent sur о : la serrure."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "дорога́",
+   "r": [
+    "chère",
+    "une route",
+    "un orgue",
+    "une tête"
+   ],
+   "e": "Accent à la fin : chère. Доро́га : la route."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Ce n’est pas un renard, mais une forêt. »",
+   "rep": [
+    "Це не лис а ліс",
+    "Це ліс а не лис"
+   ],
+   "e": "Не devant ce qu’on refuse : не лис."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "ґанок",
+   "fr": "perron",
+   "e": "Ґ se termine par un crochet qui remonte. Il ressemble à un r français : pour ч, cherche le creux en haut."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Вона́ живе́ в Ки́єві.",
+   "rep": [
+    "Вона живе в Києві"
+   ],
+   "fr": "elle habite à Kyiv",
+   "e": "Живе́ : и s’entend presque е. Ки́єві : є après и."
+  }
+ ],
+ "date": "2026-02-01",
+ "version": 1
+}

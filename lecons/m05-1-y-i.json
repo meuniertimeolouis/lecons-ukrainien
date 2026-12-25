@@ -1,0 +1,325 @@
+{
+ "id": "m05-1-y-i",
+ "module": "5. Bien prononcer",
+ "titre": "И et і, е et и",
+ "but": "Séparer и de і, et comprendre pourquoi е et и se confondent parfois.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "І se dit comme le i de « lit ». Pour и, garde la même bouche et baisse la langue : le son tombe entre i et é. Une seule lettre change, et le mot aussi."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Avec и",
+    "Sens",
+    "Avec і",
+    "Sens"
+   ],
+   "l": [
+    [
+     "кит",
+     "baleine",
+     "кіт",
+     "chat"
+    ],
+    [
+     "бик",
+     "taureau",
+     "бік",
+     "côté"
+    ],
+    [
+     "дим",
+     "fumée",
+     "дім",
+     "maison"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Sous l’accent, е et и sont nets. Sans accent, ils se rapprochent : сестра́ s’entend presque comme систра́. C’est la prononciation normale. L’écriture, elle, ne change pas."
+  },
+  {
+   "t": "texte",
+   "x": "Pour savoir quelle lettre écrire, cherche une forme du mot où cette voyelle porte l’accent."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "сестра́",
+     "с**е́**стри",
+     "sœur, sœurs : on écrit е"
+    ],
+    [
+     "весна́",
+     "в**е́**сни",
+     "printemps, au pluriel : on écrit е"
+    ],
+    [
+     "зима́",
+     "з**и́**ми",
+     "hiver, hivers : on écrit и"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "кит",
+     "baleine"
+    ],
+    [
+     "кіт",
+     "chat"
+    ],
+    [
+     "бик",
+     "taureau"
+    ],
+    [
+     "бік",
+     "côté"
+    ],
+    [
+     "дим",
+     "fumée"
+    ],
+    [
+     "дім",
+     "maison"
+    ],
+    [
+     "сестра́",
+     "sœur"
+    ],
+    [
+     "весна́",
+     "printemps"
+    ],
+    [
+     "зима́",
+     "hiver"
+    ],
+    [
+     "вече́ря",
+     "dîner"
+    ],
+    [
+     "виде́лка",
+     "fourchette"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Le français n’a que i. Par habitude, tu diras кіт pour кит, et ton amie comprendra « chat »."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Dis « i », puis laisse tomber un peu la langue sans bouger les lèvres : tu arrives sur и. Fais l’aller-retour : кіт, кит, кіт, кит."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Оле́но, це твій кит?",
+     "Olena, c’est ta baleine ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Ні, це не кит, а кіт!",
+     "Non, ce n’est pas une baleine, mais un chat !"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так, кіт. Як його́ зва́ти?",
+     "Oui, un chat. Comment s’appelle-t-il ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Його́ зва́ти Барс.",
+     "Il s’appelle Bars."
+    ],
+    [
+     "Luc",
+     "m",
+     "А хто це?",
+     "Et elle, qui est-ce ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Це моя́ сестра́.",
+     "C’est ma sœur."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "кіт і кит",
+    "Це моя́ сестра́",
+    "весна́ і зима́"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "кит",
+   "r": [
+    "une baleine",
+    "un chat",
+    "une fumée",
+    "un côté"
+   ],
+   "e": "И : entre i et é. Avec і, ce serait кіт, le chat."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "бік",
+   "r": [
+    "un côté",
+    "un taureau",
+    "un chat",
+    "une maison"
+   ],
+   "e": "І franc, comme dans « lit ». Avec и : бик, le taureau."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "дим",
+   "rep": [
+    "дим"
+   ],
+   "fr": "la fumée",
+   "e": "Avec і, ce serait дім, la maison."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « le chat », trois lettres.",
+   "rep": [
+    "кіт"
+   ],
+   "e": "Кит serait la baleine."
+  },
+  {
+   "t": "choix",
+   "q": "Comment se dit и dans дим ?",
+   "r": [
+    "Entre i et é",
+    "Comme i dans « lit »",
+    "Comme u dans « lu »",
+    "Comme ou dans « loup »"
+   ],
+   "e": "La langue est plus basse que pour i."
+  },
+  {
+   "t": "choix",
+   "q": "Tu entends presque « sistra », la sœur. Comment l’écris-tu ?",
+   "r": [
+    "сестра́",
+    "систра́",
+    "сістра́",
+    "сєстра́"
+   ],
+   "e": "Au pluriel, l’accent tombe sur la première voyelle : се́стри. Donc е."
+  },
+  {
+   "t": "choix",
+   "q": "Quelle forme te prouve que зима́ s’écrit avec и ?",
+   "r": [
+    "зи́ми, les hivers",
+    "зимо́ю, en hiver",
+    "зимови́й, d’hiver",
+    "зима́, l’hiver"
+   ],
+   "e": "Il faut une forme où cette voyelle porte l’accent."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « le printemps ».",
+   "rep": [
+    "весна"
+   ],
+   "e": "Е, comme dans ве́сни."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "кіт",
+   "r": [
+    "кіт",
+    "кит",
+    "кут",
+    "кінь"
+   ],
+   "cursif": true,
+   "e": "Le point sur le і se voit aussi à la main."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Ce n’est pas une baleine, mais un chat. »",
+   "rep": [
+    "Це не кит а кіт",
+    "Це кіт а не кит"
+   ],
+   "e": "Не se place devant le mot qu’on refuse : не кит."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "зима",
+   "fr": "hiver",
+   "e": "З a la forme d’un 3, и a deux creux, м deux pointes."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Це моя́ сестра́.",
+   "rep": [
+    "Це моя сестра"
+   ],
+   "fr": "c’est ma sœur",
+   "e": "Le е de сестра́ s’entend mal, mais il s’écrit е."
+  }
+ ],
+ "date": "2026-01-28",
+ "version": 1,
+ "videos": [
+  {
+   "id": "Cu5TBqS6nfs",
+   "titre": "Difference between Ukrainian sounds И and І # 55",
+   "chaine": "Ukrainian Language",
+   "duree": "05:26",
+   "langue": "anglais",
+   "regarder": "De 1:04 à 5:05, répète chaque paire à voix haute après Ira, d’abord les syllabes, puis les mots.",
+   "compte_rendu": [
+    "Quelle différence de sens y a-t-il entre кит et кіт ?",
+    "Quel mot de la liste veut dire « enfants » ?",
+    "Quel est le dernier mot de la leçon, et que veut-il dire ?"
+   ]
+  }
+ ]
+}

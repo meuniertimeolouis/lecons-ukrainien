@@ -1,0 +1,220 @@
+{
+ "id": "m02-3-partir",
+ "module": "2. Saluer et appeler",
+ "titre": "Partir : Бува́й, До за́втра",
+ "but": "Prendre congé sans dire Приві́т.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "L’ukrainien sépare l’arrivée et le départ. « Salut » se dit Приві́т en arrivant et Бува́й en partant."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "",
+    "Avec ти",
+    "Avec ви"
+   ],
+   "l": [
+    [
+     "En arrivant",
+     "Приві́т!",
+     "До́брий день!"
+    ],
+    [
+     "En partant",
+     "Бува́й!",
+     "До поба́чення!"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Бува́й!",
+     "Salut ! (en partant)"
+    ],
+    [
+     "Бува́йте!",
+     "Au revoir ! (à plusieurs, ou en vouvoyant)"
+    ],
+    [
+     "До поба́чення!",
+     "Au revoir !"
+    ],
+    [
+     "До за́втра!",
+     "À demain !"
+    ],
+    [
+     "До зу́стрічі!",
+     "À bientôt !"
+    ],
+    [
+     "Па-па́!",
+     "Bye !"
+    ],
+    [
+     "На добра́ніч!",
+     "Bonne nuit !"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Dire Приві́т en partant est la faute typique des francophones, parce que « salut » sert aux deux."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "До + un moment : « jusqu’à ». До за́втра, jusqu’à demain. До зу́стрічі, jusqu’à la rencontre."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Бува́й, Оле́но!",
+     "Salut, Olena !"
+    ],
+    [
+     "Olena",
+     "f",
+     "Бува́й! До за́втра!",
+     "Salut ! À demain !"
+    ],
+    [
+     "Luc",
+     "m",
+     "До поба́чення, па́ні Марі́є!",
+     "Au revoir, madame Maria !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "До за́втра!",
+    "До зу́стрічі!"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Tu quittes une amie. Que dis-tu ?",
+   "r": [
+    "Бува́й!",
+    "Приві́т!",
+    "Віта́ю!",
+    "До́брий день!"
+   ],
+   "e": "Приві́т ne sert qu’en arrivant."
+  },
+  {
+   "t": "choix",
+   "q": "Tu quittes ton professeur.",
+   "r": [
+    "До поба́чення!",
+    "Бува́й!",
+    "Приві́т!",
+    "Па-па́!"
+   ],
+   "e": "Бува́й et Па-па́ demandent le tutoiement."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « À demain ! »",
+   "rep": [
+    "До завтра"
+   ],
+   "e": "До : jusqu’à. За́втра : demain."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "До зу́стрічі!",
+   "r": [
+    "À bientôt !",
+    "À demain !",
+    "Bonne nuit !",
+    "Bonjour !"
+   ],
+   "e": "Зу́стріч : la rencontre."
+  },
+  {
+   "t": "choix",
+   "q": "Tu quittes trois amis à la fois.",
+   "r": [
+    "Бува́йте!",
+    "Бува́й!",
+    "Приві́т!",
+    "На добра́ніч!"
+   ],
+   "e": "-те : plusieurs personnes, ou une seule qu’on vouvoie."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "До за́втра!",
+   "r": [
+    "До завтра!",
+    "До зустрічі!",
+    "До побачення!",
+    "Добрий день!"
+   ],
+   "cursif": true,
+   "e": "З a la forme d’un 3, в monte, т a trois jambages."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Salut ! » en partant, à une amie.",
+   "rep": [
+    "Бувай",
+    "Па-па"
+   ],
+   "e": "Бува́й. Приві́т ouvrirait la conversation au lieu de la fermer."
+  },
+  {
+   "t": "choix",
+   "q": "На добра́ніч! se dit…",
+   "r": [
+    "juste avant d’aller dormir",
+    "en arrivant le soir",
+    "à midi",
+    "le matin"
+   ],
+   "e": "En arrivant le soir, on dit До́брий ве́чір."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Au revoir, madame Maria ! »",
+   "rep": [
+    "До побачення пані Маріє"
+   ],
+   "e": "До поба́чення : jusqu’à la prochaine vue."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "До поба́чення!",
+   "rep": [
+    "До побачення"
+   ],
+   "fr": "au revoir",
+   "e": "Deux н à la fin : чення."
+  }
+ ],
+ "date": "2026-01-12",
+ "version": 1
+}

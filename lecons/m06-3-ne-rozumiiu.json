@@ -1,0 +1,267 @@
+{
+ "id": "m06-3-ne-rozumiiu",
+ "module": "6. Rester poli et se débrouiller",
+ "titre": "Je ne comprends pas : faire répéter",
+ "but": "Relancer la conversation quand tu es perdu.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Trois gestes suffisent : dire que tu ne comprends pas, faire répéter, faire ralentir. Не se place devant le verbe, en mot séparé : я не розумі́ю."
+  },
+  {
+   "t": "texte",
+   "x": "Pour demander à quelqu’un de faire quelque chose, le verbe finit souvent par un -и accentué. Avec ви, ce -и devient -іть."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "повтори́",
+     "повтор**і́ть**",
+     "répète, répétez"
+    ],
+    [
+     "говори́",
+     "говор**і́ть**",
+     "parle, parlez"
+    ],
+    [
+     "напиши́",
+     "напиш**і́ть**",
+     "écris, écrivez"
+    ],
+    [
+     "скажи́",
+     "скаж**і́ть**",
+     "dis, dites"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Я не розумі́ю.",
+     "Je ne comprends pas."
+    ],
+    [
+     "Я не зна́ю.",
+     "Je ne sais pas."
+    ],
+    [
+     "Повтори́, будь ла́ска.",
+     "Répète, s’il te plaît."
+    ],
+    [
+     "Ще раз, будь ла́ска.",
+     "Encore une fois, s’il te plaît."
+    ],
+    [
+     "Говори́ пові́льно.",
+     "Parle lentement."
+    ],
+    [
+     "Напиши́, будь ла́ска.",
+     "Écris-le, s’il te plaît."
+    ],
+    [
+     "Скажи́.",
+     "Dis."
+    ],
+    [
+     "Тепе́р розумі́ю.",
+     "Maintenant, je comprends."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "-те ne s’ajoute pas à повтори́. Повтори́те n’est pas la forme de politesse : dis повторі́ть. Ви́бач, lui, prend bien -те, parce qu’il ne finit pas par -и."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Deux phrases à savoir sans réfléchir : Я не розумі́ю. Повтори́, будь ла́ска. Elles te donnent dix secondes et une seconde chance."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Oksana",
+     "f",
+     "До́брий день! Ка́са там.",
+     "Bonjour ! La caisse est là-bas."
+    ],
+    [
+     "Luc",
+     "m",
+     "Ви́бачте, я не розумі́ю. Повторі́ть, будь ла́ска.",
+     "Excusez-moi, je ne comprends pas. Répétez, s’il vous plaît."
+    ],
+    [
+     "Oksana",
+     "f",
+     "Ка́са там.",
+     "La caisse est là-bas."
+    ],
+    [
+     "Luc",
+     "m",
+     "Говорі́ть пові́льно, будь ла́ска.",
+     "Parlez lentement, s’il vous plaît."
+    ],
+    [
+     "Oksana",
+     "f",
+     "Ка́са. Там.",
+     "La caisse. Là-bas."
+    ],
+    [
+     "Luc",
+     "m",
+     "А, тепе́р розумі́ю! Дя́кую вам!",
+     "Ah, maintenant je comprends ! Merci à vous !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Я не розумі́ю",
+    "Повторі́ть, будь ла́ска",
+    "Ще раз"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Écris « Je ne comprends pas. »",
+   "rep": [
+    "Я не розумію",
+    "Не розумію"
+   ],
+   "e": "Не, séparé, devant le verbe."
+  },
+  {
+   "t": "choix",
+   "q": "Demande à ton amie de répéter.",
+   "r": [
+    "Повтори́, будь ла́ска.",
+    "Повторі́ть, будь ла́ска.",
+    "Скажі́ть, будь ла́ска.",
+    "Нема́ за що."
+   ],
+   "e": "Une amie, donc ти : -и."
+  },
+  {
+   "t": "choix",
+   "q": "Demande à une vendeuse de répéter.",
+   "r": [
+    "Повторі́ть, будь ла́ска.",
+    "Повтори́, будь ла́ска.",
+    "Повтори́те, будь ла́ска.",
+    "Повтори́ть, будь ла́ска."
+   ],
+   "e": "Avec ви, -и devient -іть."
+  },
+  {
+   "t": "saisie",
+   "q": "Transforme говори́ pour vouvoyer.",
+   "rep": [
+    "говоріть"
+   ],
+   "e": "-и devient -іть."
+  },
+  {
+   "t": "saisie",
+   "q": "Transforme напиши́ pour vouvoyer.",
+   "rep": [
+    "напишіть"
+   ],
+   "e": "-и devient -іть."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Ще раз, будь ла́ска.",
+   "r": [
+    "Encore une fois, s’il te plaît.",
+    "Plus lentement, s’il te plaît.",
+    "Écris-le, s’il te plaît.",
+    "Je ne sais pas."
+   ],
+   "e": "Раз : une fois. Ще : encore."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Я не зна́ю.",
+   "rep": [
+    "Я не знаю"
+   ],
+   "fr": "je ne sais pas",
+   "e": "Trois mots : я, не, зна́ю."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Parle lentement, s’il te plaît. »",
+   "rep": [
+    "Говори повільно будь ласка",
+    "Будь ласка говори повільно",
+    "Говори будь ласка повільно"
+   ],
+   "e": "Пові́льно : lentement."
+  },
+  {
+   "t": "choix",
+   "q": "Laquelle est bien écrite ?",
+   "r": [
+    "Я не розумі́ю.",
+    "Я нерозумі́ю.",
+    "Я ні розумі́ю.",
+    "Я не розумі́ти."
+   ],
+   "e": "Не reste séparé, et le verbe est à la forme de я."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "говори",
+   "fr": "parle",
+   "e": "Г : une vague. В monte, р descend."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Напиши́, будь ла́ска.",
+   "r": [
+    "Écris-le, s’il te plaît.",
+    "Répète, s’il te plaît.",
+    "Dis-le, s’il te plaît.",
+    "Parle, s’il te plaît."
+   ],
+   "e": "Напиши́ : écris."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Повтори́, будь ла́ска.",
+   "rep": [
+    "Повтори будь ласка"
+   ],
+   "fr": "répète, s’il te plaît",
+   "e": "-и à la fin : tu tutoies."
+  }
+ ],
+ "date": "2026-02-04",
+ "version": 1
+}

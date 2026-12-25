@@ -1,0 +1,224 @@
+{
+ "id": "m01-8-majuscules",
+ "module": "1. Lire l’écriture manuscrite",
+ "titre": "Les majuscules à la main",
+ "but": "Lire un prénom ou une ville écrits à la main.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Une majuscule manuscrite peut ressembler à sa forme imprimée ou à une lettre française, et la minuscule n’aide pas toujours. Les plus trompeuses commencent beaucoup de prénoms et de villes."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Majuscule",
+    "À la main, on dirait",
+    "Exemple"
+   ],
+   "l": [
+    [
+     "Д",
+     "un D français",
+     "Дніпро́"
+    ],
+    [
+     "Г",
+     "un T français",
+     "Га́нна"
+    ],
+    [
+     "Т",
+     "trois jambages sous un chapeau",
+     "Тара́с"
+    ],
+    [
+     "П",
+     "deux jambages sous un chapeau",
+     "Пари́ж"
+    ],
+    [
+     "Р",
+     "un P français",
+     "Рим"
+    ],
+    [
+     "В",
+     "un B français",
+     "Ві́ктор"
+    ],
+    [
+     "Н",
+     "un H français",
+     "Ні́на"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À lire à la main"
+  },
+  {
+   "t": "texte",
+   "x": "Compare chaque ligne imprimée avec la ligne manuscrite."
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Дніпро́",
+    "Га́нна",
+    "Тара́с",
+    "Пари́ж",
+    "Рим",
+    "Ві́ктор",
+    "Ні́на"
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Дніпро́",
+     "le Dnipro, fleuve et ville"
+    ],
+    [
+     "Га́нна",
+     "Hanna"
+    ],
+    [
+     "Тара́с",
+     "Taras"
+    ],
+    [
+     "Пари́ж",
+     "Paris"
+    ],
+    [
+     "Рим",
+     "Rome"
+    ],
+    [
+     "Ві́ктор",
+     "Viktor"
+    ],
+    [
+     "Ні́на",
+     "Nina"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Д change complètement : D français en majuscule, g français en minuscule. Dans дід écrit en début de phrase, tu verras les deux."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Pour les lettres à chapeau, compte les jambages : un pour Г, deux pour П, trois pour Т."
+  }
+ ],
+ "test": [
+  {
+   "t": "paires",
+   "q": "Relie chaque mot imprimé à sa forme manuscrite.",
+   "l": [
+    "Дніпро",
+    "Ганна",
+    "Тарас",
+    "Ніна"
+   ]
+  },
+  {
+   "t": "choix",
+   "q": "Quel mot est « Тарас » ?",
+   "r": [
+    "Тарас",
+    "Париж",
+    "Ганна",
+    "Рим"
+   ],
+   "cursif": true,
+   "e": "Trois jambages sous un chapeau : Т."
+  },
+  {
+   "t": "choix",
+   "q": "Une majuscule qui ressemble à un T français se lit…",
+   "r": [
+    "h soufflé, c’est Г",
+    "t, c’est Т",
+    "p, c’est П",
+    "d, c’est Д"
+   ],
+   "e": "Un seul jambage sous le chapeau : Г."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "Париж",
+   "fr": "Paris",
+   "e": "Deux jambages sous un chapeau : П."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "Дніпро́",
+   "r": [
+    "Дніпро",
+    "Ганна",
+    "Віктор",
+    "Ніна"
+   ],
+   "cursif": true,
+   "e": "Д majuscule : un D français."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "Ганна",
+   "fr": "Hanna, un prénom",
+   "e": "Un seul jambage sous un chapeau : Г."
+  },
+  {
+   "t": "choix",
+   "q": "Quel mot est « Рим » (Rome) ?",
+   "r": [
+    "Рим",
+    "Дім",
+    "Він",
+    "Ніч"
+   ],
+   "cursif": true,
+   "e": "Р majuscule a la forme d’un P, comme à l’imprimé."
+  },
+  {
+   "t": "choix",
+   "q": "Tu vois un H français au début d’un prénom. Quel son ?",
+   "r": [
+    "n",
+    "h",
+    "i",
+    "k"
+   ],
+   "e": "Н se lit n : Ні́на."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "Віктор",
+   "fr": "Viktor, un prénom",
+   "e": "В a la forme d’un B français, et se lit v."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "Дід",
+   "fr": "grand-père, en début de phrase",
+   "e": "D français d’abord, puis і, puis le g français."
+  }
+ ],
+ "date": "2026-01-08",
+ "version": 1
+}

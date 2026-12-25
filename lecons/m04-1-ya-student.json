@@ -1,0 +1,235 @@
+{
+ "id": "m04-1-ya-student",
+ "module": "4. Se présenter",
+ "titre": "Je suis étudiant : ni « être », ni article",
+ "but": "Faire une phrase avec deux mots.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "decoupe",
+   "fr": "Je suis étudiant.",
+   "l": [
+    [
+     "Я",
+     "je"
+    ],
+    [
+     "студе́нт",
+     "étudiant"
+    ]
+   ],
+   "son": "Я студе́нт."
+  },
+  {
+   "t": "texte",
+   "x": "Au présent, « suis », « es », « est » ne se disent pas. « Un », « une », « le », « la » n’existent pas. Il reste le sujet et ce qu’il est."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Ukrainien",
+    "Mot à mot",
+    "Français"
+   ],
+   "l": [
+    [
+     "Я студе́нт.",
+     "je étudiant",
+     "Je suis étudiant."
+    ],
+    [
+     "Ти мій друг.",
+     "tu mon ami",
+     "Tu es mon ami."
+    ],
+    [
+     "Вона́ студе́нтка.",
+     "elle étudiante",
+     "Elle est étudiante."
+    ],
+    [
+     "Оле́на до́бра.",
+     "Olena gentille",
+     "Olena est gentille."
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Я студе́нт.",
+     "Je suis étudiant."
+    ],
+    [
+     "Він мій брат.",
+     "C’est mon frère. (Il est mon frère.)"
+    ],
+    [
+     "Вона́ тут.",
+     "Elle est ici."
+    ],
+    [
+     "Ми дру́зі.",
+     "Nous sommes amis."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "À l’écrit, entre deux noms, un tiret remplace le verbe : Оле́на — студе́нтка. Après un pronom comme я ou вона́, pas de tiret."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Avant de parler, enlève de ta phrase française « suis, es, est, un, une, le, la ». Traduis ce qui reste."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Я студе́нт. А ти?",
+     "Je suis étudiant. Et toi ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Я теж студе́нтка.",
+     "Moi aussi, je suis étudiante."
+    ],
+    [
+     "Luc",
+     "m",
+     "А Іва́н?",
+     "Et Ivan ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Він мій брат.",
+     "C’est mon frère."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Я студе́нт",
+    "Ми дру́зі"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Écris « Je suis étudiant. »",
+   "rep": [
+    "Я студент"
+   ],
+   "e": "Deux mots suffisent."
+  },
+  {
+   "t": "choix",
+   "q": "« Elle est ici. »",
+   "r": [
+    "Вона́ тут.",
+    "Вона́ бу́ти тут.",
+    "Її́ тут.",
+    "Він тут."
+   ],
+   "e": "Вона́ + тут, sans verbe."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Tu es mon ami. »",
+   "rep": [
+    "Ти мій друг"
+   ],
+   "e": "Sujet, puis ce qu’il est."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Ми дру́зі.",
+   "r": [
+    "Nous sommes amis.",
+    "Vous êtes amis.",
+    "Ce sont mes amis.",
+    "Tu es mon ami."
+   ],
+   "e": "Ми : nous."
+  },
+  {
+   "t": "choix",
+   "q": "Où faut-il un tiret ?",
+   "r": [
+    "Оле́на — студе́нтка.",
+    "Я — студе́нт.",
+    "Вона́ — тут.",
+    "Ми — дру́зі."
+   ],
+   "e": "Entre deux noms. Après un pronom, on s’en passe."
+  },
+  {
+   "t": "choix",
+   "q": "Que signifie Він студе́нт ?",
+   "r": [
+    "Il est étudiant.",
+    "Il était étudiant.",
+    "Un étudiant arrive.",
+    "C’est l’étudiant de qui ?"
+   ],
+   "e": "Sans verbe, la phrase est au présent."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Il est ici. »",
+   "rep": [
+    "Він тут"
+   ],
+   "e": "Він : il. Тут : ici."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "Вона́ тут.",
+   "r": [
+    "Вона тут.",
+    "Він тут.",
+    "Вона там.",
+    "Вони тут."
+   ],
+   "cursif": true,
+   "e": "Вона́ : elle. Le т a trois jambages."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Nous sommes amis. »",
+   "rep": [
+    "Ми друзі"
+   ],
+   "e": "Дру́зі est le pluriel de друг."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Я студе́нт.",
+   "rep": [
+    "Я студент"
+   ],
+   "fr": "je suis étudiant",
+   "e": "Rien entre я et студе́нт."
+  }
+ ],
+ "date": "2026-01-20",
+ "version": 1
+}

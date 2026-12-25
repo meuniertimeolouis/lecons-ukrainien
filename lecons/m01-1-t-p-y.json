@@ -1,0 +1,182 @@
+{
+ "id": "m01-1-t-p-y",
+ "module": "1. Lire l’écriture manuscrite",
+ "titre": "т, п, и à la main",
+ "but": "Ne plus lire m, n, u à la place de т, п, и.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "À la main, ces trois lettres prennent la forme de lettres françaises que tu lis depuis l’enfance : т ressemble à m, п à n, и à u. Le son, lui, ne change pas."
+  },
+  {
+   "t": "lettres",
+   "l": [
+    "т",
+    "п",
+    "и"
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À lire et à écouter"
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "тут",
+     "ici"
+    ],
+    [
+     "там",
+     "là-bas"
+    ],
+    [
+     "та́то",
+     "papa"
+    ],
+    [
+     "пи́ти",
+     "boire"
+    ],
+    [
+     "тип",
+     "type"
+    ],
+    [
+     "пи́во",
+     "bière"
+    ],
+    [
+     "ма́ти",
+     "avoir ; mère"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Тут semble écrit « mym » et пи́ти « numu ». Si un mot manuscrit te paraît être du latin sans aucun sens, tu es en train de le lire à la française."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Compte les jambages, les traits qui descendent. Trois, reliés par le haut : т. Deux, reliés par le haut : п. Deux, reliés par le bas : и."
+  },
+  {
+   "t": "titre",
+   "x": "À lire à la main"
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Та́то тут",
+    "пи́ти пи́во"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Quel mot est « тут » (ici) ?",
+   "r": [
+    "тут",
+    "там",
+    "тип",
+    "пити"
+   ],
+   "cursif": true,
+   "e": "Т au début et à la fin : trois jambages de chaque côté."
+  },
+  {
+   "t": "choix",
+   "q": "À la main, combien de jambages (traits qui descendent) a la lettre т ?",
+   "r": [
+    "Trois",
+    "Un",
+    "Deux",
+    "Quatre"
+   ],
+   "e": "Т a la forme d’un m, п celle d’un n."
+  },
+  {
+   "t": "paires",
+   "q": "Relie chaque mot imprimé à sa forme manuscrite.",
+   "l": [
+    "тип",
+    "пити",
+    "там",
+    "тут"
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "тато",
+   "fr": "papa",
+   "e": "Deux т, chacun en forme de m."
+  },
+  {
+   "t": "choix",
+   "q": "Quel mot est « пити » (boire) ?",
+   "r": [
+    "пити",
+    "типи",
+    "тато",
+    "мати"
+   ],
+   "cursif": true,
+   "e": "П a deux jambages, т en a trois."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "тип",
+   "r": [
+    "тип",
+    "пити",
+    "тут",
+    "там"
+   ],
+   "cursif": true,
+   "e": "Т a trois jambages. И et п en ont deux : и les relie par le bas, п par le haut."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "пити",
+   "fr": "boire",
+   "e": "п, и, т, и. Les deux и ont leurs creux en bas."
+  },
+  {
+   "t": "choix",
+   "q": "Un mot manuscrit te semble écrit « mym ». Que lis-tu en ukrainien ?",
+   "r": [
+    "тут",
+    "мим",
+    "тит",
+    "пуп"
+   ],
+   "e": "Les deux m sont des т, le y est un у."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "там",
+   "fr": "là-bas",
+   "e": "Т a trois jambages. М a deux pointes et un petit crochet de départ."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "пиво",
+   "fr": "bière",
+   "e": "Le п ressemble à un n, le и à un u, le в à un b."
+  }
+ ],
+ "date": "2026-01-01",
+ "version": 1
+}

@@ -1,0 +1,219 @@
+{
+ "id": "m04-5-ukrainka",
+ "module": "4. Se présenter",
+ "titre": "Homme ou femme : украї́нець, украї́нка",
+ "but": "Dire la nationalité et le métier au bon genre.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Le nom de nationalité ou de métier change selon la personne. Le plus souvent, le féminin prend -ка."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Un homme",
+    "Une femme",
+    "Sens"
+   ],
+   "l": [
+    [
+     "студе́нт",
+     "студе́нт**ка**",
+     "étudiant, étudiante"
+    ],
+    [
+     "юри́ст",
+     "юри́ст**ка**",
+     "juriste"
+    ],
+    [
+     "вчи́тель",
+     "вчи́тель**ка**",
+     "enseignant, enseignante"
+    ],
+    [
+     "украї́н**ець**",
+     "украї́н**ка**",
+     "Ukrainien, Ukrainienne"
+    ],
+    [
+     "францу́з",
+     "францу́жен**ка**",
+     "Français, Française"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Я францу́з.",
+     "Je suis français."
+    ],
+    [
+     "Вона́ украї́нка.",
+     "Elle est ukrainienne."
+    ],
+    [
+     "Він украї́нець.",
+     "Il est ukrainien."
+    ],
+    [
+     "Я студе́нт.",
+     "Je suis étudiant."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "La nationalité s’écrit avec une minuscule, même pour désigner une personne : украї́нка. Le pays garde sa majuscule : Украї́на."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Pour une femme, cherche -ка. Pour un homme en -ець, enlève -ець avant d’ajouter -ка."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Ivan",
+     "m",
+     "Ти францу́з?",
+     "Tu es français ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так, я францу́з. А Оле́на?",
+     "Oui, je suis français. Et Olena ?"
+    ],
+    [
+     "Ivan",
+     "m",
+     "Вона́ украї́нка. Я теж украї́нець.",
+     "Elle est ukrainienne. Moi aussi, je suis ukrainien."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Вона́ украї́нка",
+    "Я францу́з"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Elle est ukrainienne. »",
+   "r": [
+    "Вона́ украї́нка.",
+    "Вона́ украї́нець.",
+    "Вона́ Украї́на.",
+    "Він украї́нка."
+   ],
+   "e": "Une femme : -ка."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Je suis français. » (un homme parle)",
+   "rep": [
+    "Я француз"
+   ],
+   "e": "Францу́з, avec une minuscule."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets студе́нт au féminin.",
+   "rep": [
+    "студентка"
+   ],
+   "e": "On ajoute -ка."
+  },
+  {
+   "t": "choix",
+   "q": "Comment écrit-on « une Ukrainienne » ?",
+   "r": [
+    "украї́нка",
+    "Украї́нка",
+    "украї́на",
+    "украї́нецька"
+   ],
+   "e": "Minuscule pour la personne."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Він украї́нець.",
+   "r": [
+    "Il est ukrainien.",
+    "Elle est ukrainienne.",
+    "Il est en Ukraine.",
+    "Il est étudiant."
+   ],
+   "e": "-ець : un homme."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Elle est étudiante. »",
+   "rep": [
+    "Вона студентка"
+   ],
+   "e": "Вона́ + féminin."
+  },
+  {
+   "t": "choix",
+   "q": "Le féminin de францу́з est…",
+   "r": [
+    "францу́женка",
+    "францу́зка",
+    "францу́зька",
+    "францу́за"
+   ],
+   "e": "Le з devient ж : францу́женка."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "Вона́ украї́нка.",
+   "r": [
+    "Вона українка.",
+    "Він українець.",
+    "Вона студентка.",
+    "Вона юристка."
+   ],
+   "cursif": true,
+   "e": "Le ї et ses deux points se repèrent vite."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets украї́нець au féminin.",
+   "rep": [
+    "українка"
+   ],
+   "e": "-ець tombe, -ка le remplace."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Я францу́з.",
+   "rep": [
+    "Я француз"
+   ],
+   "fr": "je suis français",
+   "e": "Le з final se prononce z."
+  }
+ ],
+ "date": "2026-01-24",
+ "version": 1
+}

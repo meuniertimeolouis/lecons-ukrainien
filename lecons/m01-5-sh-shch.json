@@ -1,0 +1,214 @@
+{
+ "id": "m01-5-sh-shch",
+ "module": "1. Lire l’écriture manuscrite",
+ "titre": "ш, щ, ц, й à la main",
+ "but": "Lire quatre lettres bâties sur la même base.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Ш, щ, ц et й ont la base de и : des creux en bas. Ш a trois traits, и en a deux. Une petite queue transforme ш en щ. Ц est un и avec une queue. Й est un и avec un petit arc."
+  },
+  {
+   "t": "lettres",
+   "l": [
+    "ш",
+    "щ",
+    "ц",
+    "й"
+   ]
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Sans rien",
+    "Ajout",
+    "Résultat"
+   ],
+   "l": [
+    [
+     "и",
+     "un arc au-dessus",
+     "й"
+    ],
+    [
+     "и",
+     "une queue dessous",
+     "ц"
+    ],
+    [
+     "и",
+     "un trait de plus",
+     "ш"
+    ],
+    [
+     "ш",
+     "une queue dessous",
+     "щ"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À lire et à écouter"
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "шко́ла",
+     "école"
+    ],
+    [
+     "що",
+     "que, quoi"
+    ],
+    [
+     "ще",
+     "encore"
+    ],
+    [
+     "це",
+     "c’est, ceci"
+    ],
+    [
+     "мій",
+     "mon"
+    ],
+    [
+     "ціна́",
+     "prix"
+    ],
+    [
+     "душа́",
+     "âme"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Ш et т ont tous deux trois jambages. Ш les relie par le bas, т par le haut. Certains ajoutent une barre sous ш ou sur т pour qu’on ne les confonde pas."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Trois questions, dans l’ordre : les traits sont-ils reliés par le bas ? combien sont-ils ? y a-t-il une queue ou un arc ?"
+  },
+  {
+   "t": "titre",
+   "x": "À lire à la main"
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Що це?",
+    "мій брат",
+    "ще не"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Quel mot est « що » (quoi) ?",
+   "r": [
+    "що",
+    "шо",
+    "це",
+    "ще"
+   ],
+   "cursif": true,
+   "e": "Щ a trois traits et une queue."
+  },
+  {
+   "t": "choix",
+   "q": "Qu’est-ce qui distingue ш de т à la main ?",
+   "r": [
+    "Ш est arrondi en bas, т en haut",
+    "Ш a deux traits",
+    "Т a une queue",
+    "Rien"
+   ],
+   "e": "Les deux ont trois traits."
+  },
+  {
+   "t": "paires",
+   "q": "Relie chaque mot imprimé à sa forme manuscrite.",
+   "l": [
+    "школа",
+    "що",
+    "це",
+    "мій"
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "це",
+   "fr": "c’est",
+   "e": "Ц : deux creux et une queue."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "ще",
+   "r": [
+    "ще",
+    "це",
+    "що",
+    "ша"
+   ],
+   "cursif": true,
+   "e": "Щ : ch suivi de tch, puis è."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "мій",
+   "fr": "mon",
+   "e": "Le petit arc fait le й. Sans lui, on lirait и."
+  },
+  {
+   "t": "choix",
+   "q": "Quel mot est « школа » (école) ?",
+   "r": [
+    "школа",
+    "щока",
+    "цина",
+    "тіло"
+   ],
+   "cursif": true,
+   "e": "Trois creux sans queue : ш."
+  },
+  {
+   "t": "choix",
+   "q": "Un и avec une petite queue sous la ligne, c’est…",
+   "r": [
+    "ц",
+    "щ",
+    "й",
+    "ш"
+   ],
+   "e": "Trois traits et une queue feraient щ."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "душа",
+   "fr": "âme",
+   "e": "Д descend, ш a trois creux."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "що",
+   "fr": "quoi",
+   "e": "Trois creux, une queue, puis о."
+  }
+ ],
+ "date": "2026-01-05",
+ "version": 1
+}

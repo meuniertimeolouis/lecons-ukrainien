@@ -1,0 +1,267 @@
+{
+ "id": "m02-5-appeler-femme",
+ "module": "2. Saluer et appeler",
+ "titre": "Appeler une femme : -о, -ю, -є",
+ "but": "Mettre au vocatif un prénom en -а ou en -я.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Quand tu t’adresses à quelqu’un, son nom change de fin. C’est le vocatif. Pour les noms en -а et en -я, trois fins couvrent presque tout. Regarde la dernière lettre, ou les deux dernières."
+  },
+  {
+   "t": "arbre",
+   "q": "Comment finit le nom ?",
+   "l": [
+    [
+     "-а",
+     "Оле́но",
+     "-а devient -о"
+    ],
+    [
+     "-я après une consonne",
+     "О́лю",
+     "-я devient -ю"
+    ],
+    [
+     "-ія",
+     "Марі́є",
+     "-ія devient -іє"
+    ]
+   ]
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "Оле́н**а**",
+     "Оле́н**о**!",
+     "-а : -о"
+    ],
+    [
+     "ма́м**а**",
+     "ма́м**о**!",
+     "-а : -о"
+    ],
+    [
+     "по́друг**а**",
+     "по́друг**о**!",
+     "-а : -о"
+    ],
+    [
+     "О́л**я**",
+     "О́л**ю**!",
+     "consonne + я : -ю"
+    ],
+    [
+     "бабу́с**я**",
+     "бабу́с**ю**!",
+     "consonne + я : -ю"
+    ],
+    [
+     "Марі́**я**",
+     "Марі́**є**!",
+     "-ія : -іє"
+    ],
+    [
+     "Софі́**я**",
+     "Софі́**є**!",
+     "-ія : -іє"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Приві́т, Оле́на! se comprend, mais c’est une faute, et ton amie l’entendra à chaque fois. Autre piège : Марі́ю existe, mais sert à dire « je vois Maria ». Pour l’appeler, c’est Марі́є. Le -ю vaut pour les prénoms et les mots affectueux. D’autres noms en -я prennent -е : земля́, зе́мле!"
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Une virgule devant un nom, et tu l’appelles : change la fin. Si tu parles d’elle sans t’adresser à elle, ne change rien : Це Оле́на."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Приві́т, Оле́но! Де Марі́я?",
+     "Salut, Olena ! Où est Maria ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Марі́є! Ти де?",
+     "Maria ! Tu es où ?"
+    ],
+    [
+     "Maria",
+     "f",
+     "Я тут, по́друго!",
+     "Je suis ici, mon amie !"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Приві́т, по́друго!",
+     "Salut, mon amie !"
+    ],
+    [
+     "Дя́кую, ма́мо!",
+     "Merci, maman !"
+    ],
+    [
+     "Дя́кую, бабу́сю!",
+     "Merci, mamie !"
+    ],
+    [
+     "До́брий день, па́ні Марі́є!",
+     "Bonjour, madame Maria !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Приві́т, Оле́но!",
+    "Дя́кую, Софі́є!"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Tu appelles Оле́на.",
+   "r": [
+    "Оле́но!",
+    "Оле́на!",
+    "Оле́ну!",
+    "Оле́ню!"
+   ],
+   "e": "-а devient -о."
+  },
+  {
+   "t": "choix",
+   "q": "Tu appelles О́ля.",
+   "r": [
+    "О́лю!",
+    "О́ля!",
+    "О́ло!",
+    "О́лє!"
+   ],
+   "e": "Une consonne avant -я : -ю."
+  },
+  {
+   "t": "choix",
+   "q": "Tu appelles Марі́я.",
+   "r": [
+    "Марі́є!",
+    "Марі́я!",
+    "Марі́ю!",
+    "Марі́о!"
+   ],
+   "e": "Un і avant -я : -є."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Salut, mon amie ! »",
+   "rep": [
+    "Привіт подруго",
+    "Привіт моя подруго"
+   ],
+   "e": "По́друга devient по́друго."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets Софі́я au vocatif.",
+   "rep": [
+    "Софіє"
+   ],
+   "e": "-ія donne -іє."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets Ка́тя au vocatif.",
+   "rep": [
+    "Катю"
+   ],
+   "e": "Т avant -я : -ю."
+  },
+  {
+   "t": "choix",
+   "q": "« C’est Olena. » (tu la présentes)",
+   "r": [
+    "Це Оле́на.",
+    "Це Оле́но.",
+    "Це Оле́ну.",
+    "Це Оле́ни."
+   ],
+   "e": "Tu parles d’elle sans l’appeler : la forme du dictionnaire."
+  },
+  {
+   "t": "choix",
+   "q": "Quelle série est juste ?",
+   "r": [
+    "ма́мо, бабу́сю, Софі́є",
+    "ма́мо, бабу́сє, Софі́ю",
+    "ма́мю, бабу́со, Софі́є",
+    "ма́мо, бабу́со, Софі́є"
+   ],
+   "e": "-а : -о ; -ся : -сю ; -ія : -іє."
+  },
+  {
+   "t": "choix",
+   "q": "Мико́ла est un homme. Comment l’appelles-tu ?",
+   "r": [
+    "Мико́ло!",
+    "Мико́ла!",
+    "Мико́ле!",
+    "Мико́лю!"
+   ],
+   "e": "La terminaison décide, pas le sexe : -а devient -о."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Merci, mamie ! »",
+   "rep": [
+    "Дякую бабусю"
+   ],
+   "e": "Бабу́ся devient бабу́сю."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "Приві́т, О́лю!",
+   "r": [
+    "Привіт, Олю!",
+    "Привіт, Олено!",
+    "Привіт, Юліє!",
+    "Дякую, Олю!"
+   ],
+   "cursif": true,
+   "e": "Л a une pointe, ю un trait et un rond."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Дя́кую, Марі́є!",
+   "rep": [
+    "Дякую Маріє"
+   ],
+   "fr": "merci, Maria",
+   "e": "La fin se dit yè : є."
+  }
+ ],
+ "date": "2026-01-14",
+ "version": 1
+}

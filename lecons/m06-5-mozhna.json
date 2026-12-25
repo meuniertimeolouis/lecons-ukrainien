@@ -1,0 +1,321 @@
+{
+ "id": "m06-5-mozhna",
+ "module": "6. Rester poli et se débrouiller",
+ "titre": "Demander la permission, lire un panneau",
+ "but": "Demander, comprendre une interdiction, se faire servir.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Мо́жна veut dire « c’est permis, on peut ». Il ne change jamais et n’a pas de sujet. On ajoute un verbe à l’infinitif, ou rien du tout : Мо́жна?"
+  },
+  {
+   "t": "decoupe",
+   "fr": "Je peux demander quelque chose ?",
+   "l": [
+    [
+     "Мо́жна",
+     "on peut"
+    ],
+    [
+     "запита́ти",
+     "demander"
+    ]
+   ],
+   "son": "Мо́жна запита́ти?"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Sur la porte ou le mur",
+    "Sens"
+   ],
+   "l": [
+    [
+     "Вхід",
+     "entrée"
+    ],
+    [
+     "Ви́хід",
+     "sortie"
+    ],
+    [
+     "Відчи́нено",
+     "ouvert"
+    ],
+    [
+     "Зачи́нено",
+     "fermé"
+    ],
+    [
+     "Обере́жно!",
+     "attention !"
+    ],
+    [
+     "Не кури́ти!",
+     "défense de fumer"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Pour obtenir quelque chose : Да́йте, будь ла́ска, + la chose. Pour voir : Покажі́ть, будь ла́ска."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Мо́жна?",
+     "Je peux ?"
+    ],
+    [
+     "Мо́жна запита́ти?",
+     "Je peux demander quelque chose ?"
+    ],
+    [
+     "Тут мо́жна фотографува́ти?",
+     "On peut prendre des photos ici ?"
+    ],
+    [
+     "Не мо́жна.",
+     "C’est interdit."
+    ],
+    [
+     "Да́йте, будь ла́ска, чай.",
+     "Donnez-moi un thé, s’il vous plaît."
+    ],
+    [
+     "Покажі́ть, будь ла́ска.",
+     "Montrez-moi, s’il vous plaît."
+    ],
+    [
+     "Допоможі́ть, будь ла́ска!",
+     "Aidez-moi, s’il vous plaît !"
+    ],
+    [
+     "вхід",
+     "entrée"
+    ],
+    [
+     "ви́хід",
+     "sortie"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Я мо́жна calque « je peux ». Мо́жна se passe de я. Sur un panneau, не + infinitif est un ordre : Не кури́ти! veut dire « défense de fumer »."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Tu hésites sur une règle ? Montre et dis un seul mot : Мо́жна? Tu auras Так ou Ні."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Ви́бачте, мо́жна запита́ти?",
+     "Excusez-moi, je peux vous demander quelque chose ?"
+    ],
+    [
+     "Iryna",
+     "f",
+     "Так, про́шу.",
+     "Oui, je vous en prie."
+    ],
+    [
+     "Luc",
+     "m",
+     "Тут мо́жна фотографува́ти?",
+     "On peut prendre des photos ici ?"
+    ],
+    [
+     "Iryna",
+     "f",
+     "Ні, тут не мо́жна.",
+     "Non, ici c’est interdit."
+    ],
+    [
+     "Luc",
+     "m",
+     "Зрозумі́ло. А де ви́хід?",
+     "Compris. Et où est la sortie ?"
+    ],
+    [
+     "Iryna",
+     "f",
+     "Ви́хід там.",
+     "La sortie est là-bas."
+    ],
+    [
+     "Luc",
+     "m",
+     "Дя́кую вам!",
+     "Merci à vous !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Мо́жна запита́ти?",
+    "Не кури́ти",
+    "Вхід і ви́хід"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Je peux demander quelque chose ? »",
+   "r": [
+    "Мо́жна запита́ти?",
+    "Я мо́жна запита́ти?",
+    "Мо́жна запита́й?",
+    "Мене́ мо́жна запита́ти?"
+   ],
+   "e": "Мо́жна, sans sujet, puis l’infinitif."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Je peux ? », un seul mot.",
+   "rep": [
+    "Можна"
+   ],
+   "e": "Un seul mot, sans я."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Тут не мо́жна.",
+   "r": [
+    "C’est interdit ici.",
+    "C’est permis ici.",
+    "Il n’y a rien ici.",
+    "Ce n’est pas ici."
+   ],
+   "e": "Не мо́жна : on ne peut pas."
+  },
+  {
+   "t": "choix",
+   "q": "Tu lis Зачи́нено sur la porte du café. Que fais-tu ?",
+   "r": [
+    "Tu reviens plus tard.",
+    "Tu entres.",
+    "Tu pousses fort.",
+    "Tu fais attention à la marche."
+   ],
+   "e": "Зачи́нено : fermé. Відчи́нено : ouvert."
+  },
+  {
+   "t": "choix",
+   "q": "Tu cherches à sortir. Quel panneau suis-tu ?",
+   "r": [
+    "Ви́хід",
+    "Вхід",
+    "Відчи́нено",
+    "Обере́жно"
+   ],
+   "e": "Ви- va vers l’extérieur."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « la sortie ».",
+   "rep": [
+    "вихід"
+   ],
+   "e": "Ви-, puis хід. L’entrée se dit вхід."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « On peut prendre des photos ici ? »",
+   "rep": [
+    "Тут можна фотографувати",
+    "Можна тут фотографувати",
+    "Можна фотографувати тут",
+    "Тут фотографувати можна"
+   ],
+   "e": "Мо́жна devant l’infinitif."
+  },
+  {
+   "t": "saisie",
+   "q": "Au café, demande un thé : « Donnez-moi un thé, s’il vous plaît. »",
+   "rep": [
+    "Дайте будь ласка чай",
+    "Дайте чай будь ласка",
+    "Будь ласка дайте чай",
+    "Дайте мені чай будь ласка",
+    "Дайте мені будь ласка чай",
+    "Дайте чаю будь ласка",
+    "Дайте будь ласка чаю",
+    "Чаю будь ласка",
+    "Чай будь ласка",
+    "Можна чай будь ласка",
+    "Можна чай"
+   ],
+   "e": "Да́йте : donnez, avec ви."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Обере́жно!",
+   "r": [
+    "Attention !",
+    "Ouvert !",
+    "Entrée !",
+    "Silence !"
+   ],
+   "e": "Sur une marche ou un sol mouillé."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Мо́жна запита́ти?",
+   "rep": [
+    "Можна запитати"
+   ],
+   "fr": "je peux demander quelque chose ?",
+   "e": "Запита́ти reste à l’infinitif."
+  },
+  {
+   "t": "choix",
+   "q": "Que veut dire Не кури́ти! ?",
+   "r": [
+    "Défense de fumer.",
+    "Je ne fume pas.",
+    "Il ne fume pas.",
+    "Tu peux fumer."
+   ],
+   "e": "Не + infinitif : interdiction."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "вхід",
+   "fr": "entrée",
+   "e": "В monte, х se croise, д descend."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Де ви́хід?",
+   "rep": [
+    "Де вихід"
+   ],
+   "fr": "où est la sortie ?",
+   "e": "И dans ви-, і dans -хід."
+  }
+ ],
+ "date": "2026-02-06",
+ "version": 1
+}

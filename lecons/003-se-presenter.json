@@ -1,8 +1,8 @@
 {
  "id": "003-se-presenter",
- "date": "2026-12-28",
- "titre": "Se présenter",
- "but": "Dire son nom, d’où l’on vient et ce qu’on fait.",
+ "date": "2026-01-27",
+ "titre": "Bilan : se présenter",
+ "but": "Tout le module en une fiche. À faire quand les leçons courtes sont acquises.",
  "cours": [
   {
    "t": "titre",
@@ -343,7 +343,7 @@
   {
    "t": "culture",
    "titre": "Kyiv, pas Kiev",
-   "x": "« Kiev » transcrit la forme russe. L’ukrainien écrit Ки́їв, d’où la transcription Kyiv. De même Lviv pour Львів et Odessa, ou Odesa, pour Оде́са."
+   "x": "« Kiev » transcrit la forme russe. L’ukrainien écrit Ки́їв, d’où la transcription Kyiv. De même Lviv, et non Lvov, pour Львів ; Odesa, avec un seul s, pour Оде́са."
   },
   {
    "t": "titre",
@@ -357,6 +357,22 @@
     "Ду́же приє́мно",
     "Як тебе́ зва́ти?"
    ]
+  },
+  {
+   "t": "titre",
+   "x": "À voix haute"
+  },
+  {
+   "t": "texte",
+   "x": "L’appli ne t’entend pas : fais cette partie seul à voix haute, puis avec ton amie."
+  },
+  {
+   "t": "texte",
+   "x": "Présente-toi pendant une minute : prénom, nationalité, pays d’origine, ville, études."
+  },
+  {
+   "t": "texte",
+   "x": "Présente une autre personne, puis pose-lui trois questions."
   }
  ],
  "test": [
@@ -482,5 +498,21 @@
    "e": "т a la forme d’un m, и celle d’un u."
   }
  ],
- "version": 3
+ "module": "4. Se présenter",
+ "version": 4,
+ "videos": [
+  {
+   "id": "8KD67WKyUQI",
+   "titre": "Apprends à te présenter en ukrainien facilement ! 🇺🇦",
+   "chaine": "Anna x Objectif Ukraine",
+   "duree": "04:02",
+   "langue": "français",
+   "regarder": "Suis l’ordre des questions : prénom, âge, origine. Vers 3:05, un dialogue final reprend tout, essaie de le comprendre avant de relire.",
+   "compte_rendu": [
+    "Avec quels deux pays et quelles deux villes Anna montre-t-elle la réponse Я з… ?",
+    "Pourquoi donne-t-elle deux façons de demander « d’où viens-tu » ?",
+    "Quels âges entends-tu dans le dialogue final ?"
+   ]
+  }
+ ]
 }

@@ -1,0 +1,198 @@
+{
+ "id": "m01-6-crochet",
+ "module": "1. Lire l’écriture manuscrite",
+ "titre": "л, м, я : le petit crochet",
+ "but": "Voir où commence une lettre à pointes.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Л, м et я commencent par un petit crochet au ras de la ligne. Л a une pointe, м en a deux, я est un R retourné avec une boucle à gauche. Le crochet reste visible même quand les lettres sont liées."
+  },
+  {
+   "t": "lettres",
+   "l": [
+    "л",
+    "м",
+    "я"
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À lire et à écouter"
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "ліс",
+     "forêt"
+    ],
+    [
+     "ма́ма",
+     "maman"
+    ],
+    [
+     "моя́",
+     "ma"
+    ],
+    [
+     "земля́",
+     "terre"
+    ],
+    [
+     "мо́ва",
+     "langue"
+    ],
+    [
+     "люблю́",
+     "j’aime"
+    ],
+    [
+     "молоко́",
+     "lait"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Dans земля́, trois lettres à crochet se suivent : м, л, я. Sans les crochets, on ne voit qu’une série de pointes."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Un crochet au ras de la ligne : une nouvelle lettre commence. Ensuite, compte les pointes jusqu’au crochet suivant."
+  },
+  {
+   "t": "titre",
+   "x": "À lire à la main"
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "моя́ ма́ма",
+    "Я люблю́ молоко́"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Quel mot est « мама » (maman) ?",
+   "r": [
+    "мама",
+    "лама",
+    "маля",
+    "мала"
+   ],
+   "cursif": true,
+   "e": "Deux м, deux pointes chacun."
+  },
+  {
+   "t": "choix",
+   "q": "Combien de pointes a л à la main ?",
+   "r": [
+    "Une",
+    "Deux",
+    "Trois",
+    "Aucune"
+   ],
+   "e": "Une pointe pour л, deux pour м."
+  },
+  {
+   "t": "paires",
+   "q": "Relie chaque mot imprimé à sa forme manuscrite.",
+   "l": [
+    "ліс",
+    "моя",
+    "мова",
+    "земля"
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "моя",
+   "fr": "ma",
+   "e": "М, о, я : я finit comme un petit R retourné."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "мо́ва",
+   "r": [
+    "мова",
+    "мама",
+    "моя",
+    "нова"
+   ],
+   "cursif": true,
+   "e": "М, о, в, а : le в monte."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "ліс",
+   "fr": "forêt",
+   "e": "Un crochet, une seule pointe, puis і avec son point."
+  },
+  {
+   "t": "choix",
+   "q": "Quel mot est « люблю » (j’aime) ?",
+   "r": [
+    "люблю",
+    "любов",
+    "мила",
+    "липа"
+   ],
+   "cursif": true,
+   "e": "Deux fois л et ю."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "молоко",
+   "fr": "lait",
+   "e": "М au début, л au milieu."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "земля́",
+   "r": [
+    "la terre",
+    "la forêt",
+    "la langue",
+    "le lait"
+   ],
+   "e": "Земля́ : la terre, avec l’accent sur я."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "земля",
+   "fr": "terre",
+   "e": "М (deux pointes), л (une pointe), я (la boucle)."
+  }
+ ],
+ "date": "2026-01-06",
+ "version": 1,
+ "videos": [
+  {
+   "id": "k-__G3_3cQ8",
+   "titre": "Why You Can't Read Ukrainian Handwriting",
+   "chaine": "Learn Ukrainian with Tetiana",
+   "duree": "07:27",
+   "langue": "anglais",
+   "regarder": "De 2:10 à 4:29, regarde le petit crochet du départ, celui qui distingue л et м de la lettre и dans un mot manuscrit.",
+   "compte_rendu": [
+    "Quel signe, au début du trait, annonce un л ou un м ?",
+    "À quelles lettres anglaises Tetiana compare-t-elle le т et le д manuscrits ?",
+    "Quel exercice conseille-t-elle pour mieux lire l’écriture manuscrite ?"
+   ]
+  }
+ ]
+}

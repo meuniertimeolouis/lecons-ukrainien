@@ -1,0 +1,187 @@
+{
+ "id": "m01-4-hauteur",
+ "module": "1. Lire l’écriture manuscrite",
+ "titre": "б, в, ь : la hauteur",
+ "but": "Distinguer trois lettres à ventre par leur taille.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "В a une grande boucle : il monte au-dessus de ses voisines, comme un b français. Б part d’un rond et lance une queue vers le haut. Ь reste petit : un trait et un ventre, à la hauteur d’un а."
+  },
+  {
+   "t": "lettres",
+   "l": [
+    "б",
+    "в",
+    "ь"
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À lire et à écouter"
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "брат",
+     "frère"
+    ],
+    [
+     "ба́ба",
+     "grand-mère"
+    ],
+    [
+     "вода́",
+     "eau"
+    ],
+    [
+     "два",
+     "deux"
+    ],
+    [
+     "сіль",
+     "sel"
+    ],
+    [
+     "день",
+     "jour"
+    ],
+    [
+     "любо́в",
+     "amour"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Le b français écrit à la main se lit v. Le vrai b ukrainien, б, ressemble plutôt à un 6."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Regarde la taille. Grand avec une boucle : в. Rond avec une queue en l’air : б. Petit : ь, qui ne se prononce pas et mouille la consonne d’avant."
+  },
+  {
+   "t": "titre",
+   "x": "À lire à la main"
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "два бра́ти",
+    "сіль і вода́"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Quel mot est « брат » (frère) ?",
+   "r": [
+    "брат",
+    "врат",
+    "два",
+    "вода"
+   ],
+   "cursif": true,
+   "e": "Б : un rond et une queue vers le haut."
+  },
+  {
+   "t": "choix",
+   "q": "À la main, la forme d’un b français se lit…",
+   "r": [
+    "v",
+    "b",
+    "rien, c’est ь",
+    "d"
+   ],
+   "e": "C’est в. Le b s’écrit б."
+  },
+  {
+   "t": "paires",
+   "q": "Relie chaque mot imprimé à sa forme manuscrite.",
+   "l": [
+    "брат",
+    "два",
+    "день",
+    "сіль"
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "два",
+   "fr": "deux",
+   "e": "Д descend, в monte."
+  },
+  {
+   "t": "choix",
+   "q": "Que fait ь quand on lit ?",
+   "r": [
+    "Il mouille la consonne d’avant",
+    "Il se prononce b",
+    "Il se prononce i",
+    "Il double la voyelle"
+   ],
+   "e": "День : le н se dit comme gn dans « agneau »."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "день",
+   "r": [
+    "день",
+    "два",
+    "сіль",
+    "дім"
+   ],
+   "cursif": true,
+   "e": "Le н mouillé de la fin s’écrit нь."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "баба",
+   "fr": "grand-mère",
+   "e": "Deux б : deux ronds avec une queue vers le haut."
+  },
+  {
+   "t": "choix",
+   "q": "Quel mot est « сіль » (sel) ?",
+   "r": [
+    "сіль",
+    "сів",
+    "сіно",
+    "ліс"
+   ],
+   "cursif": true,
+   "e": "Le ь final est petit. Le в de сів serait grand."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "любов",
+   "fr": "amour",
+   "e": "Б au milieu, в à la fin."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "два",
+   "r": [
+    "deux",
+    "frère",
+    "jour",
+    "eau"
+   ],
+   "e": "Два : le в se lit v, très doux."
+  }
+ ],
+ "date": "2026-01-04",
+ "version": 1
+}

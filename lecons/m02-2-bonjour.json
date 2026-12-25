@@ -1,0 +1,234 @@
+{
+ "id": "m02-2-bonjour",
+ "module": "2. Saluer et appeler",
+ "titre": "Bonjour, selon l’heure et la personne",
+ "but": "Choisir le bon salut sans réfléchir.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Приві́т est réservé aux gens qu’on tutoie. Avec les autres, la formule dépend de l’heure."
+  },
+  {
+   "t": "frise",
+   "l": [
+    [
+     "Matin",
+     "До́брого ра́нку!",
+     "Bonjour !"
+    ],
+    [
+     "Journée",
+     "До́брий день!",
+     "Bonjour !"
+    ],
+    [
+     "Soir",
+     "До́брий ве́чір!",
+     "Bonsoir !"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Приві́т!",
+     "Salut !"
+    ],
+    [
+     "До́брого ра́нку!",
+     "Bonjour ! (le matin)"
+    ],
+    [
+     "До́брий день!",
+     "Bonjour ! (en journée)"
+    ],
+    [
+     "До́брий ве́чір!",
+     "Bonsoir !"
+    ],
+    [
+     "Віта́ю!",
+     "Bonjour ! (à toute heure)"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Il existe deux séries, toutes deux admises par le standard officiel : До́брий ра́нок, день, ве́чір et До́брого ра́нку, дня, ве́чора. Le faux pas est de les mélanger : До́брий ра́нку n’existe pas. Commence par une seule forme pour chaque moment, celle du tableau."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "До́брий va avec ра́нок, день, ве́чір. До́брого va avec ра́нку, дня, ве́чора. Si tu as un trou, Віта́ю convient à toute heure et à tout le monde."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Приві́т, Іва́не!",
+     "Salut, Ivan !"
+    ],
+    [
+     "Ivan",
+     "m",
+     "Приві́т!",
+     "Salut !"
+    ],
+    [
+     "Ivan",
+     "m",
+     "До́брий день, па́ні Марі́є!",
+     "Bonjour, madame Maria !"
+    ],
+    [
+     "Maria",
+     "f",
+     "До́брий день!",
+     "Bonjour !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "До́брого ра́нку!",
+    "До́брий ве́чір!"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "8 heures, tu entres dans une boulangerie.",
+   "r": [
+    "До́брого ра́нку!",
+    "Приві́т!",
+    "До́брий ве́чір!",
+    "До́брий ра́нку!"
+   ],
+   "e": "Le matin, à une inconnue : До́брого ра́нку."
+  },
+  {
+   "t": "choix",
+   "q": "14 heures, ton professeur.",
+   "r": [
+    "До́брий день!",
+    "Приві́т!",
+    "До́брого ра́нку!",
+    "До́брий ве́чір!"
+   ],
+   "e": "Приві́т serait trop familier."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Bonsoir ! »",
+   "rep": [
+    "Добрий вечір",
+    "Доброго вечора"
+   ],
+   "e": "Ве́чір : le soir."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Віта́ю!",
+   "r": [
+    "Bonjour ! (à toute heure)",
+    "Au revoir !",
+    "Merci !",
+    "Bonne nuit !"
+   ],
+   "e": "Віта́ю veut dire « je salue »."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : ___ ра́нку!",
+   "r": [
+    "До́брого",
+    "До́брий",
+    "До́бре",
+    "До́бра"
+   ],
+   "e": "Ра́нку demande До́брого. Avec До́брий, ce serait ра́нок."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Bonjour, madame Maria ! »",
+   "rep": [
+    "Добрий день пані Маріє"
+   ],
+   "e": "Le salut d’abord, la personne ensuite."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "До́брий день!",
+   "r": [
+    "Добрий день!",
+    "Добрий вечір!",
+    "Доброго ранку!",
+    "Привіт!"
+   ],
+   "cursif": true,
+   "e": "День : д, е, н et un petit ь."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Bonjour ! », le matin.",
+   "rep": [
+    "Доброго ранку",
+    "Добрий ранок"
+   ],
+   "e": "До́брого ра́нку, ou До́брий ра́нок. Jamais un mélange des deux."
+  },
+  {
+   "t": "choix",
+   "q": "21 heures, tu retrouves une amie proche.",
+   "r": [
+    "Приві́т!",
+    "До́брого ра́нку!",
+    "До́брий день!",
+    "Віта́ю вас!"
+   ],
+   "e": "Приві́т n’a pas d’heure, mais il demande le tutoiement."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "До́брий день!",
+   "rep": [
+    "Добрий день"
+   ],
+   "fr": "bonjour",
+   "e": "До́брий finit par ий : и puis й."
+  }
+ ],
+ "date": "2026-01-11",
+ "version": 1,
+ "videos": [
+  {
+   "id": "gDnO4dLpSGE",
+   "titre": "Learn Ukrainian 2 – Greetings | Вітання",
+   "chaine": "Ukrainian with Maksym",
+   "duree": "09:13",
+   "langue": "anglais",
+   "regarder": "De 1:00 à 6:00, note pour chaque salut s’il est familier, neutre ou formel, et l’heure où il s’emploie.",
+   "compte_rendu": [
+    "Quel mot sert à la fois à saluer et à féliciter ?",
+    "Jusqu’à quelle heure Maksym conseille-t-il До́брого ра́нку ?",
+    "Parmi les trois façons de prendre congé du début, laquelle est la plus formelle ?"
+   ]
+  }
+ ]
+}

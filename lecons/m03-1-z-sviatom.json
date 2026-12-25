@@ -1,0 +1,250 @@
+{
+ "id": "m03-1-z-sviatom",
+ "module": "3. Souhaiter",
+ "titre": "З + fête : souhaiter une fête",
+ "but": "Souhaiter une fête avec la bonne terminaison.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Devant le nom de la fête, mets з, « avec ». Le verbe « je te félicite » est sous-entendu. Après ce з, la fête change de fin : -ом au masculin et au neutre, -ою au féminin."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "Різдв**о́**",
+     "З Різдв**о́м**!",
+     "Joyeux Noël !"
+    ],
+    [
+     "Нов**и́й** рік",
+     "З Нов**и́м** ро́к**ом**!",
+     "Bonne année !"
+    ],
+    [
+     "свя́т**о**",
+     "Зі свя́т**ом**!",
+     "Bonne fête !"
+    ],
+    [
+     "перемо́г**а**",
+     "З перемо́г**ою**!",
+     "Félicitations pour la victoire !"
+    ]
+   ]
+  },
+  {
+   "t": "decoupe",
+   "fr": "Joyeux anniversaire !",
+   "l": [
+    [
+     "З",
+     "avec"
+    ],
+    [
+     "днем",
+     "le jour"
+    ],
+    [
+     "наро́дження",
+     "de la naissance"
+    ]
+   ],
+   "son": "З днем наро́дження!"
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "З Різдво́м!",
+     "Joyeux Noël !"
+    ],
+    [
+     "З Нови́м ро́ком!",
+     "Bonne année !"
+    ],
+    [
+     "З днем наро́дження!",
+     "Joyeux anniversaire !"
+    ],
+    [
+     "Зі свя́том!",
+     "Bonne fête !"
+    ],
+    [
+     "Весе́лих свят!",
+     "Joyeuses fêtes !"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "З Нови́й рік mélange les deux. Après з, chaque mot change, l’adjectif aussi : Нови́м ро́ком. Dans рік, і devient о : ро́ком."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "З…ом. Pense les deux morceaux ensemble : з devant, -ом derrière."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "З днем наро́дження, Оле́но!",
+     "Joyeux anniversaire, Olena !"
+    ],
+    [
+     "Olena",
+     "f",
+     "Дя́кую, дру́же!",
+     "Merci, mon ami !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "З Нови́м ро́ком!",
+    "З днем наро́дження!"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Écris « Joyeux Noël ! »",
+   "rep": [
+    "З Різдвом",
+    "З Різдвом Христовим",
+    "Щасливого Різдва",
+    "Веселого Різдва"
+   ],
+   "e": "Різдво́ devient Різдво́м."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Bonne année ! »",
+   "rep": [
+    "З Новим роком",
+    "Щасливого Нового року",
+    "З Новим роком тебе"
+   ],
+   "e": "Les deux mots changent."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : З днем ___!",
+   "r": [
+    "наро́дження",
+    "наро́дженням",
+    "наро́дженню",
+    "народи́ти"
+   ],
+   "e": "Le mot qui porte з est днем. Наро́дження dit « de la naissance » et ne bouge pas."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Зі свя́том!",
+   "r": [
+    "Bonne fête !",
+    "Bonne année !",
+    "Bonne nuit !",
+    "Joyeux Noël !"
+   ],
+   "e": "Свя́то : la fête."
+  },
+  {
+   "t": "choix",
+   "q": "Pourquoi -ом dans Різдво́м ?",
+   "r": [
+    "À cause de з, « avec »",
+    "À cause du pluriel",
+    "Parce que c’est un vocatif",
+    "Parce que c’est le sujet"
+   ],
+   "e": "Ce з demande l’instrumental."
+  },
+  {
+   "t": "choix",
+   "q": "Quelle formule est juste ?",
+   "r": [
+    "З Нови́м ро́ком!",
+    "З Нови́й рік!",
+    "З Нови́м рік!",
+    "З Нови́й ро́ком!"
+   ],
+   "e": "L’adjectif et le nom changent ensemble."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Joyeux anniversaire, Olena ! »",
+   "rep": [
+    "З днем народження Олено",
+    "Олено з днем народження"
+   ],
+   "e": "La fête, puis la personne au vocatif."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "З Різдво́м!",
+   "r": [
+    "З Різдвом!",
+    "З Новим роком!",
+    "Зі святом!",
+    "З народження!"
+   ],
+   "cursif": true,
+   "e": "Р et д descendent, з a la forme d’un 3, в monte."
+  },
+  {
+   "t": "choix",
+   "q": "« Félicitations pour la victoire ! »",
+   "r": [
+    "З перемо́гою!",
+    "З перемо́гом!",
+    "З перемо́га!",
+    "З перемо́ги!"
+   ],
+   "e": "Перемо́га est féminin : -ою."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "З Нови́м ро́ком!",
+   "rep": [
+    "З Новим роком"
+   ],
+   "fr": "bonne année",
+   "e": "З se colle au mot suivant à l’oral."
+  }
+ ],
+ "date": "2026-01-17",
+ "version": 1,
+ "videos": [
+  {
+   "id": "f6CrkmMPDxc",
+   "titre": "ULP 1-23 | Happy New Year and Merry Christmas in Ukrainian",
+   "chaine": "Ukrainian Lessons",
+   "duree": "16:40",
+   "langue": "anglais",
+   "regarder": "Écoute jusqu’à 8:05 : la phrase longue avec віта́ти, puis sa forme courte. Attention, la vidéo place Noël au 7 janvier : depuis 2023, la date officielle en Ukraine est le 25 décembre.",
+   "compte_rendu": [
+    "Quelle phrase complète, avec le verbe віта́ти, se cache derrière З Нови́м ро́ком ?",
+    "Quelle est la façon la plus courte de souhaiter un joyeux Noël ?",
+    "De quel instrument joue le petit berger dans la коля́дка d’Оста́п ?"
+   ]
+  }
+ ]
+}

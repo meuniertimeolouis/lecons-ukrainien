@@ -1,0 +1,188 @@
+{
+ "id": "m01-3-queues",
+ "module": "1. Lire l’écriture manuscrite",
+ "titre": "д, у, р et з : ce qui descend",
+ "but": "Se servir des queues pour découper un mot.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Trois lettres courantes ont une longue queue sous la ligne : д a la forme d’un g, у celle d’un y, р celle d’un p. З a la forme d’un 3. Dans l’appli il reste sur la ligne, mais à l’école on apprend à le faire descendre avec une boucle : tu verras les deux."
+  },
+  {
+   "t": "lettres",
+   "l": [
+    "д",
+    "у",
+    "з",
+    "р"
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À lire et à écouter"
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "друг",
+     "ami"
+    ],
+    [
+     "дім",
+     "maison"
+    ],
+    [
+     "вода́",
+     "eau"
+    ],
+    [
+     "зуб",
+     "dent"
+    ],
+    [
+     "рука́",
+     "main"
+    ],
+    [
+     "ду́же",
+     "très"
+    ],
+    [
+     "за́раз",
+     "maintenant"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Tu connais le g français : à la main, il se lit d. « gim » n’existe pas, c’est дім, la maison."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Repère d’abord les queues. Dans друг, trois lettres sur quatre descendent : д, р, у. Il ne reste qu’une vague : г."
+  },
+  {
+   "t": "titre",
+   "x": "À lire à la main"
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "ду́же до́брий друг",
+    "за́раз"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Quel mot est « друг » (ami) ?",
+   "r": [
+    "друг",
+    "дуже",
+    "рука",
+    "дуга"
+   ],
+   "cursif": true,
+   "e": "Trois queues, puis une vague."
+  },
+  {
+   "t": "choix",
+   "q": "À la main, la forme d’un g français se lit…",
+   "r": [
+    "д",
+    "г",
+    "ґ",
+    "р"
+   ],
+   "e": "Д minuscule : un rond et une boucle sous la ligne."
+  },
+  {
+   "t": "paires",
+   "q": "Relie chaque mot imprimé à sa forme manuscrite.",
+   "l": [
+    "дім",
+    "зуб",
+    "рука",
+    "вода"
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "дуже",
+   "fr": "très",
+   "e": "Д a la forme d’un g, у celle d’un y."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "вода́",
+   "r": [
+    "вода",
+    "нога",
+    "рука",
+    "мода"
+   ],
+   "cursif": true,
+   "e": "В monte, д descend."
+  },
+  {
+   "t": "choix",
+   "q": "Combien de lettres descendent sous la ligne dans « рука » ?",
+   "r": [
+    "Deux",
+    "Une",
+    "Trois",
+    "Quatre"
+   ],
+   "e": "Р et у. К et а restent sur la ligne."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "зараз",
+   "fr": "maintenant",
+   "e": "Deux з, l’un au début, l’autre à la fin, et un р au milieu."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "друг",
+   "r": [
+    "un ami",
+    "une main",
+    "une dent",
+    "très"
+   ],
+   "e": "Друг : ami. Ду́же : très."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "друг",
+   "fr": "ami",
+   "e": "Д, р, у descendent, г est une vague."
+  },
+  {
+   "t": "choix",
+   "q": "Quel mot est « зуб » (dent) ?",
+   "r": [
+    "зуб",
+    "дуб",
+    "зум",
+    "рух"
+   ],
+   "cursif": true,
+   "e": "З a la forme d’un 3. Д a un rond et une boucle sous la ligne : дуб est le chêne."
+  }
+ ],
+ "date": "2026-01-03",
+ "version": 1
+}

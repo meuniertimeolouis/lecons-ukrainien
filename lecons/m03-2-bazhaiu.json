@@ -1,0 +1,238 @@
+{
+ "id": "m03-2-bazhaiu",
+ "module": "3. Souhaiter",
+ "titre": "Бажа́ю тобі́ + ce qu’on souhaite",
+ "but": "Écrire un vœu personnel.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "decoupe",
+   "fr": "Je te souhaite la paix.",
+   "l": [
+    [
+     "Бажа́ю",
+     "je souhaite"
+    ],
+    [
+     "тобі́",
+     "à toi"
+    ],
+    [
+     "ми́ру",
+     "de la paix"
+    ]
+   ],
+   "son": "Бажа́ю тобі́ ми́ру."
+  },
+  {
+   "t": "texte",
+   "x": "On souhaite « à » quelqu’un « de » quelque chose. La personne : тобі́, ou вам. La chose change de fin. Apprends les cinq vœux courants déjà tout faits."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Le mot",
+    "Dans le vœu",
+    "Sens"
+   ],
+   "l": [
+    [
+     "ща́стя",
+     "ща́стя",
+     "bonheur"
+    ],
+    [
+     "здоро́в’я",
+     "здоро́в’я",
+     "santé"
+    ],
+    [
+     "мир",
+     "ми́р**у**",
+     "paix"
+    ],
+    [
+     "ра́дість",
+     "ра́дост**і**",
+     "joie"
+    ],
+    [
+     "у́спіхи",
+     "у́спіх**ів**",
+     "réussites"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Бажа́ю тобі́ ща́стя!",
+     "Je te souhaite du bonheur !"
+    ],
+    [
+     "Бажа́ю тобі́ здоро́в’я!",
+     "Je te souhaite la santé !"
+    ],
+    [
+     "Бажа́ю тобі́ ми́ру!",
+     "Je te souhaite la paix !"
+    ],
+    [
+     "Бажа́ю вам у́спіхів!",
+     "Je vous souhaite de réussir !"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Бажа́ю тебе́ est une faute. Le français dit « je te », sans montrer le « à ». L’ukrainien le montre : тобі́."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "À qui ? тобі́. Quoi ? ща́стя, здоро́в’я, ми́ру. Ajoute і, « et », pour en mettre deux."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "З Нови́м ро́ком! Бажа́ю тобі́ здоро́в’я і ми́ру.",
+     "Bonne année ! Je te souhaite la santé et la paix."
+    ],
+    [
+     "Olena",
+     "f",
+     "Дя́кую! І тобі́!",
+     "Merci ! À toi aussi !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Бажа́ю тобі́ ща́стя",
+    "І тобі́!"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Écris « Je te souhaite du bonheur. »",
+   "rep": [
+    "Бажаю тобі щастя",
+    "Я бажаю тобі щастя"
+   ],
+   "e": "Ща́стя garde la même forme."
+  },
+  {
+   "t": "choix",
+   "q": "« Je te souhaite » se dit…",
+   "r": [
+    "бажа́ю тобі́",
+    "бажа́ю тебе́",
+    "бажа́ю ти",
+    "бажа́ю твій"
+   ],
+   "e": "« À toi » : тобі́."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : Бажа́ю тобі́ ___.",
+   "r": [
+    "ми́ру",
+    "мир",
+    "ми́ром",
+    "ми́рі"
+   ],
+   "e": "La paix, au génitif : ми́ру."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "І тобі́!",
+   "r": [
+    "À toi aussi !",
+    "Et toi ?",
+    "Merci à toi !",
+    "Et lui ?"
+   ],
+   "e": "On répond ainsi à un vœu."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Je te souhaite la santé et la paix. »",
+   "rep": [
+    "Бажаю тобі здоров’я і миру",
+    "Бажаю тобі миру і здоров’я"
+   ],
+   "e": "La personne d’abord, les vœux ensuite."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Je te souhaite la paix. »",
+   "rep": [
+    "Бажаю тобі миру",
+    "Я бажаю тобі миру"
+   ],
+   "e": "Мир, ми́ру."
+  },
+  {
+   "t": "choix",
+   "q": "Tu écris aux parents de ton amie.",
+   "r": [
+    "Бажа́ю вам ща́стя.",
+    "Бажа́ю тобі́ ща́стя.",
+    "Бажа́ю вас ща́стя.",
+    "Бажа́ю ви ща́стя."
+   ],
+   "e": "Ви devient вам."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "Бажа́ю тобі́ ща́стя",
+   "r": [
+    "Бажаю тобі щастя",
+    "Бажаю тобі миру",
+    "Бажаю вам щастя",
+    "Бажаю вам миру"
+   ],
+   "cursif": true,
+   "e": "Щ : trois creux et une queue."
+  },
+  {
+   "t": "choix",
+   "q": "Quel mot ne change pas dans un vœu ?",
+   "r": [
+    "здоро́в’я",
+    "мир",
+    "ра́дість",
+    "у́спіхи"
+   ],
+   "e": "Мир, ми́ру ; ра́дість, ра́дості ; у́спіхи, у́спіхів."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Бажа́ю тобі́ здоро́в’я!",
+   "rep": [
+    "Бажаю тобі здоров’я"
+   ],
+   "fr": "je te souhaite la santé",
+   "e": "L’apostrophe se place entre в et я."
+  }
+ ],
+ "date": "2026-01-18",
+ "version": 1
+}

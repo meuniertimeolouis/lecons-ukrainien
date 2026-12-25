@@ -1,0 +1,298 @@
+{
+ "id": "m04-6-z",
+ "module": "4. Se présenter",
+ "titre": "Venir de : з Фра́нції, з Ки́єва",
+ "but": "Dire son pays et sa ville d’origine.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "decoupe",
+   "fr": "D’où viens-tu ?",
+   "l": [
+    [
+     "Зві́дки",
+     "d’où"
+    ],
+    [
+     "ти",
+     "tu"
+    ]
+   ],
+   "son": "Зві́дки ти?"
+  },
+  {
+   "t": "texte",
+   "x": "« De » se dit з, et le lieu change de fin. C’est la dernière lettre qui compte."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "Фра́нці**я**",
+     "з Фра́нці**ї**",
+     "-ія : -ії"
+    ],
+    [
+     "Іта́лі**я**",
+     "з Іта́лі**ї**",
+     "-ія : -ії"
+    ],
+    [
+     "Украї́н**а**",
+     "з Украї́н**и**",
+     "-а : -и"
+    ],
+    [
+     "Оде́с**а**",
+     "з Оде́с**и**",
+     "-а : -и"
+    ],
+    [
+     "Пари́ж",
+     "з Пари́ж**а**",
+     "ville, consonne : + -а"
+    ],
+    [
+     "Берлі́н",
+     "з Берлі́н**а**",
+     "ville, consonne : + -а"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Les villes en -ів changent aussi de voyelle. Trois à savoir."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "Льв**і**в",
+     "зі Льв**о́**ва",
+     "і devient о ; з devient зі"
+    ],
+    [
+     "Ха́рк**і**в",
+     "з Ха́рк**о**ва",
+     "і devient о"
+    ],
+    [
+     "Ки́**ї**в",
+     "з Ки́**є**ва",
+     "ї devient є"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Зві́дки ти?",
+     "D’où viens-tu ?"
+    ],
+    [
+     "Я з Фра́нції.",
+     "Je viens de France."
+    ],
+    [
+     "Вона́ з Украї́ни.",
+     "Elle vient d’Ukraine."
+    ],
+    [
+     "Він з Ки́єва.",
+     "Il vient de Kyiv."
+    ],
+    [
+     "Ми зі Льво́ва.",
+     "Nous venons de Lviv."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Ni « être » ni « venir » : Я з Фра́нції suffit. З Фра́нція ou з Ки́їва, sans le bon changement, s’entendent comme des fautes."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Apprends chaque lieu avec sa deuxième forme : Ки́їв, з Ки́єва. Demande tout de suite à ton amie la forme de sa ville."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Зві́дки ти?",
+     "D’où viens-tu ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Я з Фра́нції, з Пари́жа. А ти?",
+     "Je viens de France, de Paris. Et toi ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Я з Украї́ни, зі Льво́ва.",
+     "Je viens d’Ukraine, de Lviv."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Я з Фра́нції",
+    "Вона́ з Ки́єва"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Écris « Je viens de France. »",
+   "rep": [
+    "Я з Франції"
+   ],
+   "e": "Фра́нція devient Фра́нції."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Elle vient d’Ukraine. »",
+   "rep": [
+    "Вона з України"
+   ],
+   "e": "Украї́на devient Украї́ни."
+  },
+  {
+   "t": "choix",
+   "q": "« D’où viens-tu ? »",
+   "r": [
+    "Зві́дки ти?",
+    "Де ти?",
+    "Як ти?",
+    "Хто ти?"
+   ],
+   "e": "Де : où. Зві́дки : d’où."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : Він з ___.",
+   "r": [
+    "Ки́єва",
+    "Ки́їва",
+    "Ки́їв",
+    "Ки́єви"
+   ],
+   "e": "Ї devient є, puis -а."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets au bon cas : з + Пари́ж.",
+   "rep": [
+    "з Парижа",
+    "Парижа"
+   ],
+   "e": "Consonne : on ajoute -а."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : Вона́ ___.",
+   "r": [
+    "зі Льво́ва",
+    "з Льві́ва",
+    "зі Льві́ва",
+    "з Львів"
+   ],
+   "e": "Зі, puis о à la place de і."
+  },
+  {
+   "t": "choix",
+   "q": "Quelle série est juste ?",
+   "r": [
+    "з Іта́лії, з Оде́си, з Берлі́на",
+    "з Іта́ли, з Оде́сії, з Берлі́на",
+    "з Іта́лії, з Оде́са, з Берлі́ни",
+    "з Іта́лія, з Оде́си, з Берлі́н"
+   ],
+   "e": "-ія : -ії ; -а : -и ; ville en consonne : + -а."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Вона́ з Оде́си.",
+   "r": [
+    "Elle vient d’Odesa.",
+    "Elle est à Odesa.",
+    "Elle va à Odesa.",
+    "C’est Odesa."
+   ],
+   "e": "З + -и : l’origine."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Je viens de France, et toi ? »",
+   "rep": [
+    "Я з Франції а ти"
+   ],
+   "e": "La réponse, puis la relance."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets au bon cas : з + Ха́рків.",
+   "rep": [
+    "з Харкова",
+    "Харкова"
+   ],
+   "e": "І devient о : Ха́ркова."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "Я з Фра́нції.",
+   "r": [
+    "Я з Франції.",
+    "Я з України.",
+    "Він з Франції.",
+    "Я з Італії."
+   ],
+   "cursif": true,
+   "e": "Ф a un rond de chaque côté du trait."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Зві́дки ти?",
+   "rep": [
+    "Звідки ти"
+   ],
+   "fr": "d’où viens-tu ?",
+   "e": "Зв au début, sans voyelle entre les deux."
+  }
+ ],
+ "date": "2026-01-25",
+ "version": 1,
+ "videos": [
+  {
+   "id": "YAnjHOcTc04",
+   "titre": "Where Are You From? Genitive & Nationalities in Ukrainian | Beginner Lesson",
+   "chaine": "Taste Ukrainian",
+   "duree": "05:01",
+   "langue": "anglais",
+   "regarder": "Jusqu’à 3:00, dis le nom du pays, puis réponds avant la voix : Я з… Écoute surtout la fin du mot changer.",
+   "compte_rendu": [
+    "Que devient По́льща après з ?",
+    "Que deviennent Фра́нція et Іта́лія après з ?",
+    "Pour la nationalité ukrainienne, quels sont les trois mots donnés : un homme, une femme, un groupe ?"
+   ]
+  }
+ ]
+}

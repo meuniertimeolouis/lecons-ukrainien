@@ -1,0 +1,273 @@
+{
+ "id": "m04-3-questions",
+ "module": "4. Se présenter",
+ "titre": "Demander, dire oui, dire non",
+ "but": "Poser une question fermée et y répondre.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La question"
+  },
+  {
+   "t": "texte",
+   "x": "L’ordre des mots ne bouge pas. Tu montes la voix, et l’écrit prend un point d’interrogation. Tu peux aussi ouvrir par чи, l’équivalent de « est-ce que »."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Phrase",
+    "Question",
+    "Avec чи"
+   ],
+   "l": [
+    [
+     "Ти студе́нт.",
+     "Ти студе́нт?",
+     "Чи ти студе́нт?"
+    ],
+    [
+     "Це ка́ва.",
+     "Це ка́ва?",
+     "Чи це ка́ва?"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "La réponse"
+  },
+  {
+   "t": "texte",
+   "x": "Так veut dire « oui », ні veut dire « non ». Pour nier un mot, mets не juste devant lui."
+  },
+  {
+   "t": "decoupe",
+   "fr": "Non, je ne suis pas étudiant.",
+   "l": [
+    [
+     "Ні,",
+     "non"
+    ],
+    [
+     "я",
+     "je"
+    ],
+    [
+     "не",
+     "pas"
+    ],
+    [
+     "студе́нт",
+     "étudiant"
+    ]
+   ],
+   "son": "Ні, я не студе́нт."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Так, це ка́ва.",
+     "Oui, c’est du café."
+    ],
+    [
+     "Ні, дя́кую.",
+     "Non, merci."
+    ],
+    [
+     "Це не тут.",
+     "Ce n’est pas ici."
+    ],
+    [
+     "Ще ні.",
+     "Pas encore."
+    ],
+    [
+     "Чай чи ка́ва?",
+     "Thé ou café ?"
+    ],
+    [
+     "Це не ка́ва, а чай.",
+     "Ce n’est pas du café, mais du thé."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Не et ні ne s’échangent pas. Ні répond : seul, avant une virgule, ou dans Ще ні. Не se colle au sens du mot suivant : Не тут, « pas ici »."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Avant de nier, demande-toi quel mot est faux, et pose не devant lui. Pour une question, garde ta phrase et monte la voix : jamais d’inversion."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Це ка́ва?",
+     "C’est du café ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ні, це не ка́ва, а чай.",
+     "Non, ce n’est pas du café, c’est du thé."
+    ],
+    [
+     "Olena",
+     "f",
+     "А Іва́н тут?",
+     "Et Ivan est là ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ще ні.",
+     "Pas encore."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Чи ти студе́нт?",
+    "Ні, я не студе́нт"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Écris « Tu es là ? »",
+   "rep": [
+    "Ти тут",
+    "Чи ти тут"
+   ],
+   "e": "Ти тут, avec la voix qui monte."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Est-ce que tu es étudiant ? »",
+   "rep": [
+    "Чи ти студент"
+   ],
+   "e": "Чи, puis la phrase dans son ordre habituel."
+  },
+  {
+   "t": "choix",
+   "q": "Ти студе́нт? Tu réponds non.",
+   "r": [
+    "Ні, я не студе́нт.",
+    "Не, я ні студе́нт.",
+    "Не, я не студе́нт.",
+    "Ні, я ні студе́нт."
+   ],
+   "e": "Ні répond, не nie."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Non, merci. »",
+   "rep": [
+    "Ні дякую"
+   ],
+   "e": "Ні répond."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : Це ___ ка́ва, а чай.",
+   "r": [
+    "не",
+    "ні",
+    "так",
+    "чи"
+   ],
+   "e": "On nie ка́ва : не."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Чай чи ка́ва?",
+   "r": [
+    "Thé ou café ?",
+    "C’est du thé ?",
+    "Du thé et du café.",
+    "Est-ce du café ?"
+   ],
+   "e": "Entre deux choix, чи veut dire « ou »."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Je ne suis pas étudiant. »",
+   "rep": [
+    "Я не студент"
+   ],
+   "e": "Не devant студе́нт."
+  },
+  {
+   "t": "choix",
+   "q": "« Pas ici ! »",
+   "r": [
+    "Не тут!",
+    "Ні тут!",
+    "Тут не!",
+    "Тут ні!"
+   ],
+   "e": "On nie тут."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Ще ні.",
+   "r": [
+    "Pas encore.",
+    "Encore !",
+    "Jamais.",
+    "Pas ici."
+   ],
+   "e": "Ще : encore."
+  },
+  {
+   "t": "choix",
+   "q": "Чи це ка́ва? Tu réponds oui.",
+   "r": [
+    "Так, це ка́ва.",
+    "Чи ка́ва.",
+    "Ні, це ка́ва.",
+    "Так чи ка́ва."
+   ],
+   "e": "On reprend la phrase sans чи."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "Ні, дя́кую.",
+   "r": [
+    "Ні, дякую.",
+    "Не дякую.",
+    "Так, дякую.",
+    "Не тут."
+   ],
+   "cursif": true,
+   "e": "Ні : un н et un і avec son point."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Це не тут.",
+   "rep": [
+    "Це не тут"
+   ],
+   "fr": "ce n’est pas ici",
+   "e": "Trois mots séparés."
+  }
+ ],
+ "date": "2026-01-22",
+ "version": 1
+}

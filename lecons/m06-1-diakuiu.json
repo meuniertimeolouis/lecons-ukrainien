@@ -1,0 +1,303 @@
+{
+ "id": "m06-1-diakuiu",
+ "module": "6. Rester poli et se débrouiller",
+ "titre": "Merci et ses réponses",
+ "but": "Remercier quelqu’un et répondre à un merci.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Le français remercie quelqu’un. L’ukrainien dit merci « à » quelqu’un : тобі́ (à toi), вам (à vous)."
+  },
+  {
+   "t": "decoupe",
+   "fr": "Je te remercie.",
+   "l": [
+    [
+     "Дя́кую",
+     "je remercie"
+    ],
+    [
+     "тобі́",
+     "à toi"
+    ]
+   ],
+   "son": "Дя́кую тобі́."
+  },
+  {
+   "t": "arbre",
+   "q": "On te dit Дя́кую! Que réponds-tu ?",
+   "l": [
+    [
+     "Dans tous les cas",
+     "Про́шу.",
+     "de rien, je t’en prie"
+    ],
+    [
+     "Aussi courant",
+     "Будь ла́ска.",
+     "de rien"
+    ],
+    [
+     "Tu veux dire que ce n’est rien",
+     "Нема́ за що.",
+     "il n’y a pas de quoi"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Будь ла́ска sert deux fois : « s’il te plaît » quand tu demandes, « de rien » quand tu réponds."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Дя́кую!",
+     "Merci !"
+    ],
+    [
+     "Ду́же дя́кую!",
+     "Merci beaucoup !"
+    ],
+    [
+     "Щи́ро дя́кую!",
+     "Merci de tout cœur !"
+    ],
+    [
+     "Дя́кую тобі́.",
+     "Je te remercie."
+    ],
+    [
+     "Дя́кую вам.",
+     "Je vous remercie."
+    ],
+    [
+     "Будь ла́ска.",
+     "S’il te plaît. De rien."
+    ],
+    [
+     "Про́шу.",
+     "De rien. Je t’en prie."
+    ],
+    [
+     "Нема́ за що.",
+     "Il n’y a pas de quoi."
+    ],
+    [
+     "Ось.",
+     "Voici."
+    ],
+    [
+     "Ні, дя́кую.",
+     "Non merci."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Дя́кую тебе́ calque « je te remercie ». Il faut тобі́. Et будь ла́ска s’écrit en deux mots, sans trait d’union."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Remplace « te » par « à toi » avant de parler. Merci « à toi » : дя́кую тобі́."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Лю́ку, бу́деш чай?",
+     "Luc, tu prends du thé ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так, будь ла́ска.",
+     "Oui, s’il te plaît."
+    ],
+    [
+     "Olena",
+     "f",
+     "Ось твій чай.",
+     "Voici ton thé."
+    ],
+    [
+     "Luc",
+     "m",
+     "Ду́же дя́кую тобі́!",
+     "Merci beaucoup à toi !"
+    ],
+    [
+     "Olena",
+     "f",
+     "Про́шу! А ка́ву?",
+     "De rien ! Et du café ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ні, дя́кую.",
+     "Non merci."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Ду́же дя́кую тобі́",
+    "Нема́ за що",
+    "Будь ла́ска"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Je te remercie. »",
+   "r": [
+    "Дя́кую тобі́.",
+    "Дя́кую тебе́.",
+    "Дя́кую ти.",
+    "Дя́кую вам."
+   ],
+   "e": "Merci « à toi » : тобі́. Вам serait « à vous »."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Je vous remercie. », en deux mots.",
+   "rep": [
+    "Дякую вам"
+   ],
+   "e": "« À vous » : вам."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Нема́ за що.",
+   "r": [
+    "Il n’y a pas de quoi.",
+    "Merci beaucoup.",
+    "S’il te plaît.",
+    "Non merci."
+   ],
+   "e": "On répond ainsi à un merci."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « S’il te plaît ».",
+   "rep": [
+    "будь ласка"
+   ],
+   "e": "Deux mots. Ь à la fin de будь."
+  },
+  {
+   "t": "choix",
+   "q": "Ton amie te dit Дя́кую! Quelle réponse convient ?",
+   "r": [
+    "Про́шу.",
+    "Дя́кую.",
+    "Приві́т.",
+    "Бува́й."
+   ],
+   "e": "Про́шу, будь ла́ска ou нема́ за що."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Ду́же дя́кую!",
+   "rep": [
+    "Дуже дякую"
+   ],
+   "fr": "merci beaucoup",
+   "e": "Ду́же : très, beaucoup."
+  },
+  {
+   "t": "choix",
+   "q": "On te propose du café. Tu refuses poliment.",
+   "r": [
+    "Ні, дя́кую.",
+    "Не дя́кую.",
+    "Ні, про́шу.",
+    "Нема́ за що."
+   ],
+   "e": "Ні répond non, дя́кую adoucit."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Merci beaucoup à toi ! »",
+   "rep": [
+    "Дуже дякую тобі",
+    "Дуже тобі дякую"
+   ],
+   "e": "Ду́же se place devant."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "Про́шу.",
+   "r": [
+    "Прошу.",
+    "Привіт.",
+    "Пишу.",
+    "Пошта."
+   ],
+   "cursif": true,
+   "e": "П a deux jambages reliés par le haut, ш en a trois reliés par le bas."
+  },
+  {
+   "t": "saisie",
+   "q": "Dis merci à ta professeure, en deux mots.",
+   "rep": [
+    "Дякую вам",
+    "Щиро дякую",
+    "Дуже дякую"
+   ],
+   "e": "Avec elle, on dit ви : дя́кую вам."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "дякую",
+   "fr": "merci",
+   "e": "Д descend sous la ligne. Ю : un trait relié à un rond."
+  },
+  {
+   "t": "choix",
+   "q": "Que veut dire Будь ла́ска quand on te tend un livre ?",
+   "r": [
+    "Tiens, je t’en prie.",
+    "Merci.",
+    "Excuse-moi.",
+    "Au revoir."
+   ],
+   "e": "En donnant ou en répondant : « voici, je t’en prie »."
+  }
+ ],
+ "date": "2026-02-02",
+ "version": 1,
+ "videos": [
+  {
+   "id": "gKVs40fZjng",
+   "titre": "How to say Thank You and You're Welcome in Ukrainian - One Minute Ukrainian Lesson 2",
+   "chaine": "Coffee Break Languages",
+   "duree": "02:44",
+   "langue": "anglais",
+   "regarder": "À partir de 1:25, répète après Oksana le mot pour remercier, puis la réponse qu’on te fait.",
+   "compte_rendu": [
+    "Quels sont les quatre mots ou expressions appris dans cette leçon ?",
+    "Que répond-on à quelqu’un qui dit дя́кую ?",
+    "Que disent les deux présentateurs tout à la fin, avant de partir ?"
+   ]
+  }
+ ]
+}

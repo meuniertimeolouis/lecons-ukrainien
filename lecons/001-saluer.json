@@ -1,8 +1,8 @@
 {
  "id": "001-saluer",
- "date": "2026-12-23",
- "titre": "Saluer et prendre congé",
- "but": "Dire bonjour selon le moment, demander des nouvelles, partir poliment.",
+ "date": "2026-01-16",
+ "titre": "Bilan : saluer et prendre congé",
+ "but": "Tout le module en une fiche. À faire quand les leçons courtes sont acquises.",
  "cours": [
   {
    "t": "titre",
@@ -81,9 +81,9 @@
      "On se dit ви."
     ],
     [
-     "Plusieurs personnes",
-     "Віта́ю!",
-     "On dit ви, même entre amis."
+     "Plusieurs amis",
+     "Приві́т!",
+     "Приві́т reste juste, mais on leur dit ви."
     ]
    ]
   },
@@ -335,6 +335,22 @@
     "Як спра́ви?",
     "До поба́чення"
    ]
+  },
+  {
+   "t": "titre",
+   "x": "À voix haute"
+  },
+  {
+   "t": "texte",
+   "x": "L’appli ne t’entend pas : fais cette partie seul à voix haute, puis avec ton amie."
+  },
+  {
+   "t": "texte",
+   "x": "Salue ton amie par son prénom, demande de ses nouvelles, réponds-lui, prends congé."
+  },
+  {
+   "t": "texte",
+   "x": "Fais la même chose avec un professeur : formule, vouvoiement et vocatif changent."
   }
  ],
  "test": [
@@ -460,5 +476,6 @@
    "e": "En manuscrit, д a la forme d’un g et и celle d’un u."
   }
  ],
- "version": 3
+ "module": "2. Saluer et appeler",
+ "version": 4
 }

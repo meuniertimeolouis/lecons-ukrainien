@@ -1,8 +1,8 @@
 {
  "id": "004-politesse",
- "date": "2026-12-31",
- "titre": "Remercier, s’excuser, se faire répéter",
- "but": "Rester poli et ne pas rester bloqué dans une conversation.",
+ "date": "2026-02-07",
+ "titre": "Bilan : remercier, s’excuser, se faire répéter",
+ "but": "Tout le module en une fiche. À faire quand les leçons courtes sont acquises.",
  "cours": [
   {
    "t": "titre",
@@ -24,7 +24,7 @@
   },
   {
    "t": "texte",
-   "x": "Compare ш, щ et ц à la main : même base arrondie en bas, mais щ et ц ont une petite queue. Le т manuscrit, lui, est arrondi en haut."
+   "x": "Compare ш, щ et ц à la main : même base arrondie en bas, mais щ et ц ont une petite queue. Le т manuscrit, lui, relie ses traits par le haut."
   },
   {
    "t": "tableau",
@@ -338,8 +338,8 @@
     [
      "Olena",
      "f",
-     "Це напі́й з фру́ктів. Смачно́го!",
-     "C’est une boisson aux fruits. Bon appétit !"
+     "Це напі́й із сухофру́ктів. Смачно́го!",
+     "C’est une boisson aux fruits séchés. Bon appétit !"
     ],
     [
      "Luc",
@@ -367,6 +367,22 @@
     "Ви́бач мені́",
     "Що це?"
    ]
+  },
+  {
+   "t": "titre",
+   "x": "À voix haute"
+  },
+  {
+   "t": "texte",
+   "x": "L’appli ne t’entend pas : fais cette partie seul à voix haute, puis avec ton amie."
+  },
+  {
+   "t": "texte",
+   "x": "Joue la scène : tu abordes une passante, tu demandes où est le métro, tu ne comprends pas, tu la fais répéter, tu la remercies."
+  },
+  {
+   "t": "texte",
+   "x": "Montre cinq objets autour de toi et demande à chaque fois Як це бу́де украї́нською? Ton amie répond, tu répètes."
   }
  ],
  "test": [
@@ -448,9 +464,9 @@
    "son": "Що це?",
    "r": [
     "Що це?",
-    "Що це буде?",
-    "Так",
-    "Ні"
+    "Хто це?",
+    "Де це?",
+    "Що ще?"
    ],
    "cursif": true,
    "e": "Щ et ц ont chacun une petite queue sous la ligne."
@@ -459,7 +475,8 @@
    "t": "ordre",
    "q": "Remets dans l’ordre : « Comment dit-on cela en ukrainien ? »",
    "rep": [
-    "Як це буде українською"
+    "Як це буде українською",
+    "Як буде це українською"
    ],
    "e": "Mot à mot : comment cela sera en ukrainien."
   },
@@ -489,5 +506,21 @@
    "e": "Le д minuscule descend sous la ligne comme un g."
   }
  ],
- "version": 3
+ "module": "6. Rester poli et se débrouiller",
+ "version": 4,
+ "videos": [
+  {
+   "id": "1LjpiybXYn0",
+   "titre": "Polite Phrases in the Ukrainian language",
+   "chaine": "Speak Ukrainian",
+   "duree": "07:59",
+   "langue": "anglais",
+   "regarder": "De 2:15 à 5:36, écoute les mots de politesse, puis le moment où l’on passe du ви au ти. Garde la piste audio anglaise d’origine : le doublage automatique abîme les mots ukrainiens.",
+   "compte_rendu": [
+    "Dans l’exemple avec « excusez-moi », quel endroit la personne cherche-t-elle ?",
+    "Dans quel type de texte écrit-on le pronom ви avec une majuscule, d’après la vidéo ?",
+    "À quel moment peut-on proposer de passer au ти ?"
+   ]
+  }
+ ]
 }

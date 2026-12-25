@@ -479,7 +479,7 @@
     "Я не маю."
    ],
    "cursif": true,
-   "e": "З descend sous la ligne ; н garde sa barre au milieu."
+   "e": "З a la forme d’un 3 ; н garde sa barre au milieu."
   },
   {
    "t": "saisie",
@@ -508,5 +508,6 @@
    "e": "т est arrondi en haut, ш est arrondi en bas."
   }
  ],
- "version": 3
+ "module": "Anciennes leçons, à garder pour la suite",
+ "version": 4
 }

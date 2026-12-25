@@ -1,0 +1,234 @@
+{
+ "id": "m02-1-ty-vy",
+ "module": "2. Saluer et appeler",
+ "titre": "Ти ou ви",
+ "but": "Choisir entre tutoiement et vouvoiement.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Ти s’adresse à une seule personne proche : ami, parent, enfant. Ви s’adresse à un inconnu, à quelqu’un qu’on respecte ou à plusieurs personnes. C’est le même partage qu’entre « tu » et « vous »."
+  },
+  {
+   "t": "arbre",
+   "q": "À qui parles-tu ?",
+   "l": [
+    [
+     "Une amie, un frère, un enfant",
+     "ти",
+     "une seule personne proche"
+    ],
+    [
+     "Un inconnu, un professeur, une personne âgée",
+     "ви",
+     "une seule personne, avec distance"
+    ],
+    [
+     "Deux amis ou plus",
+     "ви",
+     "plusieurs personnes"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À écouter"
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "ти",
+     "tu"
+    ],
+    [
+     "ви",
+     "vous"
+    ],
+    [
+     "друг",
+     "ami"
+    ],
+    [
+     "по́друга",
+     "amie"
+    ],
+    [
+     "пан",
+     "monsieur"
+    ],
+    [
+     "па́ні",
+     "madame"
+    ],
+    [
+     "А ти?",
+     "Et toi ?"
+    ],
+    [
+     "А ви?",
+     "Et vous ?"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Les parents de ton amie sont des ви, même s’ils te disent ти. Attends qu’on te propose le tutoiement."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Tu hésites ? Dis ви. Passer de ви à ти fait plaisir, l’inverse vexe."
+  },
+  {
+   "t": "titre",
+   "x": "Deux fois la même scène"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Приві́т! Ти Оле́на?",
+     "Salut ! Tu es Olena ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Так. А ти?",
+     "Oui. Et toi ?"
+    ]
+   ]
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "До́брий день! Ви па́ні Марі́я?",
+     "Bonjour ! Vous êtes madame Maria ?"
+    ],
+    [
+     "Maria",
+     "f",
+     "Так. А ви?",
+     "Oui. Et vous ?"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "А ти?",
+    "А ви?"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Tu parles à ta meilleure amie.",
+   "r": [
+    "ти",
+    "ви"
+   ],
+   "e": "Une seule personne, proche."
+  },
+  {
+   "t": "choix",
+   "q": "Tu parles à la mère de ton amie, pour la première fois.",
+   "r": [
+    "ви",
+    "ти"
+   ],
+   "e": "Une personne qu’on respecte et qu’on ne connaît pas encore."
+  },
+  {
+   "t": "choix",
+   "q": "Tu parles à deux amis en même temps.",
+   "r": [
+    "ви",
+    "ти"
+   ],
+   "e": "Dès qu’il y a plusieurs personnes : ви."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "А ви?",
+   "r": [
+    "Et vous ?",
+    "Et toi ?",
+    "Et lui ?",
+    "Et nous ?"
+   ],
+   "e": "Ви : vous."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Et toi ? »",
+   "rep": [
+    "А ти"
+   ],
+   "e": "А marque la relance, ти la personne."
+  },
+  {
+   "t": "choix",
+   "q": "Un étudiant de ton âge, que tu ne connais pas, te renseigne à la gare. Le choix le plus sûr ?",
+   "r": [
+    "ви",
+    "ти"
+   ],
+   "e": "En cas de doute, ви."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "А ти?",
+   "r": [
+    "А ти?",
+    "А ви?",
+    "А ми?",
+    "А там?"
+   ],
+   "cursif": true,
+   "e": "Т a trois jambages."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Et vous ? »",
+   "rep": [
+    "А ви"
+   ],
+   "e": "Le в manuscrit a la forme d’un b, l’imprimé celle d’un petit B."
+  },
+  {
+   "t": "choix",
+   "q": "Tu parles à un enfant de six ans.",
+   "r": [
+    "ти",
+    "ви"
+   ],
+   "e": "Un enfant : ти."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Ти Оле́на?",
+   "r": [
+    "Tu es Olena ?",
+    "Vous êtes Olena ?",
+    "C’est Olena ?",
+    "Où est Olena ?"
+   ],
+   "e": "Ти : tu. Le verbe « être » ne se dit pas."
+  }
+ ],
+ "date": "2026-01-10",
+ "version": 1
+}

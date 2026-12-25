@@ -1,0 +1,309 @@
+{
+ "id": "m02-6-appeler-homme",
+ "module": "2. Saluer et appeler",
+ "titre": "Appeler un homme : -е, -ю, -у",
+ "but": "Mettre au vocatif un nom masculin.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Même idée que pour une femme : la fin du nom décide. La plupart prennent -е. Deux groupes y échappent."
+  },
+  {
+   "t": "arbre",
+   "q": "Comment finit le nom ?",
+   "l": [
+    [
+     "-й ou -ь",
+     "Андрі́ю",
+     "-ю"
+    ],
+    [
+     "та́то, син, дід, les noms en -ко et -ик, les prénoms en -к",
+     "та́ту",
+     "-у"
+    ],
+    [
+     "une autre consonne, ou un prénom en -о",
+     "Іва́не",
+     "-е"
+    ]
+   ]
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "Іва́н",
+     "Іва́н**е**!",
+     "on ajoute -е"
+    ],
+    [
+     "брат",
+     "бра́т**е**!",
+     "on ajoute -е"
+    ],
+    [
+     "Петр**о́**",
+     "Пе́тр**е**!",
+     "-о : -е, l’accent recule"
+    ],
+    [
+     "Андрі́**й**",
+     "Андрі́**ю**!",
+     "-й : -ю"
+    ],
+    [
+     "Васи́л**ь**",
+     "Васи́л**ю**!",
+     "-ь : -ю"
+    ],
+    [
+     "та́т**о**",
+     "та́т**у**!",
+     "papa"
+    ],
+    [
+     "син",
+     "си́н**у**!",
+     "mon fils"
+    ],
+    [
+     "Люк",
+     "Лю́к**у**!",
+     "prénom en -к : -у"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Devant -е, trois mots courants changent de consonne. Хло́пець finit par -ь, mais les noms en -ець font -че."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "дру**г**",
+     "дру́**ж**е!",
+     "ami"
+    ],
+    [
+     "чолові́**к**",
+     "чолові́**ч**е!",
+     "homme, mari"
+    ],
+    [
+     "хло́пе**ць**",
+     "хло́п**ч**е!",
+     "garçon"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Дру́ге existe, mais veut dire « deuxième » : pour ton ami, c’est дру́же. Et та́то finit en -о comme Петро́, mais on dit та́ту, jamais та́те."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Demande-toi d’abord : -й ou -ь ? alors -ю. Papa, fils, grand-père, prénom en -к ? alors -у. Sinon, -е."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Андрі́ю, це Рома́н.",
+     "Andriy, c’est Roman."
+    ],
+    [
+     "Andriy",
+     "m",
+     "Приві́т, Рома́не! Як спра́ви, дру́же?",
+     "Salut, Roman ! Comment ça va, mon ami ?"
+    ],
+    [
+     "Roman",
+     "m",
+     "Чудо́во! Та́ту, це Андрі́й.",
+     "Super ! Papa, c’est Andriy."
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Приві́т, дру́же!",
+     "Salut, mon ami !"
+    ],
+    [
+     "Дя́кую, та́ту!",
+     "Merci, papa !"
+    ],
+    [
+     "Приві́т, Андрі́ю!",
+     "Salut, Andriy !"
+    ],
+    [
+     "До́брий день, па́не Іва́не!",
+     "Bonjour, monsieur Ivan !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Приві́т, дру́же!",
+    "Дя́кую, та́ту!"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Tu appelles Рома́н.",
+   "r": [
+    "Рома́не!",
+    "Рома́н!",
+    "Рома́ню!",
+    "Рома́ну!"
+   ],
+   "e": "Consonne dure : -е."
+  },
+  {
+   "t": "choix",
+   "q": "Tu appelles Андрі́й.",
+   "r": [
+    "Андрі́ю!",
+    "Андрі́й!",
+    "Андрі́є!",
+    "Андрі́йе!"
+   ],
+   "e": "-й devient -ю."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets друг au vocatif.",
+   "rep": [
+    "друже"
+   ],
+   "e": "Г devient ж devant -е."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets та́то au vocatif.",
+   "rep": [
+    "тату"
+   ],
+   "e": "Та́то, та́ту."
+  },
+  {
+   "t": "choix",
+   "q": "Tu appelles Петро́.",
+   "r": [
+    "Пе́тре!",
+    "Петро́!",
+    "Пе́тру!",
+    "Пе́трю!"
+   ],
+   "e": "-о devient -е et l’accent recule."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets Васи́ль au vocatif.",
+   "rep": [
+    "Василю"
+   ],
+   "e": "-ь devient -ю."
+  },
+  {
+   "t": "choix",
+   "q": "Quelle série est juste ?",
+   "r": [
+    "Іва́не, Андрі́ю, та́ту",
+    "Іва́ну, Андрі́ю, та́те",
+    "Іва́не, Андрі́є, та́ту",
+    "Іва́ню, Андрі́ю, та́то"
+   ],
+   "e": "-е, -ю, -у : un exemple de chaque groupe."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Приві́т, дру́же!",
+   "r": [
+    "Salut, mon ami !",
+    "Salut, mon amie !",
+    "Merci, mon ami !",
+    "C’est mon ami."
+   ],
+   "e": "Дру́же : un ami. По́друго : une amie."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Bonjour, monsieur Ivan ! »",
+   "rep": [
+    "Добрий день пане Іване"
+   ],
+   "e": "Les deux mots changent : пан, па́не ; Іва́н, Іва́не."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Merci, mon frère ! »",
+   "rep": [
+    "Дякую брате",
+    "Дякую мій брате"
+   ],
+   "e": "Брат, бра́те."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "Приві́т, Андрі́ю!",
+   "r": [
+    "Привіт, Андрію!",
+    "Привіт, Сергію!",
+    "Привіт, Іване!",
+    "Привіт, тату!"
+   ],
+   "cursif": true,
+   "e": "Д et р descendent sous la ligne."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Дя́кую, та́ту!",
+   "rep": [
+    "Дякую тату"
+   ],
+   "fr": "merci, papa",
+   "e": "On entend le у final."
+  }
+ ],
+ "date": "2026-01-15",
+ "version": 1,
+ "videos": [
+  {
+   "id": "-zJICaUujGk",
+   "titre": "VOCATIVE CASE IN UKRAINIAN LANGUAGE",
+   "chaine": "Speak Ukrainian",
+   "duree": "16:24",
+   "langue": "anglais",
+   "regarder": "De 6:07 à 10:17, suis au tableau les trois terminaisons du masculin. La suite, jusqu’à 12:45, reprend le féminin. Les prénoms en -ко et le mot друг n’y sont pas traités.",
+   "compte_rendu": [
+    "Dans quels deux cas emploie-t-on le vocatif, selon Inna ?",
+    "Comment appelle-t-on un ami qui s’appelle Тара́с ?",
+    "Quelle terminaison prend un nom masculin en -ь ou en -й ?"
+   ]
+  }
+ ]
+}

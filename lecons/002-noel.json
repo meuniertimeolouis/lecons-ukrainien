@@ -1,8 +1,8 @@
 {
  "id": "002-noel",
- "date": "2026-12-24",
- "titre": "Souhaiter Noël et la nouvelle année",
- "but": "Écrire et dire des vœux corrects à une amie ukrainienne.",
+ "date": "2026-01-19",
+ "titre": "Bilan : souhaiter Noël et la nouvelle année",
+ "but": "Tout le module en une fiche. À faire quand les leçons courtes sont acquises.",
  "cours": [
   {
    "t": "titre",
@@ -23,7 +23,7 @@
   },
   {
    "t": "texte",
-   "x": "Р se lit r, pas p. À la main, з et д descendent sous la ligne, et в monte au-dessus : repère la hauteur avant la forme."
+   "x": "Р se lit r, pas p. À la main, р et д descendent sous la ligne, et в monte au-dessus : repère la hauteur avant la forme."
   },
   {
    "t": "titre",
@@ -61,7 +61,7 @@
   {
    "t": "culture",
    "titre": "La table de Святве́чір",
-   "x": "Le 24 au soir, la tradition veut douze plats sans viande. Le premier est la кутя́ : du blé cuit, du miel, du pavot et des noix. On boit aussi de l’ouzvar (узва́р), une infusion de fruits séchés. Une gerbe de blé, le діду́х, représente les ancêtres."
+   "x": "Le 24 au soir, la tradition veut douze plats maigres, sans viande ni laitages. Le premier est la кутя́ : du blé cuit, du miel, du pavot et des noix. On boit aussi de l’ouzvar (узва́р), une infusion de fruits séchés. Une gerbe de blé, le діду́х, représente les ancêtres."
   },
   {
    "t": "mots",
@@ -351,6 +351,22 @@
     "Бажа́ю тобі́ ща́стя",
     "Обійма́ю"
    ]
+  },
+  {
+   "t": "titre",
+   "x": "À voix haute"
+  },
+  {
+   "t": "texte",
+   "x": "L’appli ne t’entend pas : fais cette partie seul à voix haute, puis avec ton amie."
+  },
+  {
+   "t": "texte",
+   "x": "Souhaite une fête à ton amie, puis souhaite-lui trois choses."
+  },
+  {
+   "t": "texte",
+   "x": "Remercie pour des vœux et réponds par les tiens."
   }
  ],
  "test": [
@@ -477,5 +493,6 @@
    "e": "и a la forme d’un u. м commence par un petit crochet et a deux pointes."
   }
  ],
- "version": 3
+ "module": "3. Souhaiter",
+ "version": 4
 }

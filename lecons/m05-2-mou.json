@@ -1,0 +1,311 @@
+{
+ "id": "m05-2-mou",
+ "module": "5. Bien prononcer",
+ "titre": "Dure ou molle : ь, і, apostrophe",
+ "but": "Entendre et faire la consonne molle, et couper net à l’apostrophe.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Une consonne molle se dit avec la langue remontée vers le palais. Tu le fais déjà dans « agneau » : gn est un n mou. C’est la lettre suivante qui te dit si la consonne est dure ou molle."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Après la consonne",
+    "La consonne est",
+    "Exemple"
+   ],
+   "l": [
+    [
+     "ь",
+     "molle",
+     "рись"
+    ],
+    [
+     "і",
+     "molle",
+     "ліс"
+    ],
+    [
+     "я, ю, є",
+     "molle",
+     "дя́кую"
+    ],
+    [
+     "а, о, у, е, и",
+     "dure",
+     "лис"
+    ],
+    [
+     "rien",
+     "dure",
+     "рис"
+    ],
+    [
+     "l’apostrophe",
+     "dure, puis on entend y",
+     "п’ять"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "L’apostrophe se met surtout après б, п, в, м, ф, р, quand on entend un y juste derrière : м’яч se dit m, puis yatch."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "лис",
+     "renard"
+    ],
+    [
+     "ліс",
+     "forêt"
+    ],
+    [
+     "лист",
+     "lettre (qu’on envoie)"
+    ],
+    [
+     "рис",
+     "riz"
+    ],
+    [
+     "рись",
+     "lynx"
+    ],
+    [
+     "кінь",
+     "cheval"
+    ],
+    [
+     "п’ять",
+     "cinq"
+    ],
+    [
+     "м’яч",
+     "ballon"
+    ],
+    [
+     "сім’я́",
+     "famille"
+    ],
+    [
+     "ім’я́",
+     "prénom"
+    ],
+    [
+     "об’є́кт",
+     "objet"
+    ],
+    [
+     "комп’ю́тер",
+     "ordinateur"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Deux pièges. Лис lu avec un i français devient ліс : le renard se change en forêt. Et п’ять ne se fond pas en une syllabe molle : le п reste dur, puis vient ya."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Lis toujours une lettre d’avance. Ь ou і : colle la langue au palais. Apostrophe : ferme la consonne, puis dis y."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Що це?",
+     "Qu’est-ce que c’est ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Це ліс у Фра́нції.",
+     "C’est une forêt en France."
+    ],
+    [
+     "Olena",
+     "f",
+     "А хто це? Лис?",
+     "Et lui, qui est-ce ? Un renard ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так, це лис!",
+     "Oui, c’est un renard !"
+    ],
+    [
+     "Olena",
+     "f",
+     "А це твоя́ сім’я́?",
+     "Et ça, c’est ta famille ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так. І м’яч. Це мій м’яч!",
+     "Oui. Et un ballon. C’est mon ballon !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Лис і ліс",
+    "Це моя́ сім’я́",
+    "п’ять"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "лис",
+   "r": [
+    "un renard",
+    "une forêt",
+    "du riz",
+    "une lettre"
+   ],
+   "e": "Л dur, puis и. La forêt, ліс, a un л mou et un і."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "рись",
+   "r": [
+    "un lynx",
+    "du riz",
+    "un renard",
+    "un cheval"
+   ],
+   "e": "Le с final est mou : рись. Le riz, рис, finit par un с dur."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "рис",
+   "rep": [
+    "рис"
+   ],
+   "fr": "le riz",
+   "e": "С dur, donc pas de ь."
+  },
+  {
+   "t": "choix",
+   "q": "Comment s’écrit « le ballon » ?",
+   "r": [
+    "м’яч",
+    "мяч",
+    "мьяч",
+    "мйач"
+   ],
+   "e": "On entend m, puis ya : apostrophe entre м et я."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris le nombre « cinq » en lettres.",
+   "rep": [
+    "п’ять"
+   ],
+   "e": "Apostrophe après п, ь à la fin."
+  },
+  {
+   "t": "choix",
+   "q": "Quel mot finit par une consonne molle ?",
+   "r": [
+    "кінь",
+    "син",
+    "рис",
+    "лист"
+   ],
+   "e": "Seul кінь finit par ь."
+  },
+  {
+   "t": "choix",
+   "q": "Dans quel mot le л est-il dur ?",
+   "r": [
+    "лис",
+    "ліс",
+    "люблю́",
+    "земля́"
+   ],
+   "e": "И laisse la consonne dure. І, ю et я la mouillent."
+  },
+  {
+   "t": "choix",
+   "q": "Comment se dit п’ять ?",
+   "r": [
+    "p, puis yat’",
+    "pat’, sans y",
+    "pi-at’, en deux syllabes",
+    "p muet, puis yat’"
+   ],
+   "e": "Le п reste dur, et on entend le y juste après."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « la famille », un mot avec apostrophe.",
+   "rep": [
+    "сім’я"
+   ],
+   "e": "М reste dur, puis ya : apostrophe."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "ліс",
+   "r": [
+    "ліс",
+    "лис",
+    "лист",
+    "рис"
+   ],
+   "cursif": true,
+   "e": "Un point sur la voyelle : і."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « C’est une forêt en France. »",
+   "rep": [
+    "Це ліс у Франції"
+   ],
+   "e": "Це ouvre la phrase. Ліс : un і, un л mou."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "об’єкт",
+   "fr": "objet",
+   "e": "L’apostrophe est entre б et є."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Це мій м’яч.",
+   "rep": [
+    "Це мій м’яч"
+   ],
+   "fr": "c’est mon ballon",
+   "e": "М, apostrophe, я, ч."
+  }
+ ],
+ "date": "2026-01-29",
+ "version": 1
+}

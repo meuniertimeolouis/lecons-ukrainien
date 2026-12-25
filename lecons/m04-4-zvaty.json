@@ -1,0 +1,289 @@
+{
+ "id": "m04-4-zvaty",
+ "module": "4. Se présenter",
+ "titre": "S’appeler : Мене́ зва́ти, її́ зва́ти",
+ "but": "Donner un nom, le sien ou celui d’un autre.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "decoupe",
+   "fr": "Je m’appelle Luc.",
+   "l": [
+    [
+     "Мене́",
+     "moi"
+    ],
+    [
+     "зва́ти",
+     "appeler"
+    ],
+    [
+     "Люк",
+     "Luc"
+    ]
+   ],
+   "son": "Мене́ зва́ти Люк."
+  },
+  {
+   "t": "texte",
+   "x": "Mot à mot : « moi, on appelle Luc ». Tu n’es pas celui qui appelle, tu es celui qu’on appelle. D’où мене́, et non я. Зва́ти ne bouge jamais : seul le premier mot change. Tu entendras aussi Мене́ звуть Люк : même sens, aussi correct."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Qui",
+    "Devant зва́ти",
+    "Exemple"
+   ],
+   "l": [
+    [
+     "я",
+     "мене́",
+     "Мене́ зва́ти Люк."
+    ],
+    [
+     "ти",
+     "тебе́",
+     "Як тебе́ зва́ти?"
+    ],
+    [
+     "ви",
+     "вас",
+     "Як вас зва́ти?"
+    ],
+    [
+     "він",
+     "його́",
+     "Його́ зва́ти Іва́н."
+    ],
+    [
+     "вона́",
+     "її́",
+     "Її́ зва́ти Оле́на."
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Як тебе́ зва́ти?",
+     "Comment t’appelles-tu ?"
+    ],
+    [
+     "Як її́ зва́ти?",
+     "Comment s’appelle-t-elle ?"
+    ],
+    [
+     "Як його́ зва́ти?",
+     "Comment s’appelle-t-il ?"
+    ],
+    [
+     "А тебе́?",
+     "Et toi ?"
+    ],
+    [
+     "Ду́же приє́мно!",
+     "Enchanté !"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Я зва́ти et Вона́ зва́ти sont des fautes. À l’oral, його́ se dit yo-HO, avec un г soufflé ; її́ se dit yi-YI."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Récite les paires : я, мене́ ; ти, тебе́ ; він, його́ ; вона́, її́. Ces formes reviendront après « aimer », « voir » et « connaître »."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Приві́т! Як тебе́ зва́ти?",
+     "Salut ! Comment t’appelles-tu ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Мене́ зва́ти Люк. А тебе́?",
+     "Je m’appelle Luc. Et toi ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Оле́на. А це мій брат.",
+     "Olena. Et voici mon frère."
+    ],
+    [
+     "Luc",
+     "m",
+     "Як його́ зва́ти?",
+     "Comment s’appelle-t-il ?"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Мене́ зва́ти Люк",
+    "Як її́ зва́ти?"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Je m’appelle Luc. »",
+   "r": [
+    "Мене́ зва́ти Люк.",
+    "Я зва́ти Люк.",
+    "Мій зва́ти Люк.",
+    "Мені́ зва́ти Люк."
+   ],
+   "e": "On t’appelle : мене́."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Comment t’appelles-tu ? »",
+   "rep": [
+    "Як тебе звати",
+    "Як тебе звуть",
+    "Як ти називаєшся"
+   ],
+   "e": "Ти devient тебе́."
+  },
+  {
+   "t": "choix",
+   "q": "« Elle s’appelle Olena. »",
+   "r": [
+    "Її́ зва́ти Оле́на.",
+    "Вона́ зва́ти Оле́на.",
+    "Його́ зва́ти Оле́на.",
+    "Їй зва́ти Оле́на."
+   ],
+   "e": "Вона́ devient її́."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Comment s’appelle-t-il ? »",
+   "rep": [
+    "Як його звати",
+    "Як його звуть"
+   ],
+   "e": "Він devient його́."
+  },
+  {
+   "t": "choix",
+   "q": "Tu parles à un professeur.",
+   "r": [
+    "Як вас зва́ти?",
+    "Як тебе́ зва́ти?",
+    "Як ви зва́ти?",
+    "Як ваш зва́ти?"
+   ],
+   "e": "Vouvoiement : вас."
+  },
+  {
+   "t": "choix",
+   "q": "Tu viens de donner ton nom. Tu relances :",
+   "r": [
+    "А тебе́?",
+    "А ти?",
+    "А в те́бе?",
+    "А тобі́?"
+   ],
+   "e": "La question entière serait Як тебе́ зва́ти? : тебе́ reste."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Його́ зва́ти Іва́н.",
+   "r": [
+    "Il s’appelle Ivan.",
+    "Elle s’appelle Ivan.",
+    "Je m’appelle Ivan.",
+    "Tu t’appelles Ivan ?"
+   ],
+   "e": "Його́ : lui."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Comment s’appelle-t-elle ? »",
+   "rep": [
+    "Як її звати"
+   ],
+   "e": "Як, la personne, зва́ти."
+  },
+  {
+   "t": "choix",
+   "q": "Quelle paire est fausse ?",
+   "r": [
+    "вона́, його́",
+    "він, його́",
+    "я, мене́",
+    "ти, тебе́"
+   ],
+   "e": "Вона́ va avec її́."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Enchanté ! »",
+   "rep": [
+    "Дуже приємно",
+    "Приємно"
+   ],
+   "e": "Приє́мно contient є."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "Як її́ зва́ти?",
+   "r": [
+    "Як її звати?",
+    "Як його звати?",
+    "Як тебе звати?",
+    "Як вас звати?"
+   ],
+   "cursif": true,
+   "e": "Її : deux ї, donc quatre points."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Мене́ зва́ти Люк.",
+   "rep": [
+    "Мене звати Люк"
+   ],
+   "fr": "je m’appelle Luc",
+   "e": "Мене́ : accent sur la fin."
+  }
+ ],
+ "date": "2026-01-23",
+ "version": 1,
+ "videos": [
+  {
+   "id": "TWETNF4rw64",
+   "titre": "UKRAINIAN DIALOGUES for beginners. Episode #1 Getting Acquainted in Ukrainian",
+   "chaine": "Speak Ukrainian",
+   "duree": "01:50",
+   "langue": "ukrainien",
+   "regarder": "De 0:25 à 1:31, écoute deux femmes faire connaissance en se vouvoyant, et repère comment chacune donne son prénom puis relance l’autre.",
+   "compte_rendu": [
+    "Comment s’appellent les deux femmes ?",
+    "De quel pays viennent-elles ?",
+    "Quels métiers donnent-elles dans le dialogue ?"
+   ]
+  }
+ ]
+}

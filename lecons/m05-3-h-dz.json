@@ -1,0 +1,307 @@
+{
+ "id": "m05-3-h-dz",
+ "module": "5. Bien prononcer",
+ "titre": "Г, х, ґ, дж, дз et les fins sonores",
+ "but": "Ne plus mélanger h, jota et g, et finir ses mots.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Lettre",
+    "Son",
+    "Exemple"
+   ],
+   "l": [
+    [
+     "г",
+     "h soufflé, avec la voix",
+     "голо́дний"
+    ],
+    [
+     "х",
+     "jota espagnole, sans la voix",
+     "холо́дний"
+    ],
+    [
+     "ґ",
+     "g de « gare », rare",
+     "ґа́нок"
+    ],
+    [
+     "дж",
+     "comme dans « jazz », un seul son",
+     "джи́нси"
+    ],
+    [
+     "дз",
+     "d et z lancés ensemble, un seul son",
+     "дзе́ркало"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "À la fin d’un mot, б, д, з, г gardent la voix. Зуб finit comme « robe », дід comme « vide ». В fait exception : après une voyelle, à la fin du mot ou devant une consonne, il se dit comme un « ou » bref. Любо́в finit par « o-ou », Львів par « i-ou », jamais par f."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "голо́дний",
+     "qui a faim (un homme)"
+    ],
+    [
+     "холо́дний",
+     "froid"
+    ],
+    [
+     "хліб",
+     "pain"
+    ],
+    [
+     "ґа́нок",
+     "perron"
+    ],
+    [
+     "ґу́дзик",
+     "bouton"
+    ],
+    [
+     "джи́нси",
+     "jean"
+    ],
+    [
+     "дзе́ркало",
+     "miroir"
+    ],
+    [
+     "бджола́",
+     "abeille"
+    ],
+    [
+     "дід",
+     "grand-père"
+    ],
+    [
+     "зуб",
+     "dent"
+    ],
+    [
+     "гриб",
+     "champignon"
+    ],
+    [
+     "грип",
+     "grippe"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "En français, la consonne finale est souvent muette : « grand », « riz ». En ukrainien, tu la prononces toujours. Ne la durcis pas non plus : гриб avec un p final devient грип, et tu proposes à table une bonne grippe."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Souffle sur une vitre pour y faire de la buée et ajoute la voix : г. Frotte l’air plus fort au fond de la bouche, sans la voix : х."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Ти голо́дний?",
+     "Tu as faim ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так, я голо́дний. Що це?",
+     "Oui, j’ai faim. Qu’est-ce que c’est ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Це хліб, а це чай.",
+     "Ça, c’est du pain, et ça, c’est du thé."
+    ],
+    [
+     "Luc",
+     "m",
+     "Чай холо́дний?",
+     "Le thé est froid ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Ні, він не холо́дний.",
+     "Non, il n’est pas froid."
+    ],
+    [
+     "Luc",
+     "m",
+     "Дя́кую! А хто там?",
+     "Merci ! Et qui est là-bas ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Там мій дід.",
+     "Là-bas, c’est mon grand-père."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Я голо́дний",
+    "дзе́ркало і джи́нси",
+    "хліб і гриб"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "голо́дний",
+   "r": [
+    "qui a faim",
+    "froid",
+    "beau",
+    "gentil"
+   ],
+   "e": "Г au début, avec la voix. Avec х : холо́дний, froid."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "гриб",
+   "r": [
+    "un champignon",
+    "la grippe",
+    "une dent",
+    "du pain"
+   ],
+   "e": "Le б final garde la voix. Avec un п : грип, la grippe."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "дід",
+   "rep": [
+    "дід"
+   ],
+   "fr": "le grand-père",
+   "e": "Le д final s’entend : on l’écrit д, pas т."
+  },
+  {
+   "t": "choix",
+   "q": "Quelle lettre note le g de « gare » ?",
+   "r": [
+    "ґ",
+    "г",
+    "х",
+    "дж"
+   ],
+   "e": "Г est un h soufflé avec la voix."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « le perron ».",
+   "rep": [
+    "ґанок"
+   ],
+   "e": "Ґ, avec le petit crochet : c’est un vrai g."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « la dent ».",
+   "rep": [
+    "зуб"
+   ],
+   "e": "On entend b à la fin, on écrit б."
+  },
+  {
+   "t": "choix",
+   "q": "Comment finit зуб à l’oral ?",
+   "r": [
+    "Comme « robe »",
+    "Comme « soupe »",
+    "Comme « loup »",
+    "Comme « œuf »"
+   ],
+   "e": "La consonne finale se prononce et garde la voix."
+  },
+  {
+   "t": "choix",
+   "q": "Quel mot commence par d et z lancés ensemble ?",
+   "r": [
+    "дзе́ркало",
+    "зуб",
+    "джи́нси",
+    "дід"
+   ],
+   "e": "Дз : un seul son. Дж est celui de « jazz »."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "холо́дний",
+   "r": [
+    "холодний",
+    "голодний",
+    "хлопець",
+    "хороший"
+   ],
+   "cursif": true,
+   "e": "Le premier son est х, sans la voix."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « J’ai faim. » (un homme parle)",
+   "rep": [
+    "Я голодний",
+    "Голодний",
+    "Я хочу їсти"
+   ],
+   "e": "Г au début. Avec х, tu dirais que tu es froid."
+  },
+  {
+   "t": "ordre",
+   "q": "On te demande si le thé est froid. Remets dans l’ordre : « Non, il n’est pas froid. »",
+   "rep": [
+    "Ні він не холодний"
+   ],
+   "e": "Ні répond, не nie холо́дний."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "дзеркало",
+   "fr": "miroir",
+   "e": "Д descend sous la ligne, з a la forme d’un 3."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "хліб",
+   "rep": [
+    "хліб"
+   ],
+   "fr": "le pain",
+   "e": "Х au début, б sonore à la fin."
+  }
+ ],
+ "date": "2026-01-30",
+ "version": 1
+}

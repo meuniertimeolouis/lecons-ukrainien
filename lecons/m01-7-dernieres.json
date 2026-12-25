@@ -1,0 +1,229 @@
+{
+ "id": "m01-7-dernieres",
+ "module": "1. Lire l’écriture manuscrite",
+ "titre": "ж, х, ф, ю, є, ї, ґ à la main",
+ "but": "Reconnaître les lettres qu’on croise moins souvent.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Ces lettres trompent moins, car elles ressemblent à leur forme imprimée. Regarde un seul détail pour chacune."
+  },
+  {
+   "t": "lettres",
+   "l": [
+    "ж",
+    "х",
+    "ф",
+    "ю",
+    "є",
+    "ї",
+    "ґ"
+   ]
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Lettre",
+    "Le détail à chercher"
+   ],
+   "l": [
+    [
+     "ж",
+     "deux courbes adossées à un trait central"
+    ],
+    [
+     "х",
+     "deux traits croisés"
+    ],
+    [
+     "ф",
+     "un long trait qui traverse un rond"
+    ],
+    [
+     "ю",
+     "un trait relié à un rond"
+    ],
+    [
+     "є",
+     "un e ouvert à droite, avec un petit trait au milieu"
+    ],
+    [
+     "ї",
+     "un i à deux points"
+    ],
+    [
+     "ґ",
+     "un trait qui finit par un crochet vers le haut"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À lire et à écouter"
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "ї́жа",
+     "nourriture"
+    ],
+    [
+     "хліб",
+     "pain"
+    ],
+    [
+     "фо́то",
+     "photo"
+    ],
+    [
+     "юна́к",
+     "jeune homme"
+    ],
+    [
+     "Євро́па",
+     "Europe"
+    ],
+    [
+     "життя́",
+     "vie"
+    ],
+    [
+     "ґа́нок",
+     "perron"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Є et е se ressemblent. Е a une boucle fermée, comme en français. Є reste ouvert, et il se dit yè."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Un point sur la lettre : і, i. Deux points : ї, yi. Compte les points avant de lire."
+  },
+  {
+   "t": "titre",
+   "x": "À lire à la main"
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "ї́жа і хліб",
+    "моє́ фо́то",
+    "життя́"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Quel mot est « хліб » (pain) ?",
+   "r": [
+    "хліб",
+    "жаль",
+    "фото",
+    "юнак"
+   ],
+   "cursif": true,
+   "e": "Х : deux traits croisés."
+  },
+  {
+   "t": "choix",
+   "q": "Un i avec deux points se lit…",
+   "r": [
+    "yi",
+    "i",
+    "é",
+    "you"
+   ],
+   "e": "C’est ї. Avec un seul point : і, qui se lit i."
+  },
+  {
+   "t": "paires",
+   "q": "Relie chaque mot imprimé à sa forme manuscrite.",
+   "l": [
+    "їжа",
+    "фото",
+    "життя",
+    "юнак"
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "їжа",
+   "fr": "nourriture",
+   "e": "Deux points sur ї, puis ж et son trait central."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "юна́к",
+   "r": [
+    "юнак",
+    "ґанок",
+    "їжа",
+    "хліб"
+   ],
+   "cursif": true,
+   "e": "Ю : un trait relié à un rond."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "фото",
+   "fr": "photo",
+   "e": "Le long trait de ф traverse le rond."
+  },
+  {
+   "t": "choix",
+   "q": "Qu’est-ce qui distingue є de е à la main ?",
+   "r": [
+    "Є est ouvert à droite",
+    "Є a deux points",
+    "Є descend sous la ligne",
+    "Rien"
+   ],
+   "e": "Е a une boucle fermée, є n’en a pas."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "життя́",
+   "r": [
+    "la vie",
+    "le pain",
+    "la photo",
+    "la nourriture"
+   ],
+   "e": "Deux т au milieu : on allonge le son."
+  },
+  {
+   "t": "choix",
+   "q": "Quel mot est « ґанок » (perron) ?",
+   "r": [
+    "ґанок",
+    "ранок",
+    "юнак",
+    "танок"
+   ],
+   "cursif": true,
+   "e": "Ґ finit par un crochet vers le haut. Р descendrait sous la ligne."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "життя",
+   "fr": "vie",
+   "e": "Ж au début, deux т en forme de m, puis я."
+  }
+ ],
+ "date": "2026-01-07",
+ "version": 1
+}

@@ -1,0 +1,266 @@
+{
+ "id": "m06-2-vybach",
+ "module": "6. Rester poli et se débrouiller",
+ "titre": "S’excuser, aborder quelqu’un",
+ "but": "Choisir entre ви́бач, ви́бачте et перепро́шую.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "arbre",
+   "q": "Que veux-tu faire ?",
+   "l": [
+    [
+     "T’excuser auprès d’un ami",
+     "Ви́бач!",
+     "avec ти"
+    ],
+    [
+     "T’excuser auprès d’un inconnu, ou de plusieurs personnes",
+     "Ви́бачте!",
+     "avec ви"
+    ],
+    [
+     "Aborder un passant",
+     "Перепро́шую!",
+     "excusez-moi, avec tout le monde"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "La fin -те marque ви. Tu la connais déjà : Бува́й, Бува́йте."
+  },
+  {
+   "t": "texte",
+   "x": "Ви́бачте sert aussi à aborder quelqu’un. Перепро́шую sert aussi à s’excuser, sur un ton plus soigné."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Ви́бач!",
+     "Pardon ! (à un ami)"
+    ],
+    [
+     "Ви́бачте!",
+     "Pardon ! Excusez-moi !"
+    ],
+    [
+     "Перепро́шую!",
+     "Excusez-moi !"
+    ],
+    [
+     "Нічо́го страшно́го.",
+     "Ce n’est pas grave."
+    ],
+    [
+     "Усе́ гара́зд.",
+     "Tout va bien."
+    ],
+    [
+     "Скажі́ть, будь ла́ска…",
+     "Dites-moi, s’il vous plaît…"
+    ],
+    [
+     "Де метро́?",
+     "Où est le métro ?"
+    ],
+    [
+     "Ось там.",
+     "Là-bas."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Ви́бач à un inconnu est trop familier, même avec un beau sourire. Et on ne répond pas « de rien » à une excuse : c’est Нічо́го страшно́го."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Avant d’ouvrir la bouche, décide : ти ou ви ? Dans la rue, c’est ви, donc -те."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Перепро́шую! Скажі́ть, будь ла́ска, де метро́?",
+     "Excusez-moi ! Dites-moi, s’il vous plaît, où est le métro ?"
+    ],
+    [
+     "Oksana",
+     "f",
+     "Метро́? Ось там.",
+     "Le métro ? Là-bas."
+    ],
+    [
+     "Luc",
+     "m",
+     "Дя́кую вам!",
+     "Je vous remercie !"
+    ],
+    [
+     "Oksana",
+     "f",
+     "Про́шу!",
+     "De rien !"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ой, ви́бачте!",
+     "Oh, pardon !"
+    ],
+    [
+     "Ivan",
+     "m",
+     "Нічо́го страшно́го.",
+     "Ce n’est pas grave."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Ви́бачте, будь ла́ска",
+    "Перепро́шую",
+    "Усе́ гара́зд"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Tu arrives en retard chez ton amie.",
+   "r": [
+    "Ви́бач!",
+    "Ви́бачте!",
+    "Про́шу!",
+    "Дя́кую!"
+   ],
+   "e": "Une amie, donc ти : sans -те."
+  },
+  {
+   "t": "choix",
+   "q": "Tu marches sur le pied d’un inconnu.",
+   "r": [
+    "Ви́бачте!",
+    "Ви́бач!",
+    "Бува́йте!",
+    "Нема́ за що!"
+   ],
+   "e": "Un inconnu, donc ви : -те."
+  },
+  {
+   "t": "saisie",
+   "q": "Tu as renversé le café d’Olena. Écris « Pardon ! », un seul mot.",
+   "rep": [
+    "Вибач",
+    "Пробач",
+    "Перепрошую"
+   ],
+   "e": "Avec ти : ви́бач."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Нічо́го страшно́го.",
+   "r": [
+    "Ce n’est pas grave.",
+    "Tout est terrible.",
+    "Il n’y a pas de quoi.",
+    "Je ne sais pas."
+   ],
+   "e": "On répond ainsi à une excuse. À un merci, on dit Нема́ за що."
+  },
+  {
+   "t": "saisie",
+   "q": "Transforme ви́бач pour t’adresser à un inconnu.",
+   "rep": [
+    "вибачте"
+   ],
+   "e": "Ви́бач + -те."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Усе́ гара́зд.",
+   "r": [
+    "Tout va bien.",
+    "Il est tard.",
+    "Merci beaucoup.",
+    "Au revoir."
+   ],
+   "e": "Усе́ : tout. Гара́зд : bien, en ordre."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Dites-moi, s’il vous plaît, où est le métro ? »",
+   "rep": [
+    "Скажіть будь ласка де метро",
+    "Скажіть де метро будь ласка"
+   ],
+   "e": "Скажі́ть : dites. Де : où."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Перепро́шую!",
+   "rep": [
+    "Перепрошую"
+   ],
+   "fr": "excusez-moi",
+   "e": "Un seul mot, avec -шую à la fin."
+  },
+  {
+   "t": "choix",
+   "q": "Tu veux demander l’heure à une passante. Comment l’aborder ?",
+   "r": [
+    "Перепро́шую!",
+    "Ви́бач!",
+    "Приві́т!",
+    "Про́шу!"
+   ],
+   "e": "Une inconnue : перепро́шую ou ви́бачте."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Où est le métro ? »",
+   "rep": [
+    "Де метро"
+   ],
+   "e": "Pas de mot pour « est »."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "Ви́бачте!",
+   "r": [
+    "Вибачте!",
+    "Вітаю!",
+    "Вибач!",
+    "Бувайте!"
+   ],
+   "cursif": true,
+   "e": "Regarde la fin : ч, т, е."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "вибач",
+   "fr": "pardon",
+   "e": "В et б montent. Ч ressemble à un 4 ouvert."
+  }
+ ],
+ "date": "2026-02-03",
+ "version": 1
+}

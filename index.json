@@ -2,27 +2,163 @@
  "lecons": [
   {
    "id": "001-saluer",
-   "version": 3
+   "version": 4
   },
   {
    "id": "002-noel",
-   "version": 3
+   "version": 4
   },
   {
    "id": "003-se-presenter",
-   "version": 3
+   "version": 4
   },
   {
    "id": "004-politesse",
-   "version": 3
+   "version": 4
   },
   {
    "id": "005-present",
-   "version": 3
+   "version": 4
   },
   {
    "id": "006-genre",
-   "version": 3
+   "version": 4
+  },
+  {
+   "id": "m01-1-t-p-y",
+   "version": 1
+  },
+  {
+   "id": "m01-2-h-ch",
+   "version": 1
+  },
+  {
+   "id": "m01-3-queues",
+   "version": 1
+  },
+  {
+   "id": "m01-4-hauteur",
+   "version": 1
+  },
+  {
+   "id": "m01-5-sh-shch",
+   "version": 1
+  },
+  {
+   "id": "m01-6-crochet",
+   "version": 1
+  },
+  {
+   "id": "m01-7-bilan",
+   "version": 1
+  },
+  {
+   "id": "m01-7-dernieres",
+   "version": 1
+  },
+  {
+   "id": "m01-8-majuscules",
+   "version": 1
+  },
+  {
+   "id": "m02-1-ty-vy",
+   "version": 1
+  },
+  {
+   "id": "m02-2-bonjour",
+   "version": 1
+  },
+  {
+   "id": "m02-3-partir",
+   "version": 1
+  },
+  {
+   "id": "m02-4-nouvelles",
+   "version": 1
+  },
+  {
+   "id": "m02-5-appeler-femme",
+   "version": 1
+  },
+  {
+   "id": "m02-6-appeler-homme",
+   "version": 1
+  },
+  {
+   "id": "m03-1-z-sviatom",
+   "version": 1
+  },
+  {
+   "id": "m03-2-bazhaiu",
+   "version": 1
+  },
+  {
+   "id": "m04-1-ya-student",
+   "version": 1
+  },
+  {
+   "id": "m04-2-tse",
+   "version": 1
+  },
+  {
+   "id": "m04-3-questions",
+   "version": 1
+  },
+  {
+   "id": "m04-4-zvaty",
+   "version": 1
+  },
+  {
+   "id": "m04-5-ukrainka",
+   "version": 1
+  },
+  {
+   "id": "m04-6-z",
+   "version": 1
+  },
+  {
+   "id": "m04-7-zhyvu",
+   "version": 1
+  },
+  {
+   "id": "m05-1-y-i",
+   "version": 1
+  },
+  {
+   "id": "m05-2-mou",
+   "version": 1
+  },
+  {
+   "id": "m05-3-h-dz",
+   "version": 1
+  },
+  {
+   "id": "m05-4-naholos",
+   "version": 1
+  },
+  {
+   "id": "m05-bilan",
+   "version": 1
+  },
+  {
+   "id": "m06-1-diakuiu",
+   "version": 1
+  },
+  {
+   "id": "m06-2-vybach",
+   "version": 1
+  },
+  {
+   "id": "m06-3-ne-rozumiiu",
+   "version": 1
+  },
+  {
+   "id": "m06-4-yak-tse-bude",
+   "version": 1
+  },
+  {
+   "id": "m06-5-mozhna",
+   "version": 1
   }
  ]
 }

@@ -1,0 +1,223 @@
+{
+ "id": "m04-2-tse",
+ "module": "4. Se présenter",
+ "titre": "Це : c’est, ce sont",
+ "but": "Présenter une personne ou une chose.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Це veut dire « c’est » et « ce sont ». Il ne change jamais, quel que soit ce qui suit."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Ukrainien",
+    "Français"
+   ],
+   "l": [
+    [
+     "Це мій друг.",
+     "C’est mon ami."
+    ],
+    [
+     "Це моя́ по́друга.",
+     "C’est mon amie."
+    ],
+    [
+     "Це мої́ дру́зі.",
+     "Ce sont mes amis."
+    ],
+    [
+     "Це чай.",
+     "C’est du thé."
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Pour poser la question : хто pour une personne ou un animal, що pour une chose."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Хто це?",
+     "Qui est-ce ?"
+    ],
+    [
+     "Що це?",
+     "Qu’est-ce que c’est ?"
+    ],
+    [
+     "Це Оле́на.",
+     "C’est Olena."
+    ],
+    [
+     "Це моя́ по́друга.",
+     "C’est mon amie."
+    ],
+    [
+     "Це ка́ва.",
+     "C’est du café."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Dans « c’est mon amie », seul моя́ s’accorde. Ця моя́ по́друга est une faute : ця veut dire « cette »."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Doigt pointé = це. Une seule forme, puis le nom au nominatif."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Ivan",
+     "m",
+     "Хто це?",
+     "Qui est-ce ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Це моя́ по́друга.",
+     "C’est mon amie."
+    ],
+    [
+     "Ivan",
+     "m",
+     "А що це?",
+     "Et ça, qu’est-ce que c’est ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Це чай.",
+     "C’est du thé."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Хто це?",
+    "Це моя́ по́друга"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Écris « C’est mon amie. »",
+   "rep": [
+    "Це моя подруга"
+   ],
+   "e": "Це, puis моя́ au féminin."
+  },
+  {
+   "t": "choix",
+   "q": "Tu vois un inconnu à côté d’Olena. Tu demandes…",
+   "r": [
+    "Хто це?",
+    "Що це?",
+    "Як це?",
+    "Де це?"
+   ],
+   "e": "Une personne : хто. Pour un animal aussi."
+  },
+  {
+   "t": "choix",
+   "q": "On te sert un plat inconnu.",
+   "r": [
+    "Що це?",
+    "Хто це?",
+    "Чи це?",
+    "Це що є?"
+   ],
+   "e": "Une chose : що."
+  },
+  {
+   "t": "choix",
+   "q": "« Ce sont mes amis. »",
+   "r": [
+    "Це мої́ дру́зі.",
+    "Ці мої́ дру́зі.",
+    "Вони́ це дру́зі.",
+    "Це мій дру́зі."
+   ],
+   "e": "Це ne passe pas au pluriel."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Це мій друг.",
+   "r": [
+    "C’est mon ami.",
+    "C’est mon amie.",
+    "Qui est mon ami ?",
+    "Mon ami est ici."
+   ],
+   "e": "Мій друг : un ami."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Qu’est-ce que c’est ? »",
+   "rep": [
+    "Що це"
+   ],
+   "e": "Deux mots, comme Хто це?"
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « C’est mon ami. »",
+   "rep": [
+    "Це мій друг"
+   ],
+   "e": "Це en tête."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "Хто це?",
+   "r": [
+    "Хто це?",
+    "Що це?",
+    "Це хто?",
+    "Де це?"
+   ],
+   "cursif": true,
+   "e": "Х, т, о : une croix, trois jambages, un rond."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Qui est-ce ? »",
+   "rep": [
+    "Хто це"
+   ],
+   "e": "Хто : qui."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Це моя́ по́друга.",
+   "rep": [
+    "Це моя подруга"
+   ],
+   "fr": "c’est mon amie",
+   "e": "По́друга, accent sur le premier о."
+  }
+ ],
+ "date": "2026-01-21",
+ "version": 1
+}
