@@ -1,0 +1,302 @@
+{
+ "id": "m08-1-chytaiu",
+ "module": "8. Le présent",
+ "titre": "Чита́ю : les six personnes",
+ "but": "Conjuguer чита́ти et tous les verbes du même modèle.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Enlève -ти à l’infinitif et ajoute une fin, une par personne. Beaucoup de verbes en -ати suivent ce modèle, et розумі́ти aussi."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "",
+    "Fin",
+    "чита́ти, lire",
+    "розумі́ти, comprendre"
+   ],
+   "l": [
+    [
+     "я",
+     "-ю",
+     "чита́**ю**",
+     "розумі́**ю**"
+    ],
+    [
+     "ти",
+     "-єш",
+     "чита́**єш**",
+     "розумі́**єш**"
+    ],
+    [
+     "він, вона́",
+     "-є",
+     "чита́**є**",
+     "розумі́**є**"
+    ],
+    [
+     "ми",
+     "-ємо",
+     "чита́**ємо**",
+     "розумі́**ємо**"
+    ],
+    [
+     "ви",
+     "-єте",
+     "чита́**єте**",
+     "розумі́**єте**"
+    ],
+    [
+     "вони́",
+     "-ють",
+     "чита́**ють**",
+     "розумі́**ють**"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Il n’y a qu’un présent : Я чита́ю veut dire « je lis » et « je suis en train de lire ». La fin indique la personne, donc я, ти, ми et ви peuvent tomber."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "чита́ти",
+     "lire"
+    ],
+    [
+     "слу́хати",
+     "écouter"
+    ],
+    [
+     "зна́ти",
+     "savoir, connaître"
+    ],
+    [
+     "розумі́ти",
+     "comprendre"
+    ],
+    [
+     "ду́мати",
+     "penser"
+    ],
+    [
+     "ма́ти",
+     "avoir"
+    ],
+    [
+     "вивча́ти",
+     "étudier"
+    ],
+    [
+     "за́раз",
+     "maintenant"
+    ],
+    [
+     "текст",
+     "un texte"
+    ],
+    [
+     "слова́",
+     "des mots"
+    ],
+    [
+     "подка́ст",
+     "un podcast"
+    ],
+    [
+     "все",
+     "tout"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "« Il pense » et « ils pensent » se prononcent pareil en français. En ukrainien, la fin s’entend : він ду́ма**є**, вони́ ду́ма**ють**. Autre faute : garder l’infinitif après я. Я чита́ти est faux, dis Я чита́ю."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Enlève -ти, garde la voyelle et l’accent, puis récite -ю, -єш, -є, -ємо, -єте, -ють en comptant sur tes doigts."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Приві́т! Ти слу́хаєш подка́ст?",
+     "Salut ! Tu écoutes un podcast ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ні, за́раз я чита́ю текст.",
+     "Non, là, je lis un texte."
+    ],
+    [
+     "Olena",
+     "f",
+     "Ти все розумі́єш?",
+     "Tu comprends tout ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ні, не все. А що слу́хає Іва́н?",
+     "Non, pas tout. Et Ivan, qu’est-ce qu’il écoute ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Теж подка́ст. Ма́ма й та́то слу́хають ра́діо.",
+     "Un podcast aussi. Papa et maman écoutent la radio."
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À lire à la main"
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Я чита́ю текст",
+    "Ти все розумі́єш?",
+    "Вони́ слу́хають ра́діо"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Conjugue чита́ти avec ти.",
+   "rep": [
+    "читаєш",
+    "ти читаєш"
+   ],
+   "e": "On enlève -ти, on ajoute -єш. Le reste ne change pas."
+  },
+  {
+   "t": "choix",
+   "q": "« Je lis. »",
+   "r": [
+    "Я чита́ю.",
+    "Я чита́ти.",
+    "Я чита́є.",
+    "Я чита́єш."
+   ],
+   "e": "Я prend -ю. Чита́ти est l’infinitif."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Він розумі́є.",
+   "r": [
+    "Il comprend.",
+    "Ils comprennent.",
+    "Je comprends.",
+    "Tu comprends."
+   ],
+   "e": "-є : він ou вона́."
+  },
+  {
+   "t": "choix",
+   "q": "« Ils écoutent. »",
+   "r": [
+    "Вони́ слу́хають.",
+    "Вони́ слу́хає.",
+    "Вони́ слу́хаємо.",
+    "Вони́ слу́хаєте."
+   ],
+   "e": "Вони́ prend -ють."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « nous savons ».",
+   "rep": [
+    "ми знаємо",
+    "знаємо"
+   ],
+   "e": "Зна́ти, ми зна́ємо."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Оле́на й Іва́н ___ ра́діо. (слу́хати)",
+   "rep": [
+    "слухають"
+   ],
+   "e": "Deux personnes : вони́, donc -ють."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Que penses-tu ? »",
+   "rep": [
+    "Що ти думаєш",
+    "Що думаєш ти"
+   ],
+   "e": "Що en tête, puis la phrase dans son ordre habituel."
+  },
+  {
+   "t": "saisie",
+   "q": "Tu vouvoies. Complète : Ви все ___? (розумі́ти)",
+   "rep": [
+    "розумієте"
+   ],
+   "e": "Ви prend -єте."
+  },
+  {
+   "t": "choix",
+   "q": "Чита́є, sans pronom, peut vouloir dire…",
+   "r": [
+    "il lit ou elle lit",
+    "ils lisent ou elles lisent",
+    "tu lis ou il lit",
+    "vous lisez ou il lit"
+   ],
+   "e": "-є sert pour він et pour вона́. Le pronom précise."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "Ми слу́хаємо.",
+   "r": [
+    "Ми слухаємо.",
+    "Ви слухаєте.",
+    "Вони слухають.",
+    "Ми думаємо."
+   ],
+   "cursif": true,
+   "e": "М a deux pointes et un petit crochet de départ."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "знаєш",
+   "fr": "tu sais",
+   "e": "Є est un petit arc ouvert avec un trait au milieu, ш a trois creux."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Вони́ вивча́ють слова́.",
+   "rep": [
+    "Вони вивчають слова"
+   ],
+   "fr": "ils étudient les mots",
+   "e": "-ють finit par un т mouillé : n’oublie pas le ь."
+  }
+ ],
+ "date": "2026-02-17",
+ "version": 1
+}

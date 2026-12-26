@@ -1,0 +1,332 @@
+{
+ "id": "m08-4-liubliu",
+ "module": "8. Le présent",
+ "titre": "Je change seul : люблю́, ходжу́",
+ "but": "Trouver la forme de я quand la consonne change.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "En 2e conjugaison, certaines consonnes changent avec я, et avec я seulement. Une exception : le л de люблю́ revient avec вони́."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "люб**и́**ти",
+     "люб**л**ю́",
+     "б : un л s’ajoute"
+    ],
+    [
+     "роб**и́**ти",
+     "роб**л**ю́",
+     "б : un л s’ajoute"
+    ],
+    [
+     "ход**и́**ти",
+     "хо**дж**у́",
+     "д devient дж"
+    ],
+    [
+     "сид**і́**ти",
+     "си**дж**у́",
+     "д devient дж"
+    ],
+    [
+     "прос**и́**ти",
+     "про**ш**у́",
+     "с devient ш"
+    ],
+    [
+     "ба́ч**и**ти",
+     "ба́**ч**у",
+     "ч ne change pas"
+    ]
+   ]
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "",
+    "люби́ти",
+    "ходи́ти",
+    "ба́чити"
+   ],
+   "l": [
+    [
+     "я",
+     "люб**л**ю́",
+     "хо**дж**у́",
+     "ба́чу"
+    ],
+    [
+     "ти",
+     "лю́биш",
+     "хо́диш",
+     "ба́чиш"
+    ],
+    [
+     "він, вона́",
+     "лю́бить",
+     "хо́дить",
+     "ба́чить"
+    ],
+    [
+     "ми",
+     "лю́бимо",
+     "хо́димо",
+     "ба́чимо"
+    ],
+    [
+     "ви",
+     "лю́бите",
+     "хо́дите",
+     "ба́чите"
+    ],
+    [
+     "вони́",
+     "лю́б**л**ять",
+     "хо́дять",
+     "ба́чать"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "люби́ти",
+     "aimer"
+    ],
+    [
+     "роби́ти",
+     "faire"
+    ],
+    [
+     "ходи́ти",
+     "aller (souvent)"
+    ],
+    [
+     "сиді́ти",
+     "être assis, rester"
+    ],
+    [
+     "проси́ти",
+     "demander, prier"
+    ],
+    [
+     "ба́чити",
+     "voir"
+    ],
+    [
+     "ча́сто",
+     "souvent"
+    ],
+    [
+     "в кіно́",
+     "au cinéma"
+    ],
+    [
+     "кіно́",
+     "le cinéma"
+    ],
+    [
+     "украї́нські фі́льми",
+     "des films ukrainiens"
+    ],
+    [
+     "серіа́ли",
+     "des séries"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Deux fautes opposées : oublier le changement, Я любю́, ou le garder trop longtemps, ти хо́джиш. Dis Я люблю́ et ти хо́диш."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Dis я et ти à la suite, comme un seul mot : люблю́-лю́биш, ходжу́-хо́диш, роблю́-ро́биш. Le changement est entre les deux."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Приві́т! Що ти ро́биш?",
+     "Salut ! Que fais-tu ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Сиджу́ вдо́ма. А ти?",
+     "Je suis à la maison. Et toi ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Я теж. Ти лю́биш кіно́?",
+     "Moi aussi. Tu aimes le cinéma ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так, я ча́сто ходжу́ в кіно́.",
+     "Oui, je vais souvent au cinéma."
+    ],
+    [
+     "Olena",
+     "f",
+     "А мої́ дру́зі лю́блять серіа́ли.",
+     "Mes amis, eux, aiment les séries."
+    ],
+    [
+     "Luc",
+     "m",
+     "Я теж люблю́ серіа́ли!",
+     "Moi aussi, j’aime les séries !"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À lire à la main"
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Я люблю́ кіно́",
+    "Що ти ро́биш?"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Conjugue люби́ти avec я.",
+   "rep": [
+    "люблю",
+    "я люблю"
+   ],
+   "e": "Un л s’ajoute entre б et ю."
+  },
+  {
+   "t": "saisie",
+   "q": "Conjugue люби́ти avec вони́.",
+   "rep": [
+    "люблять",
+    "вони люблять"
+   ],
+   "e": "Le л revient avec вони́."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : Ти ча́сто ___ в кіно́.",
+   "r": [
+    "хо́диш",
+    "хо́джиш",
+    "ходжу́",
+    "хо́дить"
+   ],
+   "e": "Дж ne sert qu’avec я."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Que fais-tu ? »",
+   "rep": [
+    "Що ти робиш",
+    "Що робиш"
+   ],
+   "e": "Роби́ти : я роблю́, ти ро́биш."
+  },
+  {
+   "t": "choix",
+   "q": "« Je fais. »",
+   "r": [
+    "Я роблю́.",
+    "Я робю́.",
+    "Я робу́.",
+    "Я ро́биш."
+   ],
+   "e": "Après б, un л s’ajoute, puis -ю."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Я ба́чу.",
+   "r": [
+    "Je vois.",
+    "Tu vois.",
+    "J’aime.",
+    "Ils voient."
+   ],
+   "e": "Ба́чити : я ба́чу, ти ба́чиш."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Я ___ вдо́ма. (сиді́ти)",
+   "rep": [
+    "сиджу"
+   ],
+   "e": "Д devient дж avec я."
+  },
+  {
+   "t": "choix",
+   "q": "Avec quelles personnes люби́ти gagne-t-il un л ?",
+   "r": [
+    "я et вони́",
+    "я seulement",
+    "я et ми",
+    "toutes les six"
+   ],
+   "e": "Люблю́, лю́блять. Ailleurs : лю́биш, лю́бить, лю́бимо, лю́бите."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Nous aimons les films ukrainiens. »",
+   "rep": [
+    "Ми любимо українські фільми",
+    "Українські фільми ми любимо",
+    "Ми українські фільми любимо"
+   ],
+   "e": "Ми лю́бимо, sans л ajouté."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « nous voyons ».",
+   "rep": [
+    "ми бачимо",
+    "бачимо"
+   ],
+   "e": "Ба́чити suit le modèle de говори́ти : ти ба́чиш, ми ба́чимо."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "ходжу",
+   "fr": "je vais (souvent)",
+   "e": "Д descend. Ж : deux courbes adossées à un trait central."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Вони́ лю́блять кіно́.",
+   "rep": [
+    "Вони люблять кіно"
+   ],
+   "fr": "ils aiment le cinéma",
+   "e": "On entend le л : лю́блять."
+  }
+ ],
+ "date": "2026-02-20",
+ "version": 1
+}

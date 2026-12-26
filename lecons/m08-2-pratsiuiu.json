@@ -1,0 +1,321 @@
+{
+ "id": "m08-2-pratsiuiu",
+ "module": "8. Le présent",
+ "titre": "Працюва́ти donne працю́ю",
+ "but": "Conjuguer les verbes en -увати et -ювати.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Les verbes en -увати et -ювати sont plus courts au présent : enlève -вати, puis ajoute -ю, -єш, -є, -ємо, -єте, -ють. Tu connais déjà дя́кую et перепро́шую : ils viennent de дя́кувати et de перепро́шувати."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "працю**ва́ти**",
+     "працю́**ю**",
+     "travailler"
+    ],
+    [
+     "готу**ва́ти**",
+     "готу́**ю**",
+     "cuisiner, préparer"
+    ],
+    [
+     "купу**ва́ти**",
+     "купу́**ю**",
+     "acheter"
+    ],
+    [
+     "телефону**ва́ти**",
+     "телефону́**ю**",
+     "téléphoner"
+    ]
+   ]
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "",
+    "працюва́ти, travailler"
+   ],
+   "l": [
+    [
+     "я",
+     "працю́**ю**"
+    ],
+    [
+     "ти",
+     "працю́**єш**"
+    ],
+    [
+     "він, вона́",
+     "працю́**є**"
+    ],
+    [
+     "ми",
+     "працю́**ємо**"
+    ],
+    [
+     "ви",
+     "працю́**єте**"
+    ],
+    [
+     "вони́",
+     "працю́**ють**"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Si l’infinitif porte l’accent sur -ва́-, l’accent passe sur la voyelle d’avant : готува́ти, готу́ю."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "працюва́ти",
+     "travailler"
+    ],
+    [
+     "готува́ти",
+     "cuisiner, préparer"
+    ],
+    [
+     "купува́ти",
+     "acheter"
+    ],
+    [
+     "телефонува́ти",
+     "téléphoner"
+    ],
+    [
+     "танцюва́ти",
+     "danser"
+    ],
+    [
+     "подорожува́ти",
+     "voyager"
+    ],
+    [
+     "забува́ти",
+     "oublier"
+    ],
+    [
+     "щодня́",
+     "chaque jour"
+    ],
+    [
+     "борщ",
+     "du borchtch"
+    ],
+    [
+     "су́ші",
+     "des sushis"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Я працюва́ю est la faute de tous les débutants : dis Я працю́ю. Une exception courante : забува́ти garde son -ва-, comme чита́ти garde son -а-. On dit Я забува́ю."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Cache -вати avec le doigt. Ce que tu vois encore reçoit la fin."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Приві́т, Лю́ку! Що ти готу́єш?",
+     "Salut, Luc ! Qu’est-ce que tu cuisines ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Борщ! Я готу́ю щодня́.",
+     "Du borchtch ! Je cuisine chaque jour."
+    ],
+    [
+     "Olena",
+     "f",
+     "А твої́ дру́зі теж готу́ють?",
+     "Et tes amis cuisinent aussi ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ні, вони́ купу́ють су́ші.",
+     "Non, ils achètent des sushis."
+    ],
+    [
+     "Olena",
+     "f",
+     "А за́раз вони́ працю́ють?",
+     "Et là, ils travaillent ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ні, танцю́ють!",
+     "Non, ils dansent !"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À lire à la main"
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Я працю́ю щодня́",
+    "Що ти готу́єш?"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Conjugue працюва́ти avec я.",
+   "rep": [
+    "працюю",
+    "я працюю"
+   ],
+   "e": "On enlève -вати, on ajoute -ю."
+  },
+  {
+   "t": "choix",
+   "q": "« Je cuisine. »",
+   "r": [
+    "Я готу́ю.",
+    "Я готува́ю.",
+    "Я готува́ти.",
+    "Я готу́є."
+   ],
+   "e": "-вати disparaît, puis я prend -ю."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : Вони́ ___ су́ші.",
+   "r": [
+    "купу́ють",
+    "купува́ють",
+    "купу́є",
+    "купу́ю"
+   ],
+   "e": "Купува́ти perd -вати. Вони́ prend -ють."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Ти за́раз ___? (працюва́ти)",
+   "rep": [
+    "працюєш"
+   ],
+   "e": "Ти prend -єш."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Вони́ танцю́ють.",
+   "r": [
+    "Ils dansent.",
+    "Il danse.",
+    "Nous dansons.",
+    "Ils travaillent."
+   ],
+   "e": "-ють : plusieurs personnes. Танцюва́ти : danser."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Nous travaillons chaque jour. »",
+   "rep": [
+    "Ми працюємо щодня",
+    "Ми щодня працюємо",
+    "Щодня ми працюємо",
+    "Працюємо щодня",
+    "Щодня працюємо",
+    "Ми працюємо кожен день",
+    "Ми працюємо кожного дня",
+    "Кожен день ми працюємо",
+    "Кожного дня ми працюємо",
+    "Ми кожен день працюємо",
+    "Ми кожного дня працюємо"
+   ],
+   "e": "Щодня́ se place devant ou derrière le verbe."
+  },
+  {
+   "t": "choix",
+   "q": "Quel verbe garde -ва- au présent ?",
+   "r": [
+    "забува́ти",
+    "купува́ти",
+    "телефонува́ти",
+    "подорожува́ти"
+   ],
+   "e": "Я забува́ю, mais я купу́ю, телефону́ю, подорожу́ю."
+  },
+  {
+   "t": "saisie",
+   "q": "Quel est l’infinitif de купу́ю ?",
+   "rep": [
+    "купувати"
+   ],
+   "e": "On remet -вати à la place de -ю."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Nous préparons du borchtch chaque jour. »",
+   "rep": [
+    "Ми щодня готуємо борщ",
+    "Ми готуємо борщ щодня",
+    "Щодня ми готуємо борщ",
+    "Ми готуємо щодня борщ",
+    "Борщ ми готуємо щодня",
+    "Борщ ми щодня готуємо",
+    "Ми щодня борщ готуємо",
+    "Щодня ми борщ готуємо"
+   ],
+   "e": "Готува́ти, ми готу́ємо."
+  },
+  {
+   "t": "saisie",
+   "q": "Conjugue забува́ти avec я.",
+   "rep": [
+    "забуваю",
+    "я забуваю"
+   ],
+   "e": "L’exception : -ва- reste."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "готуєш",
+   "fr": "tu cuisines",
+   "e": "Г est une vague, т a trois arrondis, у descend."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Вона́ телефону́є.",
+   "rep": [
+    "Вона телефонує"
+   ],
+   "fr": "elle téléphone",
+   "e": "Вона́ prend -є, sans т à la fin."
+  }
+ ],
+ "date": "2026-02-18",
+ "version": 1
+}

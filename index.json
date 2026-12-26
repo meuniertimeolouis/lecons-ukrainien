@@ -18,11 +18,11 @@
   },
   {
    "id": "005-present",
-   "version": 4
+   "version": 5
   },
   {
    "id": "006-genre",
-   "version": 4
+   "version": 5
   },
   {
    "id": "m01-1-t-p-y",
@@ -158,6 +158,142 @@
   },
   {
    "id": "m06-5-mozhna",
+   "version": 1
+  },
+  {
+   "id": "m07-1-fin-du-mot",
+   "version": 1
+  },
+  {
+   "id": "m07-2-exceptions",
+   "version": 1
+  },
+  {
+   "id": "m07-3-miy-tviy",
+   "version": 1
+  },
+  {
+   "id": "m07-4-yoho-yikhniy",
+   "version": 1
+  },
+  {
+   "id": "m07-5-adjectif",
+   "version": 1
+  },
+  {
+   "id": "m07-6-tsey-toy",
+   "version": 1
+  },
+  {
+   "id": "m07-7-pluriel",
+   "version": 1
+  },
+  {
+   "id": "m07-8-accord-pluriel",
+   "version": 1
+  },
+  {
+   "id": "m08-1-chytaiu",
+   "version": 1
+  },
+  {
+   "id": "m08-2-pratsiuiu",
+   "version": 1
+  },
+  {
+   "id": "m08-3-hovoriu",
+   "version": 1
+  },
+  {
+   "id": "m08-4-liubliu",
+   "version": 1
+  },
+  {
+   "id": "m08-5-pyshu",
+   "version": 1
+  },
+  {
+   "id": "m08-6-zhyvu",
+   "version": 1
+  },
+  {
+   "id": "m08-7-sia",
+   "version": 1
+  },
+  {
+   "id": "m08-8-nikoly",
+   "version": 1
+  },
+  {
+   "id": "m08-9-pytannia",
+   "version": 1
+  },
+  {
+   "id": "m09-1-simia",
+   "version": 1
+  },
+  {
+   "id": "m09-2-u-mene-ye",
+   "version": 1
+  },
+  {
+   "id": "m09-3-rechi",
+   "version": 1
+  },
+  {
+   "id": "m09-4-liudy",
+   "version": 1
+  },
+  {
+   "id": "m09-5-moiu-novu",
+   "version": 1
+  },
+  {
+   "id": "m09-6-khochu",
+   "version": 1
+  },
+  {
+   "id": "m09-7-podobaietsia",
+   "version": 1
+  },
+  {
+   "id": "m09-8-profesiia",
+   "version": 1
+  },
+  {
+   "id": "m09-bilan",
+   "version": 1
+  },
+  {
+   "id": "m10-1-na-stoli",
+   "version": 1
+  },
+  {
+   "id": "m10-2-v-na",
+   "version": 1
+  },
+  {
+   "id": "m10-3-kvartyra",
+   "version": 1
+  },
+  {
+   "id": "m10-4-misto",
+   "version": 1
+  },
+  {
+   "id": "m10-5-de-kudy",
+   "version": 1
+  },
+  {
+   "id": "m10-6-yikhaty",
+   "version": 1
+  },
+  {
+   "id": "m10-7-shliakh",
+   "version": 1
+  },
+  {
+   "id": "m10-bilan",
    "version": 1
   }
  ]

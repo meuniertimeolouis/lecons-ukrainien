@@ -1,0 +1,372 @@
+{
+ "id": "m10-bilan",
+ "module": "10. La maison et la ville",
+ "titre": "Bilan du module",
+ "but": "Retrouver son amie en ville grâce au téléphone.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "Le lieu en une fiche"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "",
+    "J’y suis (Де?)",
+    "J’y vais (Куди́?)"
+   ],
+   "l": [
+    [
+     "féminin",
+     "у шко́лі, на робо́ті",
+     "у шко́лу, на робо́ту"
+    ],
+    [
+     "féminin, к devient ц",
+     "на зупи́нці",
+     "на зупи́нку"
+    ],
+    [
+     "masculin",
+     "у теа́трі, на вокза́лі",
+     "у теа́тр, на вокза́л"
+    ],
+    [
+     "masculin en -к",
+     "у па́рку, на ри́нку",
+     "у парк, на ри́нок"
+    ],
+    [
+     "la maison",
+     "вдо́ма",
+     "додо́му"
+    ],
+    [
+     "avec un adjectif",
+     "у вели́кій кімна́ті, у вели́кому буди́нку",
+     "у вели́ку кімна́ту, у вели́кий буди́нок"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "À pied : іти́. En véhicule : ї́хати авто́бусом, по́тягом, на метро́."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Де ти?",
+     "Où es-tu ?"
+    ],
+    [
+     "Я вже йду!",
+     "J’arrive !"
+    ],
+    [
+     "Ході́мо в кафе́!",
+     "Allons au café !"
+    ],
+    [
+     "Я тебе́ ба́чу!",
+     "Je te vois !"
+    ],
+    [
+     "Іди́ пря́мо, по́тім ліво́руч.",
+     "Va tout droit, puis à gauche."
+    ],
+    [
+     "у вели́кому бі́лому буди́нку",
+     "dans un grand immeuble blanc"
+    ]
+   ]
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Де? donne le plus souvent -і. Куди́? donne -у ou rien. Tes pieds choisissent entre йду et ї́ду."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Приві́т, Лю́ку! Де ти?",
+     "Salut, Luc ! Où es-tu ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Приві́т! Я ї́ду в центр трамва́єм. А ти?",
+     "Salut ! Je vais dans le centre en tram. Et toi ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Я вже в кафе́ на пло́щі.",
+     "Je suis déjà au café, sur la place."
+    ],
+    [
+     "Luc",
+     "m",
+     "До́бре. Ось моя́ зупи́нка. Куди́ йти?",
+     "D’accord. Voilà mon arrêt. Où faut-il aller ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Іди́ пря́мо, по́тім поверни́ ліво́руч.",
+     "Va tout droit, puis tourne à gauche."
+    ],
+    [
+     "Luc",
+     "m",
+     "Це дале́ко?",
+     "C’est loin ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Ні, це бли́зько. Кафе́ у вели́кому бі́лому буди́нку.",
+     "Non, c’est à côté. Le café est dans un grand immeuble blanc."
+    ],
+    [
+     "Luc",
+     "m",
+     "А, я тебе́ ба́чу!",
+     "Ah, je te vois !"
+    ],
+    [
+     "Olena",
+     "f",
+     "Де? Я тебе́ не ба́чу.",
+     "Où ? Je ne te vois pas."
+    ],
+    [
+     "Luc",
+     "m",
+     "Подиви́ся у вікно́! Я на ву́лиці.",
+     "Regarde par la fenêtre ! Je suis dans la rue."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Я вже йду!",
+    "Ході́мо в кафе́!",
+    "Я ї́ду в центр"
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À voix haute"
+  },
+  {
+   "t": "texte",
+   "x": "L’appli ne t’entend pas : fais cette partie seul à voix haute, puis avec ton amie."
+  },
+  {
+   "t": "texte",
+   "x": "Fais visiter ton logement en huit phrases : chaque pièce, puis où se trouvent trois objets."
+  },
+  {
+   "t": "texte",
+   "x": "Joue la scène : ton amie t’appelle, tu dis où tu es, où tu vas et par quel transport. Elle te guide avec пря́мо, ліво́руч, право́руч."
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Mets le mot à la bonne forme : Я чита́ю на ___. (дива́н)",
+   "rep": [
+    "дивані"
+   ],
+   "e": "Position : -і."
+  },
+  {
+   "t": "choix",
+   "q": "« Je vais au travail. »",
+   "r": [
+    "Я йду на робо́ту.",
+    "Я йду на робо́ті.",
+    "Я йду в робо́ту.",
+    "Я ї́ду з робо́ти."
+   ],
+   "e": "On y va : -у. Et робо́та va avec на."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets le mot à la bonne forme : Ми за́раз на ___. (зупи́нка)",
+   "rep": [
+    "зупинці"
+   ],
+   "e": "Position : к devient ц devant -і."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Він іде́ додо́му.",
+   "r": [
+    "Il rentre à la maison.",
+    "Il est à la maison.",
+    "Il part de chez lui.",
+    "Il va au travail."
+   ],
+   "e": "Додо́му : vers la maison."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets les deux mots à la bonne forme : Він живе́ у ___. (вели́кий буди́нок)",
+   "rep": [
+    "великому будинку"
+   ],
+   "e": "Masculin : -ому, puis -у."
+  },
+  {
+   "t": "choix",
+   "q": "« Le livre est dans ma chambre. » Кни́га…",
+   "r": [
+    "у мої́й кімна́ті",
+    "у моя́ кімна́ті",
+    "у моє́му кімна́ті",
+    "у мої́й кімна́та"
+   ],
+   "e": "Кімна́та est féminin : мої́й, avec -і au nom."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets le mot à la bonne forme : За́втра ми йдемо́ в ___. (бібліоте́ка)",
+   "rep": [
+    "бібліотеку"
+   ],
+   "e": "On y va : -а devient -у."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Je vais à Kyiv en train. »",
+   "rep": [
+    "Я їду в Київ потягом",
+    "Я їду потягом в Київ",
+    "Потягом я їду в Київ",
+    "Я в Київ їду потягом",
+    "В Київ я їду потягом"
+   ],
+   "e": "Ї́ду : un véhicule. В Ки́їв : on y va."
+  },
+  {
+   "t": "choix",
+   "q": "« Il va à Lviv en voiture. »",
+   "r": [
+    "Він ї́де у Львів маши́ною.",
+    "Він іде́ у Львів маши́ною.",
+    "Він ї́де у Льво́ві маши́ною.",
+    "Він ї́де у Львів у маши́ну."
+   ],
+   "e": "Un véhicule : ї́де. Львів reste nu : on y va. « En voiture » : маши́ною, sans préposition."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Elle est à la maison. »",
+   "rep": [
+    "Вона вдома",
+    "Вона удома",
+    "Вона дома"
+   ],
+   "e": "Sur place : вдо́ма."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Je suis au café. »",
+   "rep": [
+    "Я в кафе",
+    "Я в кав’ярні",
+    "Я у кафе",
+    "Я у кав’ярні",
+    "в кафе",
+    "в кав’ярні",
+    "у кафе",
+    "у кав’ярні"
+   ],
+   "e": "Кафе́ ne change pas."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Поверні́ть ліво́руч.",
+   "r": [
+    "Tournez à gauche.",
+    "Tournez à droite.",
+    "Allez tout droit.",
+    "Tourne à gauche."
+   ],
+   "e": "Ліво́руч : à gauche. -іть : vouvoiement."
+  },
+  {
+   "t": "choix",
+   "q": "Tu es sur le quai, en gare. On te demande Де ти?",
+   "r": [
+    "На вокза́лі.",
+    "На вокза́л.",
+    "По́тягом.",
+    "Додо́му."
+   ],
+   "e": "Де : position, donc -і."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "на пло́щі",
+   "r": [
+    "на площі",
+    "на пошті",
+    "на кухні",
+    "на роботі"
+   ],
+   "cursif": true,
+   "e": "Щ : trois creux et une queue."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Va tout droit. » (à une amie)",
+   "rep": [
+    "Іди прямо",
+    "Йди прямо"
+   ],
+   "e": "Avec ти : іди́."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « L’hôtel est sur la grande place. »",
+   "rep": [
+    "Готель на великій площі",
+    "На великій площі готель"
+   ],
+   "e": "Пло́ща est féminin : вели́кій пло́щі."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Я йду в кафе́ на пло́щі.",
+   "rep": [
+    "Я йду в кафе на площі"
+   ],
+   "fr": "je vais au café qui est sur la place",
+   "e": "Le café est sur la place : пло́щі."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "будинок",
+   "fr": "immeuble",
+   "e": "Б monte, у et д descendent."
+  }
+ ],
+ "date": "2026-03-15",
+ "version": 1
+}

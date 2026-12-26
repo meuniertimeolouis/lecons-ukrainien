@@ -1,0 +1,315 @@
+{
+ "id": "m10-5-de-kudy",
+ "module": "10. La maison et la ville",
+ "titre": "J’y suis, j’y vais : у шко́лі, у шко́лу",
+ "but": "Changer de cas selon qu’on bouge ou non.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "La préposition reste la même, le cas change. Tu es sur place : locatif. Tu y vas : accusatif, celui de Я п’ю ка́ву. Le nom montre donc à lui seul si tu bouges."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Де? J’y suis",
+    "Куди́? J’y vais"
+   ],
+   "l": [
+    [
+     "Я в шко́л**і**.",
+     "Я йду в шко́л**у**."
+    ],
+    [
+     "Я на робо́т**і**.",
+     "Я йду на робо́т**у**."
+    ],
+    [
+     "Я в бібліоте́**ц**і.",
+     "Я йду в бібліоте́ку."
+    ],
+    [
+     "Я в па́рк**у**.",
+     "Я йду в парк."
+    ],
+    [
+     "Я в музе́**ї**.",
+     "Я йду в музе́й."
+    ],
+    [
+     "Я в Ки́єв**і**.",
+     "Я ї́ду в Ки́їв."
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "La maison a ses propres formes."
+  },
+  {
+   "t": "frise",
+   "l": [
+    [
+     "J’y suis",
+     "Я вдо́ма.",
+     "je suis à la maison"
+    ],
+    [
+     "J’y vais",
+     "Я йду додо́му.",
+     "je rentre à la maison"
+    ],
+    [
+     "J’en pars",
+     "Я йду з до́му.",
+     "je pars de chez moi"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Tu entendras aussi Я йду до шко́ли, avec un autre cas. Même sens, module 14."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Куди́ ти йдеш?",
+     "Où vas-tu ?"
+    ],
+    [
+     "Я йду на робо́ту.",
+     "Je vais au travail."
+    ],
+    [
+     "Ми йдемо́ в теа́тр.",
+     "Nous allons au théâtre."
+    ],
+    [
+     "Вона́ йде на ри́нок.",
+     "Elle va au marché."
+    ],
+    [
+     "Він ї́де в Украї́ну.",
+     "Il va en Ukraine."
+    ],
+    [
+     "Я вдо́ма.",
+     "Je suis à la maison."
+    ],
+    [
+     "Я йду додо́му.",
+     "Je rentre à la maison."
+    ],
+    [
+     "Я йду з до́му.",
+     "Je pars de chez moi."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Я йду в шко́лі mélange les deux : le verbe bouge, le nom reste assis. Dis в шко́лу. Et pas de в devant додо́му : ce mot contient déjà « vers »."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Écoute ton verbe. Il bouge ? La fin en -а devient -у, le masculin reste nu. Il ne bouge pas ? Locatif, le plus souvent -і."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Лю́ку, куди́ ти йдеш?",
+     "Luc, où vas-tu ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "На ри́нок. А ти?",
+     "Au marché. Et toi ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Я йду на робо́ту.",
+     "Je vais au travail."
+    ],
+    [
+     "Luc",
+     "m",
+     "А де Іва́н? На робо́ті?",
+     "Et où est Ivan ? Au travail ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Ні, він удо́ма.",
+     "Non, il est à la maison."
+    ],
+    [
+     "Luc",
+     "m",
+     "А Окса́на?",
+     "Et Oksana ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Вона́ в це́нтрі. За́втра ми йдемо́ в теа́тр. Хо́чеш з на́ми?",
+     "Elle est dans le centre. Demain, nous allons au théâtre. Tu veux venir avec nous ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так, хо́чу!",
+     "Oui, je veux bien !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Я йду на робо́ту",
+    "Я вдо́ма",
+    "Ми йдемо́ в теа́тр"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Je vais à l’école. »",
+   "r": [
+    "Я йду в шко́лу.",
+    "Я йду в шко́лі.",
+    "Я йду в шко́ла.",
+    "Я йду на шко́лі."
+   ],
+   "e": "Tu te déplaces : accusatif, -у."
+  },
+  {
+   "t": "saisie",
+   "q": "Tu y es déjà. Mets le mot à la bonne forme : Я на ___. (робо́та)",
+   "rep": [
+    "роботі"
+   ],
+   "e": "Sur place : -і."
+  },
+  {
+   "t": "saisie",
+   "q": "Tu es en chemin. Mets le mot à la bonne forme : Я йду на ___. (робо́та)",
+   "rep": [
+    "роботу"
+   ],
+   "e": "En route : -у."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Je suis à la maison. »",
+   "rep": [
+    "Я вдома",
+    "Я удома",
+    "Я дома",
+    "вдома",
+    "удома",
+    "дома"
+   ],
+   "e": "Sur place : вдо́ма, ou удо́ма."
+  },
+  {
+   "t": "choix",
+   "q": "« Je rentre à la maison. »",
+   "r": [
+    "Я йду додо́му.",
+    "Я йду в додо́му.",
+    "Я йду вдо́ма.",
+    "Я йду з до́му."
+   ],
+   "e": "Додо́му se passe de préposition. З до́му veut dire « de chez moi »."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Він іде́ з до́му.",
+   "r": [
+    "Il part de chez lui.",
+    "Il rentre chez lui.",
+    "Il est chez lui.",
+    "Il part du travail."
+   ],
+   "e": "З : d’où l’on vient."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets le mot à la bonne forme : Вона́ ї́де в ___. (Ки́їв)",
+   "rep": [
+    "Київ"
+   ],
+   "e": "Une ville au masculin ne change pas à l’accusatif."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets le mot à la bonne forme : За́втра ми йдемо́ в ___. (музе́й)",
+   "rep": [
+    "музей"
+   ],
+   "e": "En route, un masculin reste nu. У музе́ї : on y est."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Demain, nous allons au théâtre. »",
+   "rep": [
+    "Завтра ми йдемо в театр",
+    "Ми завтра йдемо в театр",
+    "Ми йдемо завтра в театр",
+    "Ми йдемо в театр завтра",
+    "В театр ми йдемо завтра"
+   ],
+   "e": "Теа́тр reste nu : on y va."
+  },
+  {
+   "t": "choix",
+   "q": "On te demande Куди́ ти йдеш? Tu réponds…",
+   "r": [
+    "На пло́щу.",
+    "На пло́щі.",
+    "Вдо́ма.",
+    "З пло́щі."
+   ],
+   "e": "Куди́ demande la destination : accusatif, пло́щу."
+  },
+  {
+   "t": "choix",
+   "q": "On te demande Де Окса́на? Tu réponds…",
+   "r": [
+    "У па́рку.",
+    "У парк.",
+    "Додо́му.",
+    "З па́рку."
+   ],
+   "e": "Де demande où elle est : locatif, у па́рку."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Вона́ йде на ри́нок.",
+   "rep": [
+    "Вона йде на ринок"
+   ],
+   "fr": "elle va au marché",
+   "e": "Ри́нок : elle y va. На ри́нку : elle y est."
+  }
+ ],
+ "date": "2026-03-12",
+ "version": 1
+}

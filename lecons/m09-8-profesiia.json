@@ -1,0 +1,304 @@
+{
+ "id": "m09-8-profesiia",
+ "module": "9. Ma famille, ce que j’ai, ce que j’aime",
+ "titre": "Les métiers et l’âge des autres",
+ "but": "Dire ce que fait quelqu’un et quel âge il a.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "Le métier"
+  },
+  {
+   "t": "texte",
+   "x": "Pas de verbe au présent : Він лі́кар, « il est médecin ». Pour demander : Ким він працю́є? Apprends la question d’un bloc."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Un homme",
+    "Une femme",
+    "Sens"
+   ],
+   "l": [
+    [
+     "лі́кар",
+     "лі́кар**ка**",
+     "médecin"
+    ],
+    [
+     "вчи́тель",
+     "вчи́тель**ка**",
+     "professeur"
+    ],
+    [
+     "юри́ст",
+     "юри́ст**ка**",
+     "juriste"
+    ],
+    [
+     "інжене́р",
+     "інжене́р**ка**",
+     "ingénieur"
+    ],
+    [
+     "ку́хар",
+     "куха́р**ка**",
+     "cuisinier"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "L’âge"
+  },
+  {
+   "t": "decoupe",
+   "fr": "Il a 20 ans.",
+   "l": [
+    [
+     "Йому́",
+     "à lui"
+    ],
+    [
+     "два́дцять",
+     "vingt"
+    ],
+    [
+     "ро́ків",
+     "ans"
+    ]
+   ],
+   "son": "Йому́ два́дцять ро́ків."
+  },
+  {
+   "t": "texte",
+   "x": "L’âge est « à » quelqu’un : мені́, тобі́, йому́, їй, comme devant подо́бається. Ро́ків convient après les nombres de 5 à 20, puis après 30, 40, 50. Les autres viennent au module 11."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Ким ти працю́єш?",
+     "Que fais-tu dans la vie ?"
+    ],
+    [
+     "Він адвока́т.",
+     "Il est avocat."
+    ],
+    [
+     "Він продаве́ць.",
+     "Il est vendeur."
+    ],
+    [
+     "Мій та́то — інжене́р.",
+     "Mon père est ingénieur."
+    ],
+    [
+     "Скі́льки тобі́ ро́ків?",
+     "Quel âge as-tu ?"
+    ],
+    [
+     "Мені́ два́дцять ро́ків.",
+     "J’ai 20 ans."
+    ],
+    [
+     "Йому́ три́дцять ро́ків.",
+     "Il a 30 ans."
+    ],
+    [
+     "Їй п’ятдеся́т ро́ків.",
+     "Elle a 50 ans."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "L’âge se dit le plus souvent sans « avoir » : Йому́ два́дцять ро́ків. Він ма́є два́дцять ро́ків est correct, mais plus rare. Він два́дцять ро́ків est une faute. Et ne confonds pas його́ et йому́ : Його́ зва́ти Іва́н, mais Йому́ два́дцять ро́ків."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Le nom : його́, її́. L’âge et les goûts : йому́, їй."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Ким працю́є твій та́то?",
+     "Que fait ton père dans la vie ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Він ку́хар. А твоя́ ма́ма?",
+     "Il est cuisinier. Et ta mère ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Вона́ вчи́телька.",
+     "Elle est professeure."
+    ],
+    [
+     "Luc",
+     "m",
+     "А твій брат? Він студе́нт?",
+     "Et ton frère ? Il est étudiant ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Ні, він інжене́р.",
+     "Non, il est ingénieur."
+    ],
+    [
+     "Luc",
+     "m",
+     "Скі́льки йому́ ро́ків?",
+     "Quel âge a-t-il ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Йому́ три́дцять ро́ків.",
+     "Il a 30 ans."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Ким ти працю́єш?",
+    "Вона́ лі́карка",
+    "Йому́ два́дцять ро́ків"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Il a 20 ans. »",
+   "r": [
+    "Йому́ два́дцять ро́ків.",
+    "У ньо́го два́дцять ро́ків.",
+    "Він два́дцять ро́ків.",
+    "Його́ два́дцять ро́ків."
+   ],
+   "e": "L’âge est à lui : йому́."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : ___ п’ятдеся́т ро́ків. (вона́)",
+   "rep": [
+    "Їй"
+   ],
+   "e": "À elle : їй."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets вчи́тель au féminin.",
+   "rep": [
+    "вчителька",
+    "учителька"
+   ],
+   "e": "On ajoute -ка."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Ким він працю́є?",
+   "r": [
+    "Que fait-il dans la vie ?",
+    "Où travaille-t-il ?",
+    "Quel âge a-t-il ?",
+    "Pourquoi travaille-t-il ?"
+   ],
+   "e": "Ким demande le métier. Де demanderait le lieu."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Quel âge as-tu ? »",
+   "rep": [
+    "Скільки тобі років",
+    "Скільки років тобі",
+    "Тобі скільки років"
+   ],
+   "e": "Combien à toi d’années."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Elle est médecin. »",
+   "rep": [
+    "Вона лікарка",
+    "Вона лікар",
+    "Вона працює лікаркою",
+    "Вона працює лікарем"
+   ],
+   "e": "Лі́карка. Лі́кар s’entend aussi pour une femme."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : ___ зва́ти Іва́н. ___ три́дцять ро́ків.",
+   "r": [
+    "Його́, йому́",
+    "Йому́, його́",
+    "Його́, його́",
+    "Він, йому́"
+   ],
+   "e": "On l’appelle : його́. L’âge est à lui : йому́."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Il est avocat. »",
+   "rep": [
+    "Він адвокат"
+   ],
+   "e": "Він, puis le métier, sans verbe."
+  },
+  {
+   "t": "choix",
+   "q": "On te demande Скі́льки їй ро́ків? Tu réponds…",
+   "r": [
+    "Їй три́дцять ро́ків.",
+    "Вона́ три́дцять ро́ків.",
+    "Її́ три́дцять ро́ків.",
+    "У не́ї три́дцять ро́ків."
+   ],
+   "e": "Reprends le mot de la question : їй."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Mon père est ingénieur. »",
+   "rep": [
+    "Мій тато інженер",
+    "Мій батько інженер"
+   ],
+   "e": "Entre deux noms, l’écrit soigné met un tiret : Мій та́то — інжене́р."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Мені́ два́дцять ро́ків.",
+   "rep": [
+    "Мені двадцять років"
+   ],
+   "fr": "j’ai vingt ans",
+   "e": "Два́дцять finit par ь."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "лікарка",
+   "fr": "médecin (une femme)",
+   "e": "Le л part d’un petit crochet, le р descend."
+  }
+ ],
+ "date": "2026-03-06",
+ "version": 1
+}

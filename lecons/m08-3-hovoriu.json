@@ -1,0 +1,312 @@
+{
+ "id": "m08-3-hovoriu",
+ "module": "8. Le présent",
+ "titre": "Говорю́ : les six personnes",
+ "but": "Conjuguer les verbes du modèle говори́ти.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Beaucoup de verbes en -ити ont une autre série de fins, avec и : c’est la 2e conjugaison. Чита́ти et працюва́ти sont de la 1re."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "",
+    "Fin",
+    "говори́ти, parler",
+    "вчи́ти, apprendre"
+   ],
+   "l": [
+    [
+     "я",
+     "-ю, -у",
+     "говор**ю́**",
+     "вч**у**"
+    ],
+    [
+     "ти",
+     "-иш",
+     "гово́р**иш**",
+     "вч**иш**"
+    ],
+    [
+     "він, вона́",
+     "-ить",
+     "гово́р**ить**",
+     "вч**ить**"
+    ],
+    [
+     "ми",
+     "-имо",
+     "гово́р**имо**",
+     "вч**имо́**"
+    ],
+    [
+     "ви",
+     "-ите",
+     "гово́р**ите**",
+     "вч**ите́**"
+    ],
+    [
+     "вони́",
+     "-ять, -ать",
+     "гово́р**ять**",
+     "вч**ать**"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Après ж, ч, ш, щ, on écrit -у et -ать, parce que ю et я ne suivent jamais ces lettres dans une fin de verbe."
+  },
+  {
+   "t": "arbre",
+   "q": "Comment finit la forme de ти ?",
+   "l": [
+    [
+     "-єш, comme чита́єш",
+     "вони́ чита́ють",
+     "1re conjugaison"
+    ],
+    [
+     "-иш, comme гово́риш",
+     "вони́ гово́рять",
+     "2e conjugaison"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "говори́ти",
+     "parler"
+    ],
+    [
+     "вчи́ти",
+     "apprendre"
+    ],
+    [
+     "дзвони́ти",
+     "appeler, téléphoner"
+    ],
+    [
+     "кури́ти",
+     "fumer"
+    ],
+    [
+     "украї́нською",
+     "en ukrainien"
+    ],
+    [
+     "францу́зькою",
+     "en français"
+    ],
+    [
+     "тро́хи",
+     "un peu"
+    ],
+    [
+     "пові́льно",
+     "lentement"
+    ],
+    [
+     "вдо́ма",
+     "à la maison"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Deux fautes : гово́рю et говоре́ш. L’accent est sur la fin avec я seulement : говорю́, puis гово́риш, гово́рить. Дзвони́ти et кури́ти font pareil : дзвоню́, дзво́ниш ; курю́, ку́риш."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Apprends chaque verbe par deux formes : говорю́, гово́риш. Я te donne l’accent de départ, ти te donne la conjugaison et l’accent des autres."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Ivan",
+     "m",
+     "Ти гово́риш украї́нською?",
+     "Tu parles ukrainien ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Тро́хи. Я вчу слова́.",
+     "Un peu. J’apprends des mots."
+    ],
+    [
+     "Ivan",
+     "m",
+     "Ти до́бре гово́риш!",
+     "Tu parles bien !"
+    ],
+    [
+     "Luc",
+     "m",
+     "Дя́кую! А вдо́ма ви гово́рите украї́нською?",
+     "Merci ! Et à la maison, vous parlez ukrainien ?"
+    ],
+    [
+     "Ivan",
+     "m",
+     "Так. Ма́ма й та́то гово́рять ще й францу́зькою.",
+     "Oui. Papa et maman parlent aussi français."
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À lire à la main"
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Я говорю́ украї́нською",
+    "Вони́ вчать слова́"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Conjugue говори́ти avec ти.",
+   "rep": [
+    "говориш",
+    "ти говориш"
+   ],
+   "e": "2e conjugaison : -иш."
+  },
+  {
+   "t": "choix",
+   "q": "« Ils parlent. »",
+   "r": [
+    "Вони́ гово́рять.",
+    "Вони́ гово́рють.",
+    "Вони́ гово́рить.",
+    "Вони́ гово́римо."
+   ],
+   "e": "2e conjugaison : -ять. -ють appartient à la 1re."
+  },
+  {
+   "t": "choix",
+   "q": "Où tombe l’accent ?",
+   "r": [
+    "говорю́, гово́риш",
+    "гово́рю, гово́риш",
+    "говорю́, говори́ш",
+    "гово́рю, говори́ш"
+   ],
+   "e": "Sur la fin avec я, puis il recule."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Ви гово́рите.",
+   "r": [
+    "Vous parlez.",
+    "Nous parlons.",
+    "Ils parlent.",
+    "Il parle."
+   ],
+   "e": "-ите : ви."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « J’apprends les mots. »",
+   "rep": [
+    "Я вчу слова",
+    "Вчу слова",
+    "Я вивчаю слова",
+    "Вивчаю слова"
+   ],
+   "e": "Après ч : -у, jamais -ю."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Вона́ ___ францу́зькою. (говори́ти)",
+   "rep": [
+    "говорить"
+   ],
+   "e": "Вона́ prend -ить."
+  },
+  {
+   "t": "choix",
+   "q": "Кури́ти : ти ку́риш. Et вони́ ?",
+   "r": [
+    "ку́рять",
+    "ку́рють",
+    "ку́руть",
+    "ку́рить"
+   ],
+   "e": "Ти en -иш annonce вони́ en -ять."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Tu parles un peu français. »",
+   "rep": [
+    "Ти трохи говориш французькою",
+    "Ти говориш трохи французькою",
+    "Ти говориш французькою трохи",
+    "Ти трохи французькою говориш"
+   ],
+   "e": "La langue se dit en un mot : францу́зькою."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : Вони́ ___ слова́.",
+   "r": [
+    "вчать",
+    "вчять",
+    "вчуть",
+    "вчить"
+   ],
+   "e": "Après ч : -ать, jamais -ять."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Nous parlons ukrainien. »",
+   "rep": [
+    "Ми говоримо українською",
+    "Говоримо українською",
+    "Ми говоримо українською мовою",
+    "Ми українською говоримо",
+    "Ми розмовляємо українською",
+    "Розмовляємо українською"
+   ],
+   "e": "Ми prend -имо."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "говорять",
+   "fr": "ils parlent",
+   "e": "Р descend sous la ligne, я a sa boucle à gauche."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Ти гово́риш пові́льно.",
+   "rep": [
+    "Ти говориш повільно"
+   ],
+   "fr": "tu parles lentement",
+   "e": "Пові́льно a un ь après л."
+  }
+ ],
+ "date": "2026-02-19",
+ "version": 1
+}

@@ -1,8 +1,8 @@
 {
  "id": "005-present",
- "date": "2027-01-04",
- "titre": "Conjuguer au présent",
- "but": "Former le présent des verbes courants et dire ce qu’on aime.",
+ "date": "2026-02-26",
+ "titre": "Bilan : conjuguer au présent",
+ "but": "Tout le module en une fiche. À faire quand les leçons courtes sont acquises.",
  "cours": [
   {
    "t": "titre",
@@ -382,6 +382,22 @@
     "Що ти ро́биш?",
     "Я не зна́ю"
    ]
+  },
+  {
+   "t": "titre",
+   "x": "À voix haute"
+  },
+  {
+   "t": "texte",
+   "x": "L’appli ne t’entend pas : fais cette partie seul à voix haute, puis avec ton amie."
+  },
+  {
+   "t": "texte",
+   "x": "Raconte ta journée au présent en huit phrases : au moins six verbes différents, un verbe en -ся, щодня́, ча́сто et ніко́ли не."
+  },
+  {
+   "t": "texte",
+   "x": "Pose à ton amie six questions, une avec chacun de ces mots : що, де, куди́, зві́дки, коли́, чому́. Puis réponds toi-même à chacune."
   }
  ],
  "test": [
@@ -508,6 +524,6 @@
    "e": "т est arrondi en haut, ш est arrondi en bas."
   }
  ],
- "module": "Anciennes leçons, à garder pour la suite",
- "version": 4
+ "module": "8. Le présent",
+ "version": 5
 }

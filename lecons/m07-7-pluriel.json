@@ -1,0 +1,337 @@
+{
+ "id": "m07-7-pluriel",
+ "module": "7. Le genre et l’accord",
+ "titre": "Le pluriel des noms",
+ "but": "Mettre un nom courant au pluriel.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "La dernière lettre décide encore, à quelques mots près. Le neutre a sa propre fin."
+  },
+  {
+   "t": "arbre",
+   "q": "Comment finit le nom ?",
+   "l": [
+    [
+     "une consonne, ou -а",
+     "телефо́ни, кни́ги",
+     "-и"
+    ],
+    [
+     "-ь, -й, -я, ou bien ж, ч, ш, щ, même suivis de -а",
+     "пісні́, ключі́",
+     "-і, et -ї après une voyelle"
+    ],
+    [
+     "-о ou -е",
+     "ві́кна, моря́",
+     "-о devient -а, -е devient -я"
+    ]
+   ]
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "телефо́н",
+     "телефо́н**и**",
+     "consonne : -и"
+    ],
+    [
+     "кни́г**а**",
+     "кни́г**и**",
+     "-а : -и"
+    ],
+    [
+     "пі́сн**я**",
+     "пісн**і́**",
+     "-я : -і"
+    ],
+    [
+     "ключ",
+     "ключ**і́**",
+     "ч : -і"
+    ],
+    [
+     "музе́**й**",
+     "музе́**ї**",
+     "-й : -ї"
+    ],
+    [
+     "мі́ст**о**",
+     "міст**а́**",
+     "-о : -а"
+    ],
+    [
+     "мо́р**е**",
+     "мор**я́**",
+     "-е : -я"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Dans quelques noms courts, і devient о ou е quand on ajoute une fin. D’autres le gardent : ліс, ліси́ (forêt). L’accent aussi peut bouger."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "ст**і**л",
+     "ст**о**ли́",
+     "і : о"
+    ],
+    [
+     "р**і**к",
+     "р**о́**ки",
+     "і : о"
+    ],
+    [
+     "н**і**ч",
+     "н**о́**чі",
+     "і : о"
+    ],
+    [
+     "р**і**ч",
+     "р**е́**чі",
+     "і : е"
+    ],
+    [
+     "д**е**нь",
+     "дні",
+     "е tombe"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "друг, дру́зі",
+     "ami, amis"
+    ],
+    [
+     "люди́на, лю́ди",
+     "personne, gens"
+    ],
+    [
+     "дити́на, ді́ти",
+     "enfant, enfants"
+    ],
+    [
+     "кни́жка, книжки́",
+     "livre, livres"
+    ],
+    [
+     "зо́шит, зо́шити",
+     "cahier, cahiers"
+    ],
+    [
+     "вікно́, ві́кна",
+     "fenêtre, fenêtres"
+    ],
+    [
+     "музе́й, музе́ї",
+     "musée, musées"
+    ],
+    [
+     "рік, ро́ки",
+     "an, ans"
+    ],
+    [
+     "фо́то, фо́то",
+     "photo, photos"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Ne dis ni дру́ги ni сті́ли : dis дру́зі et столи́. « Les gens » se dit лю́ди. Люди́ни n’est pas un pluriel."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Ajoute la fin, puis vérifie le і des noms courts : стіл, столи́ ; рік, ро́ки ; ніч, но́чі. Дру́зі, лю́ди, ді́ти : récite-les comme trois mots à part."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Це твої́ ре́чі?",
+     "Ce sont tes affaires ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Так. Тут книжки́, а там зо́шити.",
+     "Oui. Ici les livres, et là-bas les cahiers."
+    ],
+    [
+     "Luc",
+     "m",
+     "А де ключі́?",
+     "Et où sont les clés ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Ось. А це мої́ фо́то.",
+     "Les voilà. Et ça, ce sont mes photos."
+    ],
+    [
+     "Luc",
+     "m",
+     "Хто це?",
+     "Qui est-ce ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Це мої́ дру́зі, Іва́н і Окса́на.",
+     "Ce sont mes amis, Ivan et Oksana."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "дру́зі, лю́ди, ді́ти",
+    "Де ключі́?"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Mets au pluriel : телефо́н.",
+   "rep": [
+    "телефони"
+   ],
+   "e": "Consonne dure : -и."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets au pluriel : друг.",
+   "rep": [
+    "друзі"
+   ],
+   "e": "Un mot à part : г devient з. Дру́ги est une faute."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets au pluriel : стіл.",
+   "rep": [
+    "столи"
+   ],
+   "e": "On ajoute -и, et і devient о."
+  },
+  {
+   "t": "choix",
+   "q": "Le pluriel de люди́на (une personne) est…",
+   "r": [
+    "лю́ди",
+    "люди́ни",
+    "лю́ді",
+    "людя́"
+   ],
+   "e": "Лю́ди : les gens. À apprendre tel quel."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets au pluriel : ключ.",
+   "rep": [
+    "ключі"
+   ],
+   "e": "Après ч : -і."
+  },
+  {
+   "t": "choix",
+   "q": "Le pluriel de ніч est…",
+   "r": [
+    "но́чі",
+    "ні́чі",
+    "но́чи",
+    "ні́чи"
+   ],
+   "e": "І devient о, et ч demande -і."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets au pluriel : мі́сто.",
+   "rep": [
+    "міста"
+   ],
+   "e": "Neutre : -о devient -а."
+  },
+  {
+   "t": "choix",
+   "q": "Le pluriel de музе́й est…",
+   "r": [
+    "музе́ї",
+    "музе́йи",
+    "музе́и"
+   ],
+   "e": "-й devient -ї."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "ді́ти",
+   "r": [
+    "des enfants",
+    "des gens",
+    "des amis",
+    "des affaires"
+   ],
+   "e": "Дити́на, ді́ти : enfant, enfants."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Ici les livres, et là-bas les cahiers. »",
+   "rep": [
+    "Тут книжки а там зошити"
+   ],
+   "e": "Кни́жка, книжки́ : l’accent passe à la fin."
+  },
+  {
+   "t": "choix",
+   "q": "Quelle série est juste ?",
+   "r": [
+    "пісні́, дні, ві́кна",
+    "пі́сни, дні, ві́кна",
+    "пісні́, де́ні, ві́кна",
+    "пісні́, дні, вікни́"
+   ],
+   "e": "-я donne -і, день perd son е, le neutre en -о donne -а."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Тут мої́ ре́чі.",
+   "rep": [
+    "Тут мої речі"
+   ],
+   "fr": "mes affaires sont ici",
+   "e": "Річ, ре́чі : і devient е."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "люди",
+   "fr": "gens",
+   "e": "Le ю a un trait relié à un rond, le д descend sous la ligne."
+  }
+ ],
+ "date": "2026-02-14",
+ "version": 1
+}

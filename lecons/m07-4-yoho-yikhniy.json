@@ -1,0 +1,273 @@
+{
+ "id": "m07-4-yoho-yikhniy",
+ "module": "7. Le genre et l’accord",
+ "titre": "Son, sa, leur : його́, її́, ї́хній",
+ "but": "Dire à qui est une chose quand on parle de quelqu’un d’autre.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "« Son livre » ne dit pas si le livre est à un homme ou à une femme. L’ukrainien le dit : його́ s’il est à lui, її́ s’il est à elle. Ces deux mots ne changent jamais."
+  },
+  {
+   "t": "texte",
+   "x": "Ї́хній veut dire « leur ». Ce mot-là s’accorde avec la chose, comme мій."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "",
+    "Masculin",
+    "Féminin",
+    "Neutre"
+   ],
+   "l": [
+    [
+     "à lui",
+     "його́ друг",
+     "його́ су́мка",
+     "його́ мі́сто"
+    ],
+    [
+     "à elle",
+     "її́ друг",
+     "її́ су́мка",
+     "її́ мі́сто"
+    ],
+    [
+     "à eux, à elles",
+     "ї́хн**ій** друг",
+     "ї́хн**я** су́мка",
+     "ї́хн**є** мі́сто"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "його́ по́друга",
+     "son amie (à lui)"
+    ],
+    [
+     "її́ по́друга",
+     "son amie (à elle)"
+    ],
+    [
+     "його́ маши́на",
+     "sa voiture (à lui)"
+    ],
+    [
+     "її́ брат",
+     "son frère (à elle)"
+    ],
+    [
+     "його́ сестра́",
+     "sa sœur (à lui)"
+    ],
+    [
+     "її́ ім’я́",
+     "son prénom (à elle)"
+    ],
+    [
+     "ї́хній соба́ка",
+     "leur chien"
+    ],
+    [
+     "ї́хня кварти́ра",
+     "leur appartement"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Його́ї n’existe pas, même devant un féminin : його́ су́мка. Autre piège : « sa voiture » n’est pas forcément її́. Si la voiture est à Ivan, dis його́ маши́на."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "À chaque « son » ou « sa », demande-toi : à lui ou à elle ? À lui : його́. À elle : її́. Ce sont les mots de Його́ зва́ти et Її́ зва́ти."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Це Окса́на?",
+     "C’est Oksana ?"
+    ],
+    [
+     "Ivan",
+     "m",
+     "Так. А це її́ брат Андрі́й.",
+     "Oui. Et voici son frère Andriy."
+    ],
+    [
+     "Luc",
+     "m",
+     "Це його́ маши́на?",
+     "C’est sa voiture, à lui ?"
+    ],
+    [
+     "Ivan",
+     "m",
+     "Ні, це її́ маши́на.",
+     "Non, c’est sa voiture à elle."
+    ],
+    [
+     "Luc",
+     "m",
+     "А чий це соба́ка?",
+     "Et ce chien, il est à qui ?"
+    ],
+    [
+     "Ivan",
+     "m",
+     "Це ї́хній соба́ка.",
+     "C’est leur chien."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "її́ брат",
+    "його́ маши́на",
+    "ї́хня кварти́ра"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "La voiture est à Olena. « Sa voiture »",
+   "r": [
+    "її́ маши́на",
+    "його́ маши́на",
+    "ї́хня маши́на",
+    "твоя́ маши́на"
+   ],
+   "e": "À elle : її́."
+  },
+  {
+   "t": "choix",
+   "q": "C’est l’amie d’Ivan. « Son amie »",
+   "r": [
+    "його́ по́друга",
+    "її́ по́друга",
+    "його́ї по́друга",
+    "ї́хня по́друга"
+   ],
+   "e": "Ivan est un homme : його́. Le féminin de по́друга n’y change rien."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « son frère ». C’est le frère d’Olena.",
+   "rep": [
+    "її брат"
+   ],
+   "e": "Olena est une femme : її́, même devant брат."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « sa ville ». C’est la ville d’Ivan.",
+   "rep": [
+    "його місто"
+   ],
+   "e": "À lui : його́, qui ne change pas au neutre."
+  },
+  {
+   "t": "choix",
+   "q": "Complète « leur ville » : ___ мі́сто",
+   "r": [
+    "ї́хнє",
+    "ї́хній",
+    "ї́хня"
+   ],
+   "e": "Ї́хній s’accorde : мі́сто est neutre."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « leur appartement ».",
+   "rep": [
+    "їхня квартира",
+    "їх квартира"
+   ],
+   "e": "Кварти́ра est féminin : ї́хня."
+  },
+  {
+   "t": "ordre",
+   "q": "Le sac est à Oksana. Remets dans l’ordre : « C’est son sac. »",
+   "rep": [
+    "Це її сумка"
+   ],
+   "e": "À elle : її́."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "його́ сестра́",
+   "r": [
+    "sa sœur (à lui)",
+    "sa sœur (à elle)",
+    "leur sœur",
+    "ta sœur"
+   ],
+   "e": "Його́ : à lui."
+  },
+  {
+   "t": "choix",
+   "q": "Lequel ne change jamais, quel que soit le nom qui suit ?",
+   "r": [
+    "його́",
+    "мій",
+    "ї́хній",
+    "наш"
+   ],
+   "e": "Мій, ї́хній et наш s’accordent. Його́ et її́ ne bougent pas."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Son prénom est Olena. »",
+   "rep": [
+    "Її ім’я Олена",
+    "Її звати Олена",
+    "Її звуть Олена"
+   ],
+   "e": "Une femme : її́."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "її́ кни́жка",
+   "r": [
+    "її книжка",
+    "його книжка",
+    "їхня книжка",
+    "моя книжка"
+   ],
+   "cursif": true,
+   "e": "Її : deux ї, donc quatre points."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Це його́ маши́на.",
+   "rep": [
+    "Це його машина"
+   ],
+   "fr": "c’est sa voiture (à lui)",
+   "e": "Його́ se dit yo-HO, avec un г soufflé."
+  }
+ ],
+ "date": "2026-02-11",
+ "version": 1
+}

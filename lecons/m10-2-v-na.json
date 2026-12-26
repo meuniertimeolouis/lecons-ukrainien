@@ -1,0 +1,299 @@
+{
+ "id": "m10-2-v-na",
+ "module": "10. La maison et la ville",
+ "titre": "У шко́лі, mais на робо́ті",
+ "but": "Choisir entre в et на, puis entre в et у.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "В ou на ?"
+  },
+  {
+   "t": "texte",
+   "x": "В veut dire « dans » et на « sur ». Pour les lieux, l’usage décide. На va souvent avec un espace ouvert, un service ou un événement."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Avec в, у",
+    "Avec на"
+   ],
+   "l": [
+    [
+     "у шко́лі, à l’école",
+     "на робо́ті, au travail"
+    ],
+    [
+     "в університе́ті, à l’université",
+     "на по́шті, à la poste"
+    ],
+    [
+     "у магази́ні, au magasin",
+     "на ри́нку, au marché"
+    ],
+    [
+     "у па́рку, au parc",
+     "на ву́лиці, dans la rue"
+    ],
+    [
+     "у кіно́, au cinéma",
+     "на конце́рті, au concert"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "В ou у ? І ou й ?"
+  },
+  {
+   "t": "texte",
+   "x": "Le sens est le même. On choisit pour que ça coule : une voyelle entre deux consonnes, une consonne entre deux voyelles."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Autour",
+    "Forme",
+    "Exemple"
+   ],
+   "l": [
+    [
+     "entre deux consonnes",
+     "у, і",
+     "Він у шко́лі. Іва́н і Люк."
+    ],
+    [
+     "après une voyelle",
+     "в, й",
+     "Вона́ в шко́лі. Оле́на й Іва́н."
+    ],
+    [
+     "devant une voyelle",
+     "в",
+     "Він в університе́ті."
+    ],
+    [
+     "en tête, devant une consonne",
+     "у",
+     "У па́рку га́рно."
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Devant в, ф et dans у Льво́ві, garde у. Ici, l’appli accepte в et у partout où le sens est juste."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Вона́ на робо́ті.",
+     "Elle est au travail."
+    ],
+    [
+     "Я в університе́ті.",
+     "Je suis à l’université."
+    ],
+    [
+     "Ми на конце́рті.",
+     "Nous sommes au concert."
+    ],
+    [
+     "Він на ри́нку.",
+     "Il est au marché."
+    ],
+    [
+     "Я на ву́лиці.",
+     "Je suis dehors, dans la rue."
+    ],
+    [
+     "У па́рку га́рно.",
+     "C’est beau, au parc."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Le français « à » ne t’aide pas : à l’école se dit у шко́лі, à la poste на по́шті, au travail на робо́ті. « Dans la rue » se dit на ву́лиці."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Apprends le lieu avec sa préposition, comme un seul mot : на робо́ті, у шко́лі."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Приві́т! Ти на робо́ті?",
+     "Salut ! Tu es au travail ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Ні, я на ри́нку. А ти?",
+     "Non, je suis au marché. Et toi ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Я в університе́ті.",
+     "Je suis à l’université."
+    ],
+    [
+     "Olena",
+     "f",
+     "А Іва́н і Окса́на?",
+     "Et Ivan et Oksana ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Вони́ в па́рку.",
+     "Ils sont au parc."
+    ],
+    [
+     "Olena",
+     "f",
+     "У па́рку за́раз га́рно!",
+     "C’est beau au parc, en ce moment !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Вона́ на робо́ті",
+    "Я в університе́ті",
+    "на ву́лиці"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Écris « Elle est au travail. »",
+   "rep": [
+    "Вона на роботі"
+   ],
+   "e": "Робо́та va avec на."
+  },
+  {
+   "t": "choix",
+   "q": "« Il est à la poste. »",
+   "r": [
+    "Він на по́шті.",
+    "Він у по́шті.",
+    "Він на по́шту.",
+    "Він в по́шта."
+   ],
+   "e": "По́шта va avec на, et la position demande -і."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets le mot à la bonne forme : Ми в ___. (парк)",
+   "rep": [
+    "парку"
+   ],
+   "e": "Masculin en -к : -у."
+  },
+  {
+   "t": "choix",
+   "q": "Quelle phrase est juste et coule bien ?",
+   "r": [
+    "Він у шко́лі.",
+    "Він в шко́лі.",
+    "Він на шко́лі.",
+    "Він у шко́лу."
+   ],
+   "e": "Entre deux consonnes : у. Він в шко́лі se comprend, mais accroche."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec в ou на : Люк ___ вокза́лі. (la gare est un lieu en на)",
+   "rep": [
+    "на"
+   ],
+   "e": "Comme на по́шті : на вокза́лі."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec в ou на : Вона́ ___ університе́ті.",
+   "rep": [
+    "в",
+    "у"
+   ],
+   "e": "Une école, une université : в."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Вони́ на конце́рті.",
+   "r": [
+    "Ils sont au concert.",
+    "Elle est au concert.",
+    "Ils sont au marché.",
+    "Ils sont au travail."
+   ],
+   "e": "Un événement : на."
+  },
+  {
+   "t": "choix",
+   "q": "« Olena et Ivan » : que mets-tu entre les deux noms pour que ça coule ?",
+   "r": [
+    "й",
+    "в",
+    "у",
+    "не"
+   ],
+   "e": "Entre deux voyelles : й. І est compris aussi. В et у veulent dire « dans »."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Ivan et Oksana sont au parc. »",
+   "rep": [
+    "Іван і Оксана в парку",
+    "Оксана і Іван в парку",
+    "В парку Іван і Оксана",
+    "В парку Оксана і Іван"
+   ],
+   "e": "І entre Іва́н et Окса́на, в après une voyelle."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Je suis à l’université. »",
+   "rep": [
+    "Я в університеті",
+    "Я у університеті",
+    "в університеті",
+    "у університеті"
+   ],
+   "e": "Devant une voyelle, в."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Оле́на на ри́нку.",
+   "rep": [
+    "Олена на ринку"
+   ],
+   "fr": "Olena est au marché",
+   "e": "Ри́нок perd son о : ри́нку."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "вулиця",
+   "fr": "rue",
+   "e": "В monte, у descend, ц a une petite queue."
+  }
+ ],
+ "date": "2026-03-09",
+ "version": 1
+}

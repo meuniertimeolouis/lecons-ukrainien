@@ -1,0 +1,280 @@
+{
+ "id": "m09-1-simia",
+ "module": "9. Ma famille, ce que j’ai, ce que j’aime",
+ "titre": "La famille : мій та́то, моя́ ма́ма",
+ "but": "Nommer chaque membre de la famille avec le bon possessif.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Dans la famille, le genre suit le sexe. Un homme prend мій, une femme prend моя́. La fin du mot ne compte pas : та́то et дя́дько finissent en -о, ils sont pourtant masculins."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Avec мій",
+    "Avec моя́"
+   ],
+   "l": [
+    [
+     "та́то, papa",
+     "ма́ма, maman"
+    ],
+    [
+     "брат, frère",
+     "сестра́, sœur"
+    ],
+    [
+     "син, fils",
+     "до́нька, fille"
+    ],
+    [
+     "діду́сь, grand-père",
+     "бабу́ся, grand-mère"
+    ],
+    [
+     "дя́дько, oncle",
+     "ті́тка, tante"
+    ],
+    [
+     "чолові́к, mari",
+     "дружи́на, épouse"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Les deux parents ensemble : мої́ батьки́, au pluriel. Чолові́к veut aussi dire « homme »."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "сім’я́",
+     "la famille"
+    ],
+    [
+     "мої́ батьки́",
+     "mes parents"
+    ],
+    [
+     "ста́рший брат",
+     "grand frère"
+    ],
+    [
+     "моло́дша сестра́",
+     "petite sœur"
+    ],
+    [
+     "Це твоя́ сестра́?",
+     "C’est ta sœur ?"
+    ],
+    [
+     "Це її́ чолові́к.",
+     "C’est son mari."
+    ],
+    [
+     "мій хло́пець",
+     "mon petit ami"
+    ],
+    [
+     "моя́ ді́вчина",
+     "ma petite amie"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Моя́ та́то est une faute : dis мій та́то. Autre piège : ді́вчина veut dire « jeune fille », mais моя́ ді́вчина veut dire « ma petite amie ». Pour une amie, dis моя́ по́друга."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Apprends chaque membre d’un bloc avec son possessif : мій дя́дько, моя́ ті́тка."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Оле́но, хто це?",
+     "Olena, qui est-ce ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Це мої́ батьки́. А це моя́ бабу́ся.",
+     "Ce sont mes parents. Et là, c’est ma grand-mère."
+    ],
+    [
+     "Luc",
+     "m",
+     "А це твій ста́рший брат?",
+     "Et là, c’est ton grand frère ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Ні, це мій дя́дько Петро́!",
+     "Non, c’est mon oncle Petro !"
+    ],
+    [
+     "Luc",
+     "m",
+     "А хто ця ді́вчина?",
+     "Et qui est cette jeune fille ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Це моя́ моло́дша сестра́.",
+     "C’est ma petite sœur."
+    ],
+    [
+     "Luc",
+     "m",
+     "Га́рне фо́то!",
+     "Belle photo !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Це мій та́то",
+    "моя́ моло́дша сестра́",
+    "мої́ батьки́"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Complète : Це ___ та́то.",
+   "r": [
+    "мій",
+    "моя́",
+    "моє́",
+    "мої́"
+   ],
+   "e": "Ton père est un homme : мій, malgré le -о final."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « ma grand-mère ».",
+   "rep": [
+    "моя бабуся"
+   ],
+   "e": "Une femme : моя́."
+  },
+  {
+   "t": "choix",
+   "q": "Quels mots prennent tous мій ?",
+   "r": [
+    "та́то, дя́дько, діду́сь",
+    "та́то, ті́тка, діду́сь",
+    "ма́ма, дя́дько, брат",
+    "син, до́нька, чолові́к"
+   ],
+   "e": "Papa, oncle, grand-père : trois hommes. Ailleurs, une femme s’est glissée."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Це моя́ ті́тка.",
+   "r": [
+    "C’est ma tante.",
+    "C’est mon oncle.",
+    "C’est ma fille.",
+    "C’est ma grand-mère."
+   ],
+   "e": "Ті́тка : la tante. Дя́дько : l’oncle."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « C’est mon oncle. »",
+   "rep": [
+    "Це мій дядько",
+    "Він мій дядько"
+   ],
+   "e": "Дя́дько finit en -о, mais c’est un homme : мій."
+  },
+  {
+   "t": "choix",
+   "q": "Tu présentes une amie. Vous n’êtes pas en couple.",
+   "r": [
+    "Це моя́ по́друга.",
+    "Це моя́ ді́вчина.",
+    "Це моя́ дружи́на.",
+    "Це мій по́друга."
+   ],
+   "e": "Моя́ ді́вчина annonce un couple, моя́ дружи́на un mariage."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « mes parents ».",
+   "rep": [
+    "мої батьки"
+   ],
+   "e": "Deux personnes : le pluriel мої́."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Це її́ чолові́к.",
+   "r": [
+    "C’est son mari.",
+    "C’est sa femme.",
+    "C’est son fils.",
+    "C’est mon mari."
+   ],
+   "e": "Її́ : à elle. Чолові́к, avec un possessif : le mari."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « C’est ma petite sœur. »",
+   "rep": [
+    "Це моя молодша сестра"
+   ],
+   "e": "Le possessif, l’adjectif, le nom : trois féminins."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « C’est ta fille ? » (à un ami, la fille est son enfant)",
+   "rep": [
+    "Це твоя донька",
+    "Чи це твоя донька",
+    "Це твоя дочка",
+    "Чи це твоя дочка"
+   ],
+   "e": "До́нька : la fille de quelqu’un. Ді́вчина : une jeune fille."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "дідусь",
+   "fr": "grand-père",
+   "e": "Les deux д et le у descendent. Le ь final est petit."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Це мій ста́рший брат.",
+   "rep": [
+    "Це мій старший брат"
+   ],
+   "fr": "c’est mon grand frère",
+   "e": "Мій et ста́рший finissent tous deux par й."
+  }
+ ],
+ "date": "2026-02-27",
+ "version": 1
+}

@@ -1,0 +1,318 @@
+{
+ "id": "m09-2-u-mene-ye",
+ "module": "9. Ma famille, ce que j’ai, ce que j’aime",
+ "titre": "Avoir : у ме́не є",
+ "but": "Dire ce qu’on a, et demander ce que l’autre a.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "decoupe",
+   "fr": "J’ai un frère.",
+   "l": [
+    [
+     "У ме́не",
+     "chez moi"
+    ],
+    [
+     "є",
+     "il y a"
+    ],
+    [
+     "брат",
+     "un frère"
+    ]
+   ],
+   "son": "У ме́не є брат."
+  },
+  {
+   "t": "texte",
+   "x": "On ne dit pas qui possède, mais chez qui la chose se trouve. Є ne change jamais. Ce que tu as est le sujet : il garde la forme du dictionnaire."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Qui",
+    "Chez qui",
+    "Exemple"
+   ],
+   "l": [
+    [
+     "я",
+     "у ме́не",
+     "У ме́не є брат."
+    ],
+    [
+     "ти",
+     "у те́бе",
+     "У те́бе є кіт?"
+    ],
+    [
+     "він",
+     "у ньо́го",
+     "У ньо́го є маши́на."
+    ],
+    [
+     "вона́",
+     "у не́ї",
+     "У не́ї є сестра́."
+    ],
+    [
+     "ми",
+     "у нас",
+     "У нас є час."
+    ],
+    [
+     "ви",
+     "у вас",
+     "У вас є ді́ти?"
+    ],
+    [
+     "вони́",
+     "у них",
+     "У них є син."
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Quand tu décris au lieu d’annoncer, є tombe : У ме́не вели́ка сім’я́, « j’ai une grande famille »."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "У ме́не є соба́ка.",
+     "J’ai un chien."
+    ],
+    [
+     "У те́бе є кіт?",
+     "Tu as un chat ?"
+    ],
+    [
+     "У ньо́го є маши́на.",
+     "Il a une voiture."
+    ],
+    [
+     "У не́ї є сестра́.",
+     "Elle a une sœur."
+    ],
+    [
+     "У нас є час.",
+     "Nous avons le temps."
+    ],
+    [
+     "У вас є ді́ти?",
+     "Vous avez des enfants ?"
+    ],
+    [
+     "Так, є.",
+     "Oui, j’en ai."
+    ],
+    [
+     "Ні, нема́є.",
+     "Non, je n’en ai pas."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Ne commence pas par я : Я є брат ne veut pas dire « j’ai un frère ». Autre faute : У його́ є маши́на. Après у, « lui », « elle » et « eux » prennent un н : у ньо́го, у не́ї, у них."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Pense « chez moi il y a » avant d’ouvrir la bouche. У devant його́, її́, їх ? Un н apparaît."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "У те́бе є брат чи сестра́?",
+     "Tu as un frère ou une sœur ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "У ме́не є брат. А в те́бе?",
+     "J’ai un frère. Et toi ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "У ме́не є моло́дша сестра́. У не́ї є соба́ка.",
+     "J’ai une petite sœur. Elle a un chien."
+    ],
+    [
+     "Olena",
+     "f",
+     "А в нас є кіт.",
+     "Et nous, nous avons un chat."
+    ],
+    [
+     "Luc",
+     "m",
+     "У те́бе є фо́то?",
+     "Tu as une photo ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Так, є!",
+     "Oui !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "У ме́не є брат",
+    "У не́ї є кіт",
+    "У вас є ді́ти?"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Écris « J’ai un frère. »",
+   "rep": [
+    "У мене є брат",
+    "В мене є брат",
+    "Є в мене брат",
+    "Є у мене брат",
+    "Я маю брата",
+    "Маю брата"
+   ],
+   "e": "Chez moi il y a un frère."
+  },
+  {
+   "t": "choix",
+   "q": "« Ils ont un fils. »",
+   "r": [
+    "У них є син.",
+    "У їх є син.",
+    "Вони́ є син.",
+    "Їм є син."
+   ],
+   "e": "Après у, їх devient них."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : У ___ є маши́на. (він)",
+   "rep": [
+    "нього"
+   ],
+   "e": "Він, його́, et après у : ньо́го."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Tu as un chien ? »",
+   "rep": [
+    "У тебе є собака",
+    "В тебе є собака",
+    "Чи у тебе є собака",
+    "Чи в тебе є собака",
+    "Чи є у тебе собака",
+    "Чи є в тебе собака",
+    "Є у тебе собака",
+    "Є в тебе собака",
+    "Ти маєш собаку",
+    "Маєш собаку",
+    "Чи ти маєш собаку",
+    "Чи маєш ти собаку"
+   ],
+   "e": "La phrase garde son ordre, la voix monte."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "У ньо́го є маши́на.",
+   "r": [
+    "Il a une voiture.",
+    "Elle a une voiture.",
+    "J’ai une voiture.",
+    "Ils ont une voiture."
+   ],
+   "e": "У ньо́го : chez lui."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Nous avons le temps. »",
+   "rep": [
+    "У нас є час",
+    "Є у нас час",
+    "Час у нас є",
+    "У нас час є"
+   ],
+   "e": "Chez nous il y a du temps."
+  },
+  {
+   "t": "choix",
+   "q": "Un inconnu demande : У вас є ді́ти? Tu n’en as pas.",
+   "r": [
+    "Ні, нема́є.",
+    "Не, нема́є.",
+    "Ні, не є.",
+    "Так, є."
+   ],
+   "e": "Нема́є est le contraire de є. La réponse s’ouvre par ні."
+  },
+  {
+   "t": "choix",
+   "q": "« J’ai une sœur. »",
+   "r": [
+    "У ме́не є сестра́.",
+    "Я є сестра́.",
+    "Мені́ є сестра́.",
+    "У ме́не є сестру́."
+   ],
+   "e": "Сестра́ est le sujet de є : forme du dictionnaire."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Elle a un chat. »",
+   "rep": [
+    "У неї є кіт",
+    "В неї є кіт",
+    "Є в неї кіт",
+    "Є у неї кіт",
+    "Вона має кота"
+   ],
+   "e": "Вона́, її́, et après у : не́ї."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "У не́ї є кіт.",
+   "r": [
+    "У неї є кіт.",
+    "У нього є кіт.",
+    "У неї є син.",
+    "У мене є кіт."
+   ],
+   "cursif": true,
+   "e": "Не́ї finit par ї, avec ses deux points."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "У те́бе є брат?",
+   "rep": [
+    "У тебе є брат"
+   ],
+   "fr": "tu as un frère ?",
+   "e": "Є est un mot à part : quatre mots en tout."
+  }
+ ],
+ "date": "2026-02-28",
+ "version": 1
+}

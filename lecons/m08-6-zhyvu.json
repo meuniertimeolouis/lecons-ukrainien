@@ -1,0 +1,345 @@
+{
+ "id": "m08-6-zhyvu",
+ "module": "8. Le présent",
+ "titre": "Six verbes à part : живу́, іду́, ї́ду, п’ю, сплю, їм",
+ "but": "Savoir par cœur six verbes de tous les jours.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "L’infinitif ne laisse pas deviner ces six présents. Les fins, elles, sont presque toutes connues. Seul ї́сти a des fins bien à lui."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "",
+    "жи́ти, vivre",
+    "іти́, aller à pied",
+    "ї́хати, aller en véhicule"
+   ],
+   "l": [
+    [
+     "я",
+     "живу́",
+     "іду́",
+     "ї́ду"
+    ],
+    [
+     "ти",
+     "живе́ш",
+     "іде́ш",
+     "ї́деш"
+    ],
+    [
+     "він, вона́",
+     "живе́",
+     "іде́",
+     "ї́де"
+    ],
+    [
+     "ми",
+     "живемо́",
+     "ідемо́",
+     "ї́демо"
+    ],
+    [
+     "ви",
+     "живете́",
+     "ідете́",
+     "ї́дете"
+    ],
+    [
+     "вони́",
+     "живу́ть",
+     "іду́ть",
+     "ї́дуть"
+    ]
+   ]
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "",
+    "пи́ти, boire",
+    "спа́ти, dormir",
+    "ї́сти, manger"
+   ],
+   "l": [
+    [
+     "я",
+     "п’ю",
+     "сплю",
+     "їм"
+    ],
+    [
+     "ти",
+     "п’єш",
+     "спиш",
+     "їси́"
+    ],
+    [
+     "він, вона́",
+     "п’є",
+     "спить",
+     "їсть"
+    ],
+    [
+     "ми",
+     "п’ємо́",
+     "спимо́",
+     "їмо́"
+    ],
+    [
+     "ви",
+     "п’єте́",
+     "спите́",
+     "їсте́"
+    ],
+    [
+     "вони́",
+     "п’ють",
+     "сплять",
+     "їдя́ть"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Après une voyelle, і devient souvent й : я йду, ти йдеш. Les deux formes sont justes."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "жи́ти",
+     "vivre, habiter"
+    ],
+    [
+     "іти́",
+     "aller à pied"
+    ],
+    [
+     "ї́хати",
+     "aller en véhicule"
+    ],
+    [
+     "пи́ти",
+     "boire"
+    ],
+    [
+     "спа́ти",
+     "dormir"
+    ],
+    [
+     "ї́сти",
+     "manger"
+    ],
+    [
+     "додо́му",
+     "à la maison (on y va)"
+    ],
+    [
+     "ще",
+     "encore"
+    ],
+    [
+     "суп",
+     "de la soupe"
+    ],
+    [
+     "Іду́!",
+     "J’arrive !"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Жию́ est une faute : dis живу́. Я їсть aussi : dis Я їм. N’oublie pas l’apostrophe de п’ю. Et ne mélange pas їм (je mange) avec ї́ду (je vais en véhicule)."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Récite les six paires chaque matin pendant une semaine : живу́, живе́ш ; іду́, іде́ш ; ї́ду, ї́деш ; п’ю, п’єш ; сплю, спиш ; їм, їси́."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Лю́ку, куди́ ти йдеш?",
+     "Luc, où vas-tu ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Додо́му. Хо́чу ї́сти й спа́ти.",
+     "À la maison. Je veux manger et dormir."
+    ],
+    [
+     "Olena",
+     "f",
+     "А ми їмо́ борщ!",
+     "Nous, on mange du borchtch !"
+    ],
+    [
+     "Luc",
+     "m",
+     "Іва́н теж їсть?",
+     "Ivan mange aussi ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Ні, він ще спить.",
+     "Non, il dort encore."
+    ],
+    [
+     "Luc",
+     "m",
+     "До́бре, я вже йду!",
+     "D’accord, j’arrive !"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À lire à la main"
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Я п’ю чай",
+    "Вони́ їдя́ть борщ",
+    "Він ще спить"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Conjugue пи́ти avec я.",
+   "rep": [
+    "п’ю",
+    "я п’ю"
+   ],
+   "e": "Le и disparaît, l’apostrophe sépare п de ю."
+  },
+  {
+   "t": "choix",
+   "q": "« Je mange. »",
+   "r": [
+    "Я їм.",
+    "Я їсть.",
+    "Я їси́.",
+    "Я ї́ду."
+   ],
+   "e": "Їм, їси́, їсть. Ї́ду vient de ї́хати."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Де вони́ ___? (жи́ти)",
+   "rep": [
+    "живуть"
+   ],
+   "e": "Живу́, живе́ш, живу́ть : le в est là partout."
+  },
+  {
+   "t": "choix",
+   "q": "Tu rentres en bus. Que dis-tu ?",
+   "r": [
+    "Я ї́ду додо́му.",
+    "Я йду додо́му.",
+    "Я їм додо́му.",
+    "Я живу́ додо́му."
+   ],
+   "e": "En véhicule : ї́хати. À pied : іти́."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Вони́ їдя́ть.",
+   "r": [
+    "Ils mangent.",
+    "Ils vont en véhicule.",
+    "Il mange.",
+    "Ils boivent."
+   ],
+   "e": "Їдя́ть, avec la fin accentuée : ї́сти. Ї́дуть viendrait de ї́хати."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Tu dors ? »",
+   "rep": [
+    "Ти спиш",
+    "Спиш",
+    "Чи ти спиш"
+   ],
+   "e": "Сплю, спиш : 2e conjugaison."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Nous buvons du thé. »",
+   "rep": [
+    "Ми п’ємо чай",
+    "П’ємо чай"
+   ],
+   "e": "Ми п’ємо́, avec l’apostrophe."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : Ти ___ суп?",
+   "r": [
+    "їси́",
+    "їсть",
+    "ї́деш",
+    "ї́сиш"
+   ],
+   "e": "Ї́сти a ses propres fins : їм, їси́, їсть."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Je rentre à la maison à pied. »",
+   "rep": [
+    "Я йду додому",
+    "Додому я йду"
+   ],
+   "e": "Йду dit déjà « à pied »."
+  },
+  {
+   "t": "saisie",
+   "q": "Conjugue ї́сти avec ми.",
+   "rep": [
+    "їмо",
+    "ми їмо"
+   ],
+   "e": "Їмо́, avec l’accent sur la fin."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "живеш",
+   "fr": "tu habites",
+   "e": "Ж : deux courbes adossées à un trait central. В monte."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Вона́ ще спить.",
+   "rep": [
+    "Вона ще спить"
+   ],
+   "fr": "elle dort encore",
+   "e": "Спить finit par un т mouillé, comme гово́рить : écris le ь."
+  }
+ ],
+ "date": "2026-02-22",
+ "version": 1
+}

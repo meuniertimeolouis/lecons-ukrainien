@@ -1,0 +1,324 @@
+{
+ "id": "m10-1-na-stoli",
+ "module": "10. La maison et la ville",
+ "titre": "Où est-ce ? На столі́, у су́мці",
+ "but": "Dire où se trouve un objet.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "decoupe",
+   "fr": "Le téléphone est sur la table.",
+   "l": [
+    [
+     "Телефо́н",
+     "le téléphone"
+    ],
+    [
+     "на",
+     "sur"
+    ],
+    [
+     "столі́",
+     "la table"
+    ]
+   ],
+   "son": "Телефо́н на столі́."
+  },
+  {
+   "t": "texte",
+   "x": "Pour une position, mets на (sur) ou в, у (dans), puis le nom au locatif. Tu connais ce cas : Я живу́ в Пари́жі. Sa fin est le plus souvent -і."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "ша́ф**а**",
+     "у ша́ф**і**",
+     "-а : -і"
+    ],
+    [
+     "дива́н",
+     "на дива́н**і**",
+     "consonne : + -і"
+    ],
+    [
+     "вікн**о́**",
+     "на вікн**і́**",
+     "-о : -і"
+    ],
+    [
+     "ст**і**л",
+     "на ст**о**л**і́**",
+     "le і du mot devient о"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Devant cette fin -і, trois consonnes changent toujours : к devient ц, г devient з, х devient с. Tu reconnais ainsi un locatif à l’oreille."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "су́м**к**а",
+     "у су́м**ц**і",
+     "к : ц"
+    ],
+    [
+     "кни́**г**а",
+     "у кни́**з**і",
+     "г : з"
+    ],
+    [
+     "по́вер**х**",
+     "на по́вер**с**і",
+     "х : с"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Les masculins en -к et les neutres en -ко prennent le plus souvent -у, et leur к ne bouge pas. Буди́нок, у буди́нку ; лі́жко, на лі́жку."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "на столі́",
+     "sur la table"
+    ],
+    [
+     "на стільці́",
+     "sur la chaise (стіле́ць)"
+    ],
+    [
+     "на лі́жку",
+     "sur le lit"
+    ],
+    [
+     "на дива́ні",
+     "sur le canapé"
+    ],
+    [
+     "у ша́фі",
+     "dans l’armoire"
+    ],
+    [
+     "у су́мці",
+     "dans le sac"
+    ],
+    [
+     "Де моя́ су́мка?",
+     "Où est mon sac ?"
+    ],
+    [
+     "Ось він!",
+     "Le voilà !"
+    ],
+    [
+     "ті́льки",
+     "seulement"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Dans le sac : ni у су́мка, ni у су́мкі. Le nom prend -і, et к devient ц : у су́мці. De même кни́жка, у кни́жці."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Де? Prépare -і. Si tu entends к, г ou х juste avant, change la consonne en même temps."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Оле́но, де мій телефо́н?",
+     "Olena, où est mon téléphone ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "На столі́.",
+     "Sur la table."
+    ],
+    [
+     "Luc",
+     "m",
+     "Ні, на столі́ ті́льки кни́га.",
+     "Non, sur la table il y a seulement un livre."
+    ],
+    [
+     "Olena",
+     "f",
+     "А в су́мці?",
+     "Et dans le sac ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "У су́мці ключі́ й зо́шит.",
+     "Dans le sac, il y a des clés et un cahier."
+    ],
+    [
+     "Olena",
+     "f",
+     "А, ось він! На дива́ні.",
+     "Ah, le voilà ! Sur le canapé."
+    ],
+    [
+     "Luc",
+     "m",
+     "Дя́кую! А де кіт?",
+     "Merci ! Et où est le chat ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "У ша́фі!",
+     "Dans l’armoire !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Телефо́н на столі́",
+    "у су́мці",
+    "Кіт на дива́ні"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Mets le mot à la bonne forme : Зо́шит на ___. (стіл)",
+   "rep": [
+    "столі"
+   ],
+   "e": "Le і du mot devient о, puis -і."
+  },
+  {
+   "t": "choix",
+   "q": "« Les clés sont dans le sac. »",
+   "r": [
+    "Ключі́ в су́мці.",
+    "Ключі́ в су́мкі.",
+    "Ключі́ в су́мка.",
+    "Ключі́ в су́мку."
+   ],
+   "e": "Position : -і, et к devient ц."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets le mot à la bonne forme : Су́мка в ___. (ша́фа)",
+   "rep": [
+    "шафі"
+   ],
+   "e": "-а devient -і."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets le mot à la bonne forme : Фо́то в ___. (кни́га)",
+   "rep": [
+    "книзі"
+   ],
+   "e": "Г devient з devant -і."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Кіт на лі́жку.",
+   "r": [
+    "Le chat est sur le lit.",
+    "Le chat est sous le lit.",
+    "Le chat est dans l’armoire.",
+    "Le chat est sur la table."
+   ],
+   "e": "На : sur. Лі́жко : le lit."
+  },
+  {
+   "t": "choix",
+   "q": "Quel nom garde son к quand on dit « dans » ?",
+   "r": [
+    "буди́нок",
+    "су́мка",
+    "кни́жка",
+    "ру́чка"
+   ],
+   "e": "Masculin en -к : у буди́нку. Les trois autres sont féminins : к devient ц."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets le mot à la bonne forme : Кни́га на ___. (дива́н)",
+   "rep": [
+    "дивані"
+   ],
+   "e": "Consonne : on ajoute -і."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Ton téléphone est sur la table. »",
+   "rep": [
+    "Твій телефон на столі",
+    "На столі твій телефон"
+   ],
+   "e": "Pas de mot pour « est »."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets le mot à la bonne forme : Кіт спить на ___. (лі́жко)",
+   "rep": [
+    "ліжку"
+   ],
+   "e": "Neutre en -ко : -у."
+  },
+  {
+   "t": "choix",
+   "q": "Quelle série est juste ?",
+   "r": [
+    "на столі́, у су́мці",
+    "на стіл, у су́мці",
+    "на столі́, у су́мкі",
+    "на столі́, у су́мка"
+   ],
+   "e": "Стіл, столі́ ; су́мка, су́мці."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "у су́мці",
+   "r": [
+    "у сумці",
+    "у шафі",
+    "у книзі",
+    "у будинку"
+   ],
+   "cursif": true,
+   "e": "Су́мці a un ц, avec sa petite queue."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Кіт на дива́ні.",
+   "rep": [
+    "Кіт на дивані"
+   ],
+   "fr": "le chat est sur le canapé",
+   "e": "Дива́н, puis -і."
+  }
+ ],
+ "date": "2026-03-08",
+ "version": 1
+}

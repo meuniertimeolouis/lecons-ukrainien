@@ -1,0 +1,409 @@
+{
+ "id": "m09-bilan",
+ "module": "9. Ma famille, ce que j’ai, ce que j’aime",
+ "titre": "Bilan du module",
+ "but": "Présenter les siens, dire ce qu’ils ont et ce qu’ils aiment.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "Le complément en une fiche"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "",
+    "Sujet",
+    "Complément"
+   ],
+   "l": [
+    [
+     "chose au féminin",
+     "моя́ нова́ кни́га",
+     "мо**ю́** нов**у́** кни́г**у**"
+    ],
+    [
+     "personne au féminin",
+     "моя́ ста́рша сестра́",
+     "мо**ю́** ста́рш**у** сестр**у́**"
+    ],
+    [
+     "masculin vivant",
+     "мій ста́рший брат",
+     "мо**го́** ста́рш**ого** бра́т**а**"
+    ],
+    [
+     "masculin, chose",
+     "мій нови́й фільм",
+     "мій нови́й фільм"
+    ],
+    [
+     "neutre",
+     "моє́ мі́сто",
+     "моє́ мі́сто"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Les pronoms en une fiche"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Sujet",
+    "Avoir",
+    "Complément",
+    "Âge, goût"
+   ],
+   "l": [
+    [
+     "я",
+     "у ме́не",
+     "мене́",
+     "мені́"
+    ],
+    [
+     "ти",
+     "у те́бе",
+     "тебе́",
+     "тобі́"
+    ],
+    [
+     "він",
+     "у ньо́го",
+     "його́",
+     "йому́"
+    ],
+    [
+     "вона́",
+     "у не́ї",
+     "її́",
+     "їй"
+    ],
+    [
+     "ми",
+     "у нас",
+     "нас",
+     "нам"
+    ],
+    [
+     "ви",
+     "у вас",
+     "вас",
+     "вам"
+    ],
+    [
+     "вони́",
+     "у них",
+     "їх",
+     "їм"
+    ]
+   ]
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Quatre questions : qui a ? у ме́не є. Qui voit qui ? мене́. À qui plaît, quel âge ? мені́. Deux verbes ? Le second en -ти."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "У ме́не є сестра́.",
+     "J’ai une sœur."
+    ],
+    [
+     "Ти зна́єш мого́ бра́та?",
+     "Tu connais mon frère ?"
+    ],
+    [
+     "Він лю́бить готува́ти.",
+     "Il aime cuisiner."
+    ],
+    [
+     "Їй подо́баються ці пісні́.",
+     "Ces chansons lui plaisent."
+    ],
+    [
+     "Ким працю́є твоя́ ма́ма?",
+     "Que fait ta mère dans la vie ?"
+    ],
+    [
+     "Йому́ два́дцять ро́ків.",
+     "Il a 20 ans."
+    ],
+    [
+     "Я їх ду́же люблю́.",
+     "Je les aime beaucoup."
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Лю́ку, це твоя́ сім’я́?",
+     "Luc, c’est ta famille ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так. Це мої́ батьки́, а це моя́ сестра́.",
+     "Oui. Ce sont mes parents, et là, c’est ma sœur."
+    ],
+    [
+     "Olena",
+     "f",
+     "Скі́льки їй ро́ків?",
+     "Quel âge a-t-elle ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Їй два́дцять ро́ків. Вона́ студе́нтка.",
+     "Elle a 20 ans. Elle est étudiante."
+    ],
+    [
+     "Olena",
+     "f",
+     "А ким працю́є твій та́то?",
+     "Et que fait ton père dans la vie ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Він ку́хар. Він лю́бить готува́ти.",
+     "Il est cuisinier. Il aime cuisiner."
+    ],
+    [
+     "Olena",
+     "f",
+     "У вас є кіт?",
+     "Vous avez un chat ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ні, нема́є. А сестра́ хо́че кота́!",
+     "Non. Mais ma sœur en veut un !"
+    ],
+    [
+     "Olena",
+     "f",
+     "Мені́ подо́бається це фо́то. Га́рна сім’я́!",
+     "Cette photo me plaît. Belle famille !"
+    ],
+    [
+     "Luc",
+     "m",
+     "Дя́кую! Я їх ду́же люблю́.",
+     "Merci ! Je les aime beaucoup."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Це моя́ сім’я́",
+    "Ти зна́єш мого́ бра́та?",
+    "Мені́ подо́бається це фо́то"
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À voix haute"
+  },
+  {
+   "t": "texte",
+   "x": "L’appli ne t’entend pas : fais cette partie seul à voix haute, puis avec ton amie."
+  },
+  {
+   "t": "texte",
+   "x": "Présente ta famille pendant une minute : qui est qui, prénom, âge, métier, ce que chacun aime."
+  },
+  {
+   "t": "texte",
+   "x": "Demande à ton amie si elle a un frère, une sœur, un animal. Puis dis-lui quel film et quelle chanson te plaisent."
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Écris « J’ai une sœur. »",
+   "rep": [
+    "У мене є сестра",
+    "В мене є сестра",
+    "Є в мене сестра",
+    "Є у мене сестра",
+    "Я маю сестру",
+    "Маю сестру"
+   ],
+   "e": "Avec у ме́не є, la sœur est sujet : сестра́."
+  },
+  {
+   "t": "choix",
+   "q": "« Elle a un frère. »",
+   "r": [
+    "У не́ї є брат.",
+    "У її́ є брат.",
+    "Вона́ є брат.",
+    "У не́ї є бра́та."
+   ],
+   "e": "Її́ prend un н après у. Брат est sujet."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets le mot à la bonne forme : Я люблю́ ___. (му́зика)",
+   "rep": [
+    "музику"
+   ],
+   "e": "Féminin en -а : -у."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets le prénom à la bonne forme : Ти зна́єш ___? (Іва́н)",
+   "rep": [
+    "Івана"
+   ],
+   "e": "Masculin vivant : + -а."
+  },
+  {
+   "t": "choix",
+   "q": "« Tu connais ma grand-mère ? »",
+   "r": [
+    "Ти зна́єш мою́ бабу́сю?",
+    "Ти зна́єш моя́ бабу́ся?",
+    "Ти зна́єш мою́ бабу́ся?",
+    "Ти зна́єш моя́ бабу́сю?"
+   ],
+   "e": "Les deux mots changent ensemble."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Я її́ зна́ю.",
+   "r": [
+    "Je la connais.",
+    "Je le connais.",
+    "Je les connais.",
+    "Elle me connaît."
+   ],
+   "e": "Її́ : elle, complément."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Elle a 20 ans. »",
+   "rep": [
+    "Їй 20 років",
+    "Їй двадцять років",
+    "Вона має 20 років",
+    "Вона має двадцять років"
+   ],
+   "e": "L’âge est à elle : їй."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Je veux parler ukrainien. »",
+   "rep": [
+    "Я хочу говорити українською",
+    "Я хочу українською говорити",
+    "Українською я хочу говорити"
+   ],
+   "e": "Хо́чу conjugué, говори́ти à l’infinitif."
+  },
+  {
+   "t": "choix",
+   "q": "Un film te plaît. Tu dis…",
+   "r": [
+    "Мені́ подо́бається цей фільм.",
+    "Я коха́ю цей фільм.",
+    "Мені́ подо́бається цього́ фільм.",
+    "Я подо́баюся цей фільм."
+   ],
+   "e": "Коха́ти est réservé à l’amour. Le film est sujet : цей фільм."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : ___ подо́баються ці пісні́. (вони́)",
+   "rep": [
+    "Їм"
+   ],
+   "e": "À eux : їм."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Tu veux un café ? » (à un ami)",
+   "rep": [
+    "Ти хочеш каву",
+    "Хочеш каву",
+    "Чи ти хочеш каву",
+    "Чи хочеш ти каву",
+    "Чи хочеш каву",
+    "Ти хочеш кави",
+    "Хочеш кави",
+    "Чи ти хочеш кави",
+    "Чи хочеш кави"
+   ],
+   "e": "Une chose après хо́чеш : ка́ву."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : Він ба́чить ___ та́та.",
+   "r": [
+    "мого́",
+    "мій",
+    "мою́",
+    "моя́"
+   ],
+   "e": "Та́то est un homme : мого́ та́та."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "Це мої́ батьки́.",
+   "r": [
+    "Це мої батьки.",
+    "Це мої брати.",
+    "Це моя бабуся.",
+    "Це твої батьки."
+   ],
+   "cursif": true,
+   "e": "Батьки́ a un ь et un к avant le и. Брати́ n’en a pas."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Que fait-il dans la vie ? »",
+   "rep": [
+    "Ким він працює",
+    "Ким працює він",
+    "Хто він за професією"
+   ],
+   "e": "Ким porte sur le métier."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Ти зна́єш мого́ бра́та?",
+   "rep": [
+    "Ти знаєш мого брата"
+   ],
+   "fr": "tu connais mon frère ?",
+   "e": "Мого́ s’écrit avec г, comme його́."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "дружина",
+   "fr": "épouse",
+   "e": "Д, р, у descendent. Ж : deux courbes adossées à un trait central."
+  }
+ ],
+ "date": "2026-03-07",
+ "version": 1
+}

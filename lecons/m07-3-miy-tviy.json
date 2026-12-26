@@ -1,0 +1,279 @@
+{
+ "id": "m07-3-miy-tviy",
+ "module": "7. Le genre et l’accord",
+ "titre": "Mon, ton, notre, votre",
+ "but": "Accorder « mon, ton, notre, votre » avec la chose possédée.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "",
+    "Masculin",
+    "Féminin",
+    "Neutre"
+   ],
+   "l": [
+    [
+     "mon, ma",
+     "мій",
+     "мо**я́**",
+     "мо**є́**"
+    ],
+    [
+     "ton, ta",
+     "твій",
+     "тво**я́**",
+     "тво**є́**"
+    ],
+    [
+     "notre",
+     "наш",
+     "на́ш**а**",
+     "на́ш**е**"
+    ],
+    [
+     "votre",
+     "ваш",
+     "ва́ш**а**",
+     "ва́ш**е**"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "La fin suit la chose possédée, jamais la personne qui parle. Luc et Olena disent tous deux моя́ су́мка, parce que су́мка est féminin."
+  },
+  {
+   "t": "texte",
+   "x": "« Ton » ou « votre » dépend de la personne à qui tu parles. Avec ти : твій. Avec ви : ваш. Pour demander « à qui ? », чий s’accorde comme мій : чий, чия́, чиє́."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "мій телефо́н",
+     "mon téléphone"
+    ],
+    [
+     "твоя́ су́мка",
+     "ton sac"
+    ],
+    [
+     "на́ше мі́сто",
+     "notre ville"
+    ],
+    [
+     "ваш ключ",
+     "votre clé"
+    ],
+    [
+     "Як твоє́ ім’я́?",
+     "Quel est ton prénom ?"
+    ],
+    [
+     "Це ва́ше?",
+     "C’est à vous ?"
+    ],
+    [
+     "Так, моє́.",
+     "Oui, c’est à moi."
+    ],
+    [
+     "Чий це ключ?",
+     "À qui est cette clé ?"
+    ],
+    [
+     "Чия́ це су́мка?",
+     "À qui est ce sac ?"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Le français dit « mon amie » pour éviter « ma amie ». L’ukrainien garde le féminin : моя́ по́друга. Мій по́друга est une faute."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Deux questions, dans l’ordre. À qui ? Tu as le mot : мій, твій, наш, ваш. Comment finit la chose ? Tu as la fin : rien, -а ou -я, -е ou -є."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Vendeuse",
+     "f",
+     "Перепро́шую, це ва́ша су́мка?",
+     "Excusez-moi, c’est votre sac ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так, моя́. Дя́кую!",
+     "Oui, il est à moi. Merci !"
+    ],
+    [
+     "Vendeuse",
+     "f",
+     "А чий це телефо́н?",
+     "Et ce téléphone, il est à qui ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Оле́но, це твій телефо́н?",
+     "Olena, c’est ton téléphone ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Ні, не мій. Мій тут.",
+     "Non, ce n’est pas le mien. Le mien est ici."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Де моя́ су́мка?",
+    "на́ше мі́сто",
+    "твоє́ ім’я́"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Mon amie »",
+   "r": [
+    "моя́ по́друга",
+    "мій по́друга",
+    "моє́ по́друга"
+   ],
+   "e": "По́друга est féminin. Le « mon » de « mon amie » est une habitude du français."
+  },
+  {
+   "t": "choix",
+   "q": "Luc cherche son stylo. Il dit « mon stylo » :",
+   "r": [
+    "моя́ ру́чка",
+    "мій ру́чка",
+    "моє́ ру́чка"
+   ],
+   "e": "Luc est un homme, mais c’est ру́чка qui décide : féminin."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « ta ville », à un ami.",
+   "rep": [
+    "твоє місто"
+   ],
+   "e": "Ти donne твій. Мі́сто est neutre : твоє́."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « votre clé », à un inconnu.",
+   "rep": [
+    "ваш ключ"
+   ],
+   "e": "Ви donne ваш. Ключ est masculin."
+  },
+  {
+   "t": "choix",
+   "q": "Tu vouvoies une dame. « C’est votre sac ? »",
+   "r": [
+    "Це ва́ша су́мка?",
+    "Це твоя́ су́мка?",
+    "Це ваш су́мка?",
+    "Це ви су́мка?"
+   ],
+   "e": "Ви donne ваш, et су́мка demande -а."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « notre ville ».",
+   "rep": [
+    "наше місто"
+   ],
+   "e": "Мі́сто est neutre : на́ше."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Où est ton téléphone ? »",
+   "rep": [
+    "Де твій телефон"
+   ],
+   "e": "Телефо́н est masculin : твій."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "ва́ше мі́сто",
+   "r": [
+    "votre ville",
+    "notre ville",
+    "ma ville",
+    "ta ville"
+   ],
+   "e": "На́ше : notre. Ва́ше : votre."
+  },
+  {
+   "t": "saisie",
+   "q": "Un ami demande : Це твій зо́шит? Réponds « Oui, il est à moi. »",
+   "rep": [
+    "Так мій",
+    "Так це мій",
+    "Так він мій",
+    "Так це мій зошит",
+    "Так мій зошит",
+    "Так зошит мій",
+    "Так цей зошит мій"
+   ],
+   "e": "Мій suffit : il veut dire « mon » et « à moi »."
+  },
+  {
+   "t": "choix",
+   "q": "Complète, à un ami : Як ___ ім’я́?",
+   "r": [
+    "твоє́",
+    "твій",
+    "твоя́",
+    "ва́ше"
+   ],
+   "e": "Ім’я́ est neutre malgré -я. Ва́ше serait un vouvoiement."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "твоя́ кни́жка",
+   "r": [
+    "твоя книжка",
+    "твоя ручка",
+    "моя книжка",
+    "твій ключ"
+   ],
+   "cursif": true,
+   "e": "Т a trois jambages reliés par le haut, в monte. М, dans моя́, n’a que deux pointes."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Де моя́ су́мка?",
+   "rep": [
+    "Де моя сумка"
+   ],
+   "fr": "où est mon sac ?",
+   "e": "Моя́ porte l’accent sur я."
+  }
+ ],
+ "date": "2026-02-10",
+ "version": 1
+}

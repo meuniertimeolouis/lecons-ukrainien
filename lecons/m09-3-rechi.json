@@ -1,0 +1,305 @@
+{
+ "id": "m09-3-rechi",
+ "module": "9. Ma famille, ce que j’ai, ce que j’aime",
+ "titre": "Le complément : п’ю ка́ву, дивлю́ся фільм",
+ "but": "Mettre au bon cas la chose qu’on boit, lit, écoute ou aime.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Dans « je bois du café », le café est complément. L’ukrainien le marque par une forme à part, l’accusatif. Pour une chose, seul le féminin en -а ou -я change."
+  },
+  {
+   "t": "arbre",
+   "q": "Quelle chose ?",
+   "l": [
+    [
+     "Féminin en -а",
+     "ка́ву",
+     "-а devient -у"
+    ],
+    [
+     "Féminin en -я",
+     "пі́сню",
+     "-я devient -ю"
+    ],
+    [
+     "Tout le reste",
+     "чай",
+     "rien ne change"
+    ]
+   ]
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "ка́в**а**",
+     "ка́в**у**",
+     "café"
+    ],
+    [
+     "му́зик**а**",
+     "му́зик**у**",
+     "musique"
+    ],
+    [
+     "пі́сн**я**",
+     "пі́сн**ю**",
+     "chanson"
+    ],
+    [
+     "Фра́нці**я**",
+     "Фра́нці**ю**",
+     "France"
+    ],
+    [
+     "фільм",
+     "фільм",
+     "film"
+    ],
+    [
+     "мі́сто",
+     "мі́сто",
+     "ville"
+    ],
+    [
+     "по́дорож",
+     "по́дорож",
+     "voyage"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Au pluriel, les choses ne bougent pas : Я люблю́ фі́льми. Quelques noms masculins ont aussi une forme en -а : Я пишу́ лист ou Я пишу́ листа́, « j’écris une lettre »."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Я п’ю ка́ву.",
+     "Je bois du café."
+    ],
+    [
+     "Ти п’єш чай?",
+     "Tu bois du thé ?"
+    ],
+    [
+     "Я слу́хаю му́зику.",
+     "J’écoute de la musique."
+    ],
+    [
+     "Він чита́є кни́гу.",
+     "Il lit un livre."
+    ],
+    [
+     "Вона́ ди́виться фільм.",
+     "Elle regarde un film."
+    ],
+    [
+     "Я їм моро́зиво.",
+     "Je mange une glace."
+    ],
+    [
+     "Ми лю́бимо Украї́ну.",
+     "Nous aimons l’Ukraine."
+    ],
+    [
+     "Він лю́бить по́дорожі.",
+     "Il aime les voyages."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Я п’ю ка́ва laisse le café au nominatif : on entend deux sujets. L’erreur inverse est de mettre -у partout : Я дивлю́ся фі́льму. Фільм est masculin, il reste фільм."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Un verbe, puis une chose : regarde sa fin. Féminin en -а ou -я, tu changes. Sinon, tu ne touches à rien."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Приві́т! Що ти ро́биш?",
+     "Salut ! Que fais-tu ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Слу́хаю му́зику. А ти?",
+     "J’écoute de la musique. Et toi ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Я дивлю́ся фільм і п’ю чай.",
+     "Je regarde un film et je bois du thé."
+    ],
+    [
+     "Luc",
+     "m",
+     "Ти лю́биш чай?",
+     "Tu aimes le thé ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Так, ду́же. А ти?",
+     "Oui, beaucoup. Et toi ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "А я люблю́ ка́ву.",
+     "Moi, j’aime le café."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Я п’ю ка́ву",
+    "Він ди́виться фільм",
+    "Я люблю́ му́зику"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Mets le mot à la bonne forme : Я п’ю ___. (ка́ва)",
+   "rep": [
+    "каву"
+   ],
+   "e": "Féminin en -а : -у."
+  },
+  {
+   "t": "choix",
+   "q": "« J’écoute de la musique. »",
+   "r": [
+    "Я слу́хаю му́зику.",
+    "Я слу́хаю му́зика.",
+    "Я слу́хаю му́зикою.",
+    "Я слу́хаю на му́зику."
+   ],
+   "e": "Му́зика devient му́зику, sans préposition."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets le mot à la bonne forme : Вона́ ди́виться ___. (фільм)",
+   "rep": [
+    "фільм"
+   ],
+   "e": "Une chose au masculin ne change pas."
+  },
+  {
+   "t": "choix",
+   "q": "Quels mots restent tous pareils après люблю́ ?",
+   "r": [
+    "чай, мі́сто, фільм",
+    "чай, ка́ва, фільм",
+    "мі́сто, пі́сня, чай",
+    "фільм, му́зика, мі́сто"
+   ],
+   "e": "Masculins et neutres. Ка́ва, пі́сня et му́зика sont des féminins en -а ou -я : elles changent."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « J’aime la musique. »",
+   "rep": [
+    "Я люблю музику",
+    "Люблю музику",
+    "Я музику люблю",
+    "Мені подобається музика"
+   ],
+   "e": "Му́зика devient му́зику : complément de люблю́."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Він чита́є кни́гу.",
+   "r": [
+    "Il lit un livre.",
+    "Il lit des livres.",
+    "Elle lit un livre.",
+    "Je lis un livre."
+   ],
+   "e": "Кни́гу : un livre, complément. Кни́ги : des livres."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets le mot à la bonne forme, au singulier : Я слу́хаю ___. (пі́сня)",
+   "rep": [
+    "пісню"
+   ],
+   "e": "Féminin en -я : -ю."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « J’aime le café, et lui aime le thé. »",
+   "rep": [
+    "Я люблю каву а він любить чай"
+   ],
+   "e": "Ка́ва change, чай ne change pas."
+  },
+  {
+   "t": "choix",
+   "q": "« Nous aimons l’Ukraine. »",
+   "r": [
+    "Ми лю́бимо Украї́ну.",
+    "Ми лю́бимо Украї́на.",
+    "Ми лю́бимо Украї́ні.",
+    "Ми лю́бимо в Украї́ну."
+   ],
+   "e": "Le nom d’un pays suit la même règle : Украї́на, Украї́ну."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : Я їм ___.",
+   "r": [
+    "моро́зиво",
+    "моро́зиву",
+    "моро́зивом"
+   ],
+   "e": "Моро́зиво est neutre : aucun changement."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "Я чита́ю кни́гу.",
+   "r": [
+    "Я читаю книгу.",
+    "Я читаю книги.",
+    "Він читає книгу.",
+    "Я читаю пісню."
+   ],
+   "cursif": true,
+   "e": "Кни́гу finit par un у qui descend. Кни́ги finirait par un и."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Ти п’єш ка́ву?",
+   "rep": [
+    "Ти п’єш каву"
+   ],
+   "fr": "tu bois du café ?",
+   "e": "П’єш garde son apostrophe, ка́ва prend -у."
+  }
+ ],
+ "date": "2026-03-01",
+ "version": 1
+}

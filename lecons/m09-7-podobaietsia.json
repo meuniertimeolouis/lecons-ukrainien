@@ -1,0 +1,315 @@
+{
+ "id": "m09-7-podobaietsia",
+ "module": "9. Ma famille, ce que j’ai, ce que j’aime",
+ "titre": "Люблю́, мені́ подо́бається, коха́ю",
+ "but": "Choisir le bon verbe pour dire « j’aime ».",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "arbre",
+   "q": "Qu’est-ce que tu aimes ?",
+   "l": [
+    [
+     "Un ami, la famille, une activité, un goût durable",
+     "люблю́",
+     "attachement"
+    ],
+    [
+     "Un film, une chanson, un lieu qui te plaît",
+     "мені́ подо́бається",
+     "impression"
+    ],
+    [
+     "La personne dont tu es amoureux",
+     "коха́ю",
+     "amour"
+    ]
+   ]
+  },
+  {
+   "t": "decoupe",
+   "fr": "Cette chanson me plaît.",
+   "l": [
+    [
+     "Мені́",
+     "à moi"
+    ],
+    [
+     "подо́бається",
+     "plaît"
+    ],
+    [
+     "ця пі́сня",
+     "cette chanson"
+    ]
+   ],
+   "son": "Мені́ подо́бається ця пі́сня."
+  },
+  {
+   "t": "texte",
+   "x": "Avec подо́бається, la chanson est le sujet : elle garde sa forme du dictionnaire. Si le sujet est au pluriel, dis подо́баються. Et « je » devient « à moi »."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Qui",
+    "À qui"
+   ],
+   "l": [
+    [
+     "я",
+     "мені́"
+    ],
+    [
+     "ти",
+     "тобі́"
+    ],
+    [
+     "він",
+     "йому́"
+    ],
+    [
+     "вона́",
+     "їй"
+    ],
+    [
+     "ми",
+     "нам"
+    ],
+    [
+     "ви",
+     "вам"
+    ],
+    [
+     "вони́",
+     "їм"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Мені́ подо́бається цей фільм.",
+     "Ce film me plaît."
+    ],
+    [
+     "Мені́ подо́баються ці фі́льми.",
+     "Ces films me plaisent."
+    ],
+    [
+     "Тобі́ подо́бається Львів?",
+     "Lviv te plaît ?"
+    ],
+    [
+     "Їй подо́бається чита́ти.",
+     "Elle aime lire."
+    ],
+    [
+     "Мені́ ду́же подо́бається!",
+     "Ça me plaît beaucoup !"
+    ],
+    [
+     "Я люблю́ ма́му.",
+     "J’aime maman."
+    ],
+    [
+     "Він коха́є свою́ дружи́ну.",
+     "Il aime sa femme."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Я тебе́ коха́ю est une déclaration d’amour, jamais un mot d’ami. Ти мені́ подо́баєшся, « tu me plais », laisse aussi entendre une attirance. À une amie, dis plutôt Ти моя́ найкра́ща по́друга, « tu es ma meilleure amie »."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Люблю́ + -у : цю пі́сню. Мені́ подо́бається + forme du dictionnaire : ця пі́сня."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Тобі́ подо́бається ця пі́сня?",
+     "Cette chanson te plaît ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так, ду́же! Я люблю́ украї́нську му́зику.",
+     "Oui, beaucoup ! J’aime la musique ukrainienne."
+    ],
+    [
+     "Olena",
+     "f",
+     "А украї́нські фі́льми тобі́ подо́баються?",
+     "Et les films ukrainiens te plaisent ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так. А що лю́бить Іва́н?",
+     "Oui. Et Ivan, qu’est-ce qu’il aime ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Йому́ подо́бається чита́ти.",
+     "Il aime lire."
+    ],
+    [
+     "Luc",
+     "m",
+     "Мені́ теж!",
+     "Moi aussi !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Мені́ подо́бається!",
+    "Тобі́ подо́бається?",
+    "Я люблю́ му́зику"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Écris « Ce film me plaît. »",
+   "rep": [
+    "Мені подобається цей фільм",
+    "Цей фільм мені подобається",
+    "Цей фільм подобається мені",
+    "Мені цей фільм подобається"
+   ],
+   "e": "À moi plaît ce film."
+  },
+  {
+   "t": "choix",
+   "q": "« Cette chanson me plaît. »",
+   "r": [
+    "Мені́ подо́бається ця пі́сня.",
+    "Мені́ подо́бається цю пі́сню.",
+    "Я подо́баюся ця пі́сня.",
+    "Мене́ подо́бається ця пі́сня."
+   ],
+   "e": "« À moi » : мені́. La chanson est sujet : ця пі́сня."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets le verbe à la bonne forme : Мені́ ___ ці фі́льми. (подо́батися)",
+   "rep": [
+    "подобаються"
+   ],
+   "e": "Plusieurs films plaisent : -ються."
+  },
+  {
+   "t": "choix",
+   "q": "À qui dit-on Я тебе́ коха́ю ?",
+   "r": [
+    "À la personne dont on est amoureux",
+    "À une amie très proche",
+    "À sa mère ou à sa grand-mère",
+    "À un frère"
+   ],
+   "e": "Коха́ти ne sert qu’à l’amour. Pour la famille : люби́ти."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : ___ подо́бається Львів? (ти)",
+   "rep": [
+    "Тобі"
+   ],
+   "e": "À toi : тобі́, comme dans дя́кую тобі́."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Їй подо́бається чита́ти.",
+   "r": [
+    "Elle aime lire.",
+    "Il aime lire.",
+    "Elle aime écrire.",
+    "J’aime lire."
+   ],
+   "e": "Їй : à elle. Йому́ : à lui."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Est-ce que cette chanson te plaît ? »",
+   "rep": [
+    "Чи тобі подобається ця пісня",
+    "Чи подобається тобі ця пісня",
+    "Чи ця пісня тобі подобається",
+    "Чи ця пісня подобається тобі",
+    "Чи подобається ця пісня тобі",
+    "Чи тобі ця пісня подобається"
+   ],
+   "e": "Чи ouvre la question. Ця пі́сня est le sujet."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : ___ подо́бається ця кни́га. (він)",
+   "rep": [
+    "Йому"
+   ],
+   "e": "À lui : йому́. Його́ servirait de complément : Я його́ зна́ю."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : Я люблю́ ___.",
+   "r": [
+    "цю пі́сню",
+    "ця пі́сня",
+    "ці пі́сня",
+    "цій пі́сні"
+   ],
+   "e": "Après люблю́, la chanson est complément : accusatif."
+  },
+  {
+   "t": "choix",
+   "q": "Pourquoi dit-on мені́ подо́бається ця пі́сня, sans -у ?",
+   "r": [
+    "La chanson est le sujet du verbe",
+    "La chanson est au pluriel",
+    "La chanson est un nom neutre",
+    "Le verbe est à l’infinitif"
+   ],
+   "e": "C’est elle qui plaît. « Moi » passe au second plan : мені́."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « J’aime ta chanson. » avec люби́ти (à une amie).",
+   "rep": [
+    "Я люблю твою пісню",
+    "Люблю твою пісню"
+   ],
+   "e": "Твоя́ пі́сня devient твою́ пі́сню."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Мені́ ду́же подо́бається!",
+   "rep": [
+    "Мені дуже подобається"
+   ],
+   "fr": "ça me plaît beaucoup",
+   "e": "La fin s’écrit -ться, même si tu entends un long ts."
+  }
+ ],
+ "date": "2026-03-05",
+ "version": 1
+}

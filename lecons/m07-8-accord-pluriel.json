@@ -1,0 +1,321 @@
+{
+ "id": "m07-8-accord-pluriel",
+ "module": "7. Le genre et l’accord",
+ "titre": "Accorder au pluriel : мої́ нові́ дру́зі",
+ "but": "Accorder tous les mots qui entourent un nom au pluriel.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Au pluriel, le genre disparaît. Le possessif, « ce » et l’adjectif ont une seule forme, en -і ou en -ї."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Singulier",
+    "Pluriel",
+    "Sens"
+   ],
+   "l": [
+    [
+     "мій, моя́, моє́",
+     "мо**ї́**",
+     "mes"
+    ],
+    [
+     "твій, твоя́, твоє́",
+     "тво**ї́**",
+     "tes"
+    ],
+    [
+     "наш, на́ша, на́ше",
+     "на́ш**і**",
+     "nos"
+    ],
+    [
+     "ваш, ва́ша, ва́ше",
+     "ва́ш**і**",
+     "vos"
+    ],
+    [
+     "ї́хній, ї́хня, ї́хнє",
+     "ї́хн**і**",
+     "leurs"
+    ],
+    [
+     "цей, ця, це",
+     "ц**і**",
+     "ces"
+    ],
+    [
+     "той, та, те",
+     "т**і**",
+     "ces …-là"
+    ],
+    [
+     "нови́й, нова́, нове́",
+     "нов**і́**",
+     "nouveaux, nouvelles"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Його́ et її́ ne changent toujours pas : його́ брати́, « ses frères »."
+  },
+  {
+   "t": "decoupe",
+   "fr": "mes nouveaux amis",
+   "l": [
+    [
+     "мої́",
+     "mes"
+    ],
+    [
+     "нові́",
+     "nouveaux"
+    ],
+    [
+     "дру́зі",
+     "amis"
+    ]
+   ],
+   "son": "мої́ нові́ дру́зі"
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "твої́ ключі́",
+     "tes clés"
+    ],
+    [
+     "на́ші ді́ти",
+     "nos enfants"
+    ],
+    [
+     "ці лю́ди",
+     "ces gens"
+    ],
+    [
+     "ті книжки́",
+     "ces livres-là"
+    ],
+    [
+     "ї́хні ре́чі",
+     "leurs affaires"
+    ],
+    [
+     "його́ брати́",
+     "ses frères (à lui)"
+    ],
+    [
+     "нові́ телефо́ни",
+     "de nouveaux téléphones"
+    ],
+    [
+     "вели́кі міста́",
+     "de grandes villes"
+    ],
+    [
+     "до́брі лю́ди",
+     "des gens gentils"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Ne fais pas rimer l’adjectif avec le nom. Le nom peut finir par -и ou -а, l’adjectif finit toujours par -і : нові́ телефо́ни, вели́кі міста́. Нови́ телефо́ни est une faute."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Dès que le nom est au pluriel, mets -і à tous les mots placés devant lui. Laisse seulement його́, її́ et le це de « ce sont »."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Oksana",
+     "f",
+     "Хто ці лю́ди?",
+     "Qui sont ces gens ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Це мої́ нові́ дру́зі.",
+     "Ce sont mes nouveaux amis."
+    ],
+    [
+     "Oksana",
+     "f",
+     "А чиї́ це ді́ти?",
+     "Et ces enfants, ils sont à qui ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Це ї́хні ді́ти.",
+     "Ce sont leurs enfants."
+    ],
+    [
+     "Oksana",
+     "f",
+     "Га́рні фо́то!",
+     "Jolies photos !"
+    ],
+    [
+     "Luc",
+     "m",
+     "Дя́кую! А ті фо́то старі́, але́ теж га́рні.",
+     "Merci ! Et ces photos-là sont vieilles, mais belles aussi."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "мої́ нові́ дру́зі",
+    "ці до́брі лю́ди",
+    "ті фо́то"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Mes clés »",
+   "r": [
+    "мої́ ключі́",
+    "мій ключі́",
+    "моя́ ключі́",
+    "моє́ ключі́"
+   ],
+   "e": "Au pluriel, une seule forme : мої́."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « tes amis », à un ami.",
+   "rep": [
+    "твої друзі"
+   ],
+   "e": "Твій, твоя́, твоє́ deviennent твої́."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « ces gens ». Ils sont près de toi.",
+   "rep": [
+    "ці люди"
+   ],
+   "e": "Цей, ця, це deviennent ці."
+  },
+  {
+   "t": "choix",
+   "q": "Complète « de nouveaux téléphones » : ___ телефо́ни",
+   "r": [
+    "нові́",
+    "нови́",
+    "нови́й",
+    "нове́"
+   ],
+   "e": "L’adjectif prend -і, même devant un nom en -и."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « de grandes villes ».",
+   "rep": [
+    "великі міста"
+   ],
+   "e": "L’adjectif en -і, le nom neutre en -а."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Ce sont mes nouveaux amis. »",
+   "rep": [
+    "Це мої нові друзі"
+   ],
+   "e": "Це présente et ne change pas."
+  },
+  {
+   "t": "choix",
+   "q": "« Ces livres sont à moi. »",
+   "r": [
+    "Ці книжки́ мої́.",
+    "Цей книжки́ мої́.",
+    "Ця книжки́ моя́.",
+    "Ці книжки́ моя́."
+   ],
+   "e": "Книжки́ est au pluriel : ці et мої́ le sont aussi."
+  },
+  {
+   "t": "choix",
+   "q": "« Ce sont nos livres. »",
+   "r": [
+    "Це на́ші книжки́.",
+    "Ці на́ші книжки́.",
+    "Це на́ша книжки́.",
+    "Це наш книжки́."
+   ],
+   "e": "« Ce sont » : це, sans accord. На́ші est au pluriel."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "ї́хні ді́ти",
+   "r": [
+    "leurs enfants",
+    "nos enfants",
+    "vos enfants",
+    "ses enfants (à lui)"
+   ],
+   "e": "Ї́хній, ї́хня, ї́хнє deviennent ї́хні."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets les trois mots au pluriel : моя́ стара́ кни́га.",
+   "rep": [
+    "мої старі книги"
+   ],
+   "e": "Мої́ et старі́ en -ї et -і, кни́ги en -и."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets les trois mots au pluriel : цей вели́кий стіл.",
+   "rep": [
+    "ці великі столи"
+   ],
+   "e": "Ці, вели́кі, puis столи́ avec о."
+  },
+  {
+   "t": "choix",
+   "q": "« Ses frères » (les frères d’Ivan)",
+   "r": [
+    "його́ брати́",
+    "його́і брати́",
+    "її́ брати́",
+    "ї́хні брати́"
+   ],
+   "e": "À lui : його́, qui ne change pas."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Де на́ші ре́чі?",
+   "rep": [
+    "Де наші речі"
+   ],
+   "fr": "où sont nos affaires ?",
+   "e": "На́ші : -і au pluriel."
+  }
+ ],
+ "date": "2026-02-15",
+ "version": 1
+}

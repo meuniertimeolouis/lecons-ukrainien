@@ -1,0 +1,270 @@
+{
+ "id": "m07-2-exceptions",
+ "module": "7. Le genre et l’accord",
+ "titre": "Les noms qui trompent",
+ "but": "Connaître les noms courants dont la dernière lettre trompe.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Quelques noms très courants échappent à la règle. Apprends chacun avec « mon » devant lui : мій au masculin, моя́ au féminin, моє́ au neutre."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Ce qui trompe",
+    "Exemples",
+    "Genre"
+   ],
+   "l": [
+    [
+     "un homme, malgré la fin",
+     "та́то, дя́дько, Мико́ла",
+     "masculin"
+    ],
+    [
+     "le chien",
+     "соба́ка",
+     "masculin"
+    ],
+    [
+     "la nuit, la chose, l’amour",
+     "ніч, річ, любо́в",
+     "féminin"
+    ],
+    [
+     "le prénom, la vie",
+     "ім’я́, життя́",
+     "neutre"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Un nom en -ь peut être masculin ou féminin. Rien ne le montre : день (jour) est masculin, сіль (sel) est féminin. Un homme reste masculin : вчи́тель."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "мій та́то",
+     "mon papa"
+    ],
+    [
+     "мій дя́дько",
+     "mon oncle"
+    ],
+    [
+     "мій соба́ка",
+     "mon chien"
+    ],
+    [
+     "мій день",
+     "ma journée"
+    ],
+    [
+     "моя́ ніч",
+     "ma nuit"
+    ],
+    [
+     "моя́ любо́в",
+     "mon amour (le sentiment)"
+    ],
+    [
+     "моя́ річ",
+     "ma chose, mon affaire"
+    ],
+    [
+     "сіль",
+     "sel (féminin)"
+    ],
+    [
+     "моє́ ім’я́",
+     "mon prénom"
+    ],
+    [
+     "моє́ життя́",
+     "ma vie"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Моє́ та́то est une faute : papa est un homme, donc мій та́то. Pour соба́ка, tu entendras parfois le féminin. La forme sûre est мій соба́ка."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Récite trois paires : мій день, моя́ ніч, моє́ ім’я́. Pour ніч, pense à На добра́ніч! On y entend до́бра, le féminin de до́брий."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Хто це?",
+     "Qui est-ce ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Це мій та́то.",
+     "C’est mon papa."
+    ],
+    [
+     "Luc",
+     "m",
+     "Як його́ зва́ти?",
+     "Comment s’appelle-t-il ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Мико́ла. А це мій соба́ка, Рекс.",
+     "Mykola. Et voici mon chien, Rex."
+    ],
+    [
+     "Luc",
+     "m",
+     "Га́рне ім’я́!",
+     "Joli nom !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "мій та́то",
+    "моє́ ім’я́",
+    "Це мій соба́ка"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Complète « mon papa » : ___ та́то",
+   "r": [
+    "мій",
+    "моя́",
+    "моє́"
+   ],
+   "e": "Та́то désigne un homme : masculin malgré -о."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « mon prénom ».",
+   "rep": [
+    "моє ім’я"
+   ],
+   "e": "Ім’я́ est neutre malgré -я."
+  },
+  {
+   "t": "choix",
+   "q": "Quel nom est féminin ?",
+   "r": [
+    "ніч",
+    "день",
+    "та́то",
+    "ім’я́"
+   ],
+   "e": "Pense à На добра́ніч! : on y entend до́бра, un féminin."
+  },
+  {
+   "t": "choix",
+   "q": "Complète « mon chien », dans sa forme sûre : ___ соба́ка",
+   "r": [
+    "мій",
+    "моя́",
+    "моє́"
+   ],
+   "e": "Соба́ка est masculin malgré -а."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « C’est mon papa. »",
+   "rep": [
+    "Це мій тато",
+    "Він мій тато",
+    "Це мій батько"
+   ],
+   "e": "Це ne change pas, мій est au masculin."
+  },
+  {
+   "t": "choix",
+   "q": "Quel nom est masculin ?",
+   "r": [
+    "день",
+    "сіль",
+    "любо́в",
+    "життя́"
+   ],
+   "e": "День et сіль finissent tous deux par -ь : le genre s’apprend."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : Де сіль? ___ тут.",
+   "r": [
+    "Вона́",
+    "Він",
+    "Воно́"
+   ],
+   "e": "Сіль est féminin : вона́."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « C’est mon oncle Mykola. »",
+   "rep": [
+    "Це мій дядько Микола"
+   ],
+   "e": "Дя́дько finit par -о, mais c’est un homme : мій."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "моє́ життя́",
+   "r": [
+    "ma vie",
+    "mon prénom",
+    "ma nuit",
+    "ma journée"
+   ],
+   "e": "Життя́ : la vie, neutre."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « mon amour », avec любо́в.",
+   "rep": [
+    "моя любов"
+   ],
+   "e": "Любо́в est féminin malgré sa consonne finale."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Це мій соба́ка.",
+   "rep": [
+    "Це мій собака"
+   ],
+   "fr": "c’est mon chien",
+   "e": "Соба́ка, accent sur le premier а."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "ніч",
+   "fr": "nuit",
+   "e": "Le н a une barre au milieu, le ч ressemble à un 4 ouvert."
+  }
+ ],
+ "date": "2026-02-09",
+ "version": 1
+}

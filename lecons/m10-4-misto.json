@@ -1,0 +1,305 @@
+{
+ "id": "m10-4-misto",
+ "module": "10. La maison et la ville",
+ "titre": "Les lieux de la ville",
+ "but": "Dire où tu es en ville.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Une ville s’apprend en deux listes. Range chaque lieu dans la sienne, déjà au locatif."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Avec у, в",
+    "Sens",
+    "Avec на",
+    "Sens"
+   ],
+   "l": [
+    [
+     "у ба́нку",
+     "à la banque",
+     "на вокза́лі",
+     "à la gare"
+    ],
+    [
+     "у рестора́ні",
+     "au restaurant",
+     "на зупи́нці",
+     "à l’arrêt"
+    ],
+    [
+     "у ліка́рні",
+     "à l’hôpital",
+     "на пло́щі",
+     "sur la place"
+    ],
+    [
+     "у бібліоте́ці",
+     "à la bibliothèque",
+     "на ву́лиці",
+     "dans la rue"
+    ],
+    [
+     "у готе́лі",
+     "à l’hôtel",
+     "на ри́нку",
+     "au marché"
+    ],
+    [
+     "у це́ркві",
+     "à l’église",
+     "на по́шті",
+     "à la poste"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Un nom en -й prend le plus souvent -ї : музе́й, у музе́ї. Beaucoup de mots étrangers en -е, -о ou -і accentué ne bougent pas : у кафе́, у метро́, у таксі́."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "мі́сто",
+     "ville"
+    ],
+    [
+     "мі́сце",
+     "endroit, place"
+    ],
+    [
+     "у це́нтрі",
+     "dans le centre"
+    ],
+    [
+     "у теа́трі",
+     "au théâtre"
+    ],
+    [
+     "у музе́ї",
+     "au musée"
+    ],
+    [
+     "у кафе́",
+     "au café"
+    ],
+    [
+     "Я на вокза́лі.",
+     "Je suis à la gare."
+    ],
+    [
+     "Де ти за́раз?",
+     "Où es-tu, là ?"
+    ],
+    [
+     "Це га́рне мі́сце.",
+     "C’est un bel endroit."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Мі́сто et мі́сце se ressemblent. Мі́сто est la ville, мі́сце l’endroit ou la place assise : Це моє́ мі́сце, « c’est ma place »."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "En ville, nomme chaque lieu avec sa préposition : у ба́нку, на по́шті. Мі́сто a un т, comme « cité »."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Oksana",
+     "f",
+     "Приві́т, Лю́ку! Де ти за́раз?",
+     "Salut, Luc ! Où es-tu, là ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Я в це́нтрі, на пло́щі.",
+     "Je suis dans le centre, sur la place."
+    ],
+    [
+     "Oksana",
+     "f",
+     "А Іва́н?",
+     "Et Ivan ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Він у ба́нку.",
+     "Il est à la banque."
+    ],
+    [
+     "Oksana",
+     "f",
+     "А що ти ба́чиш?",
+     "Et qu’est-ce que tu vois ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ба́чу теа́тр, це́ркву й готе́ль.",
+     "Je vois un théâtre, une église et un hôtel."
+    ],
+    [
+     "Oksana",
+     "f",
+     "О, це га́рне мі́сце!",
+     "Oh, c’est un bel endroit !"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так. І мі́сто га́рне!",
+     "Oui. Et la ville est belle !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Я на вокза́лі",
+    "Це га́рне мі́сто",
+    "у бібліоте́ці"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« une belle ville »",
+   "r": [
+    "га́рне мі́сто",
+    "га́рне мі́сце",
+    "га́рна мі́сто",
+    "га́рний мі́сто"
+   ],
+   "e": "Мі́сто : la ville, neutre. Мі́сце : l’endroit."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets le mot à la bonne forme : Вона́ працю́є в ___. (ліка́рня)",
+   "rep": [
+    "лікарні"
+   ],
+   "e": "-я devient -і."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets le mot à la bonne forme : Він чита́є в ___. (бібліоте́ка)",
+   "rep": [
+    "бібліотеці"
+   ],
+   "e": "К devient ц devant -і."
+  },
+  {
+   "t": "choix",
+   "q": "« Je suis à l’arrêt. »",
+   "r": [
+    "Я на зупи́нці.",
+    "Я в зупи́нці.",
+    "Я на зупи́нкі.",
+    "Я на зупи́нку."
+   ],
+   "e": "Зупи́нка va avec на, et к devient ц."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets le mot à la bonne forme : Ми в ___. (музе́й)",
+   "rep": [
+    "музеї"
+   ],
+   "e": "-й devient -ї."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Це моє́ мі́сце.",
+   "r": [
+    "C’est ma place.",
+    "C’est ma ville.",
+    "C’est mon immeuble.",
+    "C’est mon arrêt."
+   ],
+   "e": "Мі́сце, avec ц : l’endroit, la place."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec в ou на : Готе́ль ___ пло́щі.",
+   "rep": [
+    "на"
+   ],
+   "e": "La place est un espace ouvert : на."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Oksana travaille au restaurant. »",
+   "rep": [
+    "Оксана працює в ресторані",
+    "Оксана в ресторані працює",
+    "В ресторані працює Оксана"
+   ],
+   "e": "Рестора́н prend -і."
+  },
+  {
+   "t": "choix",
+   "q": "Quelle série est juste ?",
+   "r": [
+    "у ба́нку, у рестора́ні, на вокза́лі",
+    "на ба́нку, у рестора́ні, на вокза́лі",
+    "у ба́нку, на рестора́ні, на вокза́лі",
+    "на ба́нку, на рестора́ні, на вокза́лі"
+   ],
+   "e": "Banque et restaurant avec у, gare avec на."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Je suis à la gare. »",
+   "rep": [
+    "Я на вокзалі",
+    "на вокзалі"
+   ],
+   "e": "Вокза́л va avec на."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "у готе́лі",
+   "r": [
+    "у готелі",
+    "у театрі",
+    "у музеї",
+    "у магазині"
+   ],
+   "cursif": true,
+   "e": "Г est une vague, т a trois arrondis."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Ми в кафе́ на пло́щі.",
+   "rep": [
+    "Ми в кафе на площі"
+   ],
+   "fr": "nous sommes dans un café sur la place",
+   "e": "Кафе́ ne change pas, пло́ща prend -і."
+  }
+ ],
+ "date": "2026-03-11",
+ "version": 1
+}

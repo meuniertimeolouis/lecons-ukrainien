@@ -1,0 +1,300 @@
+{
+ "id": "m10-3-kvartyra",
+ "module": "10. La maison et la ville",
+ "titre": "Chez toi : у вели́кій кімна́ті",
+ "but": "Nommer les pièces et dire dans laquelle on est.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Le nom est au locatif ? L’adjectif et le possessif y passent avec lui. Deux fins suffisent : -ій pour le féminin, -ому pour le masculin et le neutre."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Quoi",
+    "Où",
+    "Genre"
+   ],
+   "l": [
+    [
+     "вели́ка кімна́та",
+     "у вели́к**ій** кімна́ті",
+     "féminin"
+    ],
+    [
+     "вели́кий буди́нок",
+     "у вели́к**ому** буди́нку",
+     "masculin"
+    ],
+    [
+     "вели́ке лі́жко",
+     "на вели́к**ому** лі́жку",
+     "neutre"
+    ]
+   ]
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "моя́, твоя́",
+     "у мо**ї́й**, у тво**ї́й**",
+     "féminin"
+    ],
+    [
+     "мій, твій",
+     "у моє́**му**, у твоє́**му**",
+     "masculin, neutre"
+    ],
+    [
+     "ця",
+     "у ц**ій**",
+     "féminin"
+    ],
+    [
+     "цей",
+     "у цьо́**му**",
+     "masculin"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Les noms en -ня font aussi -і : ку́хня, на ку́хні. Ва́нна, la salle de bains, se décline comme un adjectif : у ва́нній."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "кварти́ра",
+     "appartement"
+    ],
+    [
+     "буди́нок",
+     "maison, immeuble"
+    ],
+    [
+     "кімна́та",
+     "pièce, chambre"
+    ],
+    [
+     "ку́хня, на ку́хні",
+     "cuisine, dans la cuisine"
+    ],
+    [
+     "спа́льня, у спа́льні",
+     "chambre à coucher"
+    ],
+    [
+     "ва́нна, у ва́нній",
+     "salle de bains"
+    ],
+    [
+     "коридо́р",
+     "couloir"
+    ],
+    [
+     "балко́н",
+     "balcon"
+    ],
+    [
+     "у холоди́льнику",
+     "dans le réfrigérateur"
+    ],
+    [
+     "ла́мпа",
+     "lampe"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "У вели́кий кімна́ті est une faute : seul le nom a changé. Кімна́та est féminin, donc вели́кій, avec і. Une lettre sépare вели́кий de вели́кій."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Dis la fin du groupe comme un écho : -ій avec -і, -ому avec -і ou -у. У мої́й кімна́ті, у моє́му буди́нку."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Це моя́ нова́ кварти́ра!",
+     "Voici mon nouvel appartement !"
+    ],
+    [
+     "Luc",
+     "m",
+     "Га́рна! А де ку́хня?",
+     "Il est beau ! Et où est la cuisine ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Тут. На ку́хні вели́кий стіл і холоди́льник.",
+     "Ici. Dans la cuisine, il y a une grande table et un réfrigérateur."
+    ],
+    [
+     "Luc",
+     "m",
+     "А що в цій кімна́ті?",
+     "Et dans cette pièce, qu’est-ce qu’il y a ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Це спа́льня. Тут лі́жко й ша́фа.",
+     "C’est la chambre. Ici, il y a un lit et une armoire."
+    ],
+    [
+     "Luc",
+     "m",
+     "А де твій кіт?",
+     "Et où est ton chat ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "На балко́ні, на старо́му стільці́.",
+     "Sur le balcon, sur une vieille chaise."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "у мої́й кімна́ті",
+    "на ку́хні",
+    "у вели́кому буди́нку"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Mets l’adjectif à la bonne forme : Він у ___ кімна́ті. (вели́ка)",
+   "rep": [
+    "великій"
+   ],
+   "e": "Féminin : -ій."
+  },
+  {
+   "t": "choix",
+   "q": "« Elle habite dans un grand immeuble. » Вона́ живе́…",
+   "r": [
+    "у вели́кому буди́нку",
+    "у вели́кий буди́нку",
+    "у вели́кій буди́нку",
+    "у вели́кому буди́нок"
+   ],
+   "e": "Masculin : -ому pour l’adjectif, -у pour буди́нок. Les deux mots changent."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets le possessif à la bonne forme : Кіт у ___ кімна́ті. (моя́)",
+   "rep": [
+    "моїй"
+   ],
+   "e": "Моя́ devient мої́й."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets le mot à la bonne forme : Ма́ма на ___. (ку́хня)",
+   "rep": [
+    "кухні"
+   ],
+   "e": "-я devient -і."
+  },
+  {
+   "t": "choix",
+   "q": "« Il est dans la salle de bains. »",
+   "r": [
+    "Він у ва́нній.",
+    "Він у ва́нна.",
+    "Він у ва́нну.",
+    "Він у ва́нному."
+   ],
+   "e": "Ва́нна se décline comme un adjectif féminin : -ій."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets le mot à la bonne forme : Молоко́ в ___. (холоди́льник)",
+   "rep": [
+    "холодильнику"
+   ],
+   "e": "Masculin en -к : -у."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Ла́мпа в мої́й кімна́ті.",
+   "r": [
+    "La lampe est dans ma chambre.",
+    "La lampe est dans ta chambre.",
+    "La lampe est dans mon immeuble.",
+    "Ma chambre a une lampe neuve."
+   ],
+   "e": "Мої́й : ma, au locatif."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Dans ma chambre, il y a un lit. »",
+   "rep": [
+    "У моїй кімнаті є ліжко",
+    "Є ліжко у моїй кімнаті",
+    "Ліжко є у моїй кімнаті",
+    "У моїй кімнаті ліжко є"
+   ],
+   "e": "Є : il y a. Мої́й et кімна́ті vont ensemble."
+  },
+  {
+   "t": "choix",
+   "q": "« dans cet immeuble »",
+   "r": [
+    "у цьо́му буди́нку",
+    "у цей буди́нку",
+    "у цій буди́нку",
+    "у це буди́нку"
+   ],
+   "e": "Цей devient цьо́му au masculin. Цій va avec un féminin."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets le mot à la bonne forme : Ша́фа в ___. (спа́льня)",
+   "rep": [
+    "спальні"
+   ],
+   "e": "-я devient -і, le ь reste."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Кни́га на вели́кому столі́.",
+   "rep": [
+    "Книга на великому столі"
+   ],
+   "fr": "le livre est sur la grande table",
+   "e": "Стіл est masculin : -ому."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "кухня",
+   "fr": "cuisine",
+   "e": "К, у, х, н, я : seul le у descend."
+  }
+ ],
+ "date": "2026-03-10",
+ "version": 1
+}

@@ -1,0 +1,297 @@
+{
+ "id": "m10-6-yikhaty",
+ "module": "10. La maison et la ville",
+ "titre": "À pied ou en bus : іти́, ї́хати",
+ "but": "Choisir le verbe et nommer le transport.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Le français dit « aller » dans tous les cas. L’ukrainien regarde tes jambes : à pied, іти́ ; dans un véhicule, ї́хати. Une autre ville ou un autre pays demande donc ї́хати."
+  },
+  {
+   "t": "arbre",
+   "q": "Comment y vas-tu ?",
+   "l": [
+    [
+     "À pied",
+     "Я йду пі́шки.",
+     "іти́"
+    ],
+    [
+     "Dans un véhicule",
+     "Я ї́ду авто́бусом.",
+     "ї́хати, sans préposition"
+    ],
+    [
+     "En métro, en taxi",
+     "Я ї́ду на метро́.",
+     "mot invariable, avec на"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Le nom du véhicule prend une fin qui dit « par » : -ом, -єм ou -ою. Ce cas viendra au module 18. Pour l’instant, retiens ces quatre mots."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "авто́бус",
+     "авто́бус**ом**",
+     "en bus"
+    ],
+    [
+     "по́тяг",
+     "по́тяг**ом**",
+     "en train"
+    ],
+    [
+     "трамва́й",
+     "трамва́**єм**",
+     "en tram"
+    ],
+    [
+     "маши́на",
+     "маши́н**ою**",
+     "en voiture"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "À l’intérieur, reviens à la position : Я в авто́бусі, « je suis dans le bus »."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Я йду пі́шки.",
+     "J’y vais à pied."
+    ],
+    [
+     "Я ї́ду трамва́єм.",
+     "Je prends le tram."
+    ],
+    [
+     "Я ї́ду на таксі́.",
+     "J’y vais en taxi."
+    ],
+    [
+     "Куди́ ї́де цей авто́бус?",
+     "Où va ce bus ?"
+    ],
+    [
+     "Це моя́ зупи́нка.",
+     "C’est mon arrêt."
+    ],
+    [
+     "Я вже ї́ду!",
+     "Je suis en route !"
+    ],
+    [
+     "Щасли́вої доро́ги!",
+     "Bonne route !"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Я йду в Оде́су, dit à Paris, annonce des semaines de marche. Dis Я ї́ду в Оде́су. Et « en bus » se dit авто́бусом tout court, sans mot pour « en »."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Regarde tes pieds. Ils marchent : йду. Ils sont posés sur un plancher qui roule : ї́ду."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Оле́но, я ї́ду в Оде́су!",
+     "Olena, je pars à Odesa !"
+    ],
+    [
+     "Olena",
+     "f",
+     "Маши́ною?",
+     "En voiture ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ні, по́тягом. А ти куди́ йдеш?",
+     "Non, en train. Et toi, où vas-tu ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "У парк. Це бли́зько, я йду пі́шки. А ти вже на вокза́лі?",
+     "Au parc. C’est à côté, j’y vais à pied. Et toi, tu es déjà à la gare ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ні, я ще в таксі́.",
+     "Non, je suis encore dans le taxi."
+    ],
+    [
+     "Olena",
+     "f",
+     "Щасли́вої доро́ги!",
+     "Bonne route !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Я ї́ду авто́бусом",
+    "Я йду пі́шки",
+    "Щасли́вої доро́ги!"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Tu es à Kyiv. « Je vais à Odesa. »",
+   "r": [
+    "Я ї́ду в Оде́су.",
+    "Я йду в Оде́су.",
+    "Я ї́ду в Оде́сі.",
+    "Я їм в Оде́сі."
+   ],
+   "e": "Une autre ville : ї́хати. On y va : accusatif, Оде́су."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec « en bus » : Я ї́ду ___. (авто́бус)",
+   "rep": [
+    "автобусом",
+    "на автобусі"
+   ],
+   "e": "Авто́бусом, sans préposition. На авто́бусі s’entend aussi."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec « en voiture » : Вона́ ї́де ___. (маши́на)",
+   "rep": [
+    "машиною",
+    "на машині"
+   ],
+   "e": "Маши́на devient маши́ною."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Ми йдемо́ пі́шки.",
+   "r": [
+    "Nous y allons à pied.",
+    "Nous y allons en bus.",
+    "Ils y vont à pied.",
+    "Nous rentrons à la maison."
+   ],
+   "e": "Йдемо́ : nous marchons. Пі́шки le confirme."
+  },
+  {
+   "t": "choix",
+   "q": "« Je suis assis dans le bus. » On te demande Де ти?",
+   "r": [
+    "В авто́бусі.",
+    "Авто́бусом.",
+    "В авто́бус.",
+    "На зупи́нці."
+   ],
+   "e": "Tu y es : в + locatif. Авто́бусом répond à « comment ? »."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Où va ce bus ? »",
+   "rep": [
+    "Куди їде цей автобус",
+    "Куди йде цей автобус",
+    "Куди іде цей автобус",
+    "Куди цей автобус їде",
+    "Куди цей автобус йде",
+    "Куди цей автобус іде"
+   ],
+   "e": "Куди́, puis le verbe. L’autobus roule : ї́де."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Olena va au travail à pied. »",
+   "rep": [
+    "Олена йде на роботу пішки",
+    "Олена йде пішки на роботу",
+    "Олена пішки йде на роботу",
+    "Олена на роботу йде пішки",
+    "На роботу Олена йде пішки"
+   ],
+   "e": "Йде et пі́шки vont ensemble."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec іти́ ou ї́хати, à la forme de я : Парк бли́зько, я ___ пі́шки.",
+   "rep": [
+    "йду",
+    "іду"
+   ],
+   "e": "Пі́шки : à pied, donc іти́."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec іти́ ou ї́хати, à la forme de вони́ : Вони́ ___ у Фра́нцію маши́ною.",
+   "rep": [
+    "їдуть"
+   ],
+   "e": "En voiture : ї́хати, ї́дуть."
+  },
+  {
+   "t": "choix",
+   "q": "« Je prends le tram. »",
+   "r": [
+    "Я ї́ду трамва́єм.",
+    "Я ї́ду трамва́йом.",
+    "Я ї́ду трамва́й.",
+    "Я ї́ду трамва́ям."
+   ],
+   "e": "Le й se fond dans є : трамва́єм."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "по́тягом",
+   "r": [
+    "потягом",
+    "поверхом",
+    "автобусом",
+    "трамваєм"
+   ],
+   "cursif": true,
+   "e": "Т a trois arrondis, г une vague."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Я ї́ду додо́му трамва́єм.",
+   "rep": [
+    "Я їду додому трамваєм"
+   ],
+   "fr": "je rentre à la maison en tram",
+   "e": "Ї́ду : un véhicule. Aucune préposition."
+  }
+ ],
+ "date": "2026-03-13",
+ "version": 1
+}

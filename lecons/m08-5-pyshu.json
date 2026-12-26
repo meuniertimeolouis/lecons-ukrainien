@@ -1,0 +1,310 @@
+{
+ "id": "m08-5-pyshu",
+ "module": "8. Le présent",
+ "titre": "Пишу́, мо́жу, хо́чу : tout change",
+ "but": "Conjuguer trois verbes qui changent de consonne partout.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Quelques verbes de la 1re conjugaison changent de consonne dès я et gardent la nouvelle jusqu’à вони́. Après une consonne, les fins s’écrivent -у, -еш, -е, -емо, -ете, -уть."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "",
+    "писа́ти, écrire",
+    "могти́, pouvoir",
+    "хоті́ти, vouloir"
+   ],
+   "l": [
+    [
+     "я",
+     "пи**ш**у́",
+     "мо́**ж**у",
+     "хо́**ч**у"
+    ],
+    [
+     "ти",
+     "пи́**ш**еш",
+     "мо́**ж**еш",
+     "хо́**ч**еш"
+    ],
+    [
+     "він, вона́",
+     "пи́**ш**е",
+     "мо́**ж**е",
+     "хо́**ч**е"
+    ],
+    [
+     "ми",
+     "пи́**ш**емо",
+     "мо́**ж**емо",
+     "хо́**ч**емо"
+    ],
+    [
+     "ви",
+     "пи́**ш**ете",
+     "мо́**ж**ете",
+     "хо́**ч**ете"
+    ],
+    [
+     "вони́",
+     "пи́**ш**уть",
+     "мо́**ж**уть",
+     "хо́**ч**уть"
+    ]
+   ]
+  },
+  {
+   "t": "decoupe",
+   "fr": "Je veux lire.",
+   "l": [
+    [
+     "Хо́чу",
+     "je veux",
+     "conjugué"
+    ],
+    [
+     "чита́ти",
+     "lire",
+     "infinitif"
+    ]
+   ],
+   "son": "Хо́чу чита́ти."
+  },
+  {
+   "t": "texte",
+   "x": "Comme en français, le verbe qui suit « vouloir » ou « pouvoir » reste à l’infinitif."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "писа́ти",
+     "écrire"
+    ],
+    [
+     "могти́",
+     "pouvoir"
+    ],
+    [
+     "хоті́ти",
+     "vouloir"
+    ],
+    [
+     "каза́ти",
+     "dire"
+    ],
+    [
+     "Що він ка́же?",
+     "Que dit-il ?"
+    ],
+    [
+     "Я не мо́жу.",
+     "Je ne peux pas."
+    ],
+    [
+     "Що ти хо́чеш?",
+     "Que veux-tu ?"
+    ],
+    [
+     "повідо́млення",
+     "un message"
+    ],
+    [
+     "чай",
+     "du thé"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Писа́ю n’existe pas : dis пишу́. Могу́ est du russe : dis мо́жу. Ne confonds pas avec ходжу́, хо́диш, où la consonne revient dès ти. Ici, elle reste changée : пишу́, пи́шеш."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Regarde la forme de ти. Elle finit en -еш ? La consonne est la même aux six personnes : пи́шеш, пи́ше, пи́шуть."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Оле́но, ти мо́жеш говори́ти?",
+     "Olena, tu peux parler ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Ні, не мо́жу. Я пишу́ повідо́млення.",
+     "Non, je ne peux pas. J’écris un message."
+    ],
+    [
+     "Luc",
+     "m",
+     "А чай хо́чеш?",
+     "Et du thé, tu en veux ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Так, хо́чу! А Іва́н?",
+     "Oui, je veux bien ! Et Ivan ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Він ка́же, що не хо́че.",
+     "Il dit qu’il n’en veut pas."
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À lire à la main"
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Я пишу́ повідо́млення",
+    "Що ти хо́чеш?"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Conjugue писа́ти avec я.",
+   "rep": [
+    "пишу",
+    "я пишу"
+   ],
+   "e": "С devient ш, puis -у."
+  },
+  {
+   "t": "choix",
+   "q": "« Je peux. »",
+   "r": [
+    "Я мо́жу.",
+    "Я могу́.",
+    "Я мо́же.",
+    "Я мо́жеш."
+   ],
+   "e": "Г devient ж partout au présent. Могу́ est du russe."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Que veux-tu ? »",
+   "rep": [
+    "Що ти хочеш",
+    "Що хочеш",
+    "Чого ти хочеш",
+    "Чого хочеш"
+   ],
+   "e": "Хоті́ти : т devient ч partout."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : Вони́ ___ повідо́млення.",
+   "r": [
+    "пи́шуть",
+    "пи́шать",
+    "писа́ють",
+    "пи́ше"
+   ],
+   "e": "1re conjugaison : -уть."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Ми не ___ говори́ти. (могти́)",
+   "rep": [
+    "можемо"
+   ],
+   "e": "Ми prend -емо."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Що вона́ ка́же?",
+   "r": [
+    "Que dit-elle ?",
+    "Que veut-elle ?",
+    "Que dis-tu ?",
+    "Qu’écrit-elle ?"
+   ],
+   "e": "Каза́ти : я кажу́, ти ка́жеш, вона́ ка́же."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : Я хо́чу ___.",
+   "r": [
+    "чита́ти",
+    "чита́ю",
+    "чита́є",
+    "чита́ють"
+   ],
+   "e": "Le deuxième verbe reste à l’infinitif."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Je ne peux pas lire. »",
+   "rep": [
+    "Я не можу читати",
+    "Читати я не можу",
+    "Я читати не можу"
+   ],
+   "e": "Не se place devant мо́жу."
+  },
+  {
+   "t": "choix",
+   "q": "Quelle série est juste ?",
+   "r": [
+    "ходжу́, хо́диш ; пишу́, пи́шеш",
+    "ходжу́, хо́джиш ; пишу́, пи́шеш",
+    "ходжу́, хо́диш ; пишу́, пи́сиш",
+    "ходжу́, хо́джиш ; пишу́, пи́сиш"
+   ],
+   "e": "Ходи́ти change avec я seulement, писа́ти change partout."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Ils veulent lire. »",
+   "rep": [
+    "Вони хочуть читати",
+    "Хочуть читати",
+    "Вони хочуть почитати",
+    "Хочуть почитати"
+   ],
+   "e": "Хо́чуть, puis l’infinitif."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "хочеш",
+   "fr": "tu veux",
+   "e": "Ч ressemble à un 4 ouvert. Ш a trois jambages reliés par le bas."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Ти мо́жеш писа́ти?",
+   "rep": [
+    "Ти можеш писати"
+   ],
+   "fr": "tu peux écrire ?",
+   "e": "Мо́жеш, puis l’infinitif en -ти."
+  }
+ ],
+ "date": "2026-02-21",
+ "version": 1
+}

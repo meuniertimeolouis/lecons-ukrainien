@@ -1,0 +1,312 @@
+{
+ "id": "m09-5-moiu-novu",
+ "module": "9. Ma famille, ce que j’ai, ce que j’aime",
+ "titre": "Accorder le complément : мою́ нову́ кни́гу",
+ "but": "Changer tout le groupe quand le nom change.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Le possessif, « ce » et l’adjectif suivent le nom. Le nom change ? Tout le groupe change. Le nom reste pareil ? Rien ne bouge."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "",
+    "Sujet",
+    "Complément"
+   ],
+   "l": [
+    [
+     "féminin",
+     "моя́ нова́ кни́га",
+     "мо**ю́** нов**у́** кни́г**у**"
+    ],
+    [
+     "féminin",
+     "ця га́рна пі́сня",
+     "ц**ю** га́рн**у** пі́сн**ю**"
+    ],
+    [
+     "masculin vivant",
+     "мій ста́рший брат",
+     "мо**го́** ста́рш**ого** бра́т**а**"
+    ],
+    [
+     "masculin, chose",
+     "мій нови́й телефо́н",
+     "мій нови́й телефо́н"
+    ],
+    [
+     "neutre",
+     "на́ше вели́ке мі́сто",
+     "на́ше вели́ке мі́сто"
+    ]
+   ]
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "твоя́",
+     "тво**ю́**",
+     "ta"
+    ],
+    [
+     "на́ша",
+     "на́ш**у**",
+     "notre, féminin"
+    ],
+    [
+     "твій",
+     "тво**го́**",
+     "ton, masculin vivant"
+    ],
+    [
+     "ваш",
+     "ва́ш**ого**",
+     "votre, masculin vivant"
+    ],
+    [
+     "цей",
+     "ць**ого́**",
+     "ce, masculin vivant"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Його́ et її́, « son, sa », ne changent jamais : Я зна́ю його́ сестру́."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Ти зна́єш мою́ сестру́?",
+     "Tu connais ma sœur ?"
+    ],
+    [
+     "Вона́ чита́є мою́ нову́ кни́гу.",
+     "Elle lit mon nouveau livre."
+    ],
+    [
+     "Я люблю́ цю пі́сню.",
+     "J’aime cette chanson."
+    ],
+    [
+     "Я слу́хаю украї́нську му́зику.",
+     "J’écoute de la musique ukrainienne."
+    ],
+    [
+     "Ти зна́єш мого́ бра́та?",
+     "Tu connais mon frère ?"
+    ],
+    [
+     "Я зна́ю твого́ та́та.",
+     "Je connais ton père."
+    ],
+    [
+     "Ти ба́чиш мою́ су́мку?",
+     "Tu vois mon sac ?"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Мою́ нова́ кни́га est la faute type : un seul mot changé sur trois. Et pour ce qui est au sujet lui-même, l’ukrainien préfère свій : Я люблю́ свою́ сестру́, « j’aime ma sœur ». Reconnais cette forme quand tu l’entends."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Compte les mots du groupe : trois mots, trois fins à changer. Féminin : -ю, -у, -у. Homme ou animal : -ого, -ого, -а."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Оле́но, ти ба́чиш мій телефо́н?",
+     "Olena, tu vois mon téléphone ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Ні. Я ба́чу твою́ су́мку.",
+     "Non. Je vois ton sac."
+    ],
+    [
+     "Luc",
+     "m",
+     "А, він тут! Ти зна́єш цю пі́сню?",
+     "Ah, il est là ! Tu connais cette chanson ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Так! Рома́н теж її́ лю́бить.",
+     "Oui ! Roman l’aime aussi."
+    ],
+    [
+     "Luc",
+     "m",
+     "Хто це?",
+     "Qui est-ce ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Ти не зна́єш мого́ ста́ршого бра́та?",
+     "Tu ne connais pas mon grand frère ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ще ні!",
+     "Pas encore !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "мою́ нову́ кни́гу",
+    "Я люблю́ цю пі́сню",
+    "мого́ ста́ршого бра́та"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Mets le possessif à la bonne forme : Вона́ чита́є ___ кни́гу. (моя́)",
+   "rep": [
+    "мою"
+   ],
+   "e": "Кни́гу a changé, моя́ change aussi."
+  },
+  {
+   "t": "choix",
+   "q": "« Tu connais mon frère ? »",
+   "r": [
+    "Ти зна́єш мого́ бра́та?",
+    "Ти зна́єш мій брат?",
+    "Ти зна́єш мій бра́та?",
+    "Ти зна́єш мою́ бра́та?"
+   ],
+   "e": "Masculin vivant : мого́ et бра́та, ensemble."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Tu connais ma sœur ? » (à un ami)",
+   "rep": [
+    "Ти знаєш мою сестру",
+    "Чи ти знаєш мою сестру",
+    "Чи знаєш ти мою сестру",
+    "Знаєш мою сестру",
+    "Чи знаєш мою сестру"
+   ],
+   "e": "Моя́ сестра́ devient мою́ сестру́."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : Я ба́чу ___ телефо́н.",
+   "r": [
+    "твій нови́й",
+    "твого́ ново́го",
+    "твою́ нову́",
+    "твій ново́го"
+   ],
+   "e": "Un téléphone est une chose au masculin : rien ne bouge."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets le mot à la bonne forme : Я слу́хаю ___ пі́сню. (ця)",
+   "rep": [
+    "цю"
+   ],
+   "e": "Ця devient цю."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Il lit ton nouveau livre. »",
+   "rep": [
+    "Він читає твою нову книгу",
+    "Він твою нову книгу читає",
+    "Твою нову книгу читає він"
+   ],
+   "e": "Trois mots du groupe, trois fins changées."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets le possessif à la bonne forme : Вона́ зна́є ___ бра́та. (твій)",
+   "rep": [
+    "твого"
+   ],
+   "e": "Твій, твого́, comme мій, мого́."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Я зна́ю її́ сестру́.",
+   "r": [
+    "Je connais sa sœur.",
+    "Je connais ma sœur.",
+    "Elle connaît sa sœur.",
+    "Sa sœur me connaît."
+   ],
+   "e": "Її́ : sa, à elle. Сестру́ : complément."
+  },
+  {
+   "t": "choix",
+   "q": "« J’aime la musique ukrainienne. »",
+   "r": [
+    "Я люблю́ украї́нську му́зику.",
+    "Я люблю́ украї́нська му́зика.",
+    "Я люблю́ украї́нську му́зика.",
+    "Я люблю́ украї́нська му́зику."
+   ],
+   "e": "L’adjectif et le nom changent ensemble."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets l’adjectif à la bonne forme : Ти зна́єш її́ ___ бра́та? (ста́рший)",
+   "rep": [
+    "старшого"
+   ],
+   "e": "Її́ ne bouge pas, l’adjectif prend -ого."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "Я люблю́ цю пі́сню.",
+   "r": [
+    "Я люблю цю пісню.",
+    "Я люблю ці пісні.",
+    "Я люблю твою пісню.",
+    "Я слухаю цю пісню."
+   ],
+   "cursif": true,
+   "e": "Цю finit par ю, un trait relié à un rond. Ці, le pluriel, finirait par і."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Ти ба́чиш мою́ су́мку?",
+   "rep": [
+    "Ти бачиш мою сумку"
+   ],
+   "fr": "tu vois mon sac ?",
+   "e": "Мою́ finit par -ю, су́мку par -у."
+  }
+ ],
+ "date": "2026-03-03",
+ "version": 1
+}

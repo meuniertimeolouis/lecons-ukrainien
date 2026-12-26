@@ -1,0 +1,306 @@
+{
+ "id": "m07-1-fin-du-mot",
+ "module": "7. Le genre et l’accord",
+ "titre": "Lire le genre à la fin du mot",
+ "but": "Trouver le genre d’un nom en regardant sa dernière lettre.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Un nom est masculin, féminin ou neutre. Sa dernière lettre le dit presque toujours. Regarde le nom au singulier, tel qu’il est dans le dictionnaire."
+  },
+  {
+   "t": "arbre",
+   "q": "Comment finit le nom ?",
+   "l": [
+    [
+     "une consonne ou -й",
+     "ключ, чай",
+     "masculin"
+    ],
+    [
+     "-а ou -я",
+     "су́мка, пі́сня",
+     "féminin"
+    ],
+    [
+     "-о ou -е",
+     "вікно́, мо́ре",
+     "neutre"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Pour dire « il » ou « elle » d’un objet, prends le pronom du même genre : він au masculin, вона́ au féminin, воно́ au neutre."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Question",
+    "Réponse",
+    "Français"
+   ],
+   "l": [
+    [
+     "Де ключ?",
+     "Він тут.",
+     "Elle est ici. (la clé)"
+    ],
+    [
+     "Де су́мка?",
+     "Вона́ тут.",
+     "Il est ici. (le sac)"
+    ],
+    [
+     "Де фо́то?",
+     "Воно́ тут.",
+     "Elle est ici. (la photo)"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "стіл",
+     "table"
+    ],
+    [
+     "телефо́н",
+     "téléphone"
+    ],
+    [
+     "ключ",
+     "clé"
+    ],
+    [
+     "зо́шит",
+     "cahier"
+    ],
+    [
+     "су́мка",
+     "sac"
+    ],
+    [
+     "кни́жка, кни́га",
+     "livre (deux mots courants)"
+    ],
+    [
+     "ру́чка",
+     "stylo"
+    ],
+    [
+     "пі́сня",
+     "chanson"
+    ],
+    [
+     "вікно́",
+     "fenêtre"
+    ],
+    [
+     "мі́сто",
+     "ville"
+    ],
+    [
+     "фо́то",
+     "photo"
+    ],
+    [
+     "мо́ре",
+     "mer"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Le genre français ne t’aide pas. « Le livre » est masculin, кни́жка est féminin. À la question Де кни́жка?, la réponse est Вона́ тут, même si le français dit « il est ici »."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Les pronoms finissent comme leurs noms : він par une consonne, вона́ par -а, воно́ par -о. Regarde la dernière lettre du nom, puis choisis le pronom qui lui ressemble."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Оле́но, де мій телефо́н?",
+     "Olena, où est mon téléphone ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Він тут.",
+     "Il est ici."
+    ],
+    [
+     "Luc",
+     "m",
+     "А де кни́жка?",
+     "Et où est le livre ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Вона́ там.",
+     "Il est là-bas."
+    ],
+    [
+     "Luc",
+     "m",
+     "А фо́то?",
+     "Et la photo ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Воно́ теж там.",
+     "Elle est là-bas aussi."
+    ],
+    [
+     "Luc",
+     "m",
+     "Дя́кую!",
+     "Merci !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Де мій ключ?",
+    "Вона́ тут",
+    "Воно́ там"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Quel est le genre de ключ (la clé) ?",
+   "r": [
+    "Masculin",
+    "Féminin",
+    "Neutre"
+   ],
+   "e": "Ключ finit par une consonne. « La clé » est féminin en français seulement."
+  },
+  {
+   "t": "choix",
+   "q": "Quel nom est féminin ?",
+   "r": [
+    "кни́жка",
+    "стіл",
+    "вікно́",
+    "зо́шит"
+   ],
+   "e": "Кни́жка finit par -а. Стіл et зо́шит sont masculins, вікно́ est neutre."
+  },
+  {
+   "t": "choix",
+   "q": "Quel nom est neutre ?",
+   "r": [
+    "мо́ре",
+    "пі́сня",
+    "чай",
+    "су́мка"
+   ],
+   "e": "-е : neutre. -я et -а : féminin. -й : masculin."
+  },
+  {
+   "t": "saisie",
+   "q": "Де су́мка? Réponds « Il est ici. », avec un pronom.",
+   "rep": [
+    "Вона тут"
+   ],
+   "e": "Су́мка finit par -а : вона́."
+  },
+  {
+   "t": "saisie",
+   "q": "Де ключ? Réponds « Elle est là-bas. », avec un pronom.",
+   "rep": [
+    "Він там"
+   ],
+   "e": "Ключ finit par une consonne : він."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : Де вікно́? ___ там.",
+   "r": [
+    "Воно́",
+    "Вона́",
+    "Він"
+   ],
+   "e": "-о : neutre, donc воно́."
+  },
+  {
+   "t": "ordre",
+   "q": "On te demande où est la photo. Remets dans l’ordre : « Elle est là-bas aussi. »",
+   "rep": [
+    "Воно теж там",
+    "Воно там теж"
+   ],
+   "e": "Фо́то est neutre : воно́."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "кни́жка",
+   "r": [
+    "un livre",
+    "un cahier",
+    "un stylo",
+    "un sac"
+   ],
+   "e": "Кни́жка : livre. Зо́шит : cahier. Ру́чка : stylo."
+  },
+  {
+   "t": "choix",
+   "q": "Tu ne connais pas encore лі́жко (le lit). Par quoi le remplaces-tu ?",
+   "r": [
+    "воно́",
+    "він",
+    "вона́"
+   ],
+   "e": "La règle vaut aussi pour un mot inconnu : -о, donc neutre."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Où est la photo ? »",
+   "rep": [
+    "Де фото",
+    "Де фотографія"
+   ],
+   "e": "Де, puis le nom. Pas de verbe, pas d’article."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Де мій ключ?",
+   "rep": [
+    "Де мій ключ"
+   ],
+   "fr": "où est ma clé ?",
+   "e": "Мій, parce que ключ est masculin."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "книжка",
+   "fr": "livre",
+   "e": "Ж : deux courbes adossées à un trait central. И : deux creux."
+  }
+ ],
+ "date": "2026-02-08",
+ "version": 1
+}

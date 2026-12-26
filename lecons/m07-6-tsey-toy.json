@@ -1,0 +1,324 @@
+{
+ "id": "m07-6-tsey-toy",
+ "module": "7. Le genre et l’accord",
+ "titre": "Ce, cette : цей et той",
+ "but": "Montrer un objet précis, avec sa couleur.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "",
+    "Masculin",
+    "Féminin",
+    "Neutre"
+   ],
+   "l": [
+    [
+     "près de toi",
+     "цей ключ",
+     "ця су́мка",
+     "це вікно́"
+    ],
+    [
+     "plus loin",
+     "той ключ",
+     "та су́мка",
+     "те вікно́"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Цей et той s’accordent avec le nom. Seuls, ils veulent dire « celui-ci » et « celui-là » : Цей чи той?"
+  },
+  {
+   "t": "titre",
+   "x": "Les couleurs"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Masculin",
+    "Féminin",
+    "Neutre",
+    "Sens"
+   ],
+   "l": [
+    [
+     "бі́лий",
+     "бі́ла",
+     "бі́ле",
+     "blanc"
+    ],
+    [
+     "чо́рний",
+     "чо́рна",
+     "чо́рне",
+     "noir"
+    ],
+    [
+     "черво́ний",
+     "черво́на",
+     "черво́не",
+     "rouge"
+    ],
+    [
+     "жо́втий",
+     "жо́вта",
+     "жо́вте",
+     "jaune"
+    ],
+    [
+     "зеле́ний",
+     "зеле́на",
+     "зеле́не",
+     "vert"
+    ],
+    [
+     "блаки́тний",
+     "блаки́тна",
+     "блаки́тне",
+     "bleu clair"
+    ],
+    [
+     "си́ній",
+     "си́ня",
+     "си́нє",
+     "bleu foncé"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Си́ній a ses propres fins : -ій, -я, -є. Retiens ses trois formes telles quelles."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "цей зо́шит",
+     "ce cahier"
+    ],
+    [
+     "той зо́шит",
+     "ce cahier-là"
+    ],
+    [
+     "Цей чи той?",
+     "Celui-ci ou celui-là ?"
+    ],
+    [
+     "Ця су́мка нова́.",
+     "Ce sac est neuf."
+    ],
+    [
+     "Та чо́рна су́мка твоя́.",
+     "Ce sac noir, là-bas, est à toi."
+    ],
+    [
+     "Це вікно́ вели́ке.",
+     "Cette fenêtre est grande."
+    ],
+    [
+     "черво́на ру́чка",
+     "un stylo rouge"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Це су́мка veut dire « C’est un sac ». Ця су́мка veut dire « ce sac ». Le premier présente et ne change jamais. Le second désigne et s’accorde. Au neutre, les deux s’écrivent це."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Essaie « c’est ». Si ta phrase française le contient, dis це. Si elle dit « ce » ou « cette » devant un nom, regarde la fin du nom : цей, ця ou це."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Де моя́ су́мка?",
+     "Où est mon sac ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ця, черво́на?",
+     "Celui-ci, le rouge ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Ні, ця су́мка не моя́.",
+     "Non, ce sac n’est pas à moi."
+    ],
+    [
+     "Luc",
+     "m",
+     "А та, чо́рна?",
+     "Et celui-là, le noir ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Так, та моя́! А цей зо́шит твій?",
+     "Oui, celui-là est à moi ! Et ce cahier, il est à toi ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так, цей си́ній зо́шит мій.",
+     "Oui, ce cahier bleu est à moi."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "ця черво́на су́мка",
+    "Цей чи той?"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Ce sac est neuf. »",
+   "r": [
+    "Ця су́мка нова́.",
+    "Це су́мка нова́.",
+    "Цей су́мка нова́.",
+    "Ці су́мка нова́."
+   ],
+   "e": "« Ce » devant un nom féminin : ця."
+  },
+  {
+   "t": "choix",
+   "q": "« C’est un sac. »",
+   "r": [
+    "Це су́мка.",
+    "Ця су́мка.",
+    "Цей су́мка.",
+    "Та су́мка."
+   ],
+   "e": "« C’est » : це, sans accord. Ця су́мка veut dire « ce sac »."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « ce téléphone ». Il est près de toi.",
+   "rep": [
+    "цей телефон"
+   ],
+   "e": "Masculin, tout près : цей."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « cette clé-là ». Elle est loin de toi.",
+   "rep": [
+    "той ключ"
+   ],
+   "e": "Ключ est masculin : той."
+  },
+  {
+   "t": "choix",
+   "q": "Complète « Cette fenêtre est grande. » : ___ вікно́ вели́ке.",
+   "r": [
+    "Це",
+    "Цей",
+    "Ця",
+    "Той"
+   ],
+   "e": "Вікно́ est neutre : це."
+  },
+  {
+   "t": "choix",
+   "q": "Tu montres un sac au fond de la pièce. « Ce sac-là est à moi. » : ___ су́мка моя́.",
+   "r": [
+    "Та",
+    "Ця",
+    "Той",
+    "Те"
+   ],
+   "e": "Loin et féminin : та."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « un sac rouge ».",
+   "rep": [
+    "червона сумка"
+   ],
+   "e": "La couleur est un adjectif : devant le nom, au féminin."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Ce sac noir est à moi. »",
+   "rep": [
+    "Ця чорна сумка моя"
+   ],
+   "e": "Quatre mots, quatre fois le féminin."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "той зо́шит",
+   "r": [
+    "ce cahier-là",
+    "ce cahier-ci",
+    "ce stylo-là",
+    "C’est un cahier."
+   ],
+   "e": "Той désigne ce qui est plus loin."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « une fenêtre verte ».",
+   "rep": [
+    "зелене вікно"
+   ],
+   "e": "Вікно́ est neutre : -е."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "чо́рна су́мка",
+   "r": [
+    "чорна сумка",
+    "червона сумка",
+    "чорна ручка",
+    "жовта сумка"
+   ],
+   "cursif": true,
+   "e": "Чо́рна : un о après ч. Черво́на : un е après ч, et un в qui monte."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Цей зо́шит мій.",
+   "rep": [
+    "Цей зошит мій"
+   ],
+   "fr": "ce cahier est à moi",
+   "e": "Цей finit par й, comme мій."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "жовтий",
+   "fr": "jaune",
+   "e": "Ж : deux courbes adossées à un trait central. Й est un и avec un petit arc."
+  }
+ ],
+ "date": "2026-02-13",
+ "version": 1
+}

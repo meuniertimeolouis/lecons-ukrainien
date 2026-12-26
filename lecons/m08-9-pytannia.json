@@ -1,0 +1,312 @@
+{
+ "id": "m08-9-pytannia",
+ "module": "8. Le présent",
+ "titre": "Que, qui, où, d’où, quand, pourquoi",
+ "but": "Poser une vraie question avec le bon mot.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Le mot de question ouvre la phrase, sans « est-ce que ». Un pronom reste devant le verbe : Що ти ро́биш? Un nom passe souvent derrière : Що слу́хає Іва́н?"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Mot",
+    "Sens",
+    "Exemple"
+   ],
+   "l": [
+    [
+     "що",
+     "que, quoi",
+     "Що ти ро́биш?"
+    ],
+    [
+     "хто",
+     "qui",
+     "Хто гово́рить?"
+    ],
+    [
+     "коли́",
+     "quand",
+     "Коли́ ти працю́єш?"
+    ],
+    [
+     "чому́",
+     "pourquoi",
+     "Чому́ ти не спиш?"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "« Où » se traduit de deux façons, selon qu’on bouge ou non. « D’où » a son propre mot."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Question",
+    "Réponse",
+    "Sens"
+   ],
+   "l": [
+    [
+     "Де ти?",
+     "Вдо́ма.",
+     "Où es-tu ? À la maison."
+    ],
+    [
+     "Куди́ ти йдеш?",
+     "Додо́му.",
+     "Où vas-tu ? À la maison."
+    ],
+    [
+     "Зві́дки ти?",
+     "З Ки́єва.",
+     "D’où viens-tu ? De Kyiv."
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "що",
+     "que, quoi"
+    ],
+    [
+     "хто",
+     "qui"
+    ],
+    [
+     "де",
+     "où (on y est)"
+    ],
+    [
+     "куди́",
+     "où (on y va)"
+    ],
+    [
+     "зві́дки",
+     "d’où"
+    ],
+    [
+     "коли́",
+     "quand"
+    ],
+    [
+     "чому́",
+     "pourquoi"
+    ],
+    [
+     "Коли́ ти поверта́єшся?",
+     "Quand rentres-tu ?"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Де ти йдеш? est la faute du francophone, qui n’a qu’un « où ». Il y a un déplacement, donc Куди́ ти йдеш? Autre point : хто se conjugue comme він, même si tu attends plusieurs personnes : Хто хо́че чай?"
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Avant de dire « où », bouge la main. Main immobile : де. Main qui part : куди́. Main qui revient vers toi : зві́дки."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Лю́ку, де ти? Вдо́ма?",
+     "Luc, où es-tu ? À la maison ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ні, я ще йду.",
+     "Non, je suis encore en chemin."
+    ],
+    [
+     "Olena",
+     "f",
+     "Куди́ ти йдеш?",
+     "Où vas-tu ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Додо́му. А ти зві́дки телефону́єш?",
+     "À la maison. Et toi, d’où appelles-tu ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "З Ки́єва!",
+     "De Kyiv !"
+    ],
+    [
+     "Luc",
+     "m",
+     "А коли́ ти поверта́єшся?",
+     "Et quand rentres-tu ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "За́втра!",
+     "Demain !"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À lire à la main"
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Куди́ ти йдеш?",
+    "Зві́дки ти?",
+    "Коли́ ти поверта́єшся?"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Où habites-tu ? »",
+   "r": [
+    "Де ти живе́ш?",
+    "Куди́ ти живе́ш?",
+    "Зві́дки ти живе́ш?",
+    "Коли́ ти живе́ш?"
+   ],
+   "e": "Habiter, c’est rester sur place : де."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Où vas-tu ? », à pied.",
+   "rep": [
+    "Куди ти йдеш",
+    "Куди ти ідеш",
+    "Куди йдеш",
+    "Куди ідеш"
+   ],
+   "e": "Un déplacement : куди́."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Зві́дки він ї́де?",
+   "r": [
+    "D’où vient-il ?",
+    "Où va-t-il ?",
+    "Où est-il ?",
+    "Quand part-il ?"
+   ],
+   "e": "Зві́дки : l’origine. Il est en véhicule."
+  },
+  {
+   "t": "choix",
+   "q": "On te répond « Додо́му ». Quelle était la question ?",
+   "r": [
+    "Куди́ ти йдеш?",
+    "Де ти?",
+    "Зві́дки ти?",
+    "Коли́ ти йдеш?"
+   ],
+   "e": "Додо́му : à la maison, quand on y va. Immobile, on dit вдо́ма."
+  },
+  {
+   "t": "saisie",
+   "q": "On te répond « За́втра ». Écris le mot de question.",
+   "rep": [
+    "коли"
+   ],
+   "e": "За́втра est un moment : коли́."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Pourquoi ne travaillent-ils pas ? »",
+   "rep": [
+    "Чому вони не працюють",
+    "Чому не працюють вони"
+   ],
+   "e": "Чому́ en tête, не devant le verbe."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Pourquoi ris-tu ? »",
+   "rep": [
+    "Чому ти смієшся",
+    "Чому смієшся",
+    "Чого ти смієшся",
+    "Чого смієшся"
+   ],
+   "e": "Чому́, puis la phrase dans son ordre habituel."
+  },
+  {
+   "t": "choix",
+   "q": "« Qui veut du thé ? »",
+   "r": [
+    "Хто хо́че чай?",
+    "Хто хо́чуть чай?",
+    "Хто хо́чеш чай?",
+    "Що хо́че чай?"
+   ],
+   "e": "Хто se conjugue comme він. Що sert pour une chose."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Qui parle ? »",
+   "rep": [
+    "Хто говорить",
+    "Хто це говорить",
+    "Хто розмовляє"
+   ],
+   "e": "Хто, puis la forme de він."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "Коли́ ти ї́деш?",
+   "r": [
+    "Коли ти їдеш?",
+    "Куди ти їдеш?",
+    "Коли ти їси?",
+    "Куди він їде?"
+   ],
+   "cursif": true,
+   "e": "Коли́ a un л, avec une pointe. Куди́ a un д, qui descend."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "звідки",
+   "fr": "d’où",
+   "e": "З a la forme d’un 3, д descend, в monte."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Що ти п’єш?",
+   "rep": [
+    "Що ти п’єш"
+   ],
+   "fr": "que bois-tu ?",
+   "e": "L’apostrophe se place entre п et є."
+  }
+ ],
+ "date": "2026-02-25",
+ "version": 1
+}

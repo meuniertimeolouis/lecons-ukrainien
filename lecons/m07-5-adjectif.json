@@ -1,0 +1,321 @@
+{
+ "id": "m07-5-adjectif",
+ "module": "7. Le genre et l’accord",
+ "titre": "L’adjectif : -ий, -а, -е",
+ "but": "Placer et accorder un adjectif.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "L’adjectif se place devant le nom et prend son genre. Le plus souvent : -ий au masculin, -а au féminin, -е au neutre."
+  },
+  {
+   "t": "decoupe",
+   "fr": "mon nouveau livre",
+   "l": [
+    [
+     "моя́",
+     "mon",
+     "féminin"
+    ],
+    [
+     "нова́",
+     "nouveau",
+     "féminin"
+    ],
+    [
+     "кни́жка",
+     "livre",
+     "féminin"
+    ]
+   ],
+   "son": "моя́ нова́ кни́жка"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Masculin",
+    "Féminin",
+    "Neutre",
+    "Sens"
+   ],
+   "l": [
+    [
+     "нов**и́й**",
+     "нов**а́**",
+     "нов**е́**",
+     "nouveau, neuf"
+    ],
+    [
+     "стар**и́й**",
+     "стар**а́**",
+     "стар**е́**",
+     "vieux"
+    ],
+    [
+     "вели́к**ий**",
+     "вели́к**а**",
+     "вели́к**е**",
+     "grand"
+    ],
+    [
+     "мал**и́й**",
+     "мал**а́**",
+     "мал**е́**",
+     "petit"
+    ],
+    [
+     "га́рн**ий**",
+     "га́рн**а**",
+     "га́рн**е**",
+     "beau"
+    ],
+    [
+     "дорог**и́й**",
+     "дорог**а́**",
+     "дорог**е́**",
+     "cher"
+    ],
+    [
+     "деше́в**ий**",
+     "деше́в**а**",
+     "деше́в**е**",
+     "pas cher"
+    ],
+    [
+     "до́бр**ий**",
+     "до́бр**а**",
+     "до́бр**е**",
+     "bon, gentil"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "нови́й телефо́н",
+     "un nouveau téléphone"
+    ],
+    [
+     "стара́ су́мка",
+     "un vieux sac"
+    ],
+    [
+     "вели́ке мі́сто",
+     "une grande ville"
+    ],
+    [
+     "мале́ вікно́",
+     "une petite fenêtre"
+    ],
+    [
+     "га́рна пі́сня",
+     "une belle chanson"
+    ],
+    [
+     "деше́вий квито́к",
+     "un billet pas cher"
+    ],
+    [
+     "дорога́ маши́на",
+     "une voiture chère"
+    ],
+    [
+     "розу́мна по́друга",
+     "une amie intelligente"
+    ],
+    [
+     "моя́ найкра́ща по́друга",
+     "ma meilleure amie"
+    ],
+    [
+     "але́",
+     "mais"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Le français dit « une voiture chère ». L’ukrainien met l’adjectif devant : дорога́ маши́на. Placé après, il fait une phrase : Маши́на дорога́, « la voiture est chère »."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Pose l’adjectif devant le nom, puis écoute les fins : моя́ нова́ кни́жка. Trois fins en « a » : l’accord est bon."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Це твій нови́й телефо́н?",
+     "C’est ton nouveau téléphone ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так.",
+     "Oui."
+    ],
+    [
+     "Olena",
+     "f",
+     "Га́рний! Дороги́й?",
+     "Il est beau ! Il est cher ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ні, деше́вий. А це твоя́ су́мка?",
+     "Non, pas cher. Et ça, c’est ton sac ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Так. Вона́ стара́, але́ га́рна.",
+     "Oui. Il est vieux, mais beau."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "моя́ найкра́ща по́друга",
+    "вели́ке мі́сто",
+    "до́брий друг"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Un nouveau livre »",
+   "r": [
+    "нова́ кни́жка",
+    "нови́й кни́жка",
+    "нове́ кни́жка",
+    "кни́жка нова́"
+   ],
+   "e": "Кни́жка est féminin. Кни́жка нова́ serait une phrase : « Le livre est nouveau. »"
+  },
+  {
+   "t": "choix",
+   "q": "Que veut dire Маши́на дорога́ ?",
+   "r": [
+    "La voiture est chère.",
+    "Une voiture chère.",
+    "C’est une voiture chère.",
+    "Ma voiture est chère."
+   ],
+   "e": "L’adjectif après le nom fait une phrase, sans verbe « être »."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « une grande ville ».",
+   "rep": [
+    "велике місто"
+   ],
+   "e": "Мі́сто est neutre : -е."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « un vieux sac ».",
+   "rep": [
+    "стара сумка"
+   ],
+   "e": "Су́мка est féminin : -а."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « une voiture chère ».",
+   "rep": [
+    "дорога машина",
+    "дороге авто"
+   ],
+   "e": "L’adjectif passe devant."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « C’est mon nouveau téléphone. »",
+   "rep": [
+    "Це мій новий телефон"
+   ],
+   "e": "Le possessif, l’adjectif, puis le nom."
+  },
+  {
+   "t": "choix",
+   "q": "Complète « une petite fenêtre » : ___ вікно́",
+   "r": [
+    "мале́",
+    "мала́",
+    "мали́й"
+   ],
+   "e": "Вікно́ est neutre. « La fenêtre » ne compte pas."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « mon amie intelligente ».",
+   "rep": [
+    "моя розумна подруга"
+   ],
+   "e": "L’adjectif passe devant le nom, et les trois mots sont au féminin."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "деше́вий квито́к",
+   "r": [
+    "un billet pas cher",
+    "un billet cher",
+    "un vieux billet",
+    "un nouveau billet"
+   ],
+   "e": "Деше́вий est le contraire de дороги́й."
+  },
+  {
+   "t": "choix",
+   "q": "Quelle série est juste ?",
+   "r": [
+    "стари́й стіл, стара́ су́мка, старе́ фо́то",
+    "стара́ стіл, стара́ су́мка, старе́ фо́то",
+    "стари́й стіл, старе́ су́мка, старе́ фо́то",
+    "стари́й стіл, стара́ су́мка, стара́ фо́то"
+   ],
+   "e": "Стіл est masculin, су́мка féminin, фо́то neutre."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "га́рна пі́сня",
+   "r": [
+    "гарна пісня",
+    "гарне місто",
+    "гарна книжка",
+    "стара пісня"
+   ],
+   "cursif": true,
+   "e": "П a deux arrondis, я une boucle à gauche."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Вона́ стара́, але́ га́рна.",
+   "rep": [
+    "Вона стара але гарна"
+   ],
+   "fr": "il est vieux, mais beau (le sac)",
+   "e": "Вона́ remplace су́мка : les deux adjectifs sont au féminin."
+  }
+ ],
+ "date": "2026-02-12",
+ "version": 1
+}

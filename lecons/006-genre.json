@@ -1,8 +1,8 @@
 {
  "id": "006-genre",
- "date": "2027-01-07",
- "titre": "Reconnaître le genre et dire « mon, ma »",
- "but": "Trouver le genre d’un nom, accorder le possessif et l’adjectif, décrire une amie.",
+ "date": "2026-02-16",
+ "titre": "Bilan : reconnaître le genre et dire « mon, ma »",
+ "but": "Tout le module en une fiche. À faire quand les leçons courtes sont acquises.",
  "cours": [
   {
    "t": "titre",
@@ -401,6 +401,22 @@
     "нова́ кни́га",
     "моє́ ім’я́"
    ]
+  },
+  {
+   "t": "titre",
+   "x": "À voix haute"
+  },
+  {
+   "t": "texte",
+   "x": "L’appli ne t’entend pas : fais cette partie seul à voix haute, puis avec ton amie."
+  },
+  {
+   "t": "texte",
+   "x": "Décris une amie en cinq phrases : son prénom, puis trois adjectifs au féminin, puis un objet à elle, avec її́."
+  },
+  {
+   "t": "texte",
+   "x": "Montre cinq objets autour de toi. Pour chacun, dis ce que c’est, à qui il est et sa couleur : Це моя́ су́мка. Вона́ черво́на."
   }
  ],
  "test": [
@@ -530,6 +546,6 @@
    "e": "п a la forme d’un n, д celle d’un g, г celle d’un petit trait courbe."
   }
  ],
- "module": "Anciennes leçons, à garder pour la suite",
- "version": 4
+ "module": "7. Le genre et l’accord",
+ "version": 5
 }

@@ -1,0 +1,278 @@
+{
+ "id": "m08-7-sia",
+ "module": "8. Le présent",
+ "titre": "Les verbes en -ся : дивлю́ся, смію́ся",
+ "but": "Conjuguer les verbes qui finissent par -ся.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Conjugue le verbe comme d’habitude, puis colle -ся à la toute fin. Une différence : en 1re conjugaison, він et вона́ prennent -ть avant -ся. On dit чита́є, mais сміє́**ть**ся."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "",
+    "диви́тися, regarder",
+    "смія́тися, rire"
+   ],
+   "l": [
+    [
+     "я",
+     "дивлю́**ся**",
+     "смію́**ся**"
+    ],
+    [
+     "ти",
+     "ди́виш**ся**",
+     "сміє́ш**ся**"
+    ],
+    [
+     "він, вона́",
+     "ди́вить**ся**",
+     "сміє́ть**ся**"
+    ],
+    [
+     "ми",
+     "ди́вимо**ся**",
+     "сміємо́**ся**"
+    ],
+    [
+     "ви",
+     "ди́вите**ся**",
+     "смієте́**ся**"
+    ],
+    [
+     "вони́",
+     "ди́влять**ся**",
+     "смію́ть**ся**"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Certains de ces verbes correspondent à un « se » français, d’autres non : смія́тися, c’est « rire ». À l’oral, -ться se dit « tsia » et -шся se dit « ssia ». Tu liras aussi дивлю́сь : après une voyelle, -ся peut devenir -сь."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "диви́тися",
+     "regarder"
+    ],
+    [
+     "смія́тися",
+     "rire"
+    ],
+    [
+     "вчи́тися",
+     "étudier, faire ses études"
+    ],
+    [
+     "поверта́тися",
+     "revenir, rentrer"
+    ],
+    [
+     "хвилюва́тися",
+     "s’inquiéter"
+    ],
+    [
+     "Не хвилю́йся!",
+     "Ne t’inquiète pas !"
+    ],
+    [
+     "фільм",
+     "un film"
+    ],
+    [
+     "серіа́л",
+     "une série"
+    ],
+    [
+     "сього́дні",
+     "aujourd’hui"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Він сміє́ся est la faute classique, parce que чита́є n’a pas de -ть. Dis він сміє́ться. Il faut aussi écrire le ь, même s’il se perd à l’oreille : ди́виться."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Trois gestes : cache -ся, conjugue, recolle -ся. Avec він ou вона́, vérifie que tu vois -ться."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Чому́ ти сміє́шся?",
+     "Pourquoi ris-tu ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Я дивлю́ся серіа́л. Іва́н теж сміє́ться!",
+     "Je regarde une série. Ivan rit aussi !"
+    ],
+    [
+     "Luc",
+     "m",
+     "Він сього́дні не вчи́ться?",
+     "Il n’étudie pas aujourd’hui ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Ні, сього́дні ми ди́вимося серіа́л.",
+     "Non, aujourd’hui, nous regardons une série."
+    ],
+    [
+     "Luc",
+     "m",
+     "А ма́ма й та́то?",
+     "Et tes parents ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Вони́ теж смію́ться!",
+     "Ils rient aussi !"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À lire à la main"
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Вона́ сміє́ться",
+    "Я дивлю́ся фільм"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Conjugue смія́тися avec він.",
+   "rep": [
+    "сміється",
+    "він сміється"
+   ],
+   "e": "En 1re conjugaison, -ть s’ajoute avant -ся."
+  },
+  {
+   "t": "choix",
+   "q": "« Elle regarde. »",
+   "r": [
+    "Вона́ ди́виться.",
+    "Вона́ ди́вися.",
+    "Вона́ ди́вится.",
+    "Вона́ диви́тися."
+   ],
+   "e": "-ить, puis -ся : on garde le ь."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Je regarde un film. »",
+   "rep": [
+    "Я дивлюся фільм",
+    "Дивлюся фільм",
+    "Я дивлюсь фільм",
+    "Дивлюсь фільм"
+   ],
+   "e": "В appelle un л avec я, comme б dans люблю́."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Чому́ ти сміє́шся?",
+   "r": [
+    "Pourquoi ris-tu ?",
+    "Pourquoi rit-il ?",
+    "Pourquoi regardes-tu ?",
+    "Quand ris-tu ?"
+   ],
+   "e": "-шся : la forme de ти."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : Вони́ ___.",
+   "r": [
+    "смію́ться",
+    "смію́тся",
+    "сміє́ться",
+    "смію́ся"
+   ],
+   "e": "-ють, puis -ся : on garde le ь."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Де ти ___? (вчи́тися)",
+   "rep": [
+    "вчишся"
+   ],
+   "e": "Вчиш + ся."
+  },
+  {
+   "t": "choix",
+   "q": "Comment se dit -ться dans сміє́ться ?",
+   "r": [
+    "tsia",
+    "tisia, avec un i",
+    "sia, sans t",
+    "tchia"
+   ],
+   "e": "Т mouillé et с se fondent en un seul son ts, long et mouillé."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Pourquoi riez-vous ? »",
+   "rep": [
+    "Чому ви смієтеся",
+    "Чому смієтеся ви"
+   ],
+   "e": "Ви prend -єте, puis -ся."
+  },
+  {
+   "t": "saisie",
+   "q": "Conjugue диви́тися avec вони́.",
+   "rep": [
+    "дивляться",
+    "вони дивляться"
+   ],
+   "e": "-ять, puis -ся. Le л revient avec вони́, comme dans лю́блять."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "дивишся",
+   "fr": "tu regardes",
+   "e": "Ш a trois creux, с est ouvert, я a sa boucle à gauche."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Вона́ ди́виться фільм.",
+   "rep": [
+    "Вона дивиться фільм"
+   ],
+   "fr": "elle regarde un film",
+   "e": "Tu entends « tsia », tu écris -ться."
+  }
+ ],
+ "date": "2026-02-23",
+ "version": 1
+}

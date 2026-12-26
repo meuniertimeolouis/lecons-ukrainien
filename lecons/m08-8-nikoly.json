@@ -1,0 +1,307 @@
+{
+ "id": "m08-8-nikoly",
+ "module": "8. Le présent",
+ "titre": "Не et ніко́ли не",
+ "but": "Nier un verbe et dire à quelle fréquence on fait quelque chose.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Pour nier, mets не devant le verbe conjugué : Я не зна́ю. Avec ніко́ли, ніхто́ ou нічо́го, garde не : l’ukrainien additionne les deux négations."
+  },
+  {
+   "t": "decoupe",
+   "fr": "Je ne lis jamais.",
+   "l": [
+    [
+     "Я",
+     "je"
+    ],
+    [
+     "ніко́ли",
+     "jamais"
+    ],
+    [
+     "не",
+     "ne"
+    ],
+    [
+     "чита́ю",
+     "lis"
+    ]
+   ],
+   "son": "Я ніко́ли не чита́ю."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Du plus au moins",
+    "Sens",
+    "Exemple"
+   ],
+   "l": [
+    [
+     "за́вжди",
+     "toujours",
+     "Він за́вжди працю́є."
+    ],
+    [
+     "ча́сто",
+     "souvent",
+     "Він ча́сто працю́є."
+    ],
+    [
+     "і́ноді",
+     "parfois",
+     "Він і́ноді працю́є."
+    ],
+    [
+     "рі́дко",
+     "rarement",
+     "Він рі́дко працю́є."
+    ],
+    [
+     "ніко́ли",
+     "jamais",
+     "Він ніко́ли не працю́є."
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "за́вжди",
+     "toujours"
+    ],
+    [
+     "ча́сто",
+     "souvent"
+    ],
+    [
+     "і́ноді",
+     "parfois"
+    ],
+    [
+     "рі́дко",
+     "rarement"
+    ],
+    [
+     "ніко́ли",
+     "jamais"
+    ],
+    [
+     "ніхто́",
+     "personne"
+    ],
+    [
+     "нічо́го",
+     "rien"
+    ],
+    [
+     "чу́ти",
+     "entendre"
+    ],
+    [
+     "Я нічо́го не чу́ю.",
+     "Je n’entends rien."
+    ],
+    [
+     "Ніхто́ не зна́є.",
+     "Personne ne sait."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Я ніко́ли чита́ю est une faute. À l’oral, tu dis « je lis jamais » et tu avales le « ne ». L’ukrainien ne l’avale pas : Я ніко́ли не чита́ю. Рі́дко ne commence pas par ні-, donc pas de не : Я рі́дко чита́ю."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Tu as dit ніко́ли, ніхто́ ou нічо́го ? Le verbe ne sort pas sans не."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Лю́ку, чому́ ти не спиш?",
+     "Luc, pourquoi tu ne dors pas ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Я пишу́ текст. А ти чому́ не спиш?",
+     "J’écris un texte. Et toi, pourquoi tu ne dors pas ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Я рі́дко до́бре сплю.",
+     "Je dors rarement bien."
+    ],
+    [
+     "Luc",
+     "m",
+     "А Іва́н?",
+     "Et Ivan ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Він за́вжди до́бре спить. І ніко́ли нічо́го не чу́є!",
+     "Lui, il dort toujours bien. Et il n’entend jamais rien !"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À lire à la main"
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Я ніко́ли не курю́",
+    "Ніхто́ не зна́є"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Écris « Je ne comprends pas. »",
+   "rep": [
+    "Я не розумію",
+    "Не розумію"
+   ],
+   "e": "Не, puis le verbe, en deux mots."
+  },
+  {
+   "t": "choix",
+   "q": "« Il ne lit jamais. »",
+   "r": [
+    "Він ніко́ли не чита́є.",
+    "Він ніко́ли чита́є.",
+    "Він не ніко́ли чита́є.",
+    "Він рі́дко чита́є."
+   ],
+   "e": "Ніко́ли appelle не, juste devant le verbe."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Personne ne sait. »",
+   "rep": [
+    "Ніхто не знає",
+    "Ніхто цього не знає",
+    "Ніхто не знає цього"
+   ],
+   "e": "Ніхто́ commence par ні- : le verbe garde не."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Я і́ноді чита́ю.",
+   "r": [
+    "Je lis parfois.",
+    "Je lis souvent.",
+    "Je lis rarement.",
+    "Je ne lis jamais."
+   ],
+   "e": "І́ноді : parfois."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Je ne fume jamais. »",
+   "rep": [
+    "Я ніколи не курю",
+    "Ніколи я не курю",
+    "Я не курю ніколи",
+    "Ніколи не курю я"
+   ],
+   "e": "Quel que soit l’ordre, не touche le verbe."
+  },
+  {
+   "t": "choix",
+   "q": "« Je dors rarement. »",
+   "r": [
+    "Я рі́дко сплю.",
+    "Я рі́дко не сплю.",
+    "Я ніко́ли не сплю.",
+    "Я не сплю."
+   ],
+   "e": "Рі́дко n’est pas un mot en ні- : pas de не."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec un seul mot : Він ніко́ли ___ танцю́є.",
+   "rep": [
+    "не"
+   ],
+   "e": "Ніко́ли et не vont ensemble."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Ils dansent souvent. »",
+   "rep": [
+    "Вони часто танцюють",
+    "Вони танцюють часто",
+    "Часто танцюють",
+    "Часто вони танцюють",
+    "Танцюють часто"
+   ],
+   "e": "Ча́сто se place le plus souvent devant le verbe."
+  },
+  {
+   "t": "choix",
+   "q": "Quel ordre va du plus fréquent au plus rare ?",
+   "r": [
+    "за́вжди, ча́сто, і́ноді, рі́дко",
+    "за́вжди, і́ноді, ча́сто, рі́дко",
+    "ча́сто, за́вжди, рі́дко, і́ноді",
+    "за́вжди, рі́дко, ча́сто, і́ноді"
+   ],
+   "e": "Toujours, souvent, parfois, rarement."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "Ніхто́ не спить.",
+   "r": [
+    "Ніхто не спить.",
+    "Ніхто не знає.",
+    "Він не спить.",
+    "Ніхто не чує."
+   ],
+   "cursif": true,
+   "e": "П a deux arrondis en haut, т en a trois."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "іноді",
+   "fr": "parfois",
+   "e": "Д descend, comme un g français."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Я нічо́го не чу́ю.",
+   "rep": [
+    "Я нічого не чую"
+   ],
+   "fr": "je n’entends rien",
+   "e": "Нічо́го s’écrit avec г et se dit avec un h soufflé."
+  }
+ ],
+ "date": "2026-02-24",
+ "version": 1
+}

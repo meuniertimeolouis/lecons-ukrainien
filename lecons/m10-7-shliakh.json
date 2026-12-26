@@ -1,0 +1,323 @@
+{
+ "id": "m10-7-shliakh",
+ "module": "10. La maison et la ville",
+ "titre": "Demander son chemin",
+ "but": "Demander un lieu et comprendre la réponse.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Pour demander, deux phrases suffisent. Avec la première, le lieu garde sa forme du dictionnaire."
+  },
+  {
+   "t": "frise",
+   "l": [
+    [
+     "Le lieu est près d’ici ?",
+     "Де тут по́шта?",
+     "Où est la poste, par ici ?"
+    ],
+    [
+     "Tu veux le chemin",
+     "Як пройти́ до метро́?",
+     "Comment aller au métro ?"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "La réponse tient presque toujours en trois mots. Tu y reconnais рука́, la main : ліво́руч, du côté de la main gauche."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Geste",
+    "Mot"
+   ],
+   "l": [
+    [
+     "tout droit",
+     "пря́мо"
+    ],
+    [
+     "à gauche",
+     "ліво́руч"
+    ],
+    [
+     "à droite",
+     "право́руч"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Les verbes suivent la règle de повтори́, повторі́ть : -и avec un ami, -іть avec un inconnu."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "Іди́ пря́мо.",
+     "Ід**і́ть** пря́мо.",
+     "va, allez tout droit"
+    ],
+    [
+     "Поверни́ ліво́руч.",
+     "Поверн**і́ть** ліво́руч.",
+     "tourne, tournez à gauche"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Перепро́шую, де тут зупи́нка?",
+     "Excusez-moi, où est l’arrêt ?"
+    ],
+    [
+     "по́тім",
+     "ensuite"
+    ],
+    [
+     "Це дале́ко?",
+     "C’est loin ?"
+    ],
+    [
+     "Ні, це бли́зько.",
+     "Non, c’est près."
+    ],
+    [
+     "Це недале́ко.",
+     "Ce n’est pas loin."
+    ],
+    [
+     "П’ять хвили́н пі́шки.",
+     "Cinq minutes à pied."
+    ],
+    [
+     "там",
+     "là-bas"
+    ],
+    [
+     "на ро́зі",
+     "au coin de la rue"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Пря́мо et право́руч commencent presque pareil. Пря́мо a deux syllabes : tout droit. Право́руч en a trois : à droite. N’écoute pas le début, écoute la fin."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Pendant qu’on te répond, fais le geste : main droite pour право́руч, gauche pour ліво́руч, devant toi pour пря́мо. Puis répète à voix haute."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Перепро́шую, де тут по́шта?",
+     "Excusez-moi, où est la poste, par ici ?"
+    ],
+    [
+     "Iryna",
+     "f",
+     "Іді́ть пря́мо, по́тім поверні́ть право́руч.",
+     "Allez tout droit, puis tournez à droite."
+    ],
+    [
+     "Luc",
+     "m",
+     "Ліво́руч?",
+     "À gauche ?"
+    ],
+    [
+     "Iryna",
+     "f",
+     "Ні, право́руч! По́шта на пло́щі.",
+     "Non, à droite ! La poste est sur la place."
+    ],
+    [
+     "Luc",
+     "m",
+     "Це дале́ко?",
+     "C’est loin ?"
+    ],
+    [
+     "Iryna",
+     "f",
+     "Ні, п’ять хвили́н пі́шки.",
+     "Non, cinq minutes à pied."
+    ],
+    [
+     "Luc",
+     "m",
+     "Дя́кую вам!",
+     "Je vous remercie !"
+    ],
+    [
+     "Iryna",
+     "f",
+     "Про́шу!",
+     "De rien !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Іді́ть пря́мо",
+    "по́тім право́руч",
+    "Де тут по́шта?"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Іді́ть пря́мо.",
+   "r": [
+    "Allez tout droit.",
+    "Allez à droite.",
+    "Allez à gauche.",
+    "Allez là-bas."
+   ],
+   "e": "Deux syllabes, пря́мо : tout droit."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « à gauche ».",
+   "rep": [
+    "ліворуч",
+    "наліво",
+    "вліво",
+    "зліва"
+   ],
+   "e": "Ліво́руч finit par ч. Il vient de рука́, la main."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « à droite ».",
+   "rep": [
+    "праворуч",
+    "направо",
+    "вправо",
+    "справа"
+   ],
+   "e": "Trois syllabes : право́руч."
+  },
+  {
+   "t": "choix",
+   "q": "Une passante te dit : Поверні́ть право́руч. Que fais-tu ?",
+   "r": [
+    "Je tourne à droite.",
+    "Je continue tout droit.",
+    "Je tourne à gauche.",
+    "Je fais demi-tour."
+   ],
+   "e": "Поверні́ть : tournez. Право́руч : à droite."
+  },
+  {
+   "t": "saisie",
+   "q": "Transforme поверни́ pour vouvoyer.",
+   "rep": [
+    "поверніть"
+   ],
+   "e": "-и devient -іть, comme повторі́ть."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Excusez-moi, où est la poste, par ici ? »",
+   "rep": [
+    "Перепрошую де тут пошта",
+    "Перепрошую де пошта тут"
+   ],
+   "e": "Тут : par ici. По́шта garde sa forme du dictionnaire."
+  },
+  {
+   "t": "choix",
+   "q": "« Comment aller au métro ? »",
+   "r": [
+    "Як пройти́ до метро́?",
+    "Куди́ ї́де метро́?",
+    "Як це метро́?",
+    "Де ї́де метро́?"
+   ],
+   "e": "Як : comment. Куди́ ї́де метро́ demande où va la rame."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris le contraire de бли́зько.",
+   "rep": [
+    "далеко",
+    "неблизько"
+   ],
+   "e": "Бли́зько : près. Дале́ко : loin."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Це недале́ко.",
+   "r": [
+    "Ce n’est pas loin.",
+    "C’est très loin.",
+    "C’est tout droit.",
+    "Ce n’est pas ici."
+   ],
+   "e": "Не-, collé à дале́ко."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Où est l’arrêt ? »",
+   "rep": [
+    "Де тут зупинка",
+    "Де зупинка",
+    "Де зупинка тут",
+    "Де є зупинка"
+   ],
+   "e": "Зупи́нка ne change pas : c’est le sujet."
+  },
+  {
+   "t": "choix",
+   "q": "Tu guides une amie. « Va tout droit. »",
+   "r": [
+    "Іди́ пря́мо.",
+    "Іді́ть пря́мо.",
+    "Іти́ пря́мо.",
+    "Іди́ право́руч."
+   ],
+   "e": "Une amie, donc ти : -и. Іти́ est l’infinitif."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "По́шта право́руч.",
+   "rep": [
+    "Пошта праворуч"
+   ],
+   "fr": "la poste est à droite",
+   "e": "Право́руч finit par ч."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "прямо",
+   "fr": "tout droit",
+   "e": "П a deux arrondis, р descend, я a son crochet."
+  }
+ ],
+ "date": "2026-03-14",
+ "version": 1
+}

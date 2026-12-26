@@ -1,0 +1,333 @@
+{
+ "id": "m09-4-liudy",
+ "module": "9. Ma famille, ce que j’ai, ce que j’aime",
+ "titre": "Le complément : ба́чу бра́та, люблю́ тебе́",
+ "but": "Mettre au bon cas une personne, un animal ou un pronom.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Quand le complément est masculin et vivant, il change aussi : -а, ou -я après une consonne molle. Sans cela, on ne saurait plus qui voit qui. Le féminin suit la règle des choses : -у, -ю."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "брат",
+     "бра́т**а**",
+     "consonne : + -а"
+    ],
+    [
+     "Іва́н",
+     "Іва́н**а**",
+     "consonne : + -а"
+    ],
+    [
+     "та́т**о**",
+     "та́т**а**",
+     "-о : -а"
+    ],
+    [
+     "Андрі́**й**",
+     "Андрі́**я**",
+     "-й : -я"
+    ],
+    [
+     "вчи́тел**ь**",
+     "вчи́тел**я**",
+     "-ь : -я"
+    ],
+    [
+     "сестр**а́**",
+     "сестр**у́**",
+     "-а : -у"
+    ],
+    [
+     "бабу́с**я**",
+     "бабу́с**ю**",
+     "-я : -ю"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Trois mots à savoir : кіт, кота́ ; хло́пець, хло́пця ; соба́ка, соба́ку. Les pronoms, tu les connais déjà : ce sont ceux de Мене́ зва́ти."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Sujet",
+    "Complément",
+    "Exemple",
+    "Sens"
+   ],
+   "l": [
+    [
+     "я",
+     "мене́",
+     "Ти мене́ розумі́єш?",
+     "Tu me comprends ?"
+    ],
+    [
+     "ти",
+     "тебе́",
+     "Я тебе́ ба́чу.",
+     "Je te vois."
+    ],
+    [
+     "він",
+     "його́",
+     "Я його́ зна́ю.",
+     "Je le connais."
+    ],
+    [
+     "вона́",
+     "її́",
+     "Він її́ лю́бить.",
+     "Il l’aime."
+    ],
+    [
+     "ми",
+     "нас",
+     "Вона́ нас ба́чить.",
+     "Elle nous voit."
+    ],
+    [
+     "ви",
+     "вас",
+     "Я вас розумі́ю.",
+     "Je vous comprends."
+    ],
+    [
+     "вони́",
+     "їх",
+     "Я їх зна́ю.",
+     "Je les connais."
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Я ба́чу бра́та.",
+     "Je vois mon frère."
+    ],
+    [
+     "Ти зна́єш Оле́ну?",
+     "Tu connais Olena ?"
+    ],
+    [
+     "Я зна́ю Іва́на.",
+     "Je connais Ivan."
+    ],
+    [
+     "Я люблю́ та́та.",
+     "J’aime papa."
+    ],
+    [
+     "Він ба́чить кота́.",
+     "Il voit un chat."
+    ],
+    [
+     "Я тебе́ розумі́ю.",
+     "Je te comprends."
+    ],
+    [
+     "Я ма́ю бра́та.",
+     "J’ai un frère. (avec ма́ти, « avoir »)"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Я ба́чу брат et Я люблю́ ти sont des fautes. Compare aussi les deux façons de dire « j’ai un frère » : У ме́не є брат (sujet), Я ма́ю бра́та (complément)."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Masculin et vivant ? Ajoute -а ou -я. « Me, te, le, la » ? Récite Мене́ зва́ти, Тебе́ зва́ти."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Лю́ку, ти зна́єш Іва́на?",
+     "Luc, tu connais Ivan ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так, я його́ зна́ю. А що?",
+     "Oui, je le connais. Pourquoi ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Він тут. Ти його́ ба́чиш?",
+     "Il est ici. Tu le vois ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ні. Я ба́чу Андрі́я.",
+     "Non. Je vois Andriy."
+    ],
+    [
+     "Olena",
+     "f",
+     "Він теж тебе́ ба́чить!",
+     "Lui aussi te voit !"
+    ],
+    [
+     "Luc",
+     "m",
+     "Приві́т, Андрі́ю!",
+     "Salut, Andriy !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Я ба́чу бра́та",
+    "Я тебе́ розумі́ю",
+    "Ти зна́єш Оле́ну?"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Mets le mot à la bonne forme : Я ба́чу ___. (брат)",
+   "rep": [
+    "брата"
+   ],
+   "e": "Masculin et vivant : + -а."
+  },
+  {
+   "t": "choix",
+   "q": "« Tu le connais ? »",
+   "r": [
+    "Ти його́ зна́єш?",
+    "Ти він зна́єш?",
+    "Ти йому́ зна́єш?",
+    "Ти її́ зна́єш?"
+   ],
+   "e": "Він devient його́, comme dans Його́ зва́ти."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets le prénom à la bonne forme : Вона́ зна́є ___. (Андрі́й)",
+   "rep": [
+    "Андрія"
+   ],
+   "e": "-й devient -я."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets le mot à la bonne forme : Я люблю́ ___. (сестра́)",
+   "rep": [
+    "сестру"
+   ],
+   "e": "Une personne au féminin suit la règle de ка́ва : -у."
+  },
+  {
+   "t": "choix",
+   "q": "Quels mots vont tous après я ба́чу ?",
+   "r": [
+    "бра́та, фільм, сестру́",
+    "брат, фільм, сестру́",
+    "бра́та, фі́льма, сестру́",
+    "бра́та, фільм, сестра́"
+   ],
+   "e": "Брат est vivant : -а. Фільм est une chose : rien. Сестра́ est féminin : -у."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Я її́ розумі́ю.",
+   "r": [
+    "Je la comprends.",
+    "Je le comprends.",
+    "Je te comprends.",
+    "Elle me comprend."
+   ],
+   "e": "Її́ : elle, complément."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Je te comprends. » (à une amie)",
+   "rep": [
+    "Я тебе розумію",
+    "Тебе розумію",
+    "Я розумію тебе",
+    "Розумію тебе"
+   ],
+   "e": "Ти devient тебе́. Il se place le plus souvent avant le verbe."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Est-ce que tu me comprends ? »",
+   "rep": [
+    "Чи ти мене розумієш",
+    "Чи ти розумієш мене",
+    "Чи розумієш ти мене",
+    "Чи розумієш мене ти",
+    "Чи мене ти розумієш"
+   ],
+   "e": "Чи ouvre la question, мене́ est le complément."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets le mot à la bonne forme : Я люблю́ ___. (та́то)",
+   "rep": [
+    "тата"
+   ],
+   "e": "Та́то est masculin et vivant : -о devient -а."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : Він ба́чить ___.",
+   "r": [
+    "кота́",
+    "кіт",
+    "коту́",
+    "кото́м"
+   ],
+   "e": "Un animal est vivant : -а. Le і de кіт devient о."
+  },
+  {
+   "t": "choix",
+   "q": "Deux façons de dire « j’ai un frère ». Où sont-elles justes toutes les deux ?",
+   "r": [
+    "У ме́не є брат. Я ма́ю бра́та.",
+    "У ме́не є бра́та. Я ма́ю брат.",
+    "У ме́не є брат. Я ма́ю брат.",
+    "У ме́не є бра́та. Я ма́ю бра́та."
+   ],
+   "e": "Avec є, le frère est sujet : брат. Avec ма́ю, il est complément : бра́та."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Ти зна́єш Оле́ну?",
+   "rep": [
+    "Ти знаєш Олену"
+   ],
+   "fr": "tu connais Olena ?",
+   "e": "Оле́на est complément : Оле́ну."
+  }
+ ],
+ "date": "2026-03-02",
+ "version": 1
+}
