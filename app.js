@@ -224,6 +224,26 @@ function modules(toutes) {
   for (const l of toutes) { const nom = typeof l.module === "string" ? l.module : ""; if (!m.has(nom)) m.set(nom, []); m.get(nom).push(l); }
   return [...m];
 }
+// Dernier module de chaque niveau du parcours.
+const NIVEAUX = [["A1", 13], ["A2", 28], ["B1", 55]];
+const niveau = (nom) => (NIVEAUX.find(([, fin]) => parseInt(nom, 10) <= fin) ?? [""])[0];
+// Ce que l’élève a déroulé ou replié reste ainsi quand il revient d’une leçon.
+const deroule = new Map();
+function depliant(classe, nom, sous, l, ouvert, contenu) {
+  const n = l.filter((x) => acquise(x.id)).length;
+  return h("details", { class: classe, open: deroule.get(nom) ?? ouvert },
+    h("summary", { onclick: (e) => deroule.set(nom, !e.currentTarget.parentNode.open) }, h("strong", {}, nom, sous && h("span", {}, sous)), h("small", {}, n === l.length ? "Acquis" : `${n} sur ${l.length}`)), contenu);
+}
+function parcours(toutes, suivante) {
+  const groupes = new Map();
+  for (const m of modules(toutes)) { const v = niveau(m[0]); if (!groupes.has(v)) groupes.set(v, []); groupes.get(v).push(m); }
+  return [...groupes].map(([v, ms]) => {
+    const dedans = ms.map(([nom, l]) => nom ? depliant("module", nom, "", l, l.includes(suivante), liste(l, toutes)) : liste(l, toutes));
+    if (!v) return dedans;
+    const [a, b] = [ms[0], ms.at(-1)].map(([nom]) => parseInt(nom, 10));
+    return depliant("niveau", "Niveau " + v, a === b ? `Module ${a}` : `Modules ${a} à ${b}`, ms.flatMap(([, l]) => l), false, dedans);
+  });
+}
 function liste(l, toutes) {
   const j = auj();
   return h("ol", { class: "liste" }, l.map((x) => {
@@ -239,11 +259,7 @@ function accueil() {
     h("h1", {}, "Leçons"),
     h("p", { class: "doux" }, suivante ? "À faire maintenant : " + suivante.titre + "." : "Tu es à jour. Passe aux révisions en attendant la prochaine."),
     suivante && h("div", { class: "rang" }, h("a", { class: "bouton principal", href: "#/lecon/" + suivante.id }, "Commencer")),
-    modules(toutes).map(([nom, l]) => {
-      if (!nom) return liste(l, toutes);
-      const n = l.filter((x) => acquise(x.id)).length;
-      return h("details", { class: "module", open: l.includes(suivante) }, h("summary", {}, h("strong", {}, nom), h("small", {}, n === l.length ? "Acquis" : `${n} sur ${l.length}`)), liste(l, toutes));
-    }),
+    parcours(toutes, suivante),
     h("div", { class: "rang" }, h("button", { onclick: async (e) => { e.target.disabled = true; e.target.textContent = "Recherche…"; await chercher(); if (onglet() === "lecons" && !location.hash.includes("/lecon/")) accueil(); } }, "Chercher de nouvelles leçons")),
     h("p", { class: "doux", role: "status" }, etatReseau));
 }
