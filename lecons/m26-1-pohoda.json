@@ -1,0 +1,312 @@
+{
+ "id": "m26-1-pohoda",
+ "module": "26. Météo, nature, fêtes",
+ "titre": "Le temps qu’il fait",
+ "but": "Dire le temps d’aujourd’hui, d’hier et de demain.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Le français met « il » partout : il pleut, il fait froid. L’ukrainien n’a pas ce « il ». Un seul mot en -о suffit : Хо́лодно. Quand quelque chose tombe ou brille, c’est lui le sujet : la pluie « va », le soleil « éclaire »."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Hier",
+    "Aujourd’hui",
+    "Demain"
+   ],
+   "l": [
+    [
+     "було́ хо́лодно",
+     "хо́лодно",
+     "бу́де хо́лодно"
+    ],
+    [
+     "ішо́в дощ",
+     "іде́ дощ",
+     "бу́де дощ"
+    ],
+    [
+     "світи́ло со́нце",
+     "сві́тить со́нце",
+     "бу́де со́нячно"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Le mot en -о prend було́ au passé, au neutre. Avec la pluie, le verbe suit дощ, qui est masculin : ішо́в."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Яка́ сього́дні пого́да?",
+     "Quel temps fait-il aujourd’hui ?"
+    ],
+    [
+     "На ву́лиці те́пло.",
+     "Il fait bon dehors."
+    ],
+    [
+     "Іде́ сніг.",
+     "Il neige."
+    ],
+    [
+     "Сві́тить со́нце.",
+     "Il y a du soleil."
+    ],
+    [
+     "Сього́дні хма́рно.",
+     "C’est nuageux aujourd’hui."
+    ],
+    [
+     "хма́ра",
+     "nuage"
+    ],
+    [
+     "си́льний ві́тер",
+     "un vent fort"
+    ],
+    [
+     "моро́з",
+     "gel, grand froid"
+    ],
+    [
+     "мі́нус п’ять гра́дусів",
+     "moins cinq degrés"
+    ],
+    [
+     "плюс два́дцять",
+     "plus vingt"
+    ],
+    [
+     "прогно́з пого́ди",
+     "bulletin météo"
+    ],
+    [
+     "Візьми́ парасо́льку!",
+     "Prends un parapluie !"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Воно́ йде дощ et Це хо́лодно sont des calques : enlève воно́ et це. Distingue aussi le temps et ta sensation. Хо́лодно : il fait froid. Мені́ хо́лодно : j’ai froid."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Qu’est-ce qui tombe ou brille ? Mets-le avec son verbe. Rien ? Dis un seul mot en -о."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Приві́т, Оле́но! Яка́ в Ки́єві пого́да?",
+     "Salut, Olena ! Quel temps fait-il à Kyiv ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Хо́лодно! Мі́нус сім гра́дусів, і йде сніг.",
+     "Il fait froid ! Moins sept degrés, et il neige."
+    ],
+    [
+     "Luc",
+     "m",
+     "А в Пари́жі те́пло, але́ йде дощ.",
+     "À Paris, il fait doux, mais il pleut."
+    ],
+    [
+     "Olena",
+     "f",
+     "А вчо́ра?",
+     "Et hier ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Учо́ра теж ішо́в дощ. І був си́льний ві́тер.",
+     "Hier aussi, il pleuvait. Et il y avait un vent fort."
+    ],
+    [
+     "Olena",
+     "f",
+     "За́втра в нас бу́де со́нячно. Так ка́жуть у прогно́зі.",
+     "Demain, chez nous, il y aura du soleil. C’est ce que dit la météo."
+    ],
+    [
+     "Luc",
+     "m",
+     "А в нас зно́ву дощ. Де моя́ парасо́лька?",
+     "Et chez nous, encore la pluie. Où est mon parapluie ?"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Іде́ сніг",
+    "Сві́тить со́нце",
+    "Яка́ сього́дні пого́да?"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Il pleut. »",
+   "r": [
+    "Іде́ дощ.",
+    "Воно́ йде дощ.",
+    "Йдуть дощ.",
+    "Ро́бить дощ."
+   ],
+   "e": "Le sujet est дощ. Pas de воно́."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Il fait froid. », en un seul mot.",
+   "rep": [
+    "Холодно",
+    "Морозно",
+    "Зимно"
+   ],
+   "e": "Un mot en -о suffit."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Сві́тить со́нце.",
+   "r": [
+    "Il y a du soleil.",
+    "Il y a du vent.",
+    "Il y a des nuages.",
+    "Il fait chaud."
+   ],
+   "e": "Со́нце : le soleil. Сві́тить : il éclaire."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Hier, il faisait froid. »",
+   "rep": [
+    "Вчора було холодно",
+    "Вчора на вулиці було холодно",
+    "Вчора надворі було холодно",
+    "Учора було холодно",
+    "Учора на вулиці було холодно",
+    "Учора надворі було холодно",
+    "Було вчора холодно",
+    "Було учора холодно",
+    "Холодно було вчора",
+    "Холодно було учора",
+    "Було холодно вчора",
+    "Було холодно учора",
+    "Вчора холодно було",
+    "Учора холодно було"
+   ],
+   "e": "Хо́лодно ne change pas. Le passé se dit avec було́, au neutre."
+  },
+  {
+   "t": "choix",
+   "q": "« Hier, il pleuvait. »",
+   "r": [
+    "Учо́ра йшов дощ.",
+    "Учо́ра йшло дощ.",
+    "Учо́ра йде дощ.",
+    "Учо́ра було́ дощ."
+   ],
+   "e": "Дощ est masculin : йшов."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "За́втра бу́де дощ.",
+   "rep": [
+    "Завтра буде дощ"
+   ],
+   "fr": "demain, il pleuvra",
+   "e": "Бу́де + дощ : mot à mot, « il y aura de la pluie »."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Demain, il fera chaud et ensoleillé. »",
+   "rep": [
+    "Завтра буде тепло й сонячно",
+    "Завтра буде сонячно й тепло",
+    "Буде завтра тепло й сонячно",
+    "Буде завтра сонячно й тепло",
+    "Завтра тепло й сонячно буде",
+    "Завтра сонячно й тепло буде"
+   ],
+   "e": "Бу́де, puis les mots en -о."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Il neige. »",
+   "rep": [
+    "Іде сніг",
+    "Йде сніг",
+    "Сніг іде",
+    "Сніг йде",
+    "Падає сніг",
+    "Сніг падає",
+    "Сніжить"
+   ],
+   "e": "La neige « va », comme la pluie."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Мі́нус де́сять гра́дусів.",
+   "r": [
+    "Moins dix degrés",
+    "Moins deux degrés",
+    "Plus dix degrés",
+    "Moins douze degrés"
+   ],
+   "e": "Де́сять : dix. Два : deux. Двана́дцять : douze."
+  },
+  {
+   "t": "choix",
+   "q": "« J’ai froid. »",
+   "r": [
+    "Мені́ хо́лодно.",
+    "Я холо́дний.",
+    "Це хо́лодно.",
+    "На ву́лиці хо́лодно."
+   ],
+   "e": "Ta sensation : мені́. Sans мені́, on parle du temps."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Quel temps fait-il aujourd’hui ? »",
+   "rep": [
+    "Яка сьогодні погода",
+    "Яка погода сьогодні",
+    "Яка в нас сьогодні погода"
+   ],
+   "e": "Пого́да est féminin : яка́."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "вітер",
+   "fr": "vent",
+   "e": "Le т a trois arrondis reliés par le haut. Le р descend."
+  }
+ ],
+ "date": "2026-06-19",
+ "version": 1
+}

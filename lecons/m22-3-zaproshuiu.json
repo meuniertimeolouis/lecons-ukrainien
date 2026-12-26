@@ -1,0 +1,290 @@
+{
+ "id": "m22-3-zaproshuiu",
+ "module": "22. Demander et inviter",
+ "titre": "Ході́мо, хай, запро́шую : proposer",
+ "but": "Proposer une sortie, inviter, laisser faire un autre.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Tu veux",
+    "Tu dis",
+    "Exemple"
+   ],
+   "l": [
+    [
+     "y aller ensemble",
+     "ході́мо",
+     "Ході́мо в кіно́!"
+    ],
+    [
+     "proposer en douceur",
+     "мо́же, + futur",
+     "Мо́же, пі́демо в кіно́?"
+    ],
+    [
+     "qu’un autre le fasse",
+     "хай + він, вона́, вони́",
+     "Хай він при́йде!"
+    ],
+    [
+     "inviter",
+     "запро́шую + qui + на quoi",
+     "Запро́шую тебе́ на ка́ву."
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Entre amis, tu entendras aussi Дава́й пі́демо! Comprends-le, mais les ouvrages de style y voient un calque du russe : à l’écrit et à l’examen, prends Ході́мо."
+  },
+  {
+   "t": "texte",
+   "x": "Après хай, le verbe est au présent ou au futur perfectif, à la forme de він ou de вони́. Неха́й a le même sens."
+  },
+  {
+   "t": "texte",
+   "x": "Запро́шую demande deux accusatifs : тебе́, puis на конце́рт. Pour un lieu, до + génitif : до теа́тру."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Ході́мо!",
+     "On y va !"
+    ],
+    [
+     "Мо́же, пі́демо на ка́ву?",
+     "Et si on allait prendre un café ?"
+    ],
+    [
+     "Запро́шую тебе́ на конце́рт.",
+     "Je t’invite à un concert."
+    ],
+    [
+     "Запро́шую вас на вечі́рку.",
+     "Je vous invite à une soirée."
+    ],
+    [
+     "ви́ставка",
+     "exposition"
+    ],
+    [
+     "виста́ва",
+     "pièce de théâtre, spectacle"
+    ],
+    [
+     "Пропону́ю зустрі́тися о шо́стій.",
+     "Je propose de se retrouver à six heures."
+    ],
+    [
+     "Прихо́дь до ме́не!",
+     "Viens chez moi !"
+    ],
+    [
+     "Хай він подзво́нить.",
+     "Qu’il appelle."
+    ],
+    [
+     "Хай щасти́ть!",
+     "Bonne chance !"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "« On va au cinéma ! » ne se traduit pas mot à mot. Ми йдемо́ в кіно́ annonce que vous y allez déjà, sans rien proposer. Pour proposer : Ході́мо в кіно́!"
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Qui agit ? Toi et moi : ході́мо. Un autre : хай. C’est moi qui invite : запро́шую, puis на et l’accusatif."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Лю́ку, в субо́ту в ме́не вечі́рка. Запро́шую тебе́!",
+     "Luc, samedi, je fais une soirée. Je t’invite !"
+    ],
+    [
+     "Luc",
+     "m",
+     "Дя́кую! А мо́жна з Іва́ном?",
+     "Merci ! Et je peux venir avec Ivan ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Так, хай він теж при́йде!",
+     "Oui, qu’il vienne aussi !"
+    ],
+    [
+     "Luc",
+     "m",
+     "А сього́дні? Мо́же, пі́демо на ка́ву?",
+     "Et aujourd’hui ? Et si on allait prendre un café ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Чудо́во! А по́тім ході́мо на ви́ставку.",
+     "Super ! Et ensuite, allons à l’exposition."
+    ],
+    [
+     "Luc",
+     "m",
+     "Ході́мо! Де зустріча́ємося?",
+     "Allons-y ! Où est-ce qu’on se retrouve ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Бі́ля музе́ю, о п’я́тій.",
+     "Près du musée, à cinq heures."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Ході́мо на ка́ву!",
+    "Запро́шую тебе́ на конце́рт",
+    "Хай щасти́ть!"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Tu proposes à ton amie d’aller au cinéma.",
+   "r": [
+    "Ході́мо в кіно́!",
+    "Ми йдемо́ в кіно́.",
+    "Ми були́ в кіно́.",
+    "Хай іде́ в кіно́!"
+   ],
+   "e": "Ході́мо propose. Ми йдемо́ annonce. Хай іде́ parle d’un autre."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec ти à la bonne forme : Запро́шую ___ на ка́ву.",
+   "rep": [
+    "тебе"
+   ],
+   "e": "Qui invites-tu ? Accusatif : тебе́."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : Запро́шую тебе́ ___",
+   "r": [
+    "на ви́ставку.",
+    "на ви́ставці.",
+    "в ви́ставку.",
+    "до ви́ставку."
+   ],
+   "e": "Un événement : на + accusatif. На ви́ставці veut dire qu’on y est déjà."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Запро́шую вас на ___ . (вечі́рка)",
+   "rep": [
+    "вечірку"
+   ],
+   "e": "Accusatif féminin : -а devient -у."
+  },
+  {
+   "t": "choix",
+   "q": "Ivan aimerait venir. « Qu’il vienne ! »",
+   "r": [
+    "Хай він при́йде!",
+    "Хай він прийти́!",
+    "Хай його́ при́йде!",
+    "Хай він прийди́!"
+   ],
+   "e": "Хай, puis le sujet et le verbe conjugué, ici au futur."
+  },
+  {
+   "t": "saisie",
+   "q": "« Qu’ils parlent ! » Complète : Хай вони́ ___ ! (говори́ти)",
+   "rep": [
+    "говорять"
+   ],
+   "e": "Après хай, garde la forme de вони́ : гово́рять."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Et si on allait prendre un café ? »",
+   "rep": [
+    "Може підемо на каву",
+    "Може на каву підемо",
+    "Підемо може на каву",
+    "Підемо на каву може"
+   ],
+   "e": "Мо́же adoucit, пі́демо est au futur."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Хай щасти́ть!",
+   "r": [
+    "Bonne chance !",
+    "Bon appétit !",
+    "Bon voyage !",
+    "À samedi !"
+   ],
+   "e": "Mot à mot : « que la chance soit là »."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Je t’invite à un concert. »",
+   "rep": [
+    "Я запрошую тебе на концерт",
+    "Запрошую тебе на концерт",
+    "Я тебе запрошую на концерт",
+    "Я запрошую на концерт тебе"
+   ],
+   "e": "Запро́шую + тебе́ + на конце́рт."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : Запро́шую тебе́ до ___ .",
+   "r": [
+    "теа́тру",
+    "теа́тр",
+    "теа́трі",
+    "теа́тром"
+   ],
+   "e": "Un lieu : до + génitif. Une pièce : на виста́ву."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Ході́мо на ка́ву!",
+   "rep": [
+    "Ходімо на каву"
+   ],
+   "fr": "allons prendre un café !",
+   "e": "-імо : toi et moi, ensemble."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "виставка",
+   "fr": "exposition",
+   "e": "Т a trois jambages reliés par le haut, в monte."
+  }
+ ],
+ "date": "2026-05-31",
+ "version": 1
+}

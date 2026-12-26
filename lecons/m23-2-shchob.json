@@ -1,0 +1,287 @@
+{
+ "id": "m23-2-shchob",
+ "module": "23. Relier ses phrases",
+ "titre": "Щоб + infinitif : pour",
+ "but": "Dire dans quel but tu fais quelque chose.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "« Pour » se dit de deux façons. Devant un nom : для + génitif. Devant un verbe : щоб + infinitif, après une virgule."
+  },
+  {
+   "t": "arbre",
+   "q": "Que vient-il après « pour » ?",
+   "l": [
+    [
+     "une personne, une chose",
+     "для Оле́ни",
+     "для + génitif"
+    ],
+    [
+     "un verbe",
+     "щоб допомогти́",
+     "щоб + infinitif"
+    ]
+   ]
+  },
+  {
+   "t": "decoupe",
+   "fr": "J’étudie pour devenir juriste.",
+   "l": [
+    [
+     "Я вчу́ся,",
+     "j’étudie"
+    ],
+    [
+     "щоб",
+     "pour"
+    ],
+    [
+     "ста́ти",
+     "devenir"
+    ],
+    [
+     "юри́стом",
+     "juriste"
+    ]
+   ],
+   "son": "Я вчу́ся, щоб ста́ти юри́стом."
+  },
+  {
+   "t": "texte",
+   "x": "La même personne fait les deux actions : j’étudie, je deviens juriste. « Pour que tu viennes » demande une autre construction, que tu verras plus tard."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "наві́що?",
+     "pour quoi faire ? dans quel but ?"
+    ],
+    [
+     "щоб розмовля́ти",
+     "pour discuter"
+    ],
+    [
+     "щоб не забу́ти",
+     "pour ne pas oublier"
+    ],
+    [
+     "щоб купи́ти хліб",
+     "pour acheter du pain"
+    ],
+    [
+     "Я дзвоню́, щоб запита́ти.",
+     "J’appelle pour demander."
+    ],
+    [
+     "Це для мого́ бра́та.",
+     "C’est pour mon frère."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Для + verbe est une faute : « pour discuter » n’est jamais для розмовля́ти. Dis щоб розмовля́ти. Et ne conjugue pas : quand la personne reste la même, щоб est suivi de l’infinitif."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Un verbe arrive après « pour » ? Pense щоб. Ensuite, distingue deux questions : чому́? appelle la cause, бо ; наві́що? appelle le but, щоб."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Наві́що ти вчиш украї́нську?",
+     "Pour quoi faire, tu apprends l’ukrainien ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Щоб розмовля́ти з тобо́ю.",
+     "Pour discuter avec toi."
+    ],
+    [
+     "Olena",
+     "f",
+     "А що ти ро́биш, щоб не забува́ти слова́?",
+     "Et que fais-tu pour ne pas oublier les mots ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Щодня́ чита́ю і слу́хаю му́зику.",
+     "Chaque jour, je lis et j’écoute de la musique."
+    ],
+    [
+     "Olena",
+     "f",
+     "До́бре. Тоді́ говорі́мо украї́нською!",
+     "D’accord. Alors parlons ukrainien !"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так! Ті́льки пові́льно.",
+     "Oui ! Mais lentement."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "щоб не забу́ти",
+    "Щоб розмовля́ти з тобо́ю"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Pour discuter »",
+   "r": [
+    "щоб розмовля́ти",
+    "для розмовля́ти",
+    "що розмовля́ти",
+    "щоб розмовля́ю"
+   ],
+   "e": "Devant un verbe : щоб, puis l’infinitif."
+  },
+  {
+   "t": "choix",
+   "q": "Це ___ Оле́ни.",
+   "r": [
+    "для",
+    "щоб",
+    "що",
+    "бо"
+   ],
+   "e": "Оле́на est un nom : для + génitif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot : Я вчу украї́нську, ___ розмовля́ти з Оле́ною.",
+   "rep": [
+    "щоб",
+    "щоби",
+    "аби"
+   ],
+   "e": "But + verbe : щоб."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « pour ne pas oublier ».",
+   "rep": [
+    "щоб не забути",
+    "щоби не забути",
+    "щоб не забувати",
+    "аби не забути"
+   ],
+   "e": "Не se place devant l’infinitif."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « J’étudie pour devenir juriste. »",
+   "rep": [
+    "Я вчуся щоб стати юристом",
+    "Щоб стати юристом я вчуся",
+    "Я вчуся щоб юристом стати"
+   ],
+   "e": "Щоб + ста́ти. À l’écrit, une virgule avant щоб."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Вона́ йде в магази́н, щоб купи́ти хліб.",
+   "r": [
+    "Elle va au magasin pour acheter du pain.",
+    "Elle va au magasin parce qu’il n’y a plus de pain.",
+    "Elle est au magasin et achète du pain.",
+    "Elle sait que le magasin vend du pain."
+   ],
+   "e": "Щоб introduit le but."
+  },
+  {
+   "t": "choix",
+   "q": "Наві́що ти тут?",
+   "r": [
+    "Щоб допомогти́.",
+    "Бо допомогти́.",
+    "Для допомогти́.",
+    "Тому́ що допомогти́."
+   ],
+   "e": "Наві́що? demande un but : щоб + infinitif."
+  },
+  {
+   "t": "choix",
+   "q": "Я не йду в кіно́, ___ я хво́рий.",
+   "r": [
+    "бо",
+    "щоб",
+    "для",
+    "наві́що"
+   ],
+   "e": "Être malade est une cause : бо."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « J’appelle pour demander. » avec дзвони́ти et запита́ти.",
+   "rep": [
+    "Я дзвоню щоб запитати",
+    "Дзвоню щоб запитати",
+    "Я дзвоню щоб запитувати"
+   ],
+   "e": "Дзвоню́ est conjugué, запита́ти reste à l’infinitif."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Я тут, щоб допомогти́.",
+   "rep": [
+    "Я тут щоб допомогти"
+   ],
+   "fr": "je suis ici pour aider",
+   "e": "Щоб, puis l’infinitif."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « pour mon frère ».",
+   "rep": [
+    "для мого брата",
+    "для свого брата"
+   ],
+   "e": "Un nom suit : для + génitif."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "розмовляти",
+   "fr": "discuter",
+   "e": "З a la forme d’un 3 posé sur la ligne, в monte."
+  },
+  {
+   "t": "choix",
+   "q": "Quelle phrase est bien écrite ?",
+   "r": [
+    "Щоб не забу́ти, я все запи́сую.",
+    "Щоб не забу́ти я все запи́сую.",
+    "Щоб, не забу́ти я все запи́сую.",
+    "Щоб ні забу́ти, я все запи́сую."
+   ],
+   "e": "En tête aussi, la partie avec щоб est séparée par une virgule."
+  }
+ ],
+ "date": "2026-06-04",
+ "version": 1
+}

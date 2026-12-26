@@ -1,0 +1,306 @@
+{
+ "id": "m28-3-lyst",
+ "module": "28. Préparer l’examen A2",
+ "titre": "Écrire un e-mail à un ami",
+ "but": "Traiter tous les points de la consigne en une cinquantaine de mots.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "L’épreuve"
+  },
+  {
+   "t": "texte",
+   "x": "L’écrit dure 40 minutes pour deux textes. Le premier est un e-mail amical, avec des points imposés. La page officielle ne donne pas de longueur : pour t’entraîner, vise une cinquantaine de mots."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Partie",
+    "Phrase prête"
+   ],
+   "l": [
+    [
+     "Ouvrir",
+     "Приві́т, Оле́но! Як ти?"
+    ],
+    [
+     "Remercier",
+     "Дя́кую за лист!"
+    ],
+    [
+     "Traiter chaque point",
+     "une phrase par point, deux si tu peux"
+    ],
+    [
+     "Relancer",
+     "А що ти ра́диш?"
+    ],
+    [
+     "Finir",
+     "До зу́стрічі! Обійма́ю, Люк"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Дя́кую за запро́шення!",
+     "Merci pour l’invitation !"
+    ],
+    [
+     "Я пишу́, щоб запроси́ти тебе́.",
+     "Je t’écris pour t’inviter."
+    ],
+    [
+     "На жаль, я не мо́жу прийти́.",
+     "Malheureusement, je ne peux pas venir."
+    ],
+    [
+     "Мо́же, в неді́лю?",
+     "Dimanche, peut-être ?"
+    ],
+    [
+     "У ме́не га́рна новина́!",
+     "J’ai une bonne nouvelle !"
+    ],
+    [
+     "Ви́бач, що до́вго не писа́в.",
+     "Pardon de ne pas avoir écrit depuis longtemps. (un homme)"
+    ],
+    [
+     "До зу́стрічі!",
+     "À bientôt !"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Un bel e-mail qui oublie un point ne répond pas à la consigne. Vérifie surtout le dernier point et la question à poser."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Numérote les points de la consigne avant d’écrire. Coche chacun dans ton texte. Une case vide ? Ajoute une phrase."
+  },
+  {
+   "t": "titre",
+   "x": "Un modèle"
+  },
+  {
+   "t": "texte",
+   "x": "Consigne : tu viens à Kyiv. Écris à Olena : dis quand tu arrives, où tu loges, ce que tu veux visiter. Demande-lui un conseil."
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Ouverture",
+     "m",
+     "Приві́т, Оле́но! Як ти?",
+     "Salut, Olena ! Comment vas-tu ?"
+    ],
+    [
+     "Point 1",
+     "m",
+     "Я приї́ду до Ки́єва в п’я́тницю вве́чері.",
+     "J’arriverai à Kyiv vendredi soir."
+    ],
+    [
+     "Point 2",
+     "m",
+     "Я вже забронюва́в но́мер у готе́лі бі́ля вокза́лу.",
+     "J’ai déjà réservé une chambre dans un hôtel près de la gare."
+    ],
+    [
+     "Point 3",
+     "m",
+     "Я хо́чу відві́дати музе́й і старі́ ву́лиці в це́нтрі.",
+     "Je veux visiter un musée et les vieilles rues du centre."
+    ],
+    [
+     "Point 4",
+     "m",
+     "А що ти ра́диш подиви́тися?",
+     "Et toi, que me conseilles-tu de voir ?"
+    ],
+    [
+     "Fin",
+     "m",
+     "До зу́стрічі! Обійма́ю, Люк",
+     "À bientôt ! Je t’embrasse, Luc"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À faire sur papier, en 20 minutes"
+  },
+  {
+   "t": "texte",
+   "x": "Ivan t’invite samedi à son anniversaire. Réponds : remercie, dis que tu ne peux pas venir et pourquoi, propose un autre jour, pose une question. Les questions de cette leçon reprennent la même consigne."
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Дя́кую за запро́шення!",
+    "До зу́стрічі!"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Tu écris à Ivan, ton ami. Comment ouvres-tu ?",
+   "r": [
+    "Приві́т, Іва́не!",
+    "Шано́вний па́не!",
+    "Приві́т, Іва́н!",
+    "З пова́гою, Іва́не!"
+   ],
+   "e": "Un ami : Приві́т, puis le prénom au vocatif."
+  },
+  {
+   "t": "saisie",
+   "q": "Point 1. Écris « Merci pour l’invitation ! »",
+   "rep": [
+    "Дякую за запрошення",
+    "Дякую за твоє запрошення",
+    "Дуже дякую за запрошення",
+    "Дуже дякую за твоє запрошення",
+    "Щиро дякую за запрошення",
+    "Щиро дякую за твоє запрошення",
+    "Дякую тобі за запрошення",
+    "Дякую тобі за твоє запрошення",
+    "Дуже дякую тобі за запрошення",
+    "Дуже дякую тобі за твоє запрошення"
+   ],
+   "e": "Дя́кую за + accusatif. Запро́шення garde sa forme."
+  },
+  {
+   "t": "saisie",
+   "q": "Point 2. Écris « Malheureusement, je ne peux pas venir. »",
+   "rep": [
+    "На жаль я не можу прийти",
+    "На жаль я не можу приїхати",
+    "На жаль я не зможу прийти",
+    "На жаль я не зможу приїхати",
+    "На жаль не можу прийти",
+    "На жаль не можу приїхати",
+    "На жаль не зможу прийти",
+    "На жаль не зможу приїхати",
+    "Я на жаль не можу прийти",
+    "Я на жаль не можу приїхати",
+    "Я на жаль не зможу прийти",
+    "Я на жаль не зможу приїхати"
+   ],
+   "e": "На жаль, puis не devant le verbe."
+  },
+  {
+   "t": "choix",
+   "q": "Consigne : remercie, explique ton absence, propose un autre jour. E-mail : « Приві́т, Іва́не! Дя́кую за запро́шення. На жаль, у субо́ту я не мо́жу прийти́, бо працю́ю. Обійма́ю, Люк » Que manque-t-il ?",
+   "r": [
+    "Un autre jour",
+    "Le remerciement",
+    "L’explication",
+    "La formule de fin"
+   ],
+   "e": "Бо працю́ю explique. Aucun autre jour n’est proposé."
+  },
+  {
+   "t": "saisie",
+   "q": "Point 3. Écris « Dimanche, peut-être ? »",
+   "rep": [
+    "Може в неділю",
+    "Може у неділю",
+    "В неділю може",
+    "У неділю може",
+    "Можливо в неділю",
+    "Можливо у неділю",
+    "Може бути в неділю",
+    "Може тоді в неділю"
+   ],
+   "e": "Мо́же, seul en tête, veut dire « peut-être »."
+  },
+  {
+   "t": "choix",
+   "q": "Luc écrit qu’il a déjà un billet.",
+   "r": [
+    "Я вже купи́в квито́к.",
+    "Я вже купи́ла квито́к.",
+    "Я вже бу́ду купи́ти квито́к.",
+    "Я вже купу́ю квито́к."
+   ],
+   "e": "C’est fait, un homme parle : купи́в, perfectif."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « J’arriverai à Kyiv vendredi soir. »",
+   "rep": [
+    "Я приїду до Києва в п’ятницю ввечері",
+    "В п’ятницю ввечері я приїду до Києва",
+    "Я в п’ятницю ввечері приїду до Києва",
+    "Я приїду в п’ятницю ввечері до Києва",
+    "До Києва я приїду в п’ятницю ввечері"
+   ],
+   "e": "Приї́ду : un futur, perfectif. До + génitif : Ки́єва."
+  },
+  {
+   "t": "saisie",
+   "q": "Olena demande : Коли́ ти приї́деш? Réponds « J’arriverai samedi. »",
+   "rep": [
+    "Я приїду в суботу",
+    "Я приїду у суботу",
+    "приїду в суботу",
+    "приїду у суботу",
+    "У суботу я приїду",
+    "В суботу я приїду",
+    "Я в суботу приїду",
+    "Я у суботу приїду",
+    "У суботу",
+    "В суботу"
+   ],
+   "e": "Le jour : у ou в + accusatif, субо́ту."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Напиши́ мені́, коли́ змо́жеш.",
+   "rep": [
+    "Напиши мені коли зможеш"
+   ],
+   "fr": "écris-moi quand tu pourras",
+   "e": "Une virgule sépare les deux verbes à l’écrit."
+  },
+  {
+   "t": "choix",
+   "q": "Tu termines l’e-mail à Ivan.",
+   "r": [
+    "Обійма́ю, Люк",
+    "З пова́гою, Люк",
+    "Приві́т, Люк",
+    "Обійма́ю, Лю́ку"
+   ],
+   "e": "Ta signature reste au nominatif. З пова́гою est trop formel."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « À bientôt ! », pour finir l’e-mail.",
+   "rep": [
+    "До зустрічі",
+    "До скорої зустрічі",
+    "До скорого"
+   ],
+   "e": "Зу́стріч, la rencontre, devient зу́стрічі après до."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "запрошення",
+   "fr": "invitation",
+   "e": "З a la forme d’un 3, р descend sous la ligne. Deux н de suite."
+  }
+ ],
+ "date": "2026-07-04",
+ "version": 1
+}

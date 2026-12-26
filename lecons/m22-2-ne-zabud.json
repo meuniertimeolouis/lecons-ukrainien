@@ -1,0 +1,309 @@
+{
+ "id": "m22-2-ne-zabud",
+ "module": "22. Demander et inviter",
+ "titre": "Не чита́й, не забу́дь",
+ "but": "Interdire, et mettre en garde.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "arbre",
+   "q": "Que veux-tu dire avec не ?",
+   "l": [
+    [
+     "Interdire, dire d’arrêter",
+     "Не чита́й!",
+     "imperfectif"
+    ],
+    [
+     "Mettre en garde contre un oubli, un accident",
+     "Не забу́дь!",
+     "perfectif"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Une défense vise l’action elle-même : imperfectif. Une mise en garde vise un résultat que personne ne veut, comme tomber ou oublier : perfectif."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Fais-le",
+    "Ne le fais pas"
+   ],
+   "l": [
+    [
+     "Купи́ хліб.",
+     "Не **купу́й** хлі́ба."
+    ],
+    [
+     "Скажи́ Іва́нові.",
+     "Не **кажи́** Іва́нові."
+    ],
+    [
+     "Візьми́ су́мку.",
+     "Не **бери́** су́мку."
+    ],
+    [
+     "Напиши́ йому́.",
+     "Не **пиши́** йому́."
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Sans не, le choix se fait comme au passé et au futur. Une fois, avec un résultat : Напиши́ йому́. Souvent : Пиши́ мені́ щодня́. Exception courante, l’accueil : Захо́дь! Сіда́й! sont imperfectifs."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Не забу́дь ключі́!",
+     "N’oublie pas les clés !"
+    ],
+    [
+     "Не забу́дьте квито́к!",
+     "N’oubliez pas votre billet !"
+    ],
+    [
+     "Не загуби́ су́мку!",
+     "Ne perds pas ton sac !"
+    ],
+    [
+     "Не впади́!",
+     "Attention, ne tombe pas !"
+    ],
+    [
+     "Не хвилю́йся.",
+     "Ne t’inquiète pas."
+    ],
+    [
+     "Не кажи́ Іва́нові.",
+     "Ne le dis pas à Ivan."
+    ],
+    [
+     "Не чека́й на ме́не.",
+     "Ne m’attends pas."
+    ],
+    [
+     "Не йди!",
+     "Ne pars pas !"
+    ],
+    [
+     "Не дзвони́ мені́ вра́нці.",
+     "Ne m’appelle pas le matin."
+    ],
+    [
+     "Це сюрпри́з.",
+     "C’est une surprise."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Pour interdire un achat, не купи́ est une faute : dis не купу́й. Не забува́й existe aussi, pour une habitude : Не забува́й мені́ писа́ти, « pense à m’écrire de temps en temps »."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Demande-toi si on le fait exprès. Tomber, perdre, oublier : non, donc perfectif. Acheter, dire, attendre : oui, donc imperfectif."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "За́втра по́тяг о шо́стій. Не забу́дь квито́к!",
+     "Demain, le train est à six heures. N’oublie pas ton billet !"
+    ],
+    [
+     "Luc",
+     "m",
+     "Не хвилю́йся, він уже́ в су́мці.",
+     "Ne t’inquiète pas, il est déjà dans mon sac."
+    ],
+    [
+     "Olena",
+     "f",
+     "І не загуби́ ключі́!",
+     "Et ne perds pas les clés !"
+    ],
+    [
+     "Luc",
+     "m",
+     "До́бре. А хліб купи́ти?",
+     "D’accord. Et le pain, j’en achète ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Ні, не купу́й, у ме́не є.",
+     "Non, n’en achète pas, j’en ai."
+    ],
+    [
+     "Luc",
+     "m",
+     "А Іва́нові сказа́ти?",
+     "Et à Ivan, je le lui dis ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Ні, не кажи́! Це сюрпри́з.",
+     "Non, ne lui dis pas ! C’est une surprise."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Не забу́дь ключі́!",
+    "Не хвилю́йся",
+    "Не кажи́ Іва́нові"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "À Olena : « N’achète pas de pain, j’en ai. »",
+   "r": [
+    "Не купу́й хлі́ба, у ме́не є.",
+    "Не купи́ хлі́ба, у ме́не є.",
+    "Не купува́ти хлі́ба, у ме́не є.",
+    "Ні купу́й хлі́ба, у ме́не є."
+   ],
+   "e": "Une défense : imperfectif. Купува́ти, купу́й."
+  },
+  {
+   "t": "choix",
+   "q": "« N’oublie pas ton billet demain ! »",
+   "r": [
+    "Не забу́дь квито́к!",
+    "Не забу́деш квито́к!",
+    "Не забу́ти квито́к!",
+    "Ні забу́дь квито́к!"
+   ],
+   "e": "Une mise en garde : perfectif. Забу́ти, забу́ду, забу́дь."
+  },
+  {
+   "t": "saisie",
+   "q": "« Ne le dis pas à Ivan ! » Complète avec каза́ти ou сказа́ти : Не ___ Іва́нові!",
+   "rep": [
+    "кажи"
+   ],
+   "e": "Tu interdis : imperfectif. Скажи́ sert à dire de le faire."
+  },
+  {
+   "t": "saisie",
+   "q": "Il y a de la glace. Écris « Ne tombe pas ! » à ton amie, avec впа́сти.",
+   "rep": [
+    "Не впади",
+    "Не упади",
+    "Обережно не впади"
+   ],
+   "e": "Un accident : perfectif, не впади́."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Ne t’inquiète pas. » à un ami.",
+   "rep": [
+    "Не хвилюйся",
+    "Не хвилюйсь",
+    "Не переживай",
+    "Не турбуйся",
+    "Ти не хвилюйся"
+   ],
+   "e": "Хвилю́ються, хвилю́йся : imperfectif, on demande d’arrêter."
+  },
+  {
+   "t": "saisie",
+   "q": "Напиши́ йому́! Dis le contraire : Не ___ йому́!",
+   "rep": [
+    "пиши"
+   ],
+   "e": "L’ordre prend напиши́, la défense пиши́."
+  },
+  {
+   "t": "choix",
+   "q": "Ton amie part six mois. « Écris-moi chaque jour ! »",
+   "r": [
+    "Пиши́ мені́ щодня́!",
+    "Напиши́ мені́ щодня́!",
+    "Не пиши́ мені́ щодня́!",
+    "Писа́ти мені́ щодня́!"
+   ],
+   "e": "Щодня́ : une habitude, donc l’imperfectif."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Не чека́й на ме́не.",
+   "r": [
+    "Ne m’attends pas.",
+    "Attends-moi.",
+    "Je ne t’attends pas.",
+    "Ne m’appelle pas."
+   ],
+   "e": "Чека́ти на + accusatif : attendre quelqu’un."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Ne perds pas les clés, s’il te plaît ! »",
+   "rep": [
+    "Не загуби ключі будь ласка",
+    "Будь ласка не загуби ключі",
+    "Не загуби будь ласка ключі",
+    "Ключі не загуби будь ласка"
+   ],
+   "e": "Perdre est un accident : perfectif."
+  },
+  {
+   "t": "choix",
+   "q": "Laquelle met en garde contre un accident ?",
+   "r": [
+    "Не впади́!",
+    "Не чита́й!",
+    "Не кажи́!",
+    "Не дзвони́!"
+   ],
+   "e": "Personne ne tombe exprès. Les trois autres interdisent."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets au vouvoiement : Не забу́дь!",
+   "rep": [
+    "Не забудьте",
+    "забудьте"
+   ],
+   "e": "Après le ь, on ajoute -те."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Не забу́дь ключі́!",
+   "rep": [
+    "Не забудь ключі"
+   ],
+   "fr": "n’oublie pas les clés !",
+   "e": "Un ь ferme забу́дь."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "загуби",
+   "fr": "perds",
+   "e": "Г est une vague, б monte avec sa queue en l’air."
+  }
+ ],
+ "date": "2026-05-30",
+ "version": 1
+}

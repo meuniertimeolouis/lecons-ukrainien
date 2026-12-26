@@ -1,0 +1,322 @@
+{
+ "id": "m25-3-zapysatysia",
+ "module": "25. Se loger et les services",
+ "titre": "Taxi, salle de sport, coiffeur : réserver",
+ "but": "Choisir le verbe selon ce que tu réserves.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "arbre",
+   "q": "Que réserves-tu ?",
+   "l": [
+    [
+     "Un taxi, un plat",
+     "замо́вити таксі́",
+     "commander"
+    ],
+    [
+     "L’heure d’un professionnel",
+     "записа́тися до перукаря́",
+     "prendre rendez-vous"
+    ],
+    [
+     "Une table, une chambre",
+     "забронюва́ти сто́лик",
+     "réserver"
+    ],
+    [
+     "Un accès au mois",
+     "купи́ти абонеме́нт",
+     "prendre un abonnement"
+    ]
+   ]
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "",
+    "замо́вити",
+    "записа́тися"
+   ],
+   "l": [
+    [
+     "я, futur",
+     "замо́влю",
+     "запишу́ся"
+    ],
+    [
+     "ти, futur",
+     "замо́виш",
+     "запи́шешся"
+    ],
+    [
+     "він, passé",
+     "замо́вив",
+     "записа́вся"
+    ],
+    [
+     "вона́, passé",
+     "замо́вила",
+     "записа́лася"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Записа́тися до + la personne au génitif. На + le jour, l’heure ou le soin à l’accusatif : записа́тися до лі́каря на п’я́тницю, записа́тися на стри́жку."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "за́пис",
+     "rendez-vous chez un professionnel"
+    ],
+    [
+     "У ме́не за́пис на тре́тю.",
+     "J’ai rendez-vous à trois heures."
+    ],
+    [
+     "Мо́жна записа́тися на п’я́тницю?",
+     "Je peux prendre rendez-vous pour vendredi ?"
+    ],
+    [
+     "перука́р, перука́рка",
+     "coiffeur, coiffeuse"
+    ],
+    [
+     "стри́жка",
+     "coupe de cheveux"
+    ],
+    [
+     "абонеме́нт у спортза́л",
+     "abonnement à la salle de sport"
+    ],
+    [
+     "сто́лик",
+     "table au restaurant"
+    ],
+    [
+     "Яка́ адре́са?",
+     "Quelle est l’adresse ?"
+    ],
+    [
+     "Я хо́чу скасува́ти за́пис.",
+     "Je veux annuler mon rendez-vous."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Я хо́чу резерва́цію calque « je veux une réservation » : ce mot évoque surtout une réserve, un territoire. Prends un verbe. Autre piège : зу́стріч est un rendez-vous avec une amie. Chez le coiffeur, c’est за́пис."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Nomme la chose, le verbe suit. Таксі́ : замо́вити. Перука́р : записа́тися. Сто́лик : забронюва́ти."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "До́брий день! Я хо́чу записа́тися на стри́жку.",
+     "Bonjour ! Je veux prendre rendez-vous pour une coupe."
+    ],
+    [
+     "La coiffeuse",
+     "f",
+     "До́брий день! На яки́й день?",
+     "Bonjour ! Pour quel jour ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "На п’я́тницю, будь ла́ска.",
+     "Pour vendredi, s’il vous plaît."
+    ],
+    [
+     "La coiffeuse",
+     "f",
+     "Мо́жу записа́ти вас на тре́тю. Підхо́дить?",
+     "Je peux vous inscrire à trois heures. Ça vous va ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Чудо́во, о тре́тій я ві́льний.",
+     "Parfait, à trois heures, je suis libre."
+    ],
+    [
+     "La coiffeuse",
+     "f",
+     "Як вас зва́ти?",
+     "Comment vous appelez-vous ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Люк Марте́н.",
+     "Luc Martin."
+    ],
+    [
+     "La coiffeuse",
+     "f",
+     "Дя́кую. Чека́ємо на вас у п’я́тницю!",
+     "Merci. Nous vous attendons vendredi !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Я хо́чу замо́вити таксі́",
+    "записа́тися на стри́жку",
+    "за́пис на п’я́тницю"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Je veux prendre rendez-vous chez le coiffeur. »",
+   "r": [
+    "Я хо́чу записа́тися до перукаря́.",
+    "Я хо́чу резерва́цію до перукаря́.",
+    "Я хо́чу зустрі́тися до перукаря́.",
+    "Я хо́чу записа́тися в перукаря́."
+   ],
+   "e": "Un professionnel : записа́тися до + génitif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au futur : Я ___ таксі́. (замо́вити)",
+   "rep": [
+    "замовлю"
+   ],
+   "e": "À я, un л s’ajoute après в, comme dans люблю́."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Je veux commander un taxi. »",
+   "rep": [
+    "Я хочу замовити таксі",
+    "Хочу замовити таксі",
+    "Я хочу викликати таксі",
+    "Хочу викликати таксі"
+   ],
+   "e": "Замо́вити + accusatif. Таксі́ ne change jamais."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : Мо́жна записа́тися ___",
+   "r": [
+    "на п’я́тницю?",
+    "на п’я́тниці?",
+    "до п’я́тниця?",
+    "п’я́тниця?"
+   ],
+   "e": "На + accusatif : le jour visé."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Вона́ записа́лася до ___ . (лі́кар)",
+   "rep": [
+    "лікаря"
+   ],
+   "e": "Une personne : до + génitif."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "У ме́не за́пис на тре́тю.",
+   "r": [
+    "J’ai rendez-vous à trois heures.",
+    "J’ai trois rendez-vous.",
+    "J’ai rendez-vous dans trois heures.",
+    "J’ai une table pour trois."
+   ],
+   "e": "На тре́тю : sous-entendu годи́ну."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Je veux acheter un abonnement à la salle de sport. »",
+   "rep": [
+    "Я хочу купити абонемент у спортзал",
+    "Хочу я купити абонемент у спортзал"
+   ],
+   "e": "Абонеме́нт у + accusatif : un accès, donc une direction."
+  },
+  {
+   "t": "choix",
+   "q": "Vous serez quatre au restaurant vendredi. Complète : Я хо́чу ___",
+   "r": [
+    "забронюва́ти сто́лик.",
+    "записа́ти сто́лик.",
+    "зня́ти сто́лик.",
+    "скасува́ти сто́лик."
+   ],
+   "e": "Une table se réserve : забронюва́ти. Скасува́ти : annuler."
+  },
+  {
+   "t": "saisie",
+   "q": "Tu es malade. Écris au coiffeur « Je veux annuler mon rendez-vous. »",
+   "rep": [
+    "Я хочу скасувати запис",
+    "Хочу скасувати запис",
+    "Я хочу скасувати свій запис",
+    "Хочу скасувати свій запис",
+    "Я хочу скасувати мій запис",
+    "Хочу скасувати мій запис"
+   ],
+   "e": "Скасува́ти за́пис. « Mon » est inutile."
+  },
+  {
+   "t": "choix",
+   "q": "Tu commandes un taxi. On te demande : Яка́ адре́са?",
+   "r": [
+    "Ву́лиця Шевче́нка, де́сять.",
+    "На п’я́тницю, будь ла́ска.",
+    "Двана́дцять гри́вень.",
+    "Мене́ зва́ти Люк."
+   ],
+   "e": "Адре́са : la rue et le numéro."
+  },
+  {
+   "t": "saisie",
+   "q": "Luc parle. Complète au passé : Я ___ на стри́жку. (записа́тися)",
+   "rep": [
+    "записався",
+    "записавсь"
+   ],
+   "e": "Un homme : -в, puis -ся."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Мо́жна записа́тися на субо́ту?",
+   "rep": [
+    "Можна записатися на суботу"
+   ],
+   "fr": "je peux prendre rendez-vous pour samedi ?",
+   "e": "На субо́ту : accusatif en -у."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "перукар",
+   "fr": "coiffeur",
+   "e": "П a deux jambages. Р et у descendent sous la ligne."
+  }
+ ],
+ "date": "2026-06-17",
+ "version": 1
+}

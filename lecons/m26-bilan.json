@@ -1,0 +1,420 @@
+{
+ "id": "m26-bilan",
+ "module": "26. Météo, nature, fêtes",
+ "titre": "Bilan du module",
+ "but": "Écrire une carte et raconter une fête.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La fiche"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Pour dire",
+    "Forme",
+    "Exemple"
+   ],
+   "l": [
+    [
+     "le temps",
+     "un mot en -о",
+     "Сього́дні хо́лодно."
+    ],
+    [
+     "ce qui tombe ou brille",
+     "un verbe et son sujet",
+     "Іде́ дощ."
+    ],
+    [
+     "hier",
+     "було́, йшов",
+     "Учо́ра було́ те́пло."
+    ],
+    [
+     "dans la nature",
+     "в ou на + locatif",
+     "у лі́сі, на мо́рі"
+    ],
+    [
+     "à telle fête",
+     "на + accusatif",
+     "на Вели́кдень"
+    ],
+    [
+     "joyeuse fête",
+     "з + instrumental",
+     "З Різдво́м!"
+    ],
+    [
+     "un vœu",
+     "datif + génitif",
+     "Бажа́ю тобі́ ми́ру."
+    ],
+    [
+     "un cadeau",
+     "datif + accusatif",
+     "Дару́ю Оле́ні кни́гу."
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Як ти святкува́ла?",
+     "Comment as-tu fêté ça ? (à une femme)"
+    ],
+    [
+     "Було́ ду́же ве́село.",
+     "On s’est bien amusés."
+    ],
+    [
+     "Мені́ подарува́ли гіта́ру.",
+     "On m’a offert une guitare."
+    ],
+    [
+     "Прийшли́ всі дру́зі.",
+     "Tous les amis sont venus."
+    ],
+    [
+     "Ми співа́ли й танцюва́ли.",
+     "Nous avons chanté et dansé."
+    ],
+    [
+     "Усього́ найкра́щого!",
+     "Meilleurs vœux ! (tout le meilleur)"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Une carte modèle"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Appel",
+     "m",
+     "Дорога́ Оле́но!",
+     "Chère Olena,"
+    ],
+    [
+     "Fête",
+     "m",
+     "З днем наро́дження!",
+     "Joyeux anniversaire !"
+    ],
+    [
+     "Vœux",
+     "m",
+     "Бажа́ю тобі́ здоро́в’я, ми́ру й ра́дості.",
+     "Je te souhaite la santé, la paix et la joie."
+    ],
+    [
+     "Fin",
+     "m",
+     "Обійма́ю! Твій друг Люк",
+     "Je t’embrasse ! Ton ami Luc"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Оле́но, як ти святкува́ла день наро́дження?",
+     "Olena, comment as-tu fêté ton anniversaire ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Ми пої́хали на о́зеро. Була́ чудо́ва пого́да.",
+     "Nous sommes allés au lac. Il faisait un temps magnifique."
+    ],
+    [
+     "Luc",
+     "m",
+     "Дощу́ не було́?",
+     "Il n’a pas plu ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Ні, весь день світи́ло со́нце. Прийшли́ всі дру́зі.",
+     "Non, il y a eu du soleil toute la journée. Tous les amis sont venus."
+    ],
+    [
+     "Luc",
+     "m",
+     "А що тобі́ подарува́ли?",
+     "Et qu’est-ce qu’on t’a offert ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Батьки́ подарува́ли гіта́ру, а Іва́н — кни́гу.",
+     "Mes parents m’ont offert une guitare, et Ivan un livre."
+    ],
+    [
+     "Luc",
+     "m",
+     "Кла́сно! А що ви роби́ли вве́чері?",
+     "Génial ! Et qu’avez-vous fait le soir ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Ї́ли торт, співа́ли й танцюва́ли. Було́ ду́же ве́село!",
+     "Nous avons mangé du gâteau, chanté et dansé. On s’est bien amusés !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Усього́ найкра́щого!",
+    "Було́ ду́же ве́село",
+    "Дорога́ Оле́но!"
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À voix haute"
+  },
+  {
+   "t": "texte",
+   "x": "L’appli ne t’entend pas : fais cette partie seul à voix haute, puis avec ton amie."
+  },
+  {
+   "t": "texte",
+   "x": "Raconte ton dernier anniversaire en une minute : la date, le temps qu’il faisait, les invités, un cadeau, ce que vous avez fait."
+  },
+  {
+   "t": "texte",
+   "x": "Avec ton amie : demande-lui comment sa famille fête Noël et Pâques. Pose trois questions, puis souhaite-lui la prochaine fête."
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Écris « Hier, il neigeait. »",
+   "rep": [
+    "Вчора йшов сніг",
+    "Вчора ішов сніг",
+    "Вчора падав сніг",
+    "Учора йшов сніг",
+    "Учора ішов сніг",
+    "Учора падав сніг",
+    "Вчора сніг йшов",
+    "Вчора сніг ішов",
+    "Вчора сніг падав",
+    "Учора сніг йшов",
+    "Учора сніг ішов",
+    "Учора сніг падав",
+    "Йшов вчора сніг",
+    "Йшов учора сніг",
+    "Ішов вчора сніг",
+    "Ішов учора сніг",
+    "Падав вчора сніг",
+    "Падав учора сніг",
+    "Сніг йшов вчора",
+    "Сніг йшов учора",
+    "Сніг ішов вчора",
+    "Сніг ішов учора",
+    "Сніг падав вчора",
+    "Сніг падав учора",
+    "Вчора був сніг",
+    "Учора був сніг",
+    "Вчора сніжило",
+    "Учора сніжило"
+   ],
+   "e": "Сніг est masculin : йшов."
+  },
+  {
+   "t": "choix",
+   "q": "« Il fait doux aujourd’hui. »",
+   "r": [
+    "Сього́дні те́пло.",
+    "Сього́дні це те́пло.",
+    "Мені́ сього́дні те́пло.",
+    "Сього́дні те́плий."
+   ],
+   "e": "Un seul mot en -о, sans це. Avec мені́, tu parles de ta sensation."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute la météo. Quel temps fera-t-il demain ?",
+   "son": "За́втра бу́де хма́рно й хо́лодно, мі́нус два гра́дуси.",
+   "r": [
+    "Nuageux et froid",
+    "Nuageux et doux",
+    "Ensoleillé et froid",
+    "Pluvieux et froid"
+   ],
+   "e": "Хма́рно vient de хма́ра, le nuage."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "На мо́рі був си́льний ві́тер.",
+   "rep": [
+    "На морі був сильний вітер"
+   ],
+   "fr": "au bord de la mer, il y avait un vent fort",
+   "e": "Ві́тер est masculin : був си́льний."
+  },
+  {
+   "t": "choix",
+   "q": "« Dimanche, nous irons en forêt. » Complète : У неді́лю ми пої́демо ___.",
+   "r": [
+    "в ліс",
+    "в лі́сі",
+    "на лі́сі",
+    "з лі́су"
+   ],
+   "e": "Vous y allez : accusatif, la forme du dictionnaire."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « J’ai un grand chien. »",
+   "rep": [
+    "У мене є великий собака",
+    "В мене є великий собака",
+    "Я маю великого собаку",
+    "маю великого собаку",
+    "У мене великий собака",
+    "В мене великий собака"
+   ],
+   "e": "Соба́ка est masculin en langue soignée : вели́кий."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "коро́ва",
+   "r": [
+    "une vache",
+    "un chat",
+    "une poule",
+    "un cheval"
+   ],
+   "e": "Ку́рка : la poule. Кінь : le cheval."
+  },
+  {
+   "t": "saisie",
+   "q": "— Коли́ День Незале́жності? Réponds en toutes lettres, avec le mois.",
+   "rep": [
+    "двадцять четвертого серпня",
+    "День Незалежності двадцять четвертого серпня"
+   ],
+   "e": "Le jour au génitif, четве́ртого, puis le mois au génitif, се́рпня."
+  },
+  {
+   "t": "choix",
+   "q": "Quelle phrase est bien écrite ?",
+   "r": [
+    "Ми святку́ємо Вели́кдень.",
+    "Ми святку́ємо вели́кдень.",
+    "Ми святку́ємо на Вели́кдень.",
+    "Ми святку́ємо Вели́коднем."
+   ],
+   "e": "Majuscule, et complément direct sans préposition."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « À Noël, nous chantons des chants de Noël. »",
+   "rep": [
+    "На Різдво ми співаємо колядки",
+    "Ми співаємо колядки на Різдво",
+    "Ми на Різдво співаємо колядки",
+    "Колядки ми співаємо на Різдво"
+   ],
+   "e": "На + accusatif : на Різдво́."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris une carte : « Joyeux anniversaire, Olena ! »",
+   "rep": [
+    "з днем народження Олено",
+    "Вітаю з днем народження Олено",
+    "Олено з днем народження",
+    "Олено вітаю з днем народження"
+   ],
+   "e": "З днем наро́дження, puis le prénom au vocatif."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris à une amie : « Je te souhaite la paix et la joie. »",
+   "rep": [
+    "Я бажаю тобі миру і радості",
+    "Я бажаю тобі миру й радості",
+    "Я бажаю тобі миру та радості",
+    "Я бажаю тобі спокою і радості",
+    "Я бажаю тобі спокою й радості",
+    "Я бажаю тобі спокою та радості",
+    "бажаю тобі миру і радості",
+    "бажаю тобі миру й радості",
+    "бажаю тобі миру та радості",
+    "бажаю тобі спокою і радості",
+    "бажаю тобі спокою й радості",
+    "бажаю тобі спокою та радості",
+    "Я бажаю тобі радості і миру",
+    "Я бажаю тобі радості й миру",
+    "Я бажаю тобі радості та миру",
+    "бажаю тобі радості і миру",
+    "бажаю тобі радості й миру",
+    "бажаю тобі радості та миру"
+   ],
+   "e": "Deux vœux, deux génitifs : ми́ру, ра́дості."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : Іва́н подарува́в ___ кни́гу. (сестра́)",
+   "r": [
+    "сестрі́",
+    "сестру́",
+    "сестри́",
+    "сестро́ю"
+   ],
+   "e": "À qui : datif. Le cadeau : кни́гу, accusatif."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Мені́ подарува́ли гіта́ру.",
+   "r": [
+    "On m’a offert une guitare.",
+    "J’ai offert une guitare.",
+    "On m’a pris ma guitare.",
+    "J’offrirai une guitare."
+   ],
+   "e": "Мені́ : à moi. Le verbe au pluriel, sans sujet, traduit « on »."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Усього́ найкра́щого!",
+   "rep": [
+    "Усього найкращого"
+   ],
+   "fr": "meilleurs vœux",
+   "e": "Au génitif, car « je te souhaite » est sous-entendu."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "писанка",
+   "fr": "œuf décoré à la cire",
+   "e": "П a deux jambages reliés par le haut, и deux creux en bas."
+  }
+ ],
+ "date": "2026-06-23",
+ "version": 1
+}

@@ -1,0 +1,272 @@
+{
+ "id": "m27-1-message",
+ "module": "27. Parler et écrire à ton amie",
+ "titre": "Ouvrir et finir un message",
+ "but": "Écrire à une amie sans être froid ni trop tendre.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "L’ouverture donne le ton, et la fin doit garder le même. À une amie : prénom au vocatif, puis une formule chaleureuse. À un professeur : formule de respect au début et à la fin."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "",
+    "À une amie",
+    "À un professeur"
+   ],
+   "l": [
+    [
+     "Ouvrir",
+     "Приві́т, Оле́но!",
+     "Шано́вна па́ні Окса́но!"
+    ],
+    [
+     "Finir",
+     "Обійма́ю!",
+     "З пова́гою"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Dans une carte ou un long message, tu peux ouvrir par Дорога́ Оле́но, « chère Olena »."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Дорога́ Оле́но!",
+     "Chère Olena,"
+    ],
+    [
+     "Як ти?",
+     "Comment vas-tu ?"
+    ],
+    [
+     "Давно́ не чу́лися!",
+     "Ça fait longtemps qu’on ne s’est pas parlé !"
+    ],
+    [
+     "Чека́ю на ві́дповідь.",
+     "J’attends ta réponse."
+    ],
+    [
+     "Га́рного дня!",
+     "Bonne journée !"
+    ],
+    [
+     "До зв’язку́!",
+     "On reste en contact !"
+    ],
+    [
+     "Обійма́ю!",
+     "Je t’embrasse ! (mot à mot : je serre dans mes bras)"
+    ],
+    [
+     "З пова́гою",
+     "Respectueusement (message formel)"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Ne traduis pas « bisous » par Цілу́ю. Ce mot parle d’un vrai baiser et s’écrit surtout en couple ou en famille : d’un homme à une amie, il prête à confusion. Обійма́ю est chaleureux et clair. À l’inverse, З пова́гою est glacial entre amis."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Range les formules par paires : Приві́т va avec Обійма́ю, Шано́вна va avec З пова́гою. Et à Як ти? on relance par А ти?"
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Приві́т, Оле́но! Давно́ не чу́лися. Як ти?",
+     "Salut, Olena ! Ça fait longtemps qu’on ne s’est pas parlé. Comment vas-tu ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Приві́т, Лю́ку! Усе́ до́бре, дя́кую. А ти?",
+     "Salut, Luc ! Tout va bien, merci. Et toi ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Теж до́бре, але́ за́втра в ме́не і́спит.",
+     "Bien aussi, mais demain j’ai un examen."
+    ],
+    [
+     "Olena",
+     "f",
+     "У́спіхів! Напиши́ мені́ пі́сля і́спиту.",
+     "Bonne chance ! Écris-moi après l’examen."
+    ],
+    [
+     "Luc",
+     "m",
+     "Напишу́. Дя́кую! Обійма́ю!",
+     "Je t’écrirai. Merci ! Je t’embrasse !"
+    ],
+    [
+     "Olena",
+     "f",
+     "І я тебе́! До зв’язку́!",
+     "Moi aussi ! On reste en contact !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Дорога́ Оле́но!",
+    "Давно́ не чу́лися!",
+    "Обійма́ю!"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Tu finis un message à ta meilleure amie, avec chaleur et sans ambiguïté.",
+   "r": [
+    "Обійма́ю!",
+    "Цілу́ю!",
+    "З пова́гою",
+    "Приві́т!"
+   ],
+   "e": "Цілу́ю évoque un baiser, З пова́гою est formel, Приві́т ouvre le message."
+  },
+  {
+   "t": "saisie",
+   "q": "Tu écris à une amie : « Comment vas-tu ? »",
+   "rep": [
+    "Як ти",
+    "Як справи",
+    "Як твої справи"
+   ],
+   "e": "Як ти? porte sur la personne. Як спра́ви? convient aussi."
+  },
+  {
+   "t": "choix",
+   "q": "Tu commences un e-mail à ta professeure, Oksana.",
+   "r": [
+    "Шано́вна па́ні Окса́но!",
+    "Приві́т, Окса́но!",
+    "Шано́вна па́ні Окса́на!",
+    "Обійма́ю, Окса́но!"
+   ],
+   "e": "Formule de respect, et le prénom au vocatif : Окса́но."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Ça fait longtemps qu’on ne s’est pas parlé ! Comment vas-tu ? »",
+   "rep": [
+    "Давно не чулися як ти",
+    "Не чулися давно як ти"
+   ],
+   "e": "Чу́тися : s’entendre, se parler. Avec не : « on ne s’est pas entendus »."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Чека́ю на ві́дповідь.",
+   "r": [
+    "J’attends ta réponse.",
+    "Merci pour ta réponse.",
+    "J’attends ta question.",
+    "Je te réponds demain."
+   ],
+   "e": "Чека́ти на + accusatif : attendre."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Je t’embrasse ! » à une amie, sans parler de baiser.",
+   "rep": [
+    "Обіймаю",
+    "Обіймаю тебе",
+    "Я тебе обіймаю",
+    "Я обіймаю тебе",
+    "Тебе обіймаю"
+   ],
+   "e": "Mot à mot : « je serre dans mes bras »."
+  },
+  {
+   "t": "choix",
+   "q": "Olena écrit : Як ти? Tu réponds et tu relances.",
+   "r": [
+    "До́бре, дя́кую. А ти?",
+    "До́бре, дя́кую. А тебе́?",
+    "До́бре, дя́кую. А тобі́?",
+    "До́бре, дя́кую. А твій?"
+   ],
+   "e": "La question contient ти : la relance reprend ти."
+  },
+  {
+   "t": "choix",
+   "q": "Tu finis l’e-mail à ta professeure.",
+   "r": [
+    "З пова́гою",
+    "Обійма́ю!",
+    "Бува́й!",
+    "Цілу́ю!"
+   ],
+   "e": "Пова́га : le respect. Ouverture formelle, fin formelle."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Bonne journée ! »",
+   "rep": [
+    "Гарного дня",
+    "Гарного тобі дня",
+    "Гарного дня тобі",
+    "Хорошого дня",
+    "Доброго дня"
+   ],
+   "e": "Га́рного дня : au génitif, car « je te souhaite » est sous-entendu."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "До зв’язку́!",
+   "r": [
+    "До зв’язку!",
+    "До завтра!",
+    "До зустрічі!",
+    "До побачення!"
+   ],
+   "cursif": true,
+   "e": "Зв’язо́к : le lien, le contact. Repère l’apostrophe."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Обійма́ю, до зв’язку́!",
+   "rep": [
+    "Обіймаю до зв’язку"
+   ],
+   "fr": "je t’embrasse, on reste en contact",
+   "e": "L’apostrophe se place entre в et я."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "відповідь",
+   "fr": "réponse",
+   "e": "Le в monte, le п a deux arrondis, le д descend."
+  }
+ ],
+ "date": "2026-06-24",
+ "version": 1
+}

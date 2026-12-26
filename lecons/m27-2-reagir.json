@@ -1,0 +1,297 @@
+{
+ "id": "m27-2-reagir",
+ "module": "27. Parler et écrire à ton amie",
+ "titre": "Réagir : Спра́вді? Кла́сно! Шкода́",
+ "but": "Montrer en un mot ce que tu ressens.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Quand elle t’annonce quelque chose, réagis d’abord par un mot court, puis pose une question. Chaque émotion a le sien."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Ce que tu ressens",
+    "Ce que tu dis"
+   ],
+   "l": [
+    [
+     "La surprise",
+     "Спра́вді?"
+    ],
+    [
+     "La joie",
+     "Кла́сно!"
+    ],
+    [
+     "Le soulagement, après une longue attente",
+     "Наре́шті!"
+    ],
+    [
+     "Le regret",
+     "Шкода́."
+    ],
+    [
+     "L’accord",
+     "До́бре!"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Спра́вді?",
+     "Vraiment ?"
+    ],
+    [
+     "Не мо́же бу́ти!",
+     "Pas possible !"
+    ],
+    [
+     "Кла́сно!",
+     "Génial !"
+    ],
+    [
+     "Кру́то!",
+     "Trop bien !"
+    ],
+    [
+     "Я ду́же ра́дий за те́бе!",
+     "Je suis très content pour toi ! (un homme parle)"
+    ],
+    [
+     "Наре́шті!",
+     "Enfin !"
+    ],
+    [
+     "Як шкода́!",
+     "Quel dommage !"
+    ],
+    [
+     "Мені́ ду́же шкода́.",
+     "Je suis vraiment désolé."
+    ],
+    [
+     "А що було́ да́лі?",
+     "Et après, qu’est-ce qui s’est passé ?"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "До́бре ne répond pas à tout. Il accepte une proposition. Après « j’ai raté mon examen », il dit que c’est une bonne chose. Autre piège, « je suis désolé » : pour compatir, мені́ шкода́ ; pour t’excuser, ви́бач."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Avant d’écrire До́бре, demande-toi : est-ce qu’elle me propose quelque chose ? Si non, choisis surprise, joie, soulagement ou regret."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Лю́ку, я скла́ла і́спит!",
+     "Luc, j’ai réussi mon examen !"
+    ],
+    [
+     "Luc",
+     "m",
+     "Спра́вді? Кла́сно! Я ду́же ра́дий за те́бе!",
+     "Vraiment ? Génial ! Je suis très content pour toi !"
+    ],
+    [
+     "Olena",
+     "f",
+     "А ще я знайшла́ робо́ту!",
+     "Et en plus, j’ai trouvé du travail !"
+    ],
+    [
+     "Luc",
+     "m",
+     "Наре́шті! Ти так до́вго шука́ла!",
+     "Enfin ! Tu as cherché si longtemps !"
+    ],
+    [
+     "Olena",
+     "f",
+     "Так. Але́ на мо́ре я не пої́ду.",
+     "Oui. Mais je n’irai pas à la mer."
+    ],
+    [
+     "Luc",
+     "m",
+     "Як шкода́! Чому́?",
+     "Quel dommage ! Pourquoi ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Бо в понеді́лок я почина́ю працюва́ти.",
+     "Parce que je commence à travailler lundi."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Спра́вді? Кла́сно!",
+    "Як шкода́!"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Olena : Я скла́ла і́спит!",
+   "r": [
+    "Кла́сно!",
+    "Шкода́.",
+    "Ви́бач.",
+    "Мені́ ду́же шкода́."
+   ],
+   "e": "Скла́сти і́спит : réussir un examen. C’est une bonne nouvelle."
+  },
+  {
+   "t": "choix",
+   "q": "Olena : Я не пої́ду на мо́ре. Tu regrettes pour elle.",
+   "r": [
+    "Як шкода́!",
+    "Кру́то!",
+    "До́бре!",
+    "Наре́шті!"
+   ],
+   "e": "До́бре dirait que tu trouves ça bien."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Vraiment ? » en un mot.",
+   "rep": [
+    "Справді",
+    "Серйозно",
+    "Правда",
+    "Невже"
+   ],
+   "e": "Спра́вді marque la surprise et fait parler l’autre."
+  },
+  {
+   "t": "saisie",
+   "q": "Tu es un homme. Écris « Je suis très content pour toi ! »",
+   "rep": [
+    "Я дуже радий за тебе",
+    "Дуже радий за тебе",
+    "Я за тебе дуже радий",
+    "Дуже за тебе радий",
+    "Я дуже за тебе радий",
+    "За тебе дуже радий"
+   ],
+   "e": "Ра́дий pour un homme. « Pour toi » : за те́бе."
+  },
+  {
+   "t": "choix",
+   "q": "Olena te dit qu’elle est contente pour toi.",
+   "r": [
+    "Я ра́да за те́бе!",
+    "Я ра́дий за те́бе!",
+    "Мені́ ра́да за те́бе!",
+    "Я ра́да за ти!"
+   ],
+   "e": "Une femme parle : ра́да. Après за : те́бе."
+  },
+  {
+   "t": "choix",
+   "q": "Olena attendait un colis depuis un mois. Elle écrit : Поси́лка вже тут!",
+   "r": [
+    "Наре́шті!",
+    "Шкода́!",
+    "На жаль!",
+    "Ви́бач!"
+   ],
+   "e": "Поси́лка : le colis. Il arrive après une longue attente."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Не мо́же бу́ти!",
+   "r": [
+    "Pas possible !",
+    "Peut-être !",
+    "Je ne peux pas !",
+    "Ce n’est pas grave !"
+   ],
+   "e": "Мо́же бу́ти seul veut dire « peut-être ». Avec не, c’est l’étonnement."
+  },
+  {
+   "t": "choix",
+   "q": "Olena : Зустрі́немося о шо́стій? Tu acceptes.",
+   "r": [
+    "До́бре!",
+    "Шкода́!",
+    "Наре́шті!",
+    "Не мо́же бу́ти!"
+   ],
+   "e": "Elle propose, tu acceptes : ici До́бре est le bon mot."
+  },
+  {
+   "t": "choix",
+   "q": "Le chat d’Olena est mort. Tu veux dire « je suis désolé ».",
+   "r": [
+    "Мені́ ду́же шкода́.",
+    "Ви́бач.",
+    "Перепро́шую.",
+    "До́бре."
+   ],
+   "e": "Tu n’as rien à te faire pardonner. Pour compatir : мені́ шкода́."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Quel dommage ! »",
+   "rep": [
+    "Як шкода",
+    "Шкода",
+    "Дуже шкода",
+    "Яка шкода"
+   ],
+   "e": "Як devant шкода́ renforce : « comme c’est dommage »."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Et après, qu’est-ce qui s’est passé ? »",
+   "rep": [
+    "А що було далі",
+    "А далі що було",
+    "А що далі було"
+   ],
+   "e": "Да́лі : ensuite, plus loin. La relance après la réaction."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Спра́вді? Кла́сно!",
+   "rep": [
+    "Справді класно"
+   ],
+   "fr": "vraiment ? génial !",
+   "e": "Спра́вді : le в s’écrit avant д."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "нарешті",
+   "fr": "enfin",
+   "e": "Le ш a trois creux, le т trois arrondis en haut."
+  }
+ ],
+ "date": "2026-06-25",
+ "version": 1
+}

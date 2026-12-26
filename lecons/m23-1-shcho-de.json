@@ -1,0 +1,264 @@
+{
+ "id": "m23-1-shcho-de",
+ "module": "23. Relier ses phrases",
+ "titre": "Я зна́ю, що… Я не зна́ю, де…",
+ "but": "Glisser une phrase dans une autre.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Pour dire « que », mets une virgule, puis що. Pour dire « où », « quand », « d’où », garde le mot de question : де, куди́, зві́дки, коли́. La phrase qui suit ne change pas."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "Де Іва́н?",
+     "Я не зна́ю, **де** Іва́н.",
+     "où, sans mouvement"
+    ],
+    [
+     "Куди́ вона́ йде?",
+     "Я не зна́ю, **куди́** вона́ йде.",
+     "où, avec mouvement"
+    ],
+    [
+     "Зві́дки він?",
+     "Я не зна́ю, **зві́дки** він.",
+     "d’où"
+    ],
+    [
+     "Коли́ він при́йде?",
+     "Я не зна́ю, **коли́** він при́йде.",
+     "quand"
+    ],
+    [
+     "Що він ро́бить?",
+     "Я не зна́ю, **що** він ро́бить.",
+     "ce que"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Pour rapporter des paroles, garde le temps que la personne a employé. Elle a dit « j’habite à Kyiv » : Вона́ сказа́ла, що живе́ в Ки́єві. Le français passe à l’imparfait, l’ukrainien reste au présent."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Я зна́ю, що він тут.",
+     "Je sais qu’il est ici."
+    ],
+    [
+     "Мені́ здає́ться, що вона́ вдо́ма.",
+     "Il me semble qu’elle est à la maison."
+    ],
+    [
+     "Я пам’ята́ю, де це.",
+     "Je me rappelle où c’est."
+    ],
+    [
+     "Він сказа́в, що він хво́рий.",
+     "Il a dit qu’il était malade."
+    ],
+    [
+     "Ти зна́єш, коли́ почина́ється фільм?",
+     "Tu sais quand le film commence ?"
+    ],
+    [
+     "Я не зна́ю, чи він там.",
+     "Je ne sais pas s’il est là-bas."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Le français ne met pas de virgule devant « que ». L’ukrainien en met une : Я зна́ю, що він тут. Sans elle, la phrase est mal écrite."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Pose la virgule avant la charnière, jamais après. Puis dis la petite phrase comme si elle était seule."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Оле́но, ти зна́єш, де Іва́н?",
+     "Olena, tu sais où est Ivan ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Він сказа́в, що він у бібліоте́ці.",
+     "Il a dit qu’il était à la bibliothèque."
+    ],
+    [
+     "Luc",
+     "m",
+     "А коли́ він при́йде?",
+     "Et quand est-ce qu’il viendra ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Не пам’ята́ю. Мені́ здає́ться, що о шо́стій.",
+     "Je ne me rappelle pas. Il me semble que c’est à six heures."
+    ],
+    [
+     "Luc",
+     "m",
+     "А ти зна́єш, куди́ ми йдемо́?",
+     "Et tu sais où on va ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Так, у кіно́!",
+     "Oui, au cinéma !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Я не зна́ю, де він",
+    "Він сказа́в, що він тут"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Quelle phrase est bien écrite ?",
+   "r": [
+    "Я зна́ю, що він тут.",
+    "Я зна́ю що він тут.",
+    "Я зна́ю що, він тут.",
+    "Я зна́ю, він що тут."
+   ],
+   "e": "La virgule, puis що, puis la phrase."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Je sais qu’il est ici. »",
+   "rep": [
+    "Я знаю що він тут",
+    "Знаю що він тут"
+   ],
+   "e": "Я зна́ю + що + він тут."
+  },
+  {
+   "t": "choix",
+   "q": "« Je ne sais pas où elle va. »",
+   "r": [
+    "Я не зна́ю, куди́ вона́ йде.",
+    "Я не зна́ю, де вона́ йде.",
+    "Я не зна́ю, зві́дки вона́ йде.",
+    "Я не зна́ю, коли́ вона́ йде."
+   ],
+   "e": "Aller quelque part : куди́. Зві́дки voudrait dire « d’où »."
+  },
+  {
+   "t": "saisie",
+   "q": "Tu as oublié son pays d’origine. Complète d’un mot : Я не пам’ята́ю, ___ він.",
+   "rep": [
+    "звідки"
+   ],
+   "e": "« D’où il est » : зві́дки він."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Tu sais où est Ivan ? »",
+   "rep": [
+    "Ти знаєш де Іван",
+    "Знаєш ти де Іван",
+    "Де Іван ти знаєш"
+   ],
+   "e": "Де Іва́н garde l’ordre de la question simple."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Вона́ сказа́ла, що живе́ в Ки́єві.",
+   "r": [
+    "Elle a dit qu’elle habitait à Kyiv.",
+    "Elle a dit qu’elle avait habité à Kyiv.",
+    "Elle dit qu’il habite à Kyiv.",
+    "Elle a demandé où était Kyiv."
+   ],
+   "e": "Живе́ est au présent : elle y habite au moment où elle parle."
+  },
+  {
+   "t": "choix",
+   "q": "Ivan t’a dit : « Je suis malade. » Tu le rapportes.",
+   "r": [
+    "Він сказа́в, що він хво́рий.",
+    "Він сказа́в, що він був хво́рий.",
+    "Він сказа́в, де він хво́рий.",
+    "Він сказа́в, що він бу́де хво́рий."
+   ],
+   "e": "Tu gardes le temps de ses paroles : le présent."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Я не зна́ю, коли́ він при́йде.",
+   "rep": [
+    "Я не знаю коли він прийде"
+   ],
+   "fr": "je ne sais pas quand il viendra",
+   "e": "Коли́, puis la phrase dans son ordre normal."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Il me semble qu’elle est à la maison. »",
+   "rep": [
+    "Мені здається що вона вдома",
+    "Мені здається що вона удома",
+    "Здається що вона вдома",
+    "Здається що вона удома",
+    "Мені здається що вона дома"
+   ],
+   "e": "Мені́ здає́ться, що + la phrase."
+  },
+  {
+   "t": "choix",
+   "q": "« Je ne sais pas ce qu’il fait. »",
+   "r": [
+    "Я не зна́ю, що він ро́бить.",
+    "Я не зна́ю, чи він ро́бить.",
+    "Я не зна́ю, це він ро́бить.",
+    "Я не зна́ю, де він ро́бить."
+   ],
+   "e": "« Ce que » se dit aussi що."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète par « quand » : Ти зна́єш, ___ почина́ється фільм?",
+   "rep": [
+    "коли"
+   ],
+   "e": "Le mot de question reste le même."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "пам’ятаю",
+   "fr": "je me rappelle",
+   "e": "L’apostrophe sépare м et я."
+  }
+ ],
+ "date": "2026-06-03",
+ "version": 1
+}

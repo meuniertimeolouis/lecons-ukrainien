@@ -1,0 +1,321 @@
+{
+ "id": "m26-3-sviata",
+ "module": "26. Météo, nature, fêtes",
+ "titre": "Les fêtes ukrainiennes",
+ "but": "Parler des fêtes et les souhaiter.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "« À telle fête » se dit на + accusatif. « Joyeuse fête » se dit з + instrumental, comme З Різдво́м! « Fêter » est святкува́ти, avec un complément direct."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Date",
+    "Fête",
+    "Pour la souhaiter"
+   ],
+   "l": [
+    [
+     "1er janvier",
+     "Нови́й рік",
+     "З Нови́м ро́ком!"
+    ],
+    [
+     "un dimanche de printemps",
+     "Вели́кдень",
+     "З Вели́коднем!"
+    ],
+    [
+     "24 août",
+     "День Незале́жності",
+     "З Днем Незале́жності!"
+    ],
+    [
+     "25 décembre",
+     "Різдво́",
+     "З Різдво́м!"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "На Різдво́ ми вдо́ма.",
+     "À Noël, nous sommes à la maison."
+    ],
+    [
+     "Ми святку́ємо Вели́кдень.",
+     "Nous fêtons Pâques."
+    ],
+    [
+     "кутя́",
+     "koutia, blé cuit au miel et au pavot"
+    ],
+    [
+     "коляда́, коля́дка",
+     "chant de Noël"
+    ],
+    [
+     "яли́нка",
+     "sapin de Noël"
+    ],
+    [
+     "пи́санка",
+     "œuf décoré à la cire"
+    ],
+    [
+     "па́ска",
+     "brioche de Pâques"
+    ],
+    [
+     "вишива́нка",
+     "chemise brodée"
+    ],
+    [
+     "Христо́с воскре́с!",
+     "Le Christ est ressuscité ! (salut de Pâques)"
+    ],
+    [
+     "Воі́стину воскре́с!",
+     "Il est vraiment ressuscité ! (réponse)"
+    ],
+    [
+     "щоро́ку",
+     "chaque année"
+    ],
+    [
+     "роди́на",
+     "famille"
+    ]
+   ]
+  },
+  {
+   "t": "culture",
+   "titre": "La date de Pâques",
+   "x": "Depuis une loi de 2023, la date officielle de Noël est le 25 décembre. La date de Pâques, elle, suit encore l’ancien calcul. Elle tombe souvent après Pâques en France : le 2 mai en 2027, contre le 28 mars."
+  },
+  {
+   "t": "culture",
+   "titre": "La pysanka",
+   "x": "On dessine à la cire sur l’œuf avant chaque bain de couleur : la cire protège le motif. L’Unesco a inscrit cet art en 2024 au patrimoine immatériel."
+  },
+  {
+   "t": "attention",
+   "x": "Вели́кдень prend toujours une majuscule, comme Різдво́. Dans Нови́й рік, seul le premier mot en a une. Dans День Незале́жності, les deux mots. День наро́дження n’en prend pas."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Quand ? на + la fête : на Різдво́. Tu félicites ? з + la fête à l’instrumental : з Різдво́м, з Вели́коднем."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Оле́но, як ви святку́єте Різдво́?",
+     "Olena, comment fêtez-vous Noël ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Готу́ємо кутю́ і співа́ємо коля́дки.",
+     "Nous préparons la koutia et nous chantons des chants de Noël."
+    ],
+    [
+     "Luc",
+     "m",
+     "А на Вели́кдень?",
+     "Et à Pâques ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Їмо́ па́ску і дару́ємо пи́санки.",
+     "Nous mangeons la paska et nous offrons des pysanky."
+    ],
+    [
+     "Luc",
+     "m",
+     "А коли́ День Незале́жності?",
+     "Et quand est la fête de l’Indépendance ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Два́дцять четве́ртого се́рпня. Цього́ дня лю́ди одяга́ють вишива́нки.",
+     "Le 24 août. Ce jour-là, les gens mettent des chemises brodées."
+    ],
+    [
+     "Luc",
+     "m",
+     "Я теж хо́чу вишива́нку!",
+     "Moi aussi, je veux une chemise brodée !"
+    ],
+    [
+     "Olena",
+     "f",
+     "Тоді́ я вже зна́ю, що тобі́ подарува́ти!",
+     "Alors je sais déjà quoi t’offrir !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "З Вели́коднем!",
+    "Ми святку́ємо Різдво́",
+    "пи́санка і па́ска"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Tu écris « Pâques » au milieu d’une phrase.",
+   "r": [
+    "Вели́кдень",
+    "вели́кдень",
+    "вели́кий день",
+    "Вели́кий День"
+   ],
+   "e": "Un seul mot, avec une majuscule."
+  },
+  {
+   "t": "saisie",
+   "q": "— Коли́ Різдво́ в Украї́ні? Réponds en toutes lettres, avec le mois.",
+   "rep": [
+    "двадцять п’ятого грудня",
+    "Різдво двадцять п’ятого грудня",
+    "Різдво в Україні двадцять п’ятого грудня"
+   ],
+   "e": "Le 25 décembre : -ого, puis le mois au génitif."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : ___ ми готу́ємо кутю́. (à Noël)",
+   "r": [
+    "На Різдво́",
+    "На Різдва́",
+    "На Різдво́м",
+    "До Різдва́"
+   ],
+   "e": "« À » une fête : на + accusatif. До Різдва́ veut dire « avant Noël » ou « jusqu’à Noël »."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute. À quelle fête entends-tu ce salut ?",
+   "son": "Христо́с воскре́с!",
+   "r": [
+    "À Pâques",
+    "À Noël",
+    "Au Nouvel An",
+    "À un mariage"
+   ],
+   "e": "Воскре́с : ressuscité. À Noël, on dit Христо́с народи́вся!"
+  },
+  {
+   "t": "saisie",
+   "q": "On te dit Христо́с воскре́с! Écris la réponse.",
+   "rep": [
+    "Воістину воскрес"
+   ],
+   "e": "Deux mots fixes : « il est vraiment ressuscité »."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Joyeuses Pâques ! »",
+   "rep": [
+    "з Великоднем",
+    "із Великоднем",
+    "Вітаю з Великоднем",
+    "Вітаю із Великоднем",
+    "Вітаю тебе з Великоднем",
+    "Вітаю тебе із Великоднем",
+    "Вітаю вас з Великоднем",
+    "Вітаю вас із Великоднем",
+    "З світлим Великоднем",
+    "Зі світлим Великоднем",
+    "Із світлим Великоднем",
+    "Зі святом Великодня",
+    "Веселого Великодня",
+    "Щасливого Великодня",
+    "Світлого Великодня"
+   ],
+   "e": "З + instrumental : Вели́кдень devient Вели́коднем."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Ми святку́ємо Різдво́ вдо́ма.",
+   "rep": [
+    "Ми святкуємо Різдво вдома"
+   ],
+   "fr": "nous fêtons Noël à la maison",
+   "e": "Святкува́ти, puis la fête, sans préposition."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « À Pâques, nous mangeons la paska. »",
+   "rep": [
+    "На Великдень ми їмо паску",
+    "Ми їмо паску на Великдень",
+    "Ми на Великдень їмо паску",
+    "Паску ми їмо на Великдень"
+   ],
+   "e": "Па́ска devient па́ску : complément direct."
+  },
+  {
+   "t": "choix",
+   "q": "Qu’est-ce qu’on décore à la cire ?",
+   "r": [
+    "пи́санка",
+    "па́ска",
+    "кутя́",
+    "яли́нка"
+   ],
+   "e": "Пи́санка vient de писа́ти : on « écrit » sur l’œuf."
+  },
+  {
+   "t": "choix",
+   "q": "Quel jour dit-on З Днем Незале́жності! ?",
+   "r": [
+    "Le 24 août",
+    "Le 25 décembre",
+    "Le 1er janvier",
+    "Le 6 décembre"
+   ],
+   "e": "L’Ukraine a proclamé son indépendance le 24 août 1991."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Nous préparons la koutia. »",
+   "rep": [
+    "Ми готуємо кутю",
+    "Готуємо кутю",
+    "Ми варимо кутю"
+   ],
+   "e": "Кутя́ devient кутю́ : complément direct."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "колядка",
+   "fr": "chant de Noël",
+   "e": "Д descend. Я est un R retourné, avec sa boucle à gauche."
+  }
+ ],
+ "date": "2026-06-21",
+ "version": 1
+}

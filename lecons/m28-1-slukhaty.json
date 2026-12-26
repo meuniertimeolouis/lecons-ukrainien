@@ -1,0 +1,333 @@
+{
+ "id": "m28-1-slukhaty",
+ "module": "28. Préparer l’examen A2",
+ "titre": "Écouter : 30 minutes, quatre exercices",
+ "but": "Connaître l’épreuve d’écoute et répartir le travail entre les deux passages.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "L’épreuve"
+  },
+  {
+   "t": "texte",
+   "x": "Voici le format publié par le test SOUL sur testukrainian.org. Chaque texte passe deux fois. Relis cette page avant de t’inscrire, car un format peut changer. Les textes de ce module sont inventés pour t’entraîner."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Exercice",
+    "Tu entends",
+    "Tu réponds"
+   ],
+   "l": [
+    [
+     "1",
+     "cinq textes courts : annonces, instructions, messages vocaux",
+     "deux questions à choix par texte"
+    ],
+    [
+     "2",
+     "cinq dialogues",
+     "tu relies chacun à une image"
+    ],
+    [
+     "3",
+     "un dialogue",
+     "tu remplis une fiche"
+    ],
+    [
+     "4",
+     "la description d’un lieu",
+     "tu repères des éléments sur une image"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Lire une consigne"
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "завда́ння",
+     "exercice, tâche"
+    ],
+    [
+     "Послу́хайте текст дві́чі.",
+     "Écoutez le texte deux fois."
+    ],
+    [
+     "Ви́беріть пра́вильну ві́дповідь.",
+     "Choisissez la bonne réponse."
+    ],
+    [
+     "Запо́вніть анке́ту.",
+     "Remplissez la fiche."
+    ],
+    [
+     "оголо́шення",
+     "annonce, affiche"
+    ],
+    [
+     "голосове́ повідо́млення",
+     "message vocal"
+    ],
+    [
+     "зобра́ження",
+     "image"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Répondre dès la première écoute est risqué : la bonne information peut venir après une fausse piste. Dans Не о п’я́тій, а о шо́стій, l’heure que tu entends d’abord est la mauvaise."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Première écoute : qui parle, où, pourquoi. Seconde écoute : les heures, les nombres, les lieux. Entre les deux, relis la question."
+  },
+  {
+   "t": "titre",
+   "x": "Exercice 3, pour t’entraîner"
+  },
+  {
+   "t": "texte",
+   "x": "Cache le français et la fiche. Écoute deux fois, puis note le nom, la date, le nombre de nuits et l’heure du petit-déjeuner."
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Réception",
+     "f",
+     "Готе́ль, до́брий день! Слу́хаю вас.",
+     "Hôtel, bonjour ! Je vous écoute."
+    ],
+    [
+     "Luc",
+     "m",
+     "До́брий день! Я хо́чу забронюва́ти но́мер на двох.",
+     "Bonjour ! Je veux réserver une chambre pour deux."
+    ],
+    [
+     "Réception",
+     "f",
+     "З яко́го числа́?",
+     "À partir de quelle date ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "З двадця́того тра́вня, на три но́чі.",
+     "À partir du 20 mai, pour trois nuits."
+    ],
+    [
+     "Réception",
+     "f",
+     "Ва́ше прі́звище, будь ла́ска?",
+     "Votre nom de famille, s’il vous plaît ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Марте́н. А о котрі́й сніда́нок?",
+     "Martin. Et à quelle heure est le petit-déjeuner ?"
+    ],
+    [
+     "Réception",
+     "f",
+     "О во́сьмій. Дя́кую, до поба́чення!",
+     "À huit heures. Merci, au revoir !"
+    ]
+   ]
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Case",
+    "Réponse"
+   ],
+   "l": [
+    [
+     "Прі́звище",
+     "Марте́н"
+    ],
+    [
+     "Да́та",
+     "20 тра́вня"
+    ],
+    [
+     "Но́чі",
+     "3"
+    ],
+    [
+     "Сніда́нок",
+     "8:00"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Послу́хайте текст",
+    "пра́вильна ві́дповідь"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "ecoute",
+   "q": "Annonce, question 1. De quoi s’agit-il ?",
+   "son": "Ува́га! По́тяг до Льво́ва відправля́ється о дев’я́тій годи́ні з тре́тьої ко́лії.",
+   "r": [
+    "Le départ d’un train",
+    "L’arrivée d’un train",
+    "Le retard d’un train",
+    "Le départ d’un bus"
+   ],
+   "e": "Відправля́ється : il part. Прибува́є dirait qu’il arrive."
+  },
+  {
+   "t": "dictee",
+   "q": "Même annonce, question 2. De quelle voie ? Écris le numéro de la voie en lettres.",
+   "son": "Ува́га! По́тяг до Льво́ва відправля́ється о дев’я́тій годи́ні з тре́тьої ко́лії.",
+   "rep": [
+    "третьої",
+    "три",
+    "з третьої",
+    "третьої колії",
+    "з третьої колії",
+    "третя",
+    "третя колія"
+   ],
+   "fr": "attention, le train pour Lviv part à neuf heures de la voie trois",
+   "e": "Deux rangs dans le texte : l’heure, дев’я́та, et la voie, тре́тя."
+  },
+  {
+   "t": "ecoute",
+   "q": "Message vocal, question 1. À quelle heure est le rendez-vous ?",
+   "son": "Приві́т, це Оле́на! Я не мо́жу прийти́ о п’я́тій, бо ще працю́ю. Зустрі́немося о сьо́мій бі́ля теа́тру.",
+   "r": [
+    "À sept heures",
+    "À cinq heures",
+    "À six heures",
+    "À huit heures"
+   ],
+   "e": "О п’я́тій, elle ne peut pas. О сьо́мій est la nouvelle heure."
+  },
+  {
+   "t": "dictee",
+   "q": "Même message, question 2. Où est le rendez-vous ? Écris deux mots.",
+   "son": "Приві́т, це Оле́на! Я не мо́жу прийти́ о п’я́тій, бо ще працю́ю. Зустрі́немося о сьо́мій бі́ля теа́тру.",
+   "rep": [
+    "біля театру",
+    "театр",
+    "театру",
+    "зустріч біля театру"
+   ],
+   "fr": "salut, c’est Olena, je ne peux pas venir à cinq heures, je travaille encore, retrouvons-nous à sept heures près du théâtre",
+   "e": "Бі́ля + génitif : бі́ля теа́тру."
+  },
+  {
+   "t": "ecoute",
+   "q": "Le médecin parle. Combien de fois par jour prends-tu ce médicament ?",
+   "son": "Пи́йте ці лі́ки дві́чі на день, пі́сля їди́.",
+   "r": [
+    "Deux fois",
+    "Une fois",
+    "Trois fois",
+    "Quatre fois"
+   ],
+   "e": "Дві́чі : deux fois. Три́чі : trois fois."
+  },
+  {
+   "t": "dictee",
+   "q": "Météo. Quel temps fera-t-il demain après-midi ? Écris deux mots.",
+   "son": "За́втра вра́нці бу́де хо́лодно й хма́рно, а пі́сля обі́ду те́пло й со́нячно.",
+   "rep": [
+    "тепло й сонячно",
+    "тепло і сонячно",
+    "тепло та сонячно",
+    "тепло сонячно",
+    "буде тепло й сонячно",
+    "буде тепло і сонячно",
+    "буде тепло та сонячно",
+    "буде тепло сонячно",
+    "сонячно й тепло",
+    "сонячно і тепло",
+    "сонячно та тепло",
+    "сонячно тепло"
+   ],
+   "fr": "demain matin, il fera froid et nuageux, et l’après-midi, doux et ensoleillé",
+   "e": "Le premier temps annoncé est celui du matin. А ouvre la seconde partie."
+  },
+  {
+   "t": "ecoute",
+   "q": "Dialogue. Quelle image choisis-tu ?",
+   "son": "До́брий день! Оди́н квито́к до Оде́си, будь ла́ска. — На сього́дні? — Ні, на за́втра.",
+   "r": [
+    "Un guichet de gare",
+    "Une réception d’hôtel",
+    "Une table de restaurant",
+    "Un comptoir de pharmacie"
+   ],
+   "e": "Un mot suffit : квито́к, puis une ville."
+  },
+  {
+   "t": "dictee",
+   "q": "Fiche à remplir. Pour combien de nuits ? Écris le nombre en lettres.",
+   "son": "До́брий день! Мене́ зва́ти Окса́на Бо́йко. Я хо́чу забронюва́ти но́мер на п’ять ноче́й.",
+   "rep": [
+    "п’ять",
+    "п’ять ночей",
+    "на п’ять ночей",
+    "5"
+   ],
+   "fr": "bonjour, je m’appelle Oksana Boïko, je veux réserver une chambre pour cinq nuits",
+   "e": "П’ять, puis génitif pluriel : ноче́й."
+  },
+  {
+   "t": "ecoute",
+   "q": "Description, question 1. Où est le chat ?",
+   "son": "У кімна́ті є вели́ке вікно́. Бі́ля вікна́ стіл. На столі́ ла́мпа й кни́ги. Кіт спить на дива́ні.",
+   "r": [
+    "Sur le canapé",
+    "Sous la table",
+    "Près de la fenêtre",
+    "Sur la table"
+   ],
+   "e": "На дива́ні : sur le canapé. Sur la table, il y a la lampe et les livres."
+  },
+  {
+   "t": "dictee",
+   "q": "Même description, question 2. Quel meuble est près de la fenêtre ? Écris un mot.",
+   "son": "У кімна́ті є вели́ке вікно́. Бі́ля вікна́ стіл. На столі́ ла́мпа й кни́ги. Кіт спить на дива́ні.",
+   "rep": [
+    "стіл",
+    "біля вікна стіл"
+   ],
+   "fr": "dans la pièce, il y a une grande fenêtre, près de la fenêtre une table, sur la table une lampe et des livres, le chat dort sur le canapé",
+   "e": "Бі́ля вікна́ : près de la fenêtre."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets la consigne dans l’ordre : « Choisissez la bonne réponse. »",
+   "rep": [
+    "Виберіть правильну відповідь"
+   ],
+   "e": "Ві́дповідь est féminin : пра́вильну."
+  },
+  {
+   "t": "saisie",
+   "q": "Tu remplis une fiche. Écris en ukrainien la case « Nom de famille ».",
+   "rep": [
+    "прізвище"
+   ],
+   "e": "Ім’я́ : le prénom. Прі́звище : le nom de famille."
+  }
+ ],
+ "date": "2026-07-02",
+ "version": 1
+}

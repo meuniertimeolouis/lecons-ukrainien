@@ -1,0 +1,398 @@
+{
+ "id": "m25-bilan",
+ "module": "25. Se loger et les services",
+ "titre": "Bilan du module",
+ "but": "Régler un problème de logement ou de colis au téléphone.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La fiche"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Tu veux",
+    "Tu dis"
+   ],
+   "l": [
+    [
+     "louer, comme locataire",
+     "орендува́ти кварти́ру"
+    ],
+    [
+     "louer, comme propriétaire",
+     "здава́ти, зда́ти кварти́ру"
+    ],
+    [
+     "retirer de l’argent",
+     "зня́ти гро́ші в банкома́ті"
+    ],
+    [
+     "envoyer un colis",
+     "надісла́ти поси́лку"
+    ],
+    [
+     "commander un taxi",
+     "замо́вити таксі́"
+    ],
+    [
+     "prendre rendez-vous",
+     "записа́тися до лі́каря на се́реду"
+    ],
+    [
+     "réserver une table",
+     "забронюва́ти сто́лик"
+    ],
+    [
+     "annuler",
+     "скасува́ти за́пис"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Au téléphone, suis quatre étapes."
+  },
+  {
+   "t": "frise",
+   "l": [
+    [
+     "Qui",
+     "Це Люк, я оренду́ю у вас кварти́ру.",
+     "C’est Luc, je suis votre locataire."
+    ],
+    [
+     "Quoi",
+     "Ліфт не працю́є.",
+     "L’ascenseur ne marche pas."
+    ],
+    [
+     "La demande",
+     "Допоможі́ть, будь ла́ска.",
+     "Aidez-moi, s’il vous plaît."
+    ],
+    [
+     "Quand",
+     "Коли́ при́йде ма́йстер?",
+     "Quand viendra le réparateur ?"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "У ме́не пробле́ма.",
+     "J’ai un problème."
+    ],
+    [
+     "Не працю́є.",
+     "Ça ne marche pas."
+    ],
+    [
+     "Нема́є гаря́чої води́.",
+     "Il n’y a pas d’eau chaude."
+    ],
+    [
+     "ма́йстер",
+     "réparateur, artisan"
+    ],
+    [
+     "Моя́ поси́лка не прийшла́.",
+     "Mon colis n’est pas arrivé."
+    ],
+    [
+     "Зачека́йте хвили́нку.",
+     "Patientez une minute."
+    ],
+    [
+     "Я передзвоню́.",
+     "Je rappellerai."
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "До́брий день! Це Люк, я оренду́ю у вас кварти́ру.",
+     "Bonjour ! C’est Luc, votre locataire."
+    ],
+    [
+     "Le propriétaire",
+     "m",
+     "До́брий день, Лю́ку! Щось ста́лося?",
+     "Bonjour, Luc ! Il s’est passé quelque chose ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так, нема́є гаря́чої води́. І ліфт не працю́є.",
+     "Oui, il n’y a pas d’eau chaude. Et l’ascenseur ne marche pas."
+    ],
+    [
+     "Le propriétaire",
+     "m",
+     "А холо́дна вода́ є?",
+     "Et il y a de l’eau froide ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Холо́дна є.",
+     "De la froide, oui."
+    ],
+    [
+     "Le propriétaire",
+     "m",
+     "Не хвилю́йтеся, ма́йстер при́йде за́втра о дев’я́тій.",
+     "Ne vous inquiétez pas, le réparateur viendra demain à neuf heures."
+    ],
+    [
+     "Luc",
+     "m",
+     "На жаль, о дев’я́тій я бу́ду в ба́нку. Мо́жна пі́сля обі́ду?",
+     "Malheureusement, à neuf heures, je serai à la banque. L’après-midi, c’est possible ?"
+    ],
+    [
+     "Le propriétaire",
+     "m",
+     "До́бре, хай при́йде о дру́гій.",
+     "D’accord, qu’il vienne à deux heures."
+    ],
+    [
+     "Luc",
+     "m",
+     "Чудо́во. Дя́кую вам!",
+     "Parfait. Merci à vous !"
+    ],
+    [
+     "Le propriétaire",
+     "m",
+     "Про́шу! До поба́чення!",
+     "Je vous en prie ! Au revoir !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Ліфт не працю́є",
+    "Нема́є гаря́чої води́",
+    "Коли́ при́йде ма́йстер?"
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À voix haute"
+  },
+  {
+   "t": "texte",
+   "x": "L’appli ne t’entend pas : fais cette partie seul à voix haute, puis avec ton amie."
+  },
+  {
+   "t": "texte",
+   "x": "Joue l’appel au propriétaire : dis qui tu es, dis ce qui ne marche pas, demande de l’aide, fixe une heure."
+  },
+  {
+   "t": "texte",
+   "x": "Téléphone au coiffeur : prends rendez-vous, puis rappelle pour déplacer l’heure ou annuler."
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Tu appelles le propriétaire. Comment te présentes-tu ?",
+   "r": [
+    "Це Люк, я оренду́ю у вас кварти́ру.",
+    "Це Люк, я здаю́ вам кварти́ру.",
+    "Це Люк, ви оренду́єте в ме́не кварти́ру.",
+    "Це Люк, я хо́чу зда́ти кварти́ру."
+   ],
+   "e": "Le locataire : орендува́ти. Les trois autres font de toi le propriétaire."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au présent : Хазя́їн ___ дві кварти́ри. (здава́ти)",
+   "rep": [
+    "здає"
+   ],
+   "e": "-ва- tombe : здаю́, здає́ш, здає́."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « L’ascenseur ne marche pas. »",
+   "rep": [
+    "Ліфт не працює",
+    "Не працює ліфт",
+    "Ліфт зламався",
+    "Ліфт зламаний"
+   ],
+   "e": "Un appareil qui marche : працю́є, « il travaille »."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : Нема́є ___ .",
+   "r": [
+    "гаря́чої води́",
+    "гаря́ча вода́",
+    "гаря́чу во́ду",
+    "гаря́чій воді́"
+   ],
+   "e": "Нема́є + génitif, pour l’adjectif et pour le nom."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Моя́ поси́лка не прийшла́.",
+   "r": [
+    "Mon colis n’est pas arrivé.",
+    "Ma lettre n’est pas arrivée.",
+    "Mon colis est arrivé.",
+    "Je n’ai pas envoyé mon colis."
+   ],
+   "e": "Поси́лка : le colis. Прийшла́ s’accorde au féminin."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Андрі́й працю́є в ___ . (банк)",
+   "rep": [
+    "банку"
+   ],
+   "e": "Position : в ба́нку."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Je veux prendre rendez-vous pour vendredi. »",
+   "rep": [
+    "Я хочу записатися на п’ятницю",
+    "Я на п’ятницю хочу записатися",
+    "На п’ятницю я хочу записатися",
+    "Хочу я записатися на п’ятницю",
+    "Я хочу на п’ятницю записатися"
+   ],
+   "e": "Записа́тися на + accusatif."
+  },
+  {
+   "t": "choix",
+   "q": "À ton amie : « Commande un taxi ! »",
+   "r": [
+    "Замо́в таксі́!",
+    "Запиши́ таксі́!",
+    "Зніми́ таксі́!",
+    "Замо́вити таксі́!"
+   ],
+   "e": "Я замо́влю : accent fixe et л qui disparaît, donc замо́в."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au futur : За́втра я ___ тобі́ лист. (надісла́ти)",
+   "rep": [
+    "надішлю"
+   ],
+   "e": "Надісла́ти, надішлю́ : с devient ш."
+  },
+  {
+   "t": "choix",
+   "q": "On t’attend au guichet pour un colis. Où vas-tu ?",
+   "r": [
+    "На по́шту.",
+    "На по́шті.",
+    "У по́шту.",
+    "У банк."
+   ],
+   "e": "Direction : accusatif. Et по́шта prend на."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « le contrat » (de location).",
+   "rep": [
+    "договір",
+    "угода",
+    "контракт"
+   ],
+   "e": "До́говір : tu le signes avant de recevoir les clés."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « J’ai un problème. »",
+   "rep": [
+    "У мене проблема",
+    "У мене є проблема",
+    "В мене проблема",
+    "В мене є проблема",
+    "Я маю проблему",
+    "Маю проблему"
+   ],
+   "e": "Ce que tu as est « chez toi » : у ме́не."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "за́пис",
+   "r": [
+    "запис",
+    "запит",
+    "заява",
+    "записка"
+   ],
+   "cursif": true,
+   "e": "Le mot finit par с, un demi-cercle ouvert à droite."
+  },
+  {
+   "t": "saisie",
+   "q": "La ligne est occupée. Écris « Je rappellerai. »",
+   "rep": [
+    "Я передзвоню",
+    "Передзвоню",
+    "Я передзвоню пізніше",
+    "Передзвоню пізніше",
+    "Я подзвоню ще раз",
+    "Подзвоню ще раз",
+    "Я подзвоню пізніше",
+    "Подзвоню пізніше",
+    "Я зателефоную пізніше",
+    "Зателефоную пізніше",
+    "Я перетелефоную",
+    "Перетелефоную"
+   ],
+   "e": "Подзвоню́ : j’appellerai. Передзвоню́ : je rappellerai."
+  },
+  {
+   "t": "choix",
+   "q": "Tu ne peux plus aller chez le coiffeur vendredi. Tu téléphones pour…",
+   "r": [
+    "скасува́ти за́пис",
+    "відкри́ти раху́нок",
+    "замо́вити таксі́",
+    "зня́ти гро́ші"
+   ],
+   "e": "Скасува́ти : annuler."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Коли́ при́йде ма́йстер?",
+   "rep": [
+    "Коли прийде майстер"
+   ],
+   "fr": "quand viendra le réparateur ?",
+   "e": "При́йде : un futur, accent sur и."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "рахунок",
+   "fr": "compte, addition",
+   "e": "Р descend sous la ligne, х se croise."
+  }
+ ],
+ "date": "2026-06-18",
+ "version": 1
+}

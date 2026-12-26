@@ -1,0 +1,294 @@
+{
+ "id": "m27-7-telephone",
+ "module": "27. Parler et écrire à ton amie",
+ "titre": "Téléphoner et envoyer un vocal",
+ "but": "Tenir un appel, même quand la ligne est mauvaise.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Un appel suit toujours le même chemin."
+  },
+  {
+   "t": "frise",
+   "l": [
+    [
+     "Saluer, se nommer",
+     "Алло́, приві́т, це Люк!",
+     "Allô, salut, c’est Luc !"
+    ],
+    [
+     "Demander si elle est libre",
+     "Ти мо́жеш говори́ти?",
+     "Tu peux parler ?"
+    ],
+    [
+     "Vérifier la ligne",
+     "Ти мене́ чу́єш?",
+     "Tu m’entends ?"
+    ],
+    [
+     "Conclure",
+     "Почу́ємося!",
+     "On se rappelle !"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Dans un vocal : un salut, ta nouvelle, ta demande. « Un vocal » se dit голосове́."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Слу́хаю!",
+     "J’écoute ! (en décrochant)"
+    ],
+    [
+     "Зв’язо́к пога́ний.",
+     "La ligne est mauvaise."
+    ],
+    [
+     "Я тебе́ пога́но чу́ю.",
+     "Je t’entends mal."
+    ],
+    [
+     "Повтори́, будь ла́ска.",
+     "Répète, s’il te plaît."
+    ],
+    [
+     "Я тобі́ передзвоню́.",
+     "Je te rappellerai."
+    ],
+    [
+     "Подзвони́ мені́ за́втра.",
+     "Appelle-moi demain."
+    ],
+    [
+     "Передзвони́ мені́, коли́ змо́жеш.",
+     "Rappelle-moi quand tu pourras."
+    ],
+    [
+     "Запиши́ мені́ голосове́.",
+     "Enregistre-moi un vocal."
+    ],
+    [
+     "Почу́ємося!",
+     "On se rappelle !"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Я Люк te présente à un inconnu. À une amie qui décroche, salue, puis dis Це Люк. Deuxième piège : on téléphone « à » quelqu’un. Подзвоню́ тобі́ est juste, подзвоню́ тебе́ est une faute."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Trois temps à dire d’un souffle : Приві́т, це Люк, ти мо́жеш говори́ти? Et si le son se perd : чу́ти, entendre. Слу́хати, c’est écouter."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Алло́, слу́хаю!",
+     "Allô, j’écoute !"
+    ],
+    [
+     "Luc",
+     "m",
+     "Приві́т, Оле́но, це Люк! Ти мо́жеш говори́ти?",
+     "Salut, Olena, c’est Luc ! Tu peux parler ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Так, але́ зв’язо́к пога́ний. Ти мене́ чу́єш?",
+     "Oui, mais la ligne est mauvaise. Tu m’entends ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Чу́ю, але́ ду́же пога́но. Де ти?",
+     "Je t’entends, mais très mal. Où es-tu ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "На вокза́лі. Запиши́ мені́ голосове́!",
+     "À la gare. Enregistre-moi un vocal !"
+    ],
+    [
+     "Luc",
+     "m",
+     "До́бре. Передзвони́ мені́, коли́ змо́жеш.",
+     "D’accord. Rappelle-moi quand tu pourras."
+    ],
+    [
+     "Olena",
+     "f",
+     "Домо́вилися! Почу́ємося!",
+     "Entendu ! On se rappelle !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Ти мене́ чу́єш?",
+    "Запиши́ мені́ голосове́"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Olena te connaît bien. Elle décroche : Алло́! Que dis-tu ?",
+   "r": [
+    "Приві́т, це Люк!",
+    "Я Люк!",
+    "Мене́ зва́ти Люк!",
+    "До поба́чення, це Люк!"
+   ],
+   "e": "Un salut, puis це. Я Люк et Мене́ зва́ти Люк servent à se présenter à un inconnu."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Tu m’entends ? » à une amie.",
+   "rep": [
+    "Ти мене чуєш",
+    "Мене чуєш",
+    "Чуєш мене",
+    "Ти чуєш мене",
+    "Чи ти мене чуєш",
+    "Чи чуєш ти мене",
+    "Чи чуєш мене",
+    "Чи ти чуєш мене",
+    "Чи мене чуєш"
+   ],
+   "e": "Чу́ти : entendre. Слу́хаєш voudrait dire « tu écoutes »."
+  },
+  {
+   "t": "choix",
+   "q": "« Je te rappellerai. »",
+   "r": [
+    "Я тобі́ передзвоню́.",
+    "Я тебе́ передзвоню́.",
+    "Я передзвоню́ ти.",
+    "Ти мені́ передзво́ниш."
+   ],
+   "e": "Téléphoner « à » : datif, тобі́."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Зв’язо́к пога́ний.",
+   "r": [
+    "La ligne est mauvaise.",
+    "Le téléphone est cassé.",
+    "La réponse est fausse.",
+    "Le vocal est trop long."
+   ],
+   "e": "Зв’язо́к : le lien, donc la ligne ou la connexion."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Enregistre-moi un vocal. »",
+   "rep": [
+    "Запиши мені голосове",
+    "Запиши голосове мені",
+    "Запиши мені голосове повідомлення",
+    "Мені запиши голосове"
+   ],
+   "e": "Голосове́ : sous-entendu повідо́млення, « message »."
+  },
+  {
+   "t": "choix",
+   "q": "Olena parle, mais aucun son n’arrive. Tu lui dis :",
+   "r": [
+    "Я тебе́ не чу́ю.",
+    "Я тебе́ не слу́хаю.",
+    "Я тобі́ не чу́ю.",
+    "Ти мене́ не слу́хаєш."
+   ],
+   "e": "Le son n’arrive pas : чу́ти. Я тебе́ не слу́хаю serait impoli."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Rappelle-moi quand tu pourras. »",
+   "rep": [
+    "Передзвони мені коли зможеш",
+    "Коли зможеш передзвони мені",
+    "Мені передзвони коли зможеш",
+    "Коли зможеш мені передзвони"
+   ],
+   "e": "Коли́ + futur : ici, l’ukrainien et le français font pareil."
+  },
+  {
+   "t": "choix",
+   "q": "Vous avez fini de parler. Quel mot conclut l’appel ?",
+   "r": [
+    "Почу́ємося!",
+    "Слу́хаю!",
+    "Алло́!",
+    "Повтори́!"
+   ],
+   "e": "Mot à mot : « on s’entendra »."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Tu peux parler ? » à une amie, au début d’un appel.",
+   "rep": [
+    "Ти можеш говорити",
+    "Можеш говорити",
+    "Чи ти можеш говорити",
+    "Чи можеш ти говорити",
+    "Чи можеш говорити",
+    "Ти можеш розмовляти",
+    "Можеш розмовляти",
+    "Ти можеш зараз говорити",
+    "Можеш зараз говорити",
+    "Ти зараз можеш говорити"
+   ],
+   "e": "Мо́жеш + infinitif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au bon cas : Подзвони́ ___ за́втра. (я)",
+   "rep": [
+    "мені",
+    "Подзвони мені завтра"
+   ],
+   "e": "Подзвони́ти demande le datif : я devient мені́."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Повтори́, будь ла́ска!",
+   "rep": [
+    "Повтори будь ласка"
+   ],
+   "fr": "répète, s’il te plaît",
+   "e": "Будь ла́ска : deux mots."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "голосове",
+   "fr": "vocal, message vocal",
+   "e": "Г est une vague, л commence par un petit crochet."
+  }
+ ],
+ "date": "2026-06-30",
+ "version": 1
+}

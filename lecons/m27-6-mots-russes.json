@@ -1,0 +1,300 @@
+{
+ "id": "m27-6-mots-russes",
+ "module": "27. Parler et écrire à ton amie",
+ "titre": "Les mots russes à éviter",
+ "but": "Garder un ukrainien net dès le départ.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Le russe et l’ukrainien sont deux langues distinctes, avec des mots proches. Beaucoup d’Ukrainiens ont grandi avec les deux, et tu entendras des mélanges. Apprends tout de suite le mot ukrainien : tu n’auras rien à désapprendre."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Sens",
+    "En russe",
+    "En ukrainien"
+   ],
+   "l": [
+    [
+     "merci",
+     "спаси́бо",
+     "дя́кую"
+    ],
+    [
+     "bien, d’accord",
+     "хорошо́",
+     "до́бре"
+    ],
+    [
+     "bien sûr",
+     "коне́чно",
+     "зві́сно"
+    ],
+    [
+     "s’il te plaît",
+     "пожа́луйста",
+     "будь ла́ска"
+    ],
+    [
+     "compris",
+     "поня́тно",
+     "зрозумі́ло"
+    ],
+    [
+     "salut, en partant",
+     "пока́",
+     "бува́й"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Щи́ро дя́кую!",
+     "Merci beaucoup !"
+    ],
+    [
+     "Спаси́бі!",
+     "Merci !"
+    ],
+    [
+     "До́бре, зрозумі́ло.",
+     "D’accord, compris."
+    ],
+    [
+     "Зві́сно!",
+     "Bien sûr !"
+    ],
+    [
+     "Звича́йно, я прийду́.",
+     "Bien sûr, je viendrai."
+    ],
+    [
+     "Скажи́, будь ла́ска.",
+     "Dis-moi, s’il te plaît."
+    ],
+    [
+     "Мабу́ть, ти ма́єш ра́цію.",
+     "Tu as sans doute raison."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Спаси́бі, avec і, est ukrainien et correct. Спаси́бо, avec о, est russe. Une lettre les sépare. Дя́кую reste le choix le plus courant."
+  },
+  {
+   "t": "texte",
+   "x": "Si ton amie glisse un mot russe, ne la corrige pas. C’est souvent la langue de son enfance ou de sa famille. Occupe-toi de tes mots."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Fixe trois mots en priorité, car ils reviennent sans cesse : дя́кую, до́бре, зві́сно."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Лю́ку, ти мо́жеш мені́ за́втра допомогти́?",
+     "Luc, tu peux m’aider demain ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Зві́сно! Що тре́ба роби́ти?",
+     "Bien sûr ! Qu’est-ce qu’il faut faire ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Я купи́ла нову́ ша́фу. Вона́ ду́же важка́.",
+     "J’ai acheté une nouvelle armoire. Elle est très lourde."
+    ],
+    [
+     "Luc",
+     "m",
+     "До́бре, зрозумі́ло. О котрі́й годи́ні?",
+     "D’accord, compris. À quelle heure ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Мабу́ть, о деся́тій. Я ще напишу́.",
+     "Sans doute à dix heures. Je t’écrirai encore."
+    ],
+    [
+     "Luc",
+     "m",
+     "До́бре. Я прийду́ з Іва́ном.",
+     "D’accord. Je viendrai avec Ivan."
+    ],
+    [
+     "Olena",
+     "f",
+     "Щи́ро дя́кую, дру́же!",
+     "Merci beaucoup, mon ami !"
+    ],
+    [
+     "Luc",
+     "m",
+     "Нема́ за що! Бува́й!",
+     "De rien ! Salut !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Щи́ро дя́кую!",
+    "До́бре, зрозумі́ло"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Quel mot est ukrainien ?",
+   "r": [
+    "спаси́бі",
+    "спаси́бо",
+    "хорошо́",
+    "коне́чно"
+   ],
+   "e": "Avec і, « merci » est ukrainien. Les trois autres mots sont russes."
+  },
+  {
+   "t": "saisie",
+   "q": "Remplace le mot russe спаси́бо par un mot ukrainien.",
+   "rep": [
+    "дякую",
+    "спасибі"
+   ],
+   "e": "Дя́кую, le plus courant, ou спаси́бі."
+  },
+  {
+   "t": "saisie",
+   "q": "Remplace le mot russe хорошо́ par un mot ukrainien.",
+   "rep": [
+    "добре",
+    "гаразд"
+   ],
+   "e": "До́бре : bien, d’accord."
+  },
+  {
+   "t": "saisie",
+   "q": "Remplace le mot russe коне́чно par un mot ukrainien.",
+   "rep": [
+    "звісно",
+    "звичайно",
+    "авжеж",
+    "безперечно"
+   ],
+   "e": "Зві́сно et звича́йно veulent tous deux dire « bien sûr »."
+  },
+  {
+   "t": "choix",
+   "q": "Comment écrit-on « s’il te plaît » en ukrainien ?",
+   "r": [
+    "будь ла́ска",
+    "будь-ла́ска",
+    "пожа́луйста",
+    "бу́де ла́ска"
+   ],
+   "e": "Deux mots, sans trait d’union. Пожа́луйста est russe."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "До́бре, зрозумі́ло.",
+   "r": [
+    "D’accord, compris.",
+    "Bien, merci.",
+    "Bien sûr, j’arrive.",
+    "Pardon, je n’ai pas compris."
+   ],
+   "e": "Зрозумі́ло vient de зрозумі́ти, comprendre."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Tu as sans doute raison. »",
+   "rep": [
+    "Мабуть ти маєш рацію",
+    "Ти мабуть маєш рацію",
+    "Ти маєш мабуть рацію",
+    "Ти маєш рацію мабуть"
+   ],
+   "e": "Ма́ти ра́цію : avoir raison."
+  },
+  {
+   "t": "choix",
+   "q": "Tu raccroches avec une amie. Quel « salut » est ukrainien et juste ?",
+   "r": [
+    "Бува́й!",
+    "Пока́!",
+    "Приві́т!",
+    "Віта́ю!"
+   ],
+   "e": "Пока́ est russe. Приві́т et Віта́ю servent en arrivant."
+  },
+  {
+   "t": "choix",
+   "q": "Quelle phrase est entièrement ukrainienne ?",
+   "r": [
+    "До́бре, я тебе́ зрозумі́в.",
+    "Хорошо́, я тебе́ зрозумі́в.",
+    "До́бре, я тебе́ по́няв.",
+    "Коне́чно, я тебе́ зрозумі́в."
+   ],
+   "e": "Les autres phrases mêlent un mot tiré du russe à l’ukrainien."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Merci beaucoup ! » en deux mots.",
+   "rep": [
+    "Щиро дякую",
+    "Дуже дякую",
+    "Дякую дуже",
+    "Дякую щиро",
+    "Красно дякую",
+    "Щире спасибі"
+   ],
+   "e": "Щи́ро : sincèrement."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Звича́йно, я прийду́!",
+   "rep": [
+    "Звичайно я прийду"
+   ],
+   "fr": "bien sûr, je viendrai",
+   "e": "Прийду́ : й puis д."
+  },
+  {
+   "t": "choix",
+   "q": "Ton amie glisse un mot russe dans son message. Que fais-tu ?",
+   "r": [
+    "Je réponds en ukrainien.",
+    "Je corrige son mot.",
+    "Je reprends le même mot.",
+    "Je lui demande d’arrêter."
+   ],
+   "e": "Tu soignes tes mots et tu respectes les siens."
+  }
+ ],
+ "date": "2026-06-29",
+ "version": 1
+}

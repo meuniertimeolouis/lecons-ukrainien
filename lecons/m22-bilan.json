@@ -1,0 +1,368 @@
+{
+ "id": "m22-bilan",
+ "module": "22. Demander et inviter",
+ "titre": "Bilan du module",
+ "but": "Organiser une sortie, de l’invitation au rendez-vous.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La fiche"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Tu veux",
+    "Outil",
+    "Exemple"
+   ],
+   "l": [
+    [
+     "donner une consigne",
+     "вони́ sans la fin : -й, -и, ь",
+     "чита́й, пиши́, сядь"
+    ],
+    [
+     "vouvoyer",
+     "-те, -іть",
+     "чита́йте, пиші́ть"
+    ],
+    [
+     "interdire",
+     "не + imperfectif",
+     "Не купу́й!"
+    ],
+    [
+     "mettre en garde",
+     "не + perfectif",
+     "Не забу́дь!"
+    ],
+    [
+     "proposer",
+     "ході́мо ; мо́же, + futur",
+     "Ході́мо в кіно́!"
+    ],
+    [
+     "laisser faire un autre",
+     "хай + він, вони́",
+     "Хай він при́йде!"
+    ],
+    [
+     "inviter",
+     "запро́шую на + accusatif",
+     "на конце́рт"
+    ],
+    [
+     "accepter",
+     "із задово́ленням",
+     "Із задово́ленням!"
+    ],
+    [
+     "refuser",
+     "regret, raison, autre date",
+     "На жаль, я за́йнята."
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Запроси́ Іва́на!",
+     "Invite Ivan !"
+    ],
+    [
+     "Я куплю́ квитки́.",
+     "J’achèterai les billets."
+    ],
+    [
+     "Не спізни́ся!",
+     "Ne sois pas en retard !"
+    ],
+    [
+     "Де зустріча́ємося?",
+     "Où est-ce qu’on se retrouve ?"
+    ],
+    [
+     "У неді́лю я ві́льна.",
+     "Dimanche, je suis libre. (une femme parle)"
+    ],
+    [
+     "До неді́лі!",
+     "À dimanche !"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Приві́т, Оле́но! Ході́мо в субо́ту на виста́ву!",
+     "Salut, Olena ! Allons au théâtre samedi !"
+    ],
+    [
+     "Olena",
+     "f",
+     "Дя́кую, але́ в субо́ту я за́йнята. Мо́же, в неді́лю?",
+     "Merci, mais samedi, je suis prise. Dimanche, peut-être ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "До́бре, в неді́лю о шо́стій.",
+     "D’accord, dimanche à six heures."
+    ],
+    [
+     "Olena",
+     "f",
+     "Із задово́ленням! А Іва́н?",
+     "Avec plaisir ! Et Ivan ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Хай теж при́йде. Запроси́ його́, будь ла́ска.",
+     "Qu’il vienne aussi. Invite-le, s’il te plaît."
+    ],
+    [
+     "Olena",
+     "f",
+     "До́бре, я йому́ напишу́.",
+     "D’accord, je lui écrirai."
+    ],
+    [
+     "Luc",
+     "m",
+     "А я куплю́ квитки́ в інтерне́ті.",
+     "Et moi, j’achèterai les billets sur internet."
+    ],
+    [
+     "Olena",
+     "f",
+     "Не купу́й в інтерне́ті, у ка́сі деше́вше!",
+     "Ne les achète pas sur internet, c’est moins cher à la caisse !"
+    ],
+    [
+     "Luc",
+     "m",
+     "Дя́кую! Не забу́дь: о шо́стій бі́ля теа́тру.",
+     "Merci ! N’oublie pas : à six heures, près du théâtre."
+    ],
+    [
+     "Olena",
+     "f",
+     "Домо́вилися! До неді́лі!",
+     "Entendu ! À dimanche !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Ході́мо на виста́ву!",
+    "Не забу́дь квитки́",
+    "Домо́вилися!"
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À voix haute"
+  },
+  {
+   "t": "texte",
+   "x": "L’appli ne t’entend pas : fais cette partie seul à voix haute, puis avec ton amie."
+  },
+  {
+   "t": "texte",
+   "x": "Laisse un vocal à ton amie : invite-la à un concert, propose un jour et une heure, dis-lui de ne pas oublier les billets."
+  },
+  {
+   "t": "texte",
+   "x": "Joue la scène avec elle. Elle t’invite trois fois : accepte, refuse en trois temps, puis déplace le rendez-vous."
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Écris l’impératif de працюва́ти, avec ти.",
+   "rep": [
+    "працюй"
+   ],
+   "e": "Вони́ працю́ють : on coupe, puis -й."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets au vouvoiement : Купи́ квитки́!",
+   "rep": [
+    "Купіть квитки",
+    "Купіть"
+   ],
+   "e": "-и́ devient -і́ть."
+  },
+  {
+   "t": "choix",
+   "q": "« Ne prends pas le taxi ! »",
+   "r": [
+    "Не бери́ таксі́!",
+    "Не візьми́ таксі́!",
+    "Не бра́ти таксі́!",
+    "Ні бери́ таксі́!"
+   ],
+   "e": "Une défense : imperfectif. Бра́ти, беру́ть, бери́."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « N’oublie pas les billets ! » à un ami.",
+   "rep": [
+    "Не забудь квитки",
+    "Не забудь про квитки",
+    "Не забудь взяти квитки"
+   ],
+   "e": "Une mise en garde : perfectif."
+  },
+  {
+   "t": "choix",
+   "q": "« Qu’elle attende ! »",
+   "r": [
+    "Хай вона́ зачека́є!",
+    "Хай вона́ зачека́й!",
+    "Хай її́ зачека́є!",
+    "Хай вона́ зачека́ти!"
+   ],
+   "e": "Хай + sujet + verbe conjugué."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Запро́шую Оле́ну на ___ . (виста́ва)",
+   "rep": [
+    "виставу"
+   ],
+   "e": "На + accusatif : -а devient -у."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Malheureusement, je suis prise samedi. »",
+   "rep": [
+    "На жаль у суботу я зайнята",
+    "На жаль я зайнята у суботу",
+    "На жаль я у суботу зайнята",
+    "У суботу я на жаль зайнята",
+    "У суботу на жаль я зайнята",
+    "Я на жаль зайнята у суботу",
+    "Я на жаль у суботу зайнята",
+    "Я зайнята у суботу на жаль",
+    "У суботу я зайнята на жаль"
+   ],
+   "e": "Le regret d’abord. За́йнята : une femme parle."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Не впади́!",
+   "r": [
+    "Ne tombe pas !",
+    "Ne pars pas !",
+    "N’oublie pas !",
+    "N’attends pas !"
+   ],
+   "e": "Впа́сти : tomber. Un accident, donc le perfectif."
+  },
+  {
+   "t": "choix",
+   "q": "Tu veux proposer un café.",
+   "r": [
+    "Мо́же, пі́демо на ка́ву?",
+    "Ми йдемо́ на ка́ву.",
+    "Хай він п’є ка́ву!",
+    "Не пий ка́ви!"
+   ],
+   "e": "Мо́же + futur : une proposition douce. Ми йдемо́ annonce, sans rien proposer."
+  },
+  {
+   "t": "saisie",
+   "q": "Tu offres une chaise à une dame. Complète avec сіда́ти : ___, будь ла́ска!",
+   "rep": [
+    "Сідайте"
+   ],
+   "e": "Сіда́ють, сіда́й, et -те pour ви."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au passé : Я запроси́в Іва́на, але́ він ___ . (відмо́витися)",
+   "rep": [
+    "відмовився",
+    "відмовивсь"
+   ],
+   "e": "Passé, un homme : -в, puis -ся."
+  },
+  {
+   "t": "saisie",
+   "q": "Olena te propose une sortie. Écris « Avec plaisir ! »",
+   "rep": [
+    "Із задоволенням",
+    "З задоволенням",
+    "Залюбки",
+    "З радістю",
+    "Із радістю"
+   ],
+   "e": "Із ou з + instrumental."
+  },
+  {
+   "t": "choix",
+   "q": "Quelle phrase déplace le rendez-vous ?",
+   "r": [
+    "Мо́жемо перенести́ на неді́лю?",
+    "Що ти ро́биш у неді́лю?",
+    "Домо́вилися, до неді́лі!",
+    "Дя́кую за неді́лю!"
+   ],
+   "e": "Перенести́ на + accusatif."
+  },
+  {
+   "t": "saisie",
+   "q": "Скажи́ йому́! Dis le contraire : Не ___ йому́!",
+   "rep": [
+    "кажи",
+    "говори"
+   ],
+   "e": "La défense prend l’imperfectif каза́ти."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "Не забу́дь!",
+   "r": [
+    "Не забудь!",
+    "Не загуби!",
+    "Не заходь!",
+    "Не забувай!"
+   ],
+   "cursif": true,
+   "e": "Le mot finit par д à queue, puis un petit ь."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Запро́шую тебе́ на ви́ставку.",
+   "rep": [
+    "Запрошую тебе на виставку"
+   ],
+   "fr": "je t’invite à une exposition",
+   "e": "Deux accusatifs : тебе́ et ви́ставку."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "домовилися",
+   "fr": "entendu, nous sommes d’accord",
+   "e": "Д descend, в monte. Le mot finit par ся."
+  }
+ ],
+ "date": "2026-06-02",
+ "version": 1
+}

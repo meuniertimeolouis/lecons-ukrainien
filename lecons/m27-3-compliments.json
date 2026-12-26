@@ -1,0 +1,285 @@
+{
+ "id": "m27-3-compliments",
+ "module": "27. Parler et écrire à ton amie",
+ "titre": "Complimenter une femme, un homme",
+ "but": "Faire un compliment accordé et sans ambiguïté.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "« Tu es si… » se dit ти таки́й ou ти така́, puis l’adjectif. Les deux mots s’accordent avec la personne qui reçoit le compliment."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "À une amie",
+    "À un ami",
+    "Sens"
+   ],
+   "l": [
+    [
+     "Ти так**а́** до́бр**а**!",
+     "Ти так**и́й** до́бр**ий**!",
+     "Tu es si gentil(le) !"
+    ],
+    [
+     "Ти так**а́** розу́мн**а**!",
+     "Ти так**и́й** розу́мн**ий**!",
+     "Tu es si intelligent(e) !"
+    ],
+    [
+     "Ти чудо́в**а** по́друга!",
+     "Ти чудо́в**ий** друг!",
+     "Tu es un(e) ami(e) formidable !"
+    ],
+    [
+     "Молоде́ць!",
+     "Молоде́ць!",
+     "Chapeau !"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Pour dire qu’elle fait bien quelque chose : так, qui ne change pas, puis га́рно ou до́бре."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Ти така́ до́бра!",
+     "Tu es si gentille !"
+    ],
+    [
+     "Ти чудо́ва по́друга!",
+     "Tu es une amie formidable !"
+    ],
+    [
+     "Молоде́ць!",
+     "Chapeau ! (homme ou femme)"
+    ],
+    [
+     "Ти так га́рно співа́єш!",
+     "Tu chantes si bien !"
+    ],
+    [
+     "Тобі́ ду́же ли́чить!",
+     "Ça te va très bien !"
+    ],
+    [
+     "У те́бе чудо́вий смак.",
+     "Tu as très bon goût."
+    ],
+    [
+     "Я пиша́юся тобо́ю.",
+     "Je suis fier de toi."
+    ],
+    [
+     "Я ціну́ю на́шу дру́жбу.",
+     "Notre amitié compte pour moi."
+    ],
+    [
+     "Дя́кую, мені́ ду́же приє́мно.",
+     "Merci, ça me fait très plaisir."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Ти таки́й до́брий, dit à une amie, la met au masculin. Attention aussi au sens : Ти така́ га́рна, « tu es si jolie », peut passer pour de la séduction. Тобі́ ду́же ли́чить parle du vêtement ou de la coiffure, sans sous-entendu."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Regarde qui reçoit le compliment. Une femme : deux -а. Un homme : deux fois -ий. Молоде́ць ne bouge jamais."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Як тобі́ моя́ нова́ ку́ртка?",
+     "Comment trouves-tu ma nouvelle veste ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Тобі́ ду́же ли́чить! У те́бе чудо́вий смак.",
+     "Elle te va très bien ! Tu as très bon goût."
+    ],
+    [
+     "Olena",
+     "f",
+     "Дя́кую, мені́ ду́же приє́мно!",
+     "Merci, ça me fait très plaisir !"
+    ],
+    [
+     "Luc",
+     "m",
+     "І борщ ду́же смачни́й. Ти так до́бре готу́єш!",
+     "Et le borchtch est très bon. Tu cuisines si bien !"
+    ],
+    [
+     "Olena",
+     "f",
+     "А ти вже так до́бре гово́риш украї́нською. Молоде́ць!",
+     "Et toi, tu parles déjà si bien ukrainien. Chapeau !"
+    ],
+    [
+     "Luc",
+     "m",
+     "Дя́кую! Ти чудо́ва по́друга.",
+     "Merci ! Tu es une amie formidable."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Ти чудо́ва по́друга!",
+    "Тобі́ ду́же ли́чить!"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Tu dis à Olena : « Tu es si gentille ! »",
+   "r": [
+    "Ти така́ до́бра!",
+    "Ти таки́й до́брий!",
+    "Ти така́ до́брий!",
+    "Ти так до́бра!"
+   ],
+   "e": "Une femme reçoit le compliment : така́ et до́бра."
+  },
+  {
+   "t": "saisie",
+   "q": "Dis à Ivan : « Tu es si gentil ! »",
+   "rep": [
+    "Ти такий добрий",
+    "Ти такий милий"
+   ],
+   "e": "Un homme : таки́й et до́брий."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris à Olena : « Tu es une amie formidable ! »",
+   "rep": [
+    "Ти чудова подруга",
+    "Ти така чудова подруга",
+    "Ти прекрасна подруга"
+   ],
+   "e": "Чудо́ва s’accorde avec по́друга."
+  },
+  {
+   "t": "choix",
+   "q": "Olena a réussi son examen. Tu lui dis « Chapeau ! »",
+   "r": [
+    "Молоде́ць!",
+    "Молоди́ця!",
+    "Молода́!",
+    "Молоди́й!"
+   ],
+   "e": "Молоде́ць sert pour un homme et pour une femme. Молода́ veut dire « jeune »."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : Ти ___ га́рно співа́єш!",
+   "r": [
+    "так",
+    "така́",
+    "таки́й",
+    "таке́"
+   ],
+   "e": "Га́рно décrit le verbe : так, qui ne s’accorde pas."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Merci, ça me fait très plaisir. »",
+   "rep": [
+    "Дякую мені дуже приємно",
+    "Дякую дуже мені приємно",
+    "Дякую дуже приємно мені"
+   ],
+   "e": "Ce que tu ressens : мені́ + приє́мно."
+  },
+  {
+   "t": "choix",
+   "q": "Olena porte une nouvelle veste. Tu lui dis qu’elle lui va bien.",
+   "r": [
+    "Тобі́ ду́же ли́чить!",
+    "Ти ду́же ли́чить!",
+    "Тебе́ ду́же ли́чить!",
+    "У те́бе ду́же ли́чить!"
+   ],
+   "e": "La veste va « à » toi : тобі́."
+  },
+  {
+   "t": "saisie",
+   "q": "Dis la même chose à une femme : Ти таки́й розу́мний!",
+   "rep": [
+    "Ти така розумна"
+   ],
+   "e": "Таки́й devient така́, розу́мний devient розу́мна."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Я ціну́ю на́шу дру́жбу.",
+   "r": [
+    "Notre amitié compte pour moi.",
+    "Notre ami me plaît beaucoup.",
+    "Je te présente nos amis.",
+    "Notre amitié est ancienne."
+   ],
+   "e": "Дру́жба : l’amitié. Ціну́ю : j’apprécie, je tiens à."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Je suis fier de toi. »",
+   "rep": [
+    "Я пишаюся тобою",
+    "Пишаюся тобою",
+    "Я тобою пишаюся",
+    "Тобою пишаюся",
+    "Я пишаюсь тобою",
+    "Пишаюсь тобою",
+    "Я тобою пишаюсь",
+    "Тобою пишаюсь"
+   ],
+   "e": "Пиша́тися demande l’instrumental : тобо́ю."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Ти чудо́вий друг!",
+   "rep": [
+    "Ти чудовий друг"
+   ],
+   "fr": "tu es un ami formidable",
+   "e": "Чудо́вий finit par -ий : c’est un homme."
+  },
+  {
+   "t": "choix",
+   "q": "À qui dit-on Ти така́ щи́ра! ?",
+   "r": [
+    "À une amie",
+    "À un ami",
+    "À deux amies",
+    "À une femme qu’on vouvoie"
+   ],
+   "e": "Ти : une seule personne proche. Така́ : une femme. Щи́рий : sincère."
+  }
+ ],
+ "date": "2026-06-26",
+ "version": 1
+}

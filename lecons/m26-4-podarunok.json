@@ -1,0 +1,334 @@
+{
+ "id": "m26-4-podarunok",
+ "module": "26. Météo, nature, fêtes",
+ "titre": "Anniversaire, mariage, cadeaux",
+ "but": "Féliciter, souhaiter et offrir sans se tromper de cas.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Trois gestes, trois cas. Tu félicites : з + instrumental. Tu souhaites : бажа́ю, à qui au datif, quoi au génitif. Tu offres : дару́ю, à qui au datif, quoi à l’accusatif."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Verbe",
+    "À qui ?",
+    "Quoi ?"
+   ],
+   "l": [
+    [
+     "Бажа́ю",
+     "тобі́",
+     "ща́стя, здоро́в’я, любо́ві"
+    ],
+    [
+     "Бажа́ю",
+     "бра́тові",
+     "у́спіхів"
+    ],
+    [
+     "Дару́ю",
+     "Оле́ні",
+     "кни́гу"
+    ],
+    [
+     "Дару́ю",
+     "дру́гові",
+     "торт"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Дару́ю : j’offre maintenant. Подару́ю : j’offrirai. Подарува́в, подарува́ла : j’ai offert."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "З днем наро́дження!",
+     "Joyeux anniversaire !"
+    ],
+    [
+     "Бажа́ю тобі́ ра́дості!",
+     "Je te souhaite de la joie !"
+    ],
+    [
+     "Це подару́нок для те́бе.",
+     "C’est un cadeau pour toi."
+    ],
+    [
+     "Що подарува́ти Оле́ні?",
+     "Qu’offrir à Olena ?"
+    ],
+    [
+     "весі́лля",
+     "mariage, la fête"
+    ],
+    [
+     "Віта́ю з весі́ллям!",
+     "Félicitations pour votre mariage !"
+    ],
+    [
+     "нарече́на",
+     "mariée, fiancée"
+    ],
+    [
+     "нарече́ний",
+     "marié, fiancé"
+    ],
+    [
+     "Вони́ запроси́ли нас на весі́лля.",
+     "Ils nous ont invités à leur mariage."
+    ],
+    [
+     "троя́нда",
+     "rose"
+    ],
+    [
+     "буке́т",
+     "bouquet"
+    ],
+    [
+     "торт",
+     "gâteau de fête"
+    ]
+   ]
+  },
+  {
+   "t": "culture",
+   "titre": "Compte les fleurs",
+   "x": "Offre un nombre impair de fleurs : trois, cinq, sept. L’usage réserve les nombres pairs aux enterrements."
+  },
+  {
+   "t": "attention",
+   "x": "Щасли́вий день наро́дження traduit « joyeux anniversaire » mot à mot et ne se dit pas. La formule est З днем наро́дження! Seul le jour change, наро́дження ne bouge pas."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Pose deux questions dans l’ordre. À qui ? Datif. Quoi ? Un vœu : génitif. Un cadeau : accusatif."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Іва́не, за́втра в Оле́ни день наро́дження. Що ти їй подару́єш?",
+     "Ivan, demain c’est l’anniversaire d’Olena. Que vas-tu lui offrir ?"
+    ],
+    [
+     "Ivan",
+     "m",
+     "Я подару́ю їй кни́гу. А ти?",
+     "Je lui offrirai un livre. Et toi ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ду́маю, шість троя́нд.",
+     "Je pense à six roses."
+    ],
+    [
+     "Ivan",
+     "m",
+     "Ні, не шість! Кра́ще сім.",
+     "Non, pas six ! Plutôt sept."
+    ],
+    [
+     "Luc",
+     "m",
+     "Чому́ сім?",
+     "Pourquoi sept ?"
+    ],
+    [
+     "Ivan",
+     "m",
+     "Бо шість троя́нд — це на по́хорон.",
+     "Parce que six roses, c’est pour un enterrement."
+    ],
+    [
+     "Luc",
+     "m",
+     "Ой! Дя́кую за пора́ду. А ще я напишу́ їй листі́вку.",
+     "Aïe ! Merci pour le conseil. Et je lui écrirai aussi une carte."
+    ],
+    [
+     "Ivan",
+     "m",
+     "Га́рна іде́я! Їй бу́де приє́мно.",
+     "Bonne idée ! Ça lui fera plaisir."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "З днем наро́дження!",
+    "Це подару́нок для те́бе",
+    "Бажа́ю тобі́ ра́дості"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Joyeux anniversaire ! »",
+   "r": [
+    "З днем наро́дження!",
+    "Щасли́вий день наро́дження!",
+    "З день наро́дження!",
+    "З днем наро́дженням!"
+   ],
+   "e": "З + днем. Наро́дження dit « de la naissance » et ne bouge pas."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Je te souhaite la santé. »",
+   "rep": [
+    "Бажаю тобі здоров’я",
+    "Я бажаю тобі здоров’я",
+    "Я тобі бажаю здоров’я"
+   ],
+   "e": "À qui : тобі́. Quoi : здоро́в’я, au génitif."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : Я дару́ю ___ кві́ти. (ма́ма)",
+   "r": [
+    "ма́мі",
+    "ма́му",
+    "ма́ми",
+    "ма́мою"
+   ],
+   "e": "On offre « à » quelqu’un : datif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec кни́га : Я подару́ю бра́тові ___.",
+   "rep": [
+    "книгу",
+    "Я подарую братові книгу"
+   ],
+   "e": "Le cadeau est à l’accusatif : -у."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Віта́ю з весі́ллям!",
+   "r": [
+    "Félicitations pour votre mariage !",
+    "Joyeux anniversaire !",
+    "Merci pour l’invitation !",
+    "Bienvenue au mariage !"
+   ],
+   "e": "Весі́лля : le mariage. З + instrumental : весі́ллям."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « J’offrirai sept roses à mon amie. »",
+   "rep": [
+    "Я подарую подрузі сім троянд",
+    "Я подарую сім троянд подрузі",
+    "Я подрузі подарую сім троянд",
+    "Подрузі я подарую сім троянд",
+    "Сім троянд я подарую подрузі"
+   ],
+   "e": "По́друзі : à une amie. Après сім, génitif pluriel : троя́нд."
+  },
+  {
+   "t": "choix",
+   "q": "Combien de roses offres-tu à ton amie ?",
+   "r": [
+    "Сім",
+    "Шість",
+    "Де́сять",
+    "Двана́дцять"
+   ],
+   "e": "Un nombre impair. Les nombres pairs vont aux enterrements."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris à Olena : « J’ai un cadeau pour toi. »",
+   "rep": [
+    "У мене є подарунок для тебе",
+    "У мене є для тебе подарунок",
+    "У мене подарунок для тебе",
+    "У мене для тебе подарунок",
+    "В мене є подарунок для тебе",
+    "В мене є для тебе подарунок",
+    "В мене подарунок для тебе",
+    "В мене для тебе подарунок",
+    "У мене для тебе є подарунок",
+    "У мене для тебе подарунок",
+    "В мене для тебе є подарунок",
+    "В мене для тебе подарунок",
+    "Я маю подарунок для тебе",
+    "Я маю для тебе подарунок",
+    "маю подарунок для тебе",
+    "маю для тебе подарунок",
+    "Для тебе у мене є подарунок",
+    "Для тебе в мене є подарунок"
+   ],
+   "e": "Для + génitif : для те́бе."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : Бажа́ю вам ___!",
+   "r": [
+    "ща́стя і любо́ві",
+    "ща́стю і любо́ві",
+    "ща́стям і любо́в’ю",
+    "ща́стя і любо́в"
+   ],
+   "e": "Les deux vœux sont au génitif. Любо́в devient любо́ві."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Вони́ запроси́ли нас на весі́лля.",
+   "rep": [
+    "Вони запросили нас на весілля"
+   ],
+   "fr": "ils nous ont invités à leur mariage",
+   "e": "Запроси́ти на + accusatif. Весі́лля a deux л."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris à une amie : « Je t’offre ce livre. »",
+   "rep": [
+    "Я дарую тобі цю книгу",
+    "Я дарую тобі цю книжку",
+    "дарую тобі цю книгу",
+    "дарую тобі цю книжку",
+    "Я тобі дарую цю книгу",
+    "Я тобі дарую цю книжку",
+    "Дарую цю книгу тобі",
+    "Дарую цю книжку тобі",
+    "Цю книгу я дарую тобі",
+    "Цю книжку я дарую тобі",
+    "Я дарую цю книгу тобі",
+    "Я дарую цю книжку тобі"
+   ],
+   "e": "À qui : тобі́. Quoi : цю кни́гу."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "весілля",
+   "fr": "mariage",
+   "e": "Deux л de suite : deux pointes, chacune avec son petit crochet."
+  }
+ ],
+ "date": "2026-06-22",
+ "version": 1
+}

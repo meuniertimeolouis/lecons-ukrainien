@@ -1,0 +1,352 @@
+{
+ "id": "m24-2-pity",
+ "module": "24. Voyager",
+ "titre": "Partir, arriver, sortir : піти́, прийти́, ви́йти",
+ "but": "Choisir le bon début de verbe.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Une syllabe devant le verbe dit où en est le trajet. По- : on part. При- : on arrive. Ви- : on sort. Ces verbes sont perfectifs : ils ont un passé et un futur, pas de présent."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "",
+    "À pied",
+    "En véhicule"
+   ],
+   "l": [
+    [
+     "partir",
+     "піти́",
+     "пої́хати"
+    ],
+    [
+     "arriver, venir",
+     "прийти́",
+     "приї́хати"
+    ],
+    [
+     "sortir",
+     "ви́йти",
+     "ви́їхати"
+    ]
+   ]
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Futur",
+    "піти́",
+    "прийти́",
+    "ви́йти"
+   ],
+   "l": [
+    [
+     "я",
+     "піду́",
+     "прийду́",
+     "ви́йду"
+    ],
+    [
+     "ти",
+     "пі́деш",
+     "при́йдеш",
+     "ви́йдеш"
+    ],
+    [
+     "він, вона́",
+     "пі́де",
+     "при́йде",
+     "ви́йде"
+    ],
+    [
+     "ми",
+     "пі́демо",
+     "при́йдемо",
+     "ви́йдемо"
+    ],
+    [
+     "ви",
+     "пі́дете",
+     "при́йдете",
+     "ви́йдете"
+    ],
+    [
+     "вони́",
+     "пі́дуть",
+     "при́йдуть",
+     "ви́йдуть"
+    ]
+   ]
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Passé",
+    "піти́",
+    "прийти́",
+    "ви́йти"
+   ],
+   "l": [
+    [
+     "він",
+     "пішо́в",
+     "прийшо́в",
+     "ви́йшов"
+    ],
+    [
+     "вона́",
+     "пішла́",
+     "прийшла́",
+     "ви́йшла"
+    ],
+    [
+     "вони́",
+     "пішли́",
+     "прийшли́",
+     "ви́йшли"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Пої́хати et приї́хати se conjuguent comme ї́хати : я пої́ду, ти приї́деш ; він пої́хав, вона́ приї́хала. Destination : до + génitif, в ou на + accusatif. Point de départ : з + génitif."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Він уже́ пішо́в.",
+     "Il est déjà parti."
+    ],
+    [
+     "Вона́ пої́хала додо́му.",
+     "Elle est partie chez elle. (en véhicule)"
+    ],
+    [
+     "Я вже ви́йшов з до́му.",
+     "Je suis déjà sorti de chez moi."
+    ],
+    [
+     "Коли́ ти при́йдеш?",
+     "Quand viendras-tu ? (à pied)"
+    ],
+    [
+     "Коли́ ти приї́деш?",
+     "Quand viendras-tu ? (en véhicule)"
+    ],
+    [
+     "Я ско́ро приї́ду.",
+     "J’arrive bientôt."
+    ],
+    [
+     "Ви вихо́дите?",
+     "Vous descendez ? (dans le bus)"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Він прийшо́в ne veut pas dire « il est parti », mais l’inverse : il est là. « Il est parti » : Він пішо́в. Autre paire à séparer : Він пішо́в у магази́н, il y est encore ; Він ходи́в у магази́н, il est rentré."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Regarde la personne : elle s’éloigne, по- ; elle s’approche, при- ; elle passe la porte, ви-."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Лю́ку, де ти?",
+     "Luc, où es-tu ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Я вже ви́йшов з до́му. Прийду́ че́рез де́сять хвили́н.",
+     "Je suis déjà sorti de chez moi. J’arrive dans dix minutes."
+    ],
+    [
+     "Olena",
+     "f",
+     "До́бре. Іва́н уже́ прийшо́в.",
+     "D’accord. Ivan est déjà arrivé."
+    ],
+    [
+     "Luc",
+     "m",
+     "А де Окса́на?",
+     "Et où est Oksana ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Її́ нема́є. Вона́ пої́хала до ма́ми.",
+     "Elle n’est pas là. Elle est partie chez sa mère."
+    ],
+    [
+     "Luc",
+     "m",
+     "А коли́ вона́ приї́де?",
+     "Et quand est-ce qu’elle revient ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "За́втра вве́чері.",
+     "Demain soir."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Я вже ви́йшов з до́му",
+    "Коли́ ти приї́деш?"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Ta voisine Oksana frappe, tu lui ouvres, elle est chez toi. Tu préviens ta famille :",
+   "r": [
+    "Окса́на прийшла́.",
+    "Окса́на пішла́.",
+    "Окса́на ви́йшла.",
+    "Окса́на прийшо́в."
+   ],
+   "e": "Elle est là : при-. Une femme : -ла."
+  },
+  {
+   "t": "choix",
+   "q": "Tu cherches Ivan au bureau. On te répond : « Іва́на вже нема́є. Він ___ додо́му. »",
+   "r": [
+    "пішо́в",
+    "прийшо́в",
+    "ви́йде",
+    "хо́дить"
+   ],
+   "e": "Il n’est plus là : il s’est éloigné, по-."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au passé : Оле́на вже тут. Вона́ ___ з Ки́єва вчо́ра. (приї́хати)",
+   "rep": [
+    "приїхала"
+   ],
+   "e": "Passé, une femme : -ла."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au futur : За́втра я ___ додо́му авто́бусом. (пої́хати)",
+   "rep": [
+    "поїду"
+   ],
+   "e": "Пої́хати se conjugue comme ї́хати : ї́ду, пої́ду."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Він пої́хав до Пари́жа.",
+   "r": [
+    "Il est parti à Paris.",
+    "Il est arrivé de Paris.",
+    "Il va souvent à Paris.",
+    "Il est sorti de Paris."
+   ],
+   "e": "По- : il est parti. До : sa destination."
+  },
+  {
+   "t": "choix",
+   "q": "Olena te dit : « Я ходи́ла в магази́н. » Où est-elle ?",
+   "r": [
+    "Elle est revenue du magasin.",
+    "Elle est encore au magasin.",
+    "Elle part pour le magasin.",
+    "Elle ira demain au magasin."
+   ],
+   "e": "Ходи́ла : aller et retour. Si elle y était encore, on dirait пішла́."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Je suis déjà sorti de chez moi. »",
+   "rep": [
+    "Я вже вийшов з дому",
+    "Я вже з дому вийшов",
+    "Вже я вийшов з дому"
+   ],
+   "e": "Ви́йти з + génitif."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Il est parti. » (à pied)",
+   "rep": [
+    "Він пішов",
+    "Пішов"
+   ],
+   "e": "По- devient пі- devant шов : пішо́в."
+  },
+  {
+   "t": "choix",
+   "q": "Ton amie habite ta rue et vient à pied. « Quand viendras-tu ? »",
+   "r": [
+    "Коли́ ти при́йдеш?",
+    "Коли́ ти пі́деш?",
+    "Коли́ ти приї́деш?",
+    "Коли́ ти прийшла́?"
+   ],
+   "e": "Elle s’approche : при-. À pied et au futur : при́йдеш."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au passé, Luc parle : Я ___ з магази́ну. (ви́йти)",
+   "rep": [
+    "вийшов"
+   ],
+   "e": "Un homme : ви́йшов, accent sur la première syllabe."
+  },
+  {
+   "t": "choix",
+   "q": "Dans le bus, une dame veut descendre et tu es devant la porte. Elle demande :",
+   "r": [
+    "Ви вихо́дите?",
+    "Ви хо́дите?",
+    "Ви ї́здите?",
+    "Ви ви́йшли?"
+   ],
+   "e": "Sortir, maintenant : вихо́дити, l’imperfectif de ви́йти."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Коли́ ти приї́деш?",
+   "rep": [
+    "Коли ти приїдеш"
+   ],
+   "fr": "quand viendras-tu ? (en véhicule)",
+   "e": "При + ї́деш, avec ї."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "прийшов",
+   "fr": "il est arrivé, à pied",
+   "e": "И puis й : le petit arc fait la différence."
+  }
+ ],
+ "date": "2026-06-09",
+ "version": 1
+}

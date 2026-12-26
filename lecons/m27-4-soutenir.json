@@ -1,0 +1,293 @@
+{
+ "id": "m27-4-soutenir",
+ "module": "27. Parler et écrire à ton amie",
+ "titre": "Soutenir : Я по́руч, трима́йся",
+ "but": "Trouver les mots quand elle va mal.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Une amie qui souffre a d’abord besoin d’être entendue. Suis trois marches, dans l’ordre."
+  },
+  {
+   "t": "frise",
+   "l": [
+    [
+     "1. Sa peine",
+     "Мені́ ду́же шкода́.",
+     "Je suis vraiment désolé."
+    ],
+    [
+     "2. Ta présence",
+     "Я по́руч.",
+     "Je suis là, près de toi."
+    ],
+    [
+     "3. Ton aide",
+     "Чим тобі́ допомогти́?",
+     "Comment t’aider ?"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Я по́руч se dit aussi à distance, par message. Un conseil comme Відпочи́нь, « repose-toi », vient en dernier."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Трима́йся!",
+     "Tiens bon !"
+    ],
+    [
+     "Я з тобо́ю.",
+     "Je suis avec toi."
+    ],
+    [
+     "Ти не сама́.",
+     "Tu n’es pas seule. (à un homme : Ти не сам.)"
+    ],
+    [
+     "Я тебе́ розумі́ю.",
+     "Je te comprends."
+    ],
+    [
+     "Хо́чеш поговори́ти?",
+     "Tu veux parler ?"
+    ],
+    [
+     "Я тебе́ слу́хаю.",
+     "Je t’écoute."
+    ],
+    [
+     "Ти в безпе́ці?",
+     "Tu es en sécurité ?"
+    ],
+    [
+     "Тобі́ тре́ба відпочи́ти.",
+     "Tu as besoin de te reposer."
+    ],
+    [
+     "Усе́ бу́де до́бре.",
+     "Tout ira bien."
+    ],
+    [
+     "Дя́кую, що ти є.",
+     "Merci d’être là."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Усе́ до́бре veut dire « tout va bien ». Dit à quelqu’un qui souffre, il nie sa peine. Avec бу́де, la phrase devient un espoir : Усе́ бу́де до́бре, « tout ira bien ». Garde-la pour la fin."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Présence d’abord, conseil ensuite. Si tu ne sais pas quoi dire, deux mots suffisent : Я по́руч."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Оле́но, як ти? Щось ста́лося?",
+     "Olena, comment vas-tu ? Il s’est passé quelque chose ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Так. Бабу́ся в ліка́рні. Мені́ ду́же стра́шно.",
+     "Oui. Ma grand-mère est à l’hôpital. J’ai très peur."
+    ],
+    [
+     "Luc",
+     "m",
+     "Мені́ ду́же шкода́. Я по́руч.",
+     "Je suis vraiment désolé. Je suis là."
+    ],
+    [
+     "Olena",
+     "f",
+     "Дя́кую. Я ма́йже не спа́ла.",
+     "Merci. Je n’ai presque pas dormi."
+    ],
+    [
+     "Luc",
+     "m",
+     "Я тебе́ розумі́ю. Хо́чеш поговори́ти?",
+     "Je te comprends. Tu veux parler ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Уве́чері, до́бре? За́раз я ї́ду до не́ї.",
+     "Ce soir, d’accord ? Là, je vais la voir."
+    ],
+    [
+     "Luc",
+     "m",
+     "Зві́сно. Пиши́ мені́. Трима́йся!",
+     "Bien sûr. Écris-moi. Tiens bon !"
+    ],
+    [
+     "Olena",
+     "f",
+     "Дя́кую, що ти є.",
+     "Merci d’être là."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Я по́руч",
+    "Трима́йся, я з тобо́ю!"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Olena : Бабу́ся в ліка́рні. Ta première réponse ?",
+   "r": [
+    "Мені́ ду́же шкода́.",
+    "Усе́ до́бре.",
+    "Відпочи́нь.",
+    "Я ду́же ра́дий."
+   ],
+   "e": "D’abord sa peine. Le conseil vient en dernier."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Tiens bon ! » à une amie.",
+   "rep": [
+    "Тримайся",
+    "Тримайсь"
+   ],
+   "e": "Трима́йся : mot à mot, « tiens-toi »."
+  },
+  {
+   "t": "choix",
+   "q": "Tu dis à Olena : « Tu n’es pas seule. »",
+   "r": [
+    "Ти не сама́.",
+    "Ти не сам.",
+    "Ти ні сама́.",
+    "Вона́ не сама́."
+   ],
+   "e": "Une femme : сама́. On nie avec не."
+  },
+  {
+   "t": "saisie",
+   "q": "Dis à Ivan : « Tu n’es pas seul. »",
+   "rep": [
+    "Ти не сам",
+    "Ти не один",
+    "Ти не самотній"
+   ],
+   "e": "Un homme : сам."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Усе́ бу́де до́бре.",
+   "r": [
+    "Tout ira bien.",
+    "Tout va bien.",
+    "Tout allait bien.",
+    "Tout est prêt."
+   ],
+   "e": "Бу́де : le futur. Sans lui, la phrase dirait « tout va bien »."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Tu as besoin de te reposer. »",
+   "rep": [
+    "Тобі треба відпочити",
+    "Треба тобі відпочити",
+    "Тобі відпочити треба"
+   ],
+   "e": "Тобі́ + тре́ба + infinitif. Тре́ба ne se conjugue pas."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Tu veux parler ? » (d’un problème)",
+   "rep": [
+    "Хочеш поговорити",
+    "Ти хочеш поговорити",
+    "Чи хочеш поговорити",
+    "Чи ти хочеш поговорити",
+    "Чи хочеш ти поговорити",
+    "Хочеш поговорити про це",
+    "Ти хочеш поговорити про це",
+    "Хочеш про це поговорити",
+    "Ти хочеш про це поговорити"
+   ],
+   "e": "Поговори́ти : parler un moment, avoir une conversation."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : Чим ___ допомогти́?",
+   "r": [
+    "тобі́",
+    "тебе́",
+    "ти",
+    "тобо́ю"
+   ],
+   "e": "Aider « à » quelqu’un : datif."
+  },
+  {
+   "t": "choix",
+   "q": "« Je t’écoute. »",
+   "r": [
+    "Я тебе́ слу́хаю.",
+    "Я тобі́ слу́хаю.",
+    "Я тебе́ чу́ю.",
+    "Я тебе́ розумі́ю."
+   ],
+   "e": "Слу́хати : écouter, avec тебе́. Чу́ю dit seulement que le son arrive."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Je suis là » pour dire que tu restes à ses côtés.",
+   "rep": [
+    "Я поруч",
+    "Я з тобою",
+    "Я тут",
+    "Я поряд",
+    "Я поруч з тобою",
+    "Я поруч із тобою"
+   ],
+   "e": "По́руч : à côté, même à distance."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Трима́йся, я з тобо́ю!",
+   "rep": [
+    "Тримайся я з тобою"
+   ],
+   "fr": "tiens bon, je suis avec toi",
+   "e": "З + instrumental : з тобо́ю."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "поговорити",
+   "fr": "parler, discuter",
+   "e": "Г est une vague simple, р descend, т a trois arrondis."
+  }
+ ],
+ "date": "2026-06-27",
+ "version": 1
+}

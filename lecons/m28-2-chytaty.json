@@ -1,0 +1,278 @@
+{
+ "id": "m28-2-chytaty",
+ "module": "28. Préparer l’examen A2",
+ "titre": "Lire : 40 minutes, quatre exercices",
+ "but": "Trouver la réponse et la phrase qui la prouve.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "L’épreuve"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Exercice",
+    "Tu lis",
+    "Tu réponds"
+   ],
+   "l": [
+    [
+     "1",
+     "des textes courts",
+     "à choix, en lecture rapide"
+    ],
+    [
+     "2",
+     "un article de magazine",
+     "vrai ou faux, avec le numéro de la phrase qui le prouve"
+    ],
+    [
+     "3",
+     "la lettre d’un ami",
+     "à choix, sur le sens général"
+    ],
+    [
+     "4",
+     "des textes courts",
+     "tu relies un texte à une situation"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Compte environ dix minutes par exercice. À l’exercice 2, note chaque fois le numéro de la phrase qui prouve ta réponse."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Прочита́йте текст.",
+     "Lisez le texte."
+    ],
+    [
+     "пра́вда",
+     "vérité ; vrai"
+    ],
+    [
+     "непра́вда",
+     "faux"
+    ],
+    [
+     "ре́чення",
+     "phrase"
+    ],
+    [
+     "но́мер ре́чення",
+     "numéro de la phrase"
+    ],
+    [
+     "лист",
+     "lettre, e-mail"
+    ],
+    [
+     "готува́ти вече́рю",
+     "préparer le dîner"
+    ],
+    [
+     "Яка́ ві́дповідь пра́вильна?",
+     "Quelle réponse est la bonne ?"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Lire tout le texte avant les questions te fait lire deux fois. Tu retiens des détails inutiles et tu perds du temps."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Lis la question. Choisis ce que tu cherches : un prix, un lieu. Trouve la phrase, souligne-la, puis réponds."
+  },
+  {
+   "t": "titre",
+   "x": "Exercice 2, pour t’entraîner"
+  },
+  {
+   "t": "texte",
+   "x": "Cache le français. Vrai ou faux ? Le café ferme le dimanche. L’entrée est gratuite. Un enfant peut venir seul."
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Phrase 1",
+     "f",
+     "У на́шому мі́сті є кафе́, де живу́ть коти́.",
+     "Dans notre ville, il y a un café où vivent des chats."
+    ],
+    [
+     "Phrase 2",
+     "f",
+     "Воно́ працю́є щодня́, з деся́тої до шо́стої.",
+     "Il est ouvert tous les jours, de dix heures à dix-huit heures."
+    ],
+    [
+     "Phrase 3",
+     "f",
+     "Вхід ко́штує сто гри́вень.",
+     "L’entrée coûte cent hryvnias."
+    ],
+    [
+     "Phrase 4",
+     "f",
+     "Там мо́жна чита́ти, пи́ти ка́ву й говори́ти з кота́ми.",
+     "On peut y lire, boire un café et parler aux chats."
+    ],
+    [
+     "Phrase 5",
+     "f",
+     "Ді́ти мо́жуть прийти́ ті́льки з батька́ми.",
+     "Les enfants ne peuvent venir qu’avec leurs parents."
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Trois fois faux. Щодня́ le prouve dans la phrase 2, сто гри́вень dans la phrase 3, ті́льки з батька́ми dans la phrase 5."
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "пра́вда чи непра́вда",
+    "Прочита́йте текст"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Affiche : « Бібліоте́ка не працю́є з пе́ршого до деся́того се́рпня. » Quel jour peux-tu y aller ?",
+   "r": [
+    "Le 12 août",
+    "Le 2 août",
+    "Le 5 août",
+    "Le 9 août"
+   ],
+   "e": "Fermée du 1er au 10 août."
+  },
+  {
+   "t": "choix",
+   "q": "Annonce : « Шука́ю сусі́дку. Кімна́та в це́нтрі, без твари́н. Марі́я. » Qui peut lui écrire ?",
+   "r": [
+    "Une étudiante sans animal",
+    "Une étudiante avec un chat",
+    "Un étudiant sans animal",
+    "Une famille avec un chien"
+   ],
+   "e": "Сусі́дку est féminin : elle cherche une femme. Без твари́н : sans animaux."
+  },
+  {
+   "t": "choix",
+   "q": "Article : « (1) Оле́на вчи́ться в Ки́єві. (2) Щомі́сяця вона́ ї́здить до бабу́сі в село́. (3) У бабу́сі є коро́ва й де́сять куре́й. (4) Уве́чері вони́ ра́зом готу́ють вече́рю. » Vrai ou faux : Olena va voir sa grand-mère chaque semaine.",
+   "r": [
+    "Faux, phrase 2",
+    "Vrai, phrase 2",
+    "Faux, phrase 1",
+    "Vrai, phrase 4"
+   ],
+   "e": "Щомі́сяця : chaque mois. Chaque semaine se dirait щоти́жня."
+  },
+  {
+   "t": "choix",
+   "q": "Même article : « (1) Оле́на вчи́ться в Ки́єві. (2) Щомі́сяця вона́ ї́здить до бабу́сі в село́. (3) У бабу́сі є коро́ва й де́сять куре́й. (4) Уве́чері вони́ ра́зом готу́ють вече́рю. » Vrai ou faux : la grand-mère a des animaux.",
+   "r": [
+    "Vrai, phrase 3",
+    "Faux, phrase 3",
+    "Vrai, phrase 2",
+    "Faux, phrase 4"
+   ],
+   "e": "Коро́ва : une vache. Ку́ри : des poules."
+  },
+  {
+   "t": "saisie",
+   "q": "Même article : « (1) Оле́на вчи́ться в Ки́єві. (2) Щомі́сяця вона́ ї́здить до бабу́сі в село́. (3) У бабу́сі є коро́ва й де́сять куре́й. (4) Уве́чері вони́ ра́зом готу́ють вече́рю. » Que préparent-elles le soir ? Écris un mot.",
+   "rep": [
+    "вечерю",
+    "вечеря",
+    "готують вечерю"
+   ],
+   "e": "Вече́ря, le dîner, devient вече́рю après готу́ють."
+  },
+  {
+   "t": "choix",
+   "q": "Lettre : « Приві́т, Лю́ку! Я вже в Оде́сі. Пого́да чудо́ва, щодня́ ми хо́димо на мо́ре. Готе́ль га́рний, але́ сніда́нок пога́ний. Я поверта́юся в неді́лю вве́чері. До зу́стрічі! Окса́на » Pourquoi Oksana écrit-elle ?",
+   "r": [
+    "Pour raconter ses vacances",
+    "Pour inviter Luc à Odesa",
+    "Pour demander un conseil",
+    "Pour réserver un hôtel"
+   ],
+   "e": "Elle décrit le temps, la mer et l’hôtel. Elle ne demande rien."
+  },
+  {
+   "t": "saisie",
+   "q": "Même lettre : « Приві́т, Лю́ку! Я вже в Оде́сі. Пого́да чудо́ва, щодня́ ми хо́димо на мо́ре. Готе́ль га́рний, але́ сніда́нок пога́ний. Я поверта́юся в неді́лю вве́чері. До зу́стрічі! Окса́на » Qu’est-ce qu’elle n’aime pas ? Écris un mot.",
+   "rep": [
+    "сніданок",
+    "поганий сніданок",
+    "сніданок поганий"
+   ],
+   "e": "Пога́ний, juste après але́ : c’est là que l’avis change."
+  },
+  {
+   "t": "saisie",
+   "q": "Même lettre : « Приві́т, Лю́ку! Я вже в Оде́сі. Пого́да чудо́ва, щодня́ ми хо́димо на мо́ре. Готе́ль га́рний, але́ сніда́нок пога́ний. Я поверта́юся в неді́лю вве́чері. До зу́стрічі! Окса́на » Quel jour rentre-t-elle ?",
+   "rep": [
+    "у неділю",
+    "в неділю",
+    "неділя",
+    "неділю",
+    "у неділю ввечері",
+    "в неділю ввечері",
+    "у неділю увечері",
+    "в неділю увечері"
+   ],
+   "e": "Поверта́юся : je rentre. Неді́ля : dimanche."
+  },
+  {
+   "t": "choix",
+   "q": "Situation : tu veux apprendre la guitare le soir. Quelle annonce choisis-tu ?",
+   "r": [
+    "Гіта́ра для студе́нтів, з шо́стої до во́сьмої ве́чора.",
+    "Гіта́ра для студе́нтів, з деся́тої до двана́дцятої ра́нку.",
+    "Конце́рт: гіта́ра й піані́но, о сьо́мій ве́чора.",
+    "Піані́но для студе́нтів, з шо́стої до во́сьмої ве́чора."
+   ],
+   "e": "Deux conditions à la fois : l’instrument et l’heure."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre la phrase de l’article : « Les enfants ne peuvent venir qu’avec leurs parents. »",
+   "rep": [
+    "Діти можуть прийти тільки з батьками",
+    "Діти можуть тільки з батьками прийти",
+    "Тільки з батьками діти можуть прийти",
+    "Діти тільки з батьками можуть прийти",
+    "Прийти діти можуть тільки з батьками"
+   ],
+   "e": "Ті́льки se place devant ce qu’il limite : з батька́ми."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris le mot de la consigne : « la réponse ».",
+   "rep": [
+    "відповідь"
+   ],
+   "e": "Ві́дповідь, féminin : пра́вильна ві́дповідь."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "завдання",
+   "fr": "exercice, tâche",
+   "e": "З a la forme d’un 3, д descend sous la ligne. Deux н de suite."
+  }
+ ],
+ "date": "2026-07-03",
+ "version": 1
+}

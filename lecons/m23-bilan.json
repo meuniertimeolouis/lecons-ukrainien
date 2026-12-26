@@ -1,0 +1,349 @@
+{
+ "id": "m23-bilan",
+ "module": "23. Relier ses phrases",
+ "titre": "Bilan du module",
+ "but": "Expliquer un choix du début à la fin.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La fiche"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Tu veux dire",
+    "Mot",
+    "Exemple"
+   ],
+   "l": [
+    [
+     "que",
+     "що",
+     "Я зна́ю, що він тут."
+    ],
+    [
+     "où, d’où, quand",
+     "де, куди́, зві́дки, коли́",
+     "Не зна́ю, де він."
+    ],
+    [
+     "pour + verbe",
+     "щоб + infinitif",
+     "щоб допомогти́"
+    ],
+    [
+     "pour + nom",
+     "для + génitif",
+     "для Оле́ни"
+    ],
+    [
+     "parce que",
+     "бо, тому́ що",
+     "бо йде дощ"
+    ],
+    [
+     "donc",
+     "тому́",
+     "тому́ я вдо́ма"
+    ],
+    [
+     "dans l’ordre",
+     "споча́тку, по́тім, наре́шті",
+     "Споча́тку я пообі́дав."
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Une virgule sépare les deux phrases devant що, де, щоб, бо, тому́ що et тому́."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "причи́на",
+     "raison, cause"
+    ],
+    [
+     "пора́да",
+     "conseil"
+    ],
+    [
+     "план",
+     "plan"
+    ],
+    [
+     "Чому́ са́ме Львів?",
+     "Pourquoi Lviv précisément ?"
+    ],
+    [
+     "Є дві причи́ни.",
+     "Il y a deux raisons."
+    ],
+    [
+     "Мій план таки́й.",
+     "Voici mon plan."
+    ],
+    [
+     "Я ще не зна́ю, де бу́ду жи́ти.",
+     "Je ne sais pas encore où je vais loger."
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Куди́ ти ї́деш улі́тку?",
+     "Où vas-tu cet été ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "У Львів.",
+     "À Lviv."
+    ],
+    [
+     "Olena",
+     "f",
+     "Чому́ са́ме Львів?",
+     "Pourquoi Lviv précisément ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Є дві причи́ни. Я люблю́ старі́ міста́ і хо́чу розмовля́ти украї́нською.",
+     "Il y a deux raisons. J’aime les vieilles villes et je veux parler ukrainien."
+    ],
+    [
+     "Olena",
+     "f",
+     "Ти вже зна́єш, де бу́деш жи́ти?",
+     "Tu sais déjà où tu vas loger ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ще ні. Споча́тку куплю́ квитки́, а по́тім знайду́ готе́ль.",
+     "Pas encore. D’abord j’achèterai les billets, puis je trouverai un hôtel."
+    ],
+    [
+     "Olena",
+     "f",
+     "Ра́джу тобі́ купи́ти квитки́ за́раз, щоб не забу́ти.",
+     "Je te conseille d’acheter les billets maintenant, pour ne pas oublier."
+    ],
+    [
+     "Luc",
+     "m",
+     "Дя́кую за пора́ду! Ду́маю, що ти ма́єш ра́цію.",
+     "Merci pour le conseil ! Je pense que tu as raison."
+    ],
+    [
+     "Olena",
+     "f",
+     "Сподіва́юся, що тобі́ сподо́бається Львів!",
+     "J’espère que Lviv te plaira !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Дя́кую за пора́ду!",
+    "Мій план таки́й",
+    "Є дві причи́ни"
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À voix haute"
+  },
+  {
+   "t": "texte",
+   "x": "L’appli ne t’entend pas : fais cette partie seul à voix haute, puis avec ton amie."
+  },
+  {
+   "t": "texte",
+   "x": "Explique un choix en une minute : une ville, un film ou des études. Donne deux raisons avec бо, un but avec щоб, puis ton plan avec споча́тку et по́тім."
+  },
+  {
+   "t": "texte",
+   "x": "Donne un conseil à ton amie, dis ce que tu espères, puis promets-lui quelque chose."
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Écris « Je pense qu’il est ici. »",
+   "rep": [
+    "Я думаю що він тут",
+    "Думаю що він тут",
+    "Я вважаю що він тут"
+   ],
+   "e": "Я ду́маю, що + phrase."
+  },
+  {
+   "t": "choix",
+   "q": "« Tu sais où il va ? »",
+   "r": [
+    "Ти зна́єш, куди́ він іде́?",
+    "Ти зна́єш, де він іде́?",
+    "Ти зна́єш, що він іде́?",
+    "Ти зна́єш, зві́дки він іде́?"
+   ],
+   "e": "Un déplacement : куди́."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot : Я дзвоню́, ___ запита́ти.",
+   "rep": [
+    "щоб",
+    "щоби",
+    "аби"
+   ],
+   "e": "« Pour » + verbe."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot : Я купи́в квито́к ___ бра́та.",
+   "rep": [
+    "для"
+   ],
+   "e": "« Pour » + nom : для + génitif."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Він сказа́в, що він удо́ма.",
+   "r": [
+    "Il a dit qu’il était à la maison.",
+    "Il a dit qu’il avait été à la maison.",
+    "Il a demandé qui était à la maison.",
+    "Il a dit qu’il serait à la maison."
+   ],
+   "e": "Sans verbe après він : c’est un présent."
+  },
+  {
+   "t": "choix",
+   "q": "Я не йду в парк, ___ йде дощ.",
+   "r": [
+    "бо",
+    "тому́",
+    "щоб",
+    "де"
+   ],
+   "e": "La pluie est la cause."
+  },
+  {
+   "t": "choix",
+   "q": "Йде дощ, ___ я не йду в парк.",
+   "r": [
+    "тому́",
+    "бо",
+    "тому́ що",
+    "щоб"
+   ],
+   "e": "Ne pas sortir est la conséquence."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Je te conseille d’acheter un billet. »",
+   "rep": [
+    "Я раджу тобі купити квиток",
+    "Я тобі раджу купити квиток",
+    "Раджу я тобі купити квиток"
+   ],
+   "e": "Ра́джу + datif + infinitif."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Сподіва́юся, що так.",
+   "rep": [
+    "Сподіваюся що так"
+   ],
+   "fr": "j’espère que oui",
+   "e": "Що так : que oui."
+  },
+  {
+   "t": "choix",
+   "q": "Quelle phrase est bien écrite ?",
+   "r": [
+    "Він тут, щоб допомогти́.",
+    "Він тут щоб допомогти́.",
+    "Він тут, для допомогти́.",
+    "Він тут щоб, допомогти́."
+   ],
+   "e": "La virgule, puis щоб, puis l’infinitif."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « pour ne pas oublier ».",
+   "rep": [
+    "щоб не забути",
+    "щоби не забути",
+    "щоб не забувати",
+    "аби не забути"
+   ],
+   "e": "Щоб + не + infinitif."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Je ne sais pas quand il viendra. »",
+   "rep": [
+    "Я не знаю коли він прийде",
+    "Коли він прийде я не знаю"
+   ],
+   "e": "Le mot de question, puis la phrase dans son ordre."
+  },
+  {
+   "t": "choix",
+   "q": "Rendez-vous demain. Сподіва́юся, що ти ___.",
+   "r": [
+    "при́йдеш",
+    "прийти́",
+    "прийшо́в",
+    "бу́деш прийти́"
+   ],
+   "e": "Un espoir pour demain : le futur perfectif."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Merci pour le conseil ! »",
+   "rep": [
+    "Дякую за пораду",
+    "Дякую тобі за пораду",
+    "Дякую вам за пораду"
+   ],
+   "e": "Дя́кую за + accusatif : пора́да devient пора́ду."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "причина",
+   "fr": "raison, cause",
+   "e": "Пр au début, ч au milieu."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Споча́тку я пообі́даю, а по́тім подзвоню́.",
+   "r": [
+    "D’abord je déjeunerai, puis j’appellerai.",
+    "D’abord j’ai déjeuné, puis j’ai appelé.",
+    "D’abord j’appellerai, puis je déjeunerai.",
+    "Je déjeune parce que j’ai appelé."
+   ],
+   "e": "Deux perfectifs conjugués : deux actions à venir."
+  }
+ ],
+ "date": "2026-06-07",
+ "version": 1
+}

@@ -1,0 +1,344 @@
+{
+ "id": "m24-1-khodyty",
+ "module": "24. Voyager",
+ "titre": "Ходи́ти, ї́здити, літа́ти : l’habitude",
+ "but": "Séparer le trajet en cours et le trajet qui se répète.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Chaque déplacement a deux verbes. Le premier montre un seul trajet, dans un seul sens : tu es en route, ou le départ est prévu. Le second sert pour ce qui se répète et pour l’aller-retour."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "",
+    "Un seul trajet",
+    "Habitude, aller-retour"
+   ],
+   "l": [
+    [
+     "à pied",
+     "іти́ (йти)",
+     "ходи́ти"
+    ],
+    [
+     "en véhicule",
+     "ї́хати",
+     "ї́здити"
+    ],
+    [
+     "en avion",
+     "леті́ти",
+     "літа́ти"
+    ]
+   ]
+  },
+  {
+   "t": "arbre",
+   "q": "Quel trajet ?",
+   "l": [
+    [
+     "Tu es en route",
+     "Я йду в спортза́л.",
+     "un seul trajet"
+    ],
+    [
+     "Le départ est prévu",
+     "За́втра я лечу́ до Пари́жа.",
+     "un seul trajet"
+    ],
+    [
+     "Tu le fais souvent",
+     "Я ча́сто ходжу́ в спортза́л.",
+     "habitude"
+    ],
+    [
+     "Tu y es allé et tu es rentré",
+     "Учо́ра я ходи́в у спортза́л.",
+     "aller-retour"
+    ]
+   ]
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "",
+    "ходи́ти",
+    "ї́здити",
+    "літа́ти"
+   ],
+   "l": [
+    [
+     "я",
+     "ходжу́",
+     "ї́жджу",
+     "літа́ю"
+    ],
+    [
+     "ти",
+     "хо́диш",
+     "ї́здиш",
+     "літа́єш"
+    ],
+    [
+     "він, вона́",
+     "хо́дить",
+     "ї́здить",
+     "літа́є"
+    ],
+    [
+     "ми",
+     "хо́димо",
+     "ї́здимо",
+     "літа́ємо"
+    ],
+    [
+     "ви",
+     "хо́дите",
+     "ї́здите",
+     "літа́єте"
+    ],
+    [
+     "вони́",
+     "хо́дять",
+     "ї́здять",
+     "літа́ють"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Іти́ et ї́хати, tu les connais. Леті́ти change à я : лечу́, лети́ш, лети́ть, летимо́, летите́, летя́ть."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Куди́ ти йдеш?",
+     "Où vas-tu ? (à pied, maintenant)"
+    ],
+    [
+     "Ти ча́сто ї́здиш додо́му?",
+     "Tu rentres souvent chez toi ? (en véhicule)"
+    ],
+    [
+     "Я ї́жджу на робо́ту авто́бусом.",
+     "Je vais au travail en bus."
+    ],
+    [
+     "Щолі́та ми ї́здимо на мо́ре.",
+     "Chaque été, nous allons à la mer."
+    ],
+    [
+     "щодня́",
+     "chaque jour"
+    ],
+    [
+     "щоти́жня",
+     "chaque semaine"
+    ],
+    [
+     "щомі́сяця",
+     "chaque mois"
+    ],
+    [
+     "пі́шки",
+     "à pied"
+    ],
+    [
+     "літа́к",
+     "avion"
+    ],
+    [
+     "туди́",
+     "là-bas, y (direction)"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "« Je vais à la salle de sport tous les jours » ne se dit pas Я йду в спортза́л щодня́. Le mot щодня́ réclame le second verbe : Я ходжу́ в спортза́л щодня́."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Dessine le trajet dans ta tête. Une seule flèche : іти́, ї́хати, леті́ти. Des flèches qui reviennent : ходи́ти, ї́здити, літа́ти."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Приві́т! Куди́ ти йдеш?",
+     "Salut ! Où vas-tu ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Я йду в спортза́л. Я ходжу́ туди́ щоти́жня.",
+     "Je vais à la salle de sport. J’y vais chaque semaine."
+    ],
+    [
+     "Olena",
+     "f",
+     "А я ї́ду до бабу́сі.",
+     "Et moi, je vais chez ma grand-mère."
+    ],
+    [
+     "Luc",
+     "m",
+     "Ти ча́сто ї́здиш до не́ї?",
+     "Tu vas souvent chez elle ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Так, щомі́сяця. А за́втра ми летимо́ до Пари́жа!",
+     "Oui, chaque mois. Et demain, nous allons à Paris en avion !"
+    ],
+    [
+     "Luc",
+     "m",
+     "Чудо́во! Я люблю́ літа́ти.",
+     "Super ! J’aime prendre l’avion."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Я ходжу́ в спортза́л",
+    "Щолі́та ми ї́здимо на мо́ре"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Tu marches vers le magasin. Ton amie t’appelle : Куди́ ти йдеш?",
+   "r": [
+    "Я йду в магази́н.",
+    "Я ходжу́ в магази́н.",
+    "Я ї́ду в магази́н.",
+    "Я ї́жджу в магази́н."
+   ],
+   "e": "Tu es en route et à pied : іти́."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Я щодня́ ___ на робо́ту пі́шки. (іти́ / ходи́ти)",
+   "rep": [
+    "ходжу"
+   ],
+   "e": "Щодня́ : le trajet se répète. À я, д devient дж."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : Щолі́та ми ___ на мо́ре авто́бусом.",
+   "r": [
+    "ї́здимо",
+    "ї́демо",
+    "хо́димо",
+    "літа́ємо"
+   ],
+   "e": "Chaque été : habitude. En bus : ї́здити."
+  },
+  {
+   "t": "saisie",
+   "q": "Conjugue ї́здити : я ___",
+   "rep": [
+    "їжджу",
+    "я їжджу"
+   ],
+   "e": "Зд devient ждж, à я seulement."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Ми летимо́ до Пари́жа.",
+   "r": [
+    "Nous allons à Paris en avion.",
+    "Nous allons souvent à Paris en avion.",
+    "Nous allons à Paris en train.",
+    "Nous revenons de Paris en avion."
+   ],
+   "e": "Летимо́ : un seul trajet. L’habitude serait літа́ємо."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Tu rentres souvent chez toi ? » (en véhicule)",
+   "rep": [
+    "Ти часто їздиш додому",
+    "Ти їздиш додому часто",
+    "Часто ти їздиш додому"
+   ],
+   "e": "Ча́сто annonce ї́здити. Додо́му se passe de préposition."
+  },
+  {
+   "t": "choix",
+   "q": "Luc raconte : « Учо́ра я ___ у кіно́. Фільм був ду́же га́рний. »",
+   "r": [
+    "ходи́в",
+    "ішо́в",
+    "ходжу́",
+    "ходи́ла"
+   ],
+   "e": "Il a vu le film et il est rentré : aller-retour. Luc est un homme : -в."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Мій брат ча́сто ___ до Пари́жа літако́м. (леті́ти / літа́ти)",
+   "rep": [
+    "літає"
+   ],
+   "e": "Ча́сто : le trajet se répète."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au présent : За́втра о во́сьмій я ___ до Льво́ва авто́бусом. (ї́хати / ї́здити)",
+   "rep": [
+    "їду"
+   ],
+   "e": "Un seul départ, prévu demain. Le présent de ї́хати suffit."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : Ді́ти ___ до шко́ли пі́шки щодня́.",
+   "r": [
+    "хо́дять",
+    "іду́ть",
+    "ї́здять",
+    "хо́дить"
+   ],
+   "e": "Chaque jour, à pied, et plusieurs enfants : хо́дять."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Я ї́жджу на робо́ту авто́бусом.",
+   "rep": [
+    "Я їжджу на роботу автобусом"
+   ],
+   "fr": "je vais au travail en bus",
+   "e": "Ї́жджу : ж, puis дж, puis у."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "ходжу",
+   "fr": "je vais, d’habitude, à pied",
+   "e": "Д descend sous la ligne, ж a deux courbes adossées à un trait central."
+  }
+ ],
+ "date": "2026-06-08",
+ "version": 1
+}

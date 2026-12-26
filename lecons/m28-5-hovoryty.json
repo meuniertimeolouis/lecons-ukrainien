@@ -1,0 +1,323 @@
+{
+ "id": "m28-5-hovoryty",
+ "module": "28. Préparer l’examen A2",
+ "titre": "Parler : 12 minutes, trois parties",
+ "but": "Répondre, décrire une image et défendre un choix.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "L’épreuve"
+  },
+  {
+   "t": "texte",
+   "x": "L’oral dure 12 minutes au plus. Il a lieu au moins 30 minutes après l’écrit, et au plus tard une semaine après. Il est enregistré."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Partie",
+    "Ce que tu fais"
+   ],
+   "l": [
+    [
+     "1. L’échange",
+     "tu réponds à des questions de tous les jours, une minute au plus par réponse"
+    ],
+    [
+     "2. L’image",
+     "tu la décris, puis tu dis ton impression"
+    ],
+    [
+     "3. Le monologue",
+     "tu choisis une réponse à une question, tu la développes, puis on t’interroge"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Як це сказа́ти…",
+     "Comment dire…"
+    ],
+    [
+     "Це така́ річ, яка́…",
+     "C’est une chose qui…"
+    ],
+    [
+     "Це люди́на, яка́…",
+     "C’est une personne qui…"
+    ],
+    [
+     "Це мі́сце, де…",
+     "C’est un endroit où…"
+    ],
+    [
+     "Я забу́в сло́во.",
+     "J’ai oublié le mot. (un homme)"
+    ],
+    [
+     "Повторі́ть, будь ла́ска.",
+     "Répétez, s’il vous plaît."
+    ],
+    [
+     "На фо́то я ба́чу…",
+     "Sur la photo, je vois…"
+    ],
+    [
+     "Мені́ здає́ться, що…",
+     "Il me semble que…"
+    ],
+    [
+     "Мені́ подо́бається, бо…",
+     "Ça me plaît, parce que…"
+    ],
+    [
+     "Розкажі́ть про…",
+     "Parlez-moi de… (l’examinateur)"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Se taire quand un mot manque arrête l’échange. Contourne-le. Tu as oublié холоди́льник ? Це така́ річ на ку́хні. Там лежи́ть ї́жа."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Un mot manque : dis d’abord ce que c’est, une chose, une personne ou un lieu. Ajoute ensuite où on le trouve ou à quoi il sert."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Examinatrice",
+     "f",
+     "До́брий день! Що ви ро́бите у ві́льний час?",
+     "Bonjour ! Que faites-vous pendant votre temps libre ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Я гра́ю у футбо́л, а вве́чері дивлю́ся серіа́ли.",
+     "Je joue au football, et le soir je regarde des séries."
+    ],
+    [
+     "Examinatrice",
+     "f",
+     "До́бре. А що ви ба́чите на фо́то?",
+     "Bien. Et que voyez-vous sur la photo ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Я ба́чу ву́лицю. Іде́ дощ. У ді́вчини є… як це сказа́ти… така́ річ, яка́ допомага́є, коли́ йде дощ.",
+     "Je vois une rue. Il pleut. La jeune fille a… comment dire… une chose qui aide quand il pleut."
+    ],
+    [
+     "Examinatrice",
+     "f",
+     "Парасо́лька?",
+     "Un parapluie ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так, парасо́лька! Дя́кую. Вона́ черво́на.",
+     "Oui, un parapluie ! Merci. Il est rouge."
+    ],
+    [
+     "Examinatrice",
+     "f",
+     "Вам подо́бається це фо́то?",
+     "Cette photo vous plaît ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так, бо ді́вчина весе́ла. Мені́ здає́ться, що вона́ лю́бить дощ.",
+     "Oui, parce que la jeune fille est gaie. Il me semble qu’elle aime la pluie."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Як це сказа́ти…",
+    "На фо́то я ба́чу ліс"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "ecoute",
+   "q": "L’examinatrice parle. De quoi dois-tu parler ?",
+   "son": "Розкажі́ть, будь ла́ска, про свою́ сім’ю́.",
+   "r": [
+    "De ta famille",
+    "De ta ville",
+    "De ton travail",
+    "De tes études"
+   ],
+   "e": "Сім’я́ : la famille. Розкажі́ть : racontez."
+  },
+  {
+   "t": "ecoute",
+   "q": "L’examinatrice parle. Que demande-t-elle ?",
+   "son": "Що ви ро́бите у вихідні́?",
+   "r": [
+    "Ce que tu fais le week-end",
+    "Ce que tu fais au travail",
+    "Ce que tu feras en vacances",
+    "Ce que tu as fait hier"
+   ],
+   "e": "У вихідні́ : le week-end. Ро́бите est au présent."
+  },
+  {
+   "t": "saisie",
+   "q": "Réponds : « Le week-end, je joue au football. »",
+   "rep": [
+    "У вихідні я граю у футбол",
+    "У вихідні я граю в футбол",
+    "У вихідні граю у футбол",
+    "У вихідні граю в футбол",
+    "В вихідні я граю у футбол",
+    "В вихідні я граю в футбол",
+    "В вихідні граю у футбол",
+    "В вихідні граю в футбол",
+    "На вихідних я граю у футбол",
+    "На вихідних я граю в футбол",
+    "На вихідних граю у футбол",
+    "На вихідних граю в футбол",
+    "Я граю у футбол у вихідні",
+    "Я граю у футбол в вихідні",
+    "Я граю в футбол у вихідні",
+    "Я граю в футбол в вихідні",
+    "Я у вихідні граю у футбол",
+    "Я у вихідні граю в футбол",
+    "Я в вихідні граю у футбол",
+    "Я в вихідні граю в футбол"
+   ],
+   "e": "Un sport : гра́ти у + accusatif."
+  },
+  {
+   "t": "choix",
+   "q": "Tu as oublié le mot холоди́льник. Quelle phrase te sauve ?",
+   "r": [
+    "Це така́ річ на ку́хні, там лежи́ть ї́жа.",
+    "Це така́ люди́на на ку́хні, вона́ готу́є ї́жу.",
+    "Це така́ річ у спа́льні, там лежи́ть о́дяг.",
+    "Це таке́ мі́сце в мі́сті, там купу́ють ї́жу."
+   ],
+   "e": "Une chose, dans la cuisine, avec de la nourriture dedans."
+  },
+  {
+   "t": "ecoute",
+   "q": "Quel mot cherche cette candidate ?",
+   "son": "Це люди́на, яка́ працю́є в ліка́рні.",
+   "r": [
+    "Un médecin",
+    "Un enseignant",
+    "Un vendeur",
+    "Un acteur"
+   ],
+   "e": "Ліка́рня : l’hôpital. Люди́на, яка́… : une personne qui…"
+  },
+  {
+   "t": "ecoute",
+   "q": "Quel mot cherche cette candidate ?",
+   "son": "Це мі́сце, де мо́жна чита́ти кни́ги.",
+   "r": [
+    "Une bibliothèque",
+    "Un marché",
+    "Une piscine",
+    "Une pharmacie"
+   ],
+   "e": "Мі́сце, де… : un endroit où…"
+  },
+  {
+   "t": "saisie",
+   "q": "Un mot te manque. Gagne du temps : écris « Comment dire… »",
+   "rep": [
+    "Як це сказати",
+    "Як сказати",
+    "Як би це сказати"
+   ],
+   "e": "Як + infinitif. Puis décris la chose."
+  },
+  {
+   "t": "ordre",
+   "q": "L’image. Remets dans l’ordre : « Sur la photo, je vois une grande forêt. »",
+   "rep": [
+    "На фото я бачу великий ліс",
+    "Я бачу на фото великий ліс",
+    "Я на фото бачу великий ліс",
+    "Великий ліс я бачу на фото",
+    "Я бачу великий ліс на фото"
+   ],
+   "e": "Une chose au masculin garde sa forme : вели́кий ліс."
+  },
+  {
+   "t": "saisie",
+   "q": "L’image. Écris « À gauche, il y a une vieille maison. »",
+   "rep": [
+    "Ліворуч старий будинок",
+    "Ліворуч старий дім",
+    "Ліворуч є старий будинок",
+    "Ліворуч є старий дім",
+    "Ліворуч стоїть старий будинок",
+    "Ліворуч стоїть старий дім",
+    "Зліва старий будинок",
+    "Зліва старий дім",
+    "Зліва є старий будинок",
+    "Зліва є старий дім",
+    "Зліва стоїть старий будинок",
+    "Зліва стоїть старий дім",
+    "Старий будинок ліворуч",
+    "Старий будинок зліва",
+    "Ліворуч стара хата",
+    "Ліворуч є стара хата"
+   ],
+   "e": "Ліво́руч : à gauche. Право́руч : à droite."
+  },
+  {
+   "t": "saisie",
+   "q": "Ton impression. Écris « Il me semble qu’elle est gaie. »",
+   "rep": [
+    "Мені здається що вона весела",
+    "Мені здається вона весела",
+    "Здається що вона весела",
+    "Здається вона весела",
+    "Мені здається що вона радісна"
+   ],
+   "e": "Мені́ здає́ться, що + phrase."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Мені́ подо́бається це фо́то.",
+   "rep": [
+    "Мені подобається це фото"
+   ],
+   "fr": "cette photo me plaît",
+   "e": "Фо́то est neutre et ne change jamais : це фо́то."
+  },
+  {
+   "t": "choix",
+   "q": "Tu as choisi de vivre en ville. L’examinatrice demande : Чому́? Réponds.",
+   "r": [
+    "Бо мені́ подо́баються вели́кі міста́.",
+    "Щоб вели́кі міста́.",
+    "Тому́ вели́кі міста́.",
+    "Так, я живу́ в мі́сті."
+   ],
+   "e": "Чому́ appelle une cause : бо ou тому́ що, puis une phrase complète."
+  }
+ ],
+ "date": "2026-07-06",
+ "version": 1
+}

@@ -1,0 +1,285 @@
+{
+ "id": "m28-4-tekst",
+ "module": "28. Préparer l’examen A2",
+ "titre": "Écrire un court texte sur un sujet",
+ "but": "Construire un texte clair en trois parties.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "L’épreuve"
+  },
+  {
+   "t": "texte",
+   "x": "Le second texte de l’écrit est court et porte sur un sujet donné. Garde vingt minutes pour lui : cinq pour le plan, dix pour écrire, cinq pour relire."
+  },
+  {
+   "t": "frise",
+   "l": [
+    [
+     "1. Le sujet",
+     "Я студе́нт, тому́ в ме́не ма́ло ча́су.",
+     "une ou deux phrases qui posent le sujet"
+    ],
+    [
+     "2. Deux exemples",
+     "Напри́клад, у субо́ту я гра́ю в те́ніс.",
+     "chacun avec une raison"
+    ],
+    [
+     "3. Ton avis",
+     "Я ду́маю, що це важли́во.",
+     "une phrase pour conclure"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Un mot de liaison par phrase"
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "споча́тку",
+     "d’abord"
+    ],
+    [
+     "по́тім",
+     "ensuite"
+    ],
+    [
+     "напри́клад",
+     "par exemple"
+    ],
+    [
+     "а ще",
+     "et aussi, en plus"
+    ],
+    [
+     "але́",
+     "mais"
+    ],
+    [
+     "бо",
+     "parce que"
+    ],
+    [
+     "тому́",
+     "donc, c’est pourquoi"
+    ],
+    [
+     "щоб",
+     "pour (+ infinitif)"
+    ],
+    [
+     "Мені́ здає́ться, що…",
+     "Il me semble que…"
+    ],
+    [
+     "Я ду́маю, що…",
+     "Je pense que…"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "La longue phrase en і, і, і fatigue le lecteur et multiplie les fautes. Mets un point dès que l’idée change. Dans У субо́ту я грав у футбо́л. По́тім пообі́дав. il y a deux phrases, et rien à corriger."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Une phrase, une idée, un mot de liaison. À la relecture, vérifie dans l’ordre : le genre du passé, les fins de mots, les virgules devant що, бо, щоб."
+  },
+  {
+   "t": "titre",
+   "x": "Un modèle"
+  },
+  {
+   "t": "texte",
+   "x": "Sujet : ton temps libre."
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Sujet",
+     "m",
+     "Я студе́нт, тому́ в ме́не ма́ло ві́льного ча́су.",
+     "Je suis étudiant, donc j’ai peu de temps libre."
+    ],
+    [
+     "Exemple 1",
+     "m",
+     "У субо́ту я ча́сто гра́ю у футбо́л, бо люблю́ спорт.",
+     "Le samedi, je joue souvent au football, parce que j’aime le sport."
+    ],
+    [
+     "Exemple 2",
+     "m",
+     "А ще я дивлю́ся украї́нські серіа́ли, щоб учи́ти слова́.",
+     "Et je regarde aussi des séries ukrainiennes, pour apprendre des mots."
+    ],
+    [
+     "Avis",
+     "m",
+     "Я ду́маю, що відпочи́нок теж ду́же важли́вий.",
+     "Je pense que le repos aussi est très important."
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À faire sur papier, en 20 minutes"
+  },
+  {
+   "t": "texte",
+   "x": "Choisis un sujet : ta meilleure amie, un voyage, ta ville. Écris huit phrases courtes, avec cinq mots de liaison différents."
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Я ду́маю, що це важли́во",
+    "Напри́клад, у субо́ту…"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Complète : Я не пішо́в у парк, ___ йшов дощ.",
+   "r": [
+    "бо",
+    "тому́",
+    "щоб",
+    "напри́клад"
+   ],
+   "e": "La pluie est la cause : бо, « parce que »."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : Ішо́в дощ, ___ я був удо́ма.",
+   "r": [
+    "тому́",
+    "бо",
+    "щоб",
+    "тому́ що"
+   ],
+   "e": "Rester chez toi est la conséquence : тому́, « donc »."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Я вчу слова́, ___ розмовля́ти з Оле́ною.",
+   "rep": [
+    "щоб",
+    "аби",
+    "для того щоб",
+    "Я вчу слова щоб розмовляти з Оленою"
+   ],
+   "e": "Le but, avec un infinitif : щоб."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Je pense que Lviv est très beau. »",
+   "rep": [
+    "Я думаю що Львів дуже гарний"
+   ],
+   "e": "Ду́маю, puis що, comme « que ». Львів est masculin : га́рний."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « par exemple ».",
+   "rep": [
+    "наприклад",
+    "приміром"
+   ],
+   "e": "Напри́клад ouvre souvent la phrase, suivi d’une virgule."
+  },
+  {
+   "t": "choix",
+   "q": "Sujet : ta meilleure amie. Quelle première phrase est juste ?",
+   "r": [
+    "Моя́ найкра́ща по́друга — Оле́на.",
+    "Мою́ найкра́щу по́другу — Оле́на.",
+    "Моя́ найкра́щий по́друга — Оле́на.",
+    "Моє́ї найкра́щої по́други — Оле́на."
+   ],
+   "e": "Le sujet est au nominatif, et les trois mots s’accordent."
+  },
+  {
+   "t": "saisie",
+   "q": "Continue. Écris « Elle est intelligente et gaie. »",
+   "rep": [
+    "Вона розумна і весела",
+    "Вона розумна й весела",
+    "Вона розумна та весела",
+    "Вона весела і розумна",
+    "Вона весела й розумна",
+    "Вона весела та розумна"
+   ],
+   "e": "Une femme : deux adjectifs en -а."
+  },
+  {
+   "t": "choix",
+   "q": "Sujet : ton week-end passé. Quelle suite de phrases est la meilleure ?",
+   "r": [
+    "Споча́тку я грав у футбо́л. По́тім пообі́дав.",
+    "Споча́тку я грав у футбо́л. По́тім пообі́даю.",
+    "Споча́тку я грав футбо́л. По́тім пообі́дав.",
+    "Споча́тку я бу́ду гра́ти у футбо́л. По́тім пообі́дав."
+   ],
+   "e": "Tout est au passé, et on joue у футбо́л."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Тому́ я люблю́ це мі́сто.",
+   "rep": [
+    "Тому я люблю це місто"
+   ],
+   "fr": "c’est pourquoi j’aime cette ville",
+   "e": "Мі́сто est neutre : це. Une bonne phrase de fin."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Et aussi, j’aime la musique. », avec un mot de liaison.",
+   "rep": [
+    "А ще я люблю музику",
+    "Ще я люблю музику",
+    "А ще люблю музику",
+    "Також я люблю музику",
+    "Я також люблю музику",
+    "Я ще люблю музику",
+    "А також я люблю музику",
+    "А ще мені подобається музика",
+    "Ще мені подобається музика"
+   ],
+   "e": "А ще ajoute une idée. Му́зика devient му́зику."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « C’est pourquoi j’étudie l’ukrainien. »",
+   "rep": [
+    "Тому я вивчаю українську",
+    "Тому я вивчаю українську мову",
+    "Тому я вчу українську",
+    "Тому я вчу українську мову",
+    "Тому вивчаю українську",
+    "Тому вивчаю українську мову",
+    "Тому вчу українську",
+    "Тому вчу українську мову",
+    "Тому я українську вивчаю",
+    "Тому я українську мову вивчаю"
+   ],
+   "e": "Тому́ en tête : la conséquence. Вивча́ти : étudier, pour une langue ou une matière."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "наприклад",
+   "fr": "par exemple",
+   "e": "П ressemble au n français. Р et д descendent sous la ligne."
+  }
+ ],
+ "date": "2026-07-05",
+ "version": 1
+}

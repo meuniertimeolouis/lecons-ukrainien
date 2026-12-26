@@ -1,0 +1,280 @@
+{
+ "id": "m23-3-dumaiu-radzhu",
+ "module": "23. Relier ses phrases",
+ "titre": "Я ду́маю, сподіва́юся, ра́джу",
+ "but": "Donner un avis, un espoir, un conseil, une promesse.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Avec un avis ou un espoir, on ajoute що et une phrase entière. Avec un conseil, on met la personne au datif, puis l’infinitif."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Tu exprimes",
+    "Construction",
+    "Exemple"
+   ],
+   "l": [
+    [
+     "un avis",
+     "ду́маю, вважа́ю + що + phrase",
+     "Я ду́маю, що це га́рна іде́я."
+    ],
+    [
+     "un espoir",
+     "сподіва́юся + що + futur",
+     "Сподіва́юся, що ти при́йдеш."
+    ],
+    [
+     "un conseil",
+     "ра́джу + datif + infinitif",
+     "Ра́джу тобі́ прочита́ти цю кни́гу."
+    ],
+    [
+     "une promesse",
+     "обіця́ю + infinitif",
+     "Обіця́ю подзвони́ти."
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Вважа́ю affirme une opinion réfléchie, ду́маю est plus léger. Pour répondre en deux mots : Ду́маю, що так. Ду́маю, що ні."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Сподіва́юся, що так.",
+     "J’espère que oui."
+    ],
+    [
+     "Ду́маю, що ні.",
+     "Je pense que non."
+    ],
+    [
+     "Що ти мені́ ра́диш?",
+     "Qu’est-ce que tu me conseilles ?"
+    ],
+    [
+     "Дя́кую за пора́ду!",
+     "Merci pour le conseil !"
+    ],
+    [
+     "Я вважа́ю, що ти ма́єш ра́цію.",
+     "Je considère que tu as raison."
+    ],
+    [
+     "га́рна іде́я",
+     "une bonne idée"
+    ],
+    [
+     "Яки́й у те́бе план?",
+     "Quel est ton plan ?"
+    ],
+    [
+     "Обіця́ю допомогти́.",
+     "Je promets d’aider."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "« J’espère que tu viens » est au présent en français. Si la chose est à venir, l’ukrainien met le futur : Сподіва́юся, що ти при́йдеш. Et « te conseiller » se dit ра́дити тобі́, jamais тебе́."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Conseiller, c’est donner un conseil à quelqu’un : ра́джу + кому́. Pour les trois autres verbes, demande-toi si un « que » suit : si oui, virgule et що."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Що ти мені́ ра́диш подиви́тися?",
+     "Qu’est-ce que tu me conseilles de regarder ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Ра́джу тобі́ подиви́тися цей серіа́л.",
+     "Je te conseille de regarder cette série."
+    ],
+    [
+     "Luc",
+     "m",
+     "Ти ду́маєш, що я все зрозумі́ю?",
+     "Tu crois que je comprendrai tout ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Ду́маю, що так. Там гово́рять пові́льно.",
+     "Je pense que oui. Ils y parlent lentement."
+    ],
+    [
+     "Luc",
+     "m",
+     "Сподіва́юся, що ти ма́єш ра́цію!",
+     "J’espère que tu as raison !"
+    ],
+    [
+     "Olena",
+     "f",
+     "Обіця́ю допомогти́.",
+     "Je promets d’aider."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Сподіва́юся, що так",
+    "Дя́кую за пора́ду!"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Écris « J’espère que tu viendras. » à un ami, avec прийти́.",
+   "rep": [
+    "Сподіваюся що ти прийдеш",
+    "Я сподіваюся що ти прийдеш",
+    "Сподіваюсь що ти прийдеш",
+    "Я сподіваюсь що ти прийдеш",
+    "Сподіваюся що прийдеш",
+    "Сподіваюсь що прийдеш"
+   ],
+   "e": "Сподіва́юся, що + futur."
+  },
+  {
+   "t": "choix",
+   "q": "« Je te conseille de lire ce livre. »",
+   "r": [
+    "Ра́джу тобі́ прочита́ти цю кни́гу.",
+    "Ра́джу тебе́ прочита́ти цю кни́гу.",
+    "Ра́джу тобі́, що прочита́ти цю кни́гу.",
+    "Ра́джу тобі́ прочита́єш цю кни́гу."
+   ],
+   "e": "Datif, puis infinitif, sans mot pour « de »."
+  },
+  {
+   "t": "choix",
+   "q": "Rendez-vous demain. Сподіва́юся, що вона́ ___.",
+   "r": [
+    "при́йде",
+    "прийти́",
+    "прийшла́",
+    "бу́де прийти́"
+   ],
+   "e": "Pour demain, un futur : при́йде."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Ду́маю, що ні.",
+   "r": [
+    "Je pense que non.",
+    "Je ne pense pas à ça.",
+    "Je pense que oui.",
+    "Je ne sais pas."
+   ],
+   "e": "Що ні : que non."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « J’espère que oui. »",
+   "rep": [
+    "Сподіваюся що так",
+    "Я сподіваюся що так",
+    "Сподіваюсь що так",
+    "Я сподіваюсь що так"
+   ],
+   "e": "Що так : que oui."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Je pense que c’est une bonne idée. »",
+   "rep": [
+    "Я думаю що це гарна ідея",
+    "Я думаю що це ідея гарна"
+   ],
+   "e": "Я ду́маю, що + це га́рна іде́я."
+  },
+  {
+   "t": "saisie",
+   "q": "Conjugue ра́дити avec ти.",
+   "rep": [
+    "радиш",
+    "ти радиш"
+   ],
+   "e": "Ра́джу, ра́диш : le дж n’apparaît qu’à я."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Je promets d’aider. »",
+   "rep": [
+    "Обіцяю допомогти",
+    "Я обіцяю допомогти",
+    "Обіцяю допомагати",
+    "Я обіцяю допомагати",
+    "Обіцяю що допоможу",
+    "Я обіцяю що допоможу"
+   ],
+   "e": "Обіця́ю + infinitif."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Я вважа́ю, що ти ма́єш ра́цію.",
+   "rep": [
+    "Я вважаю що ти маєш рацію"
+   ],
+   "fr": "je considère que tu as raison",
+   "e": "Deux в au début de вважа́ю."
+  },
+  {
+   "t": "choix",
+   "q": "« Qu’est-ce que tu me conseilles ? »",
+   "r": [
+    "Що ти мені́ ра́диш?",
+    "Що ти мене́ ра́диш?",
+    "Що ти мені́ ра́джу?",
+    "Що ти мені́ ра́дити?"
+   ],
+   "e": "Ра́дити + datif : мені́. Avec ти : ра́диш."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "сподіваюся",
+   "fr": "j’espère",
+   "e": "Le mot finit par -юся."
+  },
+  {
+   "t": "choix",
+   "q": "Tu promets : Обіця́ю, що ___ тобі́ за́втра.",
+   "r": [
+    "подзвоню́",
+    "подзвони́ти",
+    "подзвони́в",
+    "дзвони́ла"
+   ],
+   "e": "Après що, une phrase avec un verbe conjugué, ici au futur."
+  }
+ ],
+ "date": "2026-06-05",
+ "version": 1
+}

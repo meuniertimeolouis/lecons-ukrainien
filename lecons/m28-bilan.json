@@ -1,0 +1,487 @@
+{
+ "id": "m28-bilan",
+ "module": "28. Préparer l’examen A2",
+ "titre": "Bilan du module",
+ "but": "Second examen blanc, à passer une semaine après le premier.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La fiche"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Épreuve",
+    "Durée",
+    "Premier geste",
+    "Piège"
+   ],
+   "l": [
+    [
+     "Écouter",
+     "30 minutes",
+     "lire la question",
+     "répondre à la première écoute"
+    ],
+    [
+     "Lire",
+     "40 minutes",
+     "chercher la phrase qui prouve",
+     "tout lire avant les questions"
+    ],
+    [
+     "Écrire",
+     "40 minutes",
+     "numéroter les points",
+     "en oublier un"
+    ],
+    [
+     "Parler",
+     "12 minutes au plus",
+     "dire ce que c’est",
+     "se taire"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Почина́ймо!",
+     "Commençons !"
+    ],
+    [
+     "Я гото́вий.",
+     "Je suis prêt. (un homme)"
+    ],
+    [
+     "Я не зрозумі́в запита́ння.",
+     "Je n’ai pas compris la question. (un homme)"
+    ],
+    [
+     "Є дві причи́ни.",
+     "Il y a deux raisons."
+    ],
+    [
+     "Я так ду́маю, бо…",
+     "Je pense cela, parce que…"
+    ],
+    [
+     "Це все.",
+     "C’est tout."
+    ],
+    [
+     "запита́ння",
+     "question"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Écrire, 40 minutes"
+  },
+  {
+   "t": "texte",
+   "x": "Texte 1. Tu fêtes ton anniversaire. Écris à Ivan : invite-le, donne le jour et l’heure, explique où c’est, demande-lui d’apporter quelque chose. Texte 2. Sujet : un voyage que tu as aimé."
+  },
+  {
+   "t": "titre",
+   "x": "Parler, partie 3 : un exemple"
+  },
+  {
+   "t": "texte",
+   "x": "Écoute, puis ferme la leçon et donne ta propre réponse à la même question."
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Examinatrice",
+     "f",
+     "Де кра́ще жи́ти: у мі́сті чи в селі́?",
+     "Où vaut-il mieux vivre : en ville ou à la campagne ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Я ду́маю, що кра́ще жи́ти в мі́сті. Є дві причи́ни.",
+     "Je pense qu’il vaut mieux vivre en ville. Il y a deux raisons."
+    ],
+    [
+     "Examinatrice",
+     "f",
+     "Які́?",
+     "Lesquelles ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "У мі́сті є робо́та й університе́т. А ще я люблю́ кіно́ й теа́тр.",
+     "En ville, il y a du travail et l’université. Et puis j’aime le cinéma et le théâtre."
+    ],
+    [
+     "Examinatrice",
+     "f",
+     "А що вам не подо́бається в мі́сті?",
+     "Et qu’est-ce qui ne vous plaît pas en ville ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Там бага́то маши́н. Тому́ я ча́сто ї́жджу до бабу́сі в село́.",
+     "Il y a beaucoup de voitures. C’est pourquoi je vais souvent chez ma grand-mère, à la campagne."
+    ],
+    [
+     "Examinatrice",
+     "f",
+     "Що ви там ро́бите?",
+     "Que faites-vous là-bas ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Гуля́ю в лі́сі. А вве́чері ми ра́зом готу́ємо вече́рю.",
+     "Je me promène en forêt. Et le soir, nous préparons le dîner ensemble."
+    ],
+    [
+     "Examinatrice",
+     "f",
+     "Дя́кую! Це все.",
+     "Merci ! C’est tout."
+    ],
+    [
+     "Luc",
+     "m",
+     "Дя́кую вам! До поба́чення!",
+     "Merci à vous ! Au revoir !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Я гото́вий",
+    "Є дві причи́ни",
+    "Я не зрозумі́в запита́ння"
+   ]
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Après l’examen blanc, sépare les fautes d’ukrainien des questions mal lues. Reprends d’abord ce qui revient deux fois."
+  },
+  {
+   "t": "titre",
+   "x": "À voix haute"
+  },
+  {
+   "t": "texte",
+   "x": "L’appli ne t’entend pas : fais cette partie seul à voix haute, puis avec ton amie."
+  },
+  {
+   "t": "texte",
+   "x": "Partie 1 : réponds à chaque question, une minute au plus. Що ви ро́бите вра́нці? Яка́ ва́ша кварти́ра? Partie 2 : ouvre un magazine au hasard, décris une photo en six phrases, puis dis ce qu’elle te fait penser."
+  },
+  {
+   "t": "texte",
+   "x": "Partie 3 : Коли́ кра́ще вчи́тися, вра́нці чи вве́чері? Choisis, donne deux raisons et un exemple, puis demande à quelqu’un de te poser deux questions."
+  }
+ ],
+ "test": [
+  {
+   "t": "ecoute",
+   "q": "Écouter, 1. Quel temps fera-t-il demain ?",
+   "son": "Сього́дні со́нячно, плюс п’ятна́дцять гра́дусів. За́втра бу́де дощ і си́льний ві́тер.",
+   "r": [
+    "Pluie et vent fort",
+    "Soleil, quinze degrés",
+    "Pluie, quinze degrés",
+    "Soleil et vent fort"
+   ],
+   "e": "Сього́дні ouvre la première phrase, за́втра la seconde."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écouter, 2. Même bulletin. Combien de degrés aujourd’hui ?",
+   "son": "Сього́дні со́нячно, плюс п’ятна́дцять гра́дусів. За́втра бу́де дощ і си́льний ві́тер.",
+   "r": [
+    "Quinze",
+    "Cinq",
+    "Douze",
+    "Cinquante"
+   ],
+   "e": "П’ятна́дцять : 15. П’ятдеся́т : 50."
+  },
+  {
+   "t": "dictee",
+   "q": "Écouter, 3. Où est le rendez-vous ? Écris le lieu.",
+   "son": "Приві́т, це Іри́на! За́втра ми зустріча́ємося не в кафе́, а в музе́ї. Купи́, будь ла́ска, квитки́.",
+   "rep": [
+    "в музеї",
+    "у музеї",
+    "музей",
+    "музеї"
+   ],
+   "fr": "salut, c’est Iryna, demain on se retrouve non pas au café mais au musée, achète les billets, s’il te plaît",
+   "e": "Не в кафе́, а в музе́ї : le bon lieu suit а."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écouter, 4. Même message. Que te demande Iryna ?",
+   "son": "Приві́т, це Іри́на! За́втра ми зустріча́ємося не в кафе́, а в музе́ї. Купи́, будь ла́ска, квитки́.",
+   "r": [
+    "D’acheter les billets",
+    "De réserver une table",
+    "De l’attendre au café",
+    "De la rappeler demain"
+   ],
+   "e": "Купи́ : achète. Квитки́ : les billets."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écouter, 5. Quelle image va avec ce dialogue ?",
+   "son": "Мо́жна примі́ряти цю ку́ртку? — Так, будь ла́ска. Яки́й у вас ро́змір?",
+   "r": [
+    "Un magasin de vêtements",
+    "Un marché aux légumes",
+    "Un salon chez des amis",
+    "Une gare routière"
+   ],
+   "e": "Примі́ряти : essayer. Ро́змір : la taille."
+  },
+  {
+   "t": "dictee",
+   "q": "Écouter, 6. Fiche de voyage. Pour quelle date ? Écris le jour et le mois en lettres.",
+   "son": "До́брий день! Мені́, будь ла́ска, два квитки́ до Оде́си на дру́ге ли́пня.",
+   "rep": [
+    "друге липня",
+    "на друге липня",
+    "другого липня"
+   ],
+   "fr": "bonjour, deux billets pour Odesa pour le 2 juillet, s’il vous plaît",
+   "e": "Ли́пень : juillet. Два compte les billets, дру́ге donne la date."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écouter, 7. Où est le café ?",
+   "son": "На пло́щі є вели́кий собо́р. Навпро́ти теа́тр. Кафе́ між теа́тром і ба́нком.",
+   "r": [
+    "Entre le théâtre et la banque",
+    "En face du théâtre",
+    "Entre la cathédrale et la banque",
+    "Entre le théâtre et la cathédrale"
+   ],
+   "e": "Між + instrumental : між теа́тром і ба́нком."
+  },
+  {
+   "t": "choix",
+   "q": "Lire, 8. Ton amie cherche une chambre pas chère, près de l’université. Quelle annonce lui envoies-tu ?",
+   "r": [
+    "Кімна́та бі́ля університе́ту, де́шево.",
+    "Кімна́та бі́ля вокза́лу, де́шево.",
+    "Кварти́ра бі́ля університе́ту, до́рого.",
+    "Готе́ль бі́ля університе́ту, до́рого."
+   ],
+   "e": "Trois conditions : une chambre, le prix, le lieu."
+  },
+  {
+   "t": "choix",
+   "q": "Lire, 9. « (1) Марі́я живе́ в селі́ бі́ля Льво́ва. (2) Їй вісімдеся́т ро́ків, але́ вона́ щодня́ пи́ше в соцмере́жах. (3) Вона́ пи́ше, як готува́ти борщ і варе́ники. (4) Її́ чита́ють лю́ди з Украї́ни, По́льщі й Фра́нції. (5) Насту́пного ро́ку Марі́я хо́че написа́ти кни́гу. » Vrai ou faux : Maria a déjà écrit un livre.",
+   "r": [
+    "Faux, phrase 5",
+    "Vrai, phrase 5",
+    "Vrai, phrase 3",
+    "Faux, phrase 2"
+   ],
+   "e": "Хо́че написа́ти, насту́пного ро́ку : c’est un projet pour l’an prochain."
+  },
+  {
+   "t": "saisie",
+   "q": "Lire, 10. Même texte : « (1) Марі́я живе́ в селі́ бі́ля Льво́ва. (2) Їй вісімдеся́т ро́ків, але́ вона́ щодня́ пи́ше в соцмере́жах. (3) Вона́ пи́ше, як готува́ти борщ і варе́ники. (4) Її́ чита́ють лю́ди з Украї́ни, По́льщі й Фра́нції. (5) Насту́пного ро́ку Марі́я хо́че написа́ти кни́гу. » Quel âge a Maria ? Écris le nombre en lettres.",
+   "rep": [
+    "вісімдесят",
+    "вісімдесят років",
+    "їй вісімдесят років",
+    "80"
+   ],
+   "e": "Вісімдеся́т : 80. Вісімна́дцять serait 18."
+  },
+  {
+   "t": "choix",
+   "q": "Lire, 11. « Приві́т, Оле́но! Ви́бач, що до́вго не писа́в: у ме́не був грип. Тепе́р мені́ кра́ще, і в понеді́лок я йду на робо́ту. Мо́же, пі́демо в кіно́ у п’я́тницю? Чека́ю на ві́дповідь. Іва́н » Pourquoi Ivan n’a-t-il pas écrit plus tôt ?",
+   "r": [
+    "Il était malade",
+    "Il travaillait trop",
+    "Il était en voyage",
+    "Il attendait une réponse"
+   ],
+   "e": "Грип : la grippe. Мені́ кра́ще : je vais mieux."
+  },
+  {
+   "t": "saisie",
+   "q": "Lire, 12. Même lettre : « Приві́т, Оле́но! Ви́бач, що до́вго не писа́в: у ме́не був грип. Тепе́р мені́ кра́ще, і в понеді́лок я йду на робо́ту. Мо́же, пі́демо в кіно́ у п’я́тницю? Чека́ю на ві́дповідь. Іва́н » Quel jour Ivan propose-t-il d’aller au cinéma ?",
+   "rep": [
+    "у п’ятницю",
+    "в п’ятницю",
+    "п’ятниця",
+    "п’ятницю"
+   ],
+   "e": "Понеді́лок va avec le travail, п’я́тниця avec le cinéma."
+  },
+  {
+   "t": "saisie",
+   "q": "Écrire, 13. Tu as eu la grippe. Olena te demande : Як ти? Écris « Je vais déjà mieux. »",
+   "rep": [
+    "Мені вже краще",
+    "Я вже почуваюся краще",
+    "Я вже краще почуваюся",
+    "Я вже почуваюсь краще",
+    "Почуваюся вже краще",
+    "Мені вже ліпше",
+    "Мені уже краще",
+    "Вже мені краще",
+    "Мені краще вже"
+   ],
+   "e": "L’état se dit avec мені́. Кра́ще : mieux."
+  },
+  {
+   "t": "ordre",
+   "q": "Écrire, 14. Remets dans l’ordre : « J’écris pour t’inviter à mon anniversaire. »",
+   "rep": [
+    "Я пишу щоб запросити тебе на день народження",
+    "Я пишу щоб тебе запросити на день народження"
+   ],
+   "e": "Щоб + infinitif : le but. Запроси́ти на + accusatif."
+  },
+  {
+   "t": "saisie",
+   "q": "Écrire, 15. Conclus ton texte : « Je pense que c’est une bonne idée. »",
+   "rep": [
+    "Я думаю що це гарна ідея",
+    "Я думаю що це добра ідея",
+    "Я думаю що це хороша ідея",
+    "Я думаю що це чудова ідея",
+    "Я думаю це гарна ідея",
+    "Я думаю це добра ідея",
+    "Я думаю це хороша ідея",
+    "Я думаю це чудова ідея",
+    "Думаю що це гарна ідея",
+    "Думаю що це добра ідея",
+    "Думаю що це хороша ідея",
+    "Думаю що це чудова ідея",
+    "Думаю це гарна ідея",
+    "Думаю це добра ідея",
+    "Думаю це хороша ідея",
+    "Думаю це чудова ідея",
+    "Я вважаю що це гарна ідея",
+    "Я вважаю що це добра ідея",
+    "Я вважаю що це хороша ідея",
+    "Я вважаю що це чудова ідея",
+    "Я вважаю це гарна ідея",
+    "Я вважаю це добра ідея",
+    "Я вважаю це хороша ідея",
+    "Я вважаю це чудова ідея",
+    "Вважаю що це гарна ідея",
+    "Вважаю що це добра ідея",
+    "Вважаю що це хороша ідея",
+    "Вважаю що це чудова ідея",
+    "Вважаю це гарна ідея",
+    "Вважаю це добра ідея",
+    "Вважаю це хороша ідея",
+    "Вважаю це чудова ідея"
+   ],
+   "e": "Ду́маю, що : une virgule précède що."
+  },
+  {
+   "t": "choix",
+   "q": "Écrire, 16. Quelle phrase est juste dans un e-mail de Luc ?",
+   "r": [
+    "Я подарува́в Оле́ні кни́гу.",
+    "Я подарува́в Оле́ну кни́гу.",
+    "Я подарува́в Оле́ні кни́га.",
+    "Я подарува́ла Оле́ні кни́гу."
+   ],
+   "e": "À qui : Оле́ні, datif. Quoi : кни́гу, accusatif. Luc est un homme."
+  },
+  {
+   "t": "ecoute",
+   "q": "Parler, 17. Que demande l’examinatrice ?",
+   "son": "Куди́ ви хо́чете пої́хати насту́пного ро́ку?",
+   "r": [
+    "Où tu veux aller l’an prochain",
+    "Où tu es allé l’an dernier",
+    "Où tu veux vivre l’an prochain",
+    "Quand tu veux partir en voyage"
+   ],
+   "e": "Насту́пного ро́ку : l’an prochain. Мину́лого ро́ку : l’an dernier."
+  },
+  {
+   "t": "saisie",
+   "q": "Parler, 18. Réponds : « Je veux aller à la mer avec des amis. »",
+   "rep": [
+    "Я хочу поїхати на море з друзями",
+    "Я хочу поїхати на море із друзями",
+    "Я хочу поїхати до моря з друзями",
+    "Я хочу поїхати до моря із друзями",
+    "Я хочу їхати на море з друзями",
+    "Я хочу їхати на море із друзями",
+    "Я хочу їхати до моря з друзями",
+    "Я хочу їхати до моря із друзями",
+    "Я хочу на море з друзями",
+    "Я хочу на море із друзями",
+    "Я хочу до моря з друзями",
+    "Я хочу до моря із друзями",
+    "хочу поїхати на море з друзями",
+    "хочу поїхати на море із друзями",
+    "хочу поїхати до моря з друзями",
+    "хочу поїхати до моря із друзями",
+    "хочу їхати на море з друзями",
+    "хочу їхати на море із друзями",
+    "хочу їхати до моря з друзями",
+    "хочу їхати до моря із друзями",
+    "хочу на море з друзями",
+    "хочу на море із друзями",
+    "хочу до моря з друзями",
+    "хочу до моря із друзями",
+    "Я хочу поїхати з друзями на море",
+    "Я хочу поїхати з друзями до моря",
+    "Я хочу поїхати із друзями на море",
+    "Я хочу поїхати із друзями до моря",
+    "хочу поїхати з друзями на море",
+    "хочу поїхати з друзями до моря",
+    "хочу поїхати із друзями на море",
+    "хочу поїхати із друзями до моря",
+    "Я хочу з друзями поїхати на море",
+    "Я хочу із друзями поїхати на море"
+   ],
+   "e": "Пої́хати на мо́ре, puis з дру́зями : instrumental pluriel."
+  },
+  {
+   "t": "saisie",
+   "q": "Parler, 19. Tu es un homme. Écris « Je n’ai pas compris la question. »",
+   "rep": [
+    "Я не зрозумів запитання",
+    "Я не зрозумів питання",
+    "не зрозумів запитання",
+    "не зрозумів питання",
+    "Я запитання не зрозумів",
+    "Я питання не зрозумів",
+    "Я не зрозумів вашого запитання",
+    "Я не зрозумів ваше запитання"
+   ],
+   "e": "Une fois, sans résultat : не зрозумі́в, perfectif."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Повторі́ть, будь ла́ска, запита́ння.",
+   "rep": [
+    "Повторіть будь ласка запитання"
+   ],
+   "fr": "répétez la question, s’il vous plaît",
+   "e": "Повторі́ть, avec -іть : tu vouvoies l’examinatrice."
+  }
+ ],
+ "date": "2026-07-08",
+ "version": 1
+}

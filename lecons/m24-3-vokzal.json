@@ -1,0 +1,341 @@
+{
+ "id": "m24-3-vokzal",
+ "module": "24. Voyager",
+ "titre": "À la gare : billet, quai, horaire",
+ "but": "Acheter un billet et trouver son train.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "decoupe",
+   "fr": "Un billet pour Lviv, s’il vous plaît.",
+   "l": [
+    [
+     "Оди́н",
+     "un"
+    ],
+    [
+     "квито́к",
+     "billet"
+    ],
+    [
+     "до",
+     "jusqu’à"
+    ],
+    [
+     "Льво́ва,",
+     "Lviv"
+    ],
+    [
+     "будь ла́ска",
+     "s’il vous plaît"
+    ]
+   ],
+   "son": "Оди́н квито́к до Льво́ва, будь ла́ска."
+  },
+  {
+   "t": "texte",
+   "x": "Квито́к до + la ville au génitif. Quand tu nommes le transport, c’est квито́к на + accusatif : квито́к на по́тяг, un billet de train."
+  },
+  {
+   "t": "texte",
+   "x": "Sur l’horaire, le ро́зклад, deux colonnes comptent."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "По́тяг",
+    "Відпра́влення",
+    "Прибуття́",
+    "Ко́лія"
+   ],
+   "l": [
+    [
+     "Ки́їв – Львів",
+     "07:20",
+     "13:05",
+     "4"
+    ],
+    [
+     "Ки́їв – Оде́са",
+     "21:40",
+     "06:30",
+     "2"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "відпра́влення",
+     "départ"
+    ],
+    [
+     "прибуття́",
+     "arrivée"
+    ],
+    [
+     "платфо́рма",
+     "quai"
+    ],
+    [
+     "ко́лія",
+     "voie"
+    ],
+    [
+     "ваго́н",
+     "voiture, wagon"
+    ],
+    [
+     "мі́сце",
+     "place"
+    ],
+    [
+     "переса́дка",
+     "correspondance"
+    ],
+    [
+     "бага́ж",
+     "bagages"
+    ],
+    [
+     "валі́за",
+     "valise"
+    ],
+    [
+     "на вокза́лі",
+     "à la gare"
+    ],
+    [
+     "на автовокза́лі",
+     "à la gare routière"
+    ],
+    [
+     "в аеропорту́",
+     "à l’aéroport"
+    ],
+    [
+     "О котрі́й відправля́ється по́тяг?",
+     "À quelle heure part le train ?"
+    ],
+    [
+     "З яко́ї ко́лії?",
+     "De quelle voie ?"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Le train a deux noms, по́тяг et по́їзд. Même sens : n’en cherche pas un second sur le quai. En revanche, ваго́н et мі́сце sont deux numéros différents du billet."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Dans прийти́, приї́хати, прибуття́, при- veut dire qu’on arrive. L’autre colonne est donc le départ."
+  },
+  {
+   "t": "culture",
+   "titre": "Deux classes de nuit",
+   "x": "Купе́ : compartiment fermé, le plus souvent à quatre couchettes. Плацка́рт : voiture ouverte, moins chère."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "До́брий день! Оди́н квито́к до Льво́ва, будь ла́ска.",
+     "Bonjour ! Un billet pour Lviv, s’il vous plaît."
+    ],
+    [
+     "Caissière",
+     "f",
+     "На сього́дні?",
+     "Pour aujourd’hui ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ні, на за́втра. О котрі́й відправля́ється по́тяг?",
+     "Non, pour demain. À quelle heure part le train ?"
+    ],
+    [
+     "Caissière",
+     "f",
+     "О сьо́мій два́дцять.",
+     "À sept heures vingt."
+    ],
+    [
+     "Luc",
+     "m",
+     "Це без переса́дки?",
+     "C’est sans correspondance ?"
+    ],
+    [
+     "Caissière",
+     "f",
+     "Так. Ваго́н шо́стий, мі́сце двана́дцяте.",
+     "Oui. Voiture six, place douze."
+    ],
+    [
+     "Luc",
+     "m",
+     "А з яко́ї ко́лії?",
+     "Et de quelle voie ?"
+    ],
+    [
+     "Caissière",
+     "f",
+     "З четве́ртої. Щасли́вої доро́ги!",
+     "De la quatre. Bon voyage !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Оди́н квито́к до Льво́ва",
+    "Відпра́влення о сьо́мій"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Ton amie arrive en train. Quelle colonne de l’horaire lis-tu ?",
+   "r": [
+    "Прибуття́",
+    "Відпра́влення",
+    "Переса́дка",
+    "Бага́ж"
+   ],
+   "e": "При- : l’arrivée."
+  },
+  {
+   "t": "saisie",
+   "q": "Au guichet, écris « Un billet pour Kyiv ».",
+   "rep": [
+    "Один квиток до Києва",
+    "Квиток до Києва",
+    "Один квиток до Києва будь ласка",
+    "Квиток до Києва будь ласка"
+   ],
+   "e": "До + génitif : Ки́їв, до Ки́єва."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : Ось мій квито́к ___ Льво́ва.",
+   "r": [
+    "до",
+    "на",
+    "в",
+    "бі́ля"
+   ],
+   "e": "Льво́ва est au génitif, et le billet mène jusqu’à la ville : до."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "По́тяг відправля́ється о дев’я́тій.",
+   "r": [
+    "Le train part à neuf heures.",
+    "Le train arrive à neuf heures.",
+    "Le train part à dix heures.",
+    "Le train part à sept heures."
+   ],
+   "e": "Відправля́ється a la même racine que відпра́влення."
+  },
+  {
+   "t": "choix",
+   "q": "Tu demandes au guichet : З яко́ї ко́лії? Que veux-tu savoir ?",
+   "r": [
+    "la voie",
+    "l’heure",
+    "le prix",
+    "le numéro de place"
+   ],
+   "e": "Ко́лія : la voie."
+  },
+  {
+   "t": "saisie",
+   "q": "Le train est direct. Complète : Це по́тяг ___ переса́дки.",
+   "rep": [
+    "без"
+   ],
+   "e": "Без + génitif : sans correspondance."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « À quelle heure part le train ? »",
+   "rep": [
+    "О котрій відправляється потяг",
+    "О котрій потяг відправляється"
+   ],
+   "e": "О котрі́й, comme pour tout rendez-vous."
+  },
+  {
+   "t": "choix",
+   "q": "Ton billet indique : ваго́н 6, мі́сце 12. Le contrôleur demande : Яке́ у вас мі́сце?",
+   "r": [
+    "Двана́дцяте.",
+    "Шо́сте.",
+    "Двана́дцята.",
+    "Двана́дцятий."
+   ],
+   "e": "La place est le 12, et мі́сце est neutre : -е."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris l’autre nom du train : по́тяг ou ___",
+   "rep": [
+    "поїзд"
+   ],
+   "e": "Les deux mots ont le même sens."
+  },
+  {
+   "t": "choix",
+   "q": "« Je suis à l’aéroport. »",
+   "r": [
+    "Я в аеропорту́.",
+    "Я в аеропо́рт.",
+    "Я на аеропорту́.",
+    "Я до аеропо́рту."
+   ],
+   "e": "Position : в + locatif, ici en -у́."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète pour dire « un billet de train » : квито́к ___ по́тяг",
+   "rep": [
+    "на"
+   ],
+   "e": "Ville : до. Transport : на."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Де моя́ валі́за?",
+   "rep": [
+    "Де моя валіза"
+   ],
+   "fr": "où est ma valise ?",
+   "e": "Валі́за s’écrit avec і, comme « i » en français."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "відправлення",
+   "fr": "départ",
+   "e": "Deux н à la fin, comme dans поба́чення."
+  }
+ ],
+ "date": "2026-06-10",
+ "version": 1
+}

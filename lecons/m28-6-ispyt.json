@@ -1,0 +1,320 @@
+{
+ "id": "m28-6-ispyt",
+ "module": "28. Préparer l’examen A2",
+ "titre": "Examen blanc complet",
+ "but": "Passer les quatre épreuves d’affilée, sans aide.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "Mode d’emploi"
+  },
+  {
+   "t": "texte",
+   "x": "Ici, l’écoute et la lecture sont dans le test, en version courte. L’écrit se fait sur papier et l’oral à voix haute. Prévois un chronomètre, une feuille, et range tes leçons."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Épreuve",
+    "Durée réelle",
+    "Ici"
+   ],
+   "l": [
+    [
+     "Écouter",
+     "30 minutes",
+     "questions 1 à 7 du test, deux écoutes chacune"
+    ],
+    [
+     "Lire",
+     "40 minutes",
+     "questions 8 à 12 du test"
+    ],
+    [
+     "Écrire",
+     "40 minutes",
+     "les deux textes ci-dessous, puis la question 13"
+    ],
+    [
+     "Parler",
+     "12 minutes au plus",
+     "les trois parties ci-dessous, 12 minutes"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Te corriger en cours d’épreuve casse ton temps. Tu doutes ? Note un point dans la marge, avance, puis reviens s’il reste des minutes."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Chronomètre, sans aide, jusqu’au bout. Ensuite seulement, note chaque erreur avec le numéro du module à reprendre."
+  },
+  {
+   "t": "titre",
+   "x": "Écrire"
+  },
+  {
+   "t": "texte",
+   "x": "Texte 1. Tu as trouvé un appartement à Lviv. Écris à Oksana : dis où il est, décris une pièce, invite-la, demande-lui ce qu’elle aime manger."
+  },
+  {
+   "t": "texte",
+   "x": "Texte 2. Sujet : les fêtes dans ta famille."
+  },
+  {
+   "t": "titre",
+   "x": "Parler"
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Як ви відпочива́єте?",
+     "Partie 1 : comment vous reposez-vous ?"
+    ],
+    [
+     "Що ви роби́ли вчо́ра?",
+     "Partie 1 : qu’avez-vous fait hier ?"
+    ],
+    [
+     "Куди́ ви хо́чете пої́хати?",
+     "Partie 1 : où voulez-vous aller ?"
+    ],
+    [
+     "Що ви ба́чите на фо́то?",
+     "Partie 2 : que voyez-vous sur la photo ? (prends une photo de ton téléphone)"
+    ],
+    [
+     "Що ви ду́маєте про це фо́то?",
+     "Partie 2 : que pensez-vous de cette photo ?"
+    ],
+    [
+     "Як кра́ще подорожува́ти: по́тягом чи маши́ною?",
+     "Partie 3 : comment vaut-il mieux voyager, en train ou en voiture ?"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Texte 1, une réponse possible"
+  },
+  {
+   "t": "texte",
+   "x": "À lire après avoir écrit le tien. Compte les points traités."
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Ouverture",
+     "m",
+     "Приві́т, Окса́но! У ме́не га́рна новина́: я знайшо́в кварти́ру!",
+     "Salut, Oksana ! J’ai une bonne nouvelle : j’ai trouvé un appartement !"
+    ],
+    [
+     "Point 1",
+     "m",
+     "Вона́ в це́нтрі Льво́ва, навпро́ти па́рку.",
+     "Il est dans le centre de Lviv, en face d’un parc."
+    ],
+    [
+     "Point 2",
+     "m",
+     "Кімна́та вели́ка й сві́тла, а бі́ля вікна́ стіл і дива́н.",
+     "La pièce est grande et claire, et près de la fenêtre il y a une table et un canapé."
+    ],
+    [
+     "Point 3",
+     "m",
+     "Прихо́дь до ме́не в субо́ту о шо́стій!",
+     "Viens chez moi samedi à six heures !"
+    ],
+    [
+     "Point 4",
+     "m",
+     "Що ти лю́биш ї́сти? Я хо́чу приготува́ти вече́рю.",
+     "Qu’aimes-tu manger ? Je veux préparer un dîner."
+    ],
+    [
+     "Fin",
+     "m",
+     "До зу́стрічі! Обійма́ю, Люк",
+     "À bientôt ! Je t’embrasse, Luc"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "У ме́не га́рна новина́!",
+    "До зу́стрічі!"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "ecoute",
+   "q": "Écouter, 1. Dans combien de temps le magasin ferme-t-il ?",
+   "son": "Ува́га! Магази́н зачиня́ється че́рез два́дцять хвили́н.",
+   "r": [
+    "Dans vingt minutes",
+    "Dans dix minutes",
+    "Dans douze minutes",
+    "À vingt heures"
+   ],
+   "e": "Че́рез + durée : dans. Хвили́н : des minutes, pas des heures."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écouter, 2. À quelle heure arrive le train d’Oksana ?",
+   "son": "Приві́т, це Окса́на! Мій по́тяг прибува́є не о п’я́тій, а о шо́стій. Чека́й на ме́не бі́ля ка́си.",
+   "r": [
+    "À six heures",
+    "À cinq heures",
+    "À sept heures",
+    "À neuf heures"
+   ],
+   "e": "Не о п’я́тій, а о шо́стій : la bonne heure suit а."
+  },
+  {
+   "t": "dictee",
+   "q": "Écouter, 3. Même message. Où dois-tu l’attendre ? Écris deux mots.",
+   "son": "Приві́т, це Окса́на! Мій по́тяг прибува́є не о п’я́тій, а о шо́стій. Чека́й на ме́не бі́ля ка́си.",
+   "rep": [
+    "біля каси",
+    "каса",
+    "каси"
+   ],
+   "fr": "salut, c’est Oksana, mon train n’arrive pas à cinq heures mais à six, attends-moi près de la caisse",
+   "e": "Бі́ля + génitif : бі́ля ка́си."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écouter, 4. Quelle image va avec ce dialogue ?",
+   "son": "Що вас турбу́є? — У ме́не ка́шель, і боли́ть го́рло. — Ось реце́пт.",
+   "r": [
+    "Un cabinet médical",
+    "Une salle de classe",
+    "Une cuisine",
+    "Une agence de voyages"
+   ],
+   "e": "Ка́шель, го́рло, реце́пт : trois indices de santé."
+  },
+  {
+   "t": "dictee",
+   "q": "Écouter, 5. Fiche de rendez-vous. Quel jour ? Écris un mot.",
+   "son": "До́брий день! Мені́ тре́ба до лі́каря, але́ не в се́реду, а в четве́р. Моє́ прі́звище Ковале́нко.",
+   "rep": [
+    "четвер",
+    "у четвер",
+    "в четвер"
+   ],
+   "fr": "bonjour, je dois voir le médecin, pas mercredi mais jeudi, mon nom est Kovalenko",
+   "e": "Середа́ est écartée par не. Четве́р vient après а."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écouter, 6. Où est l’armoire ?",
+   "son": "Це моя́ кімна́та. Ліво́руч лі́жко, право́руч стіл. Над столо́м ка́рта Украї́ни. Ша́фа між лі́жком і вікно́м.",
+   "r": [
+    "Entre le lit et la fenêtre",
+    "Entre le lit et la table",
+    "À droite de la table",
+    "Sous la fenêtre"
+   ],
+   "e": "Між + instrumental : між лі́жком і вікно́м."
+  },
+  {
+   "t": "dictee",
+   "q": "Écouter, 7. Même description. Qu’y a-t-il au-dessus de la table ?",
+   "son": "Це моя́ кімна́та. Ліво́руч лі́жко, право́руч стіл. Над столо́м ка́рта Украї́ни. Ша́фа між лі́жком і вікно́м.",
+   "rep": [
+    "карта України",
+    "карта"
+   ],
+   "fr": "c’est ma chambre, à gauche le lit, à droite la table, au-dessus de la table une carte de l’Ukraine, l’armoire est entre le lit et la fenêtre",
+   "e": "Над столо́м : au-dessus de la table."
+  },
+  {
+   "t": "choix",
+   "q": "Lire, 8. Tu veux aller au cinéma samedi soir. Quelle annonce choisis-tu ?",
+   "r": [
+    "Фільм у субо́ту о сьо́мій ве́чора.",
+    "Фільм у субо́ту о деся́тій ра́нку.",
+    "Конце́рт у субо́ту о сьо́мій ве́чора.",
+    "Фільм у неді́лю о сьо́мій ве́чора."
+   ],
+   "e": "Trois conditions : un film, le samedi, le soir."
+  },
+  {
+   "t": "choix",
+   "q": "Lire, 9. « (1) Андрі́й живе́ в Ха́ркові й працю́є в бібліоте́ці. (2) Щодня́ він ї́здить на робо́ту трамва́єм. (3) А вве́чері вчить діте́й гра́ти на гіта́рі. (4) За це він не бере́ гро́шей. (5) У че́рвні ді́ти гра́ли в па́рку, і прийшло́ бага́то люде́й. » Vrai ou faux : les cours de guitare sont payants.",
+   "r": [
+    "Faux, phrase 4",
+    "Vrai, phrase 4",
+    "Faux, phrase 3",
+    "Vrai, phrase 5"
+   ],
+   "e": "Не бере́ гро́шей : il ne prend pas d’argent."
+  },
+  {
+   "t": "saisie",
+   "q": "Lire, 10. Même texte : « (1) Андрі́й живе́ в Ха́ркові й працю́є в бібліоте́ці. (2) Щодня́ він ї́здить на робо́ту трамва́єм. (3) А вве́чері вчить діте́й гра́ти на гіта́рі. (4) За це він не бере́ гро́шей. (5) У че́рвні ді́ти гра́ли в па́рку, і прийшло́ бага́то люде́й. » Comment Andriy va-t-il au travail ? Écris un mot.",
+   "rep": [
+    "трамваєм",
+    "трамвай",
+    "на трамваї",
+    "їздить трамваєм",
+    "він їздить трамваєм"
+   ],
+   "e": "Le moyen de transport est à l’instrumental : трамва́єм."
+  },
+  {
+   "t": "choix",
+   "q": "Lire, 11. « Приві́т, Лю́ку! Дя́кую за листі́вку! У субо́ту в нас свя́то: мій брат став лі́карем. Прихо́дь до нас о п’я́тій! Ті́льки не купу́й торт, бо ма́ма вже купи́ла. Обійма́ю! Іри́на » Pourquoi Iryna écrit-elle ?",
+   "r": [
+    "Pour inviter Luc",
+    "Pour s’excuser",
+    "Pour demander un gâteau",
+    "Pour raconter un voyage"
+   ],
+   "e": "Прихо́дь до нас : viens chez nous."
+  },
+  {
+   "t": "saisie",
+   "q": "Lire, 12. Même lettre : « Приві́т, Лю́ку! Дя́кую за листі́вку! У субо́ту в нас свя́то: мій брат став лі́карем. Прихо́дь до нас о п’я́тій! Ті́льки не купу́й торт, бо ма́ма вже купи́ла. Обійма́ю! Іри́на » Quel est le métier du frère ? Écris un mot.",
+   "rep": [
+    "лікар",
+    "лікарем"
+   ],
+   "e": "Став лі́карем : il est devenu médecin."
+  },
+  {
+   "t": "saisie",
+   "q": "Écrire, 13. Réponds à Iryna. Commence par « Merci pour ta lettre ! »",
+   "rep": [
+    "Дякую за лист",
+    "Дякую за твій лист",
+    "Дякую за листа",
+    "Дякую за твого листа",
+    "Дуже дякую за лист",
+    "Дуже дякую за твій лист",
+    "Дуже дякую за листа",
+    "Дуже дякую за твого листа",
+    "Щиро дякую за лист",
+    "Щиро дякую за твій лист",
+    "Щиро дякую за листа",
+    "Щиро дякую за твого листа",
+    "Дякую тобі за лист",
+    "Дякую тобі за твій лист",
+    "Дякую тобі за листа",
+    "Дякую тобі за твого листа"
+   ],
+   "e": "Дя́кую за + accusatif : лист."
+  }
+ ],
+ "date": "2026-07-07",
+ "version": 1
+}

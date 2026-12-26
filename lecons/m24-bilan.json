@@ -1,0 +1,378 @@
+{
+ "id": "m24-bilan",
+ "module": "24. Voyager",
+ "titre": "Bilan du module",
+ "but": "Organiser un voyage à Kyiv, du billet à la visite.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La fiche du module"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "",
+    "À pied",
+    "En véhicule",
+    "En avion"
+   ],
+   "l": [
+    [
+     "en route, prévu",
+     "іти́",
+     "ї́хати",
+     "леті́ти"
+    ],
+    [
+     "souvent, aller-retour",
+     "ходи́ти",
+     "ї́здити",
+     "літа́ти"
+    ],
+    [
+     "partir",
+     "піти́",
+     "пої́хати",
+     "полеті́ти"
+    ],
+    [
+     "arriver",
+     "прийти́",
+     "приї́хати",
+     "прилеті́ти"
+    ]
+   ]
+  },
+  {
+   "t": "frise",
+   "l": [
+    [
+     "Le billet",
+     "оди́н квито́к до Ки́єва",
+     "un billet pour Kyiv"
+    ],
+    [
+     "La frontière",
+     "Я ї́ду в Украї́ну.",
+     "Je vais en Ukraine."
+    ],
+    [
+     "L’hôtel",
+     "бронюва́ння на три но́чі",
+     "une réservation pour trois nuits"
+    ],
+    [
+     "La visite",
+     "відві́дати музе́й",
+     "visiter un musée"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Коли́ ти приї́деш?",
+     "Quand arrives-tu ?"
+    ],
+    [
+     "Я приї́ду в п’я́тницю.",
+     "J’arriverai vendredi."
+    ],
+    [
+     "О котрі́й прибува́є по́тяг?",
+     "À quelle heure arrive le train ?"
+    ],
+    [
+     "Я прийду́ на вокза́л.",
+     "Je viendrai à la gare."
+    ],
+    [
+     "Я забронюва́в но́мер.",
+     "J’ai réservé une chambre. (un homme parle)"
+    ],
+    [
+     "Я забронюва́ла но́мер.",
+     "J’ai réservé une chambre. (une femme parle)"
+    ],
+    [
+     "Що ти хо́чеш відві́дати?",
+     "Que veux-tu visiter ?"
+    ],
+    [
+     "Щасли́вої доро́ги!",
+     "Bon voyage !"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Коли́ ти приї́деш до Ки́єва?",
+     "Quand arrives-tu à Kyiv ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "У п’я́тницю. Споча́тку лечу́ до По́льщі, а по́тім ї́ду по́тягом.",
+     "Vendredi. D’abord je prends l’avion pour la Pologne, puis le train."
+    ],
+    [
+     "Olena",
+     "f",
+     "О котрі́й прибува́є по́тяг?",
+     "À quelle heure arrive le train ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "О во́сьмій ра́нку. Ваго́н п’я́тий.",
+     "À huit heures du matin. Voiture cinq."
+    ],
+    [
+     "Olena",
+     "f",
+     "Чудо́во! Я прийду́ на вокза́л.",
+     "Super ! Je viendrai à la gare."
+    ],
+    [
+     "Luc",
+     "m",
+     "Дя́кую! Я вже забронюва́в но́мер на три но́чі.",
+     "Merci ! J’ai déjà réservé une chambre pour trois nuits."
+    ],
+    [
+     "Olena",
+     "f",
+     "До́бре. А що ти хо́чеш відві́дати?",
+     "Bien. Et que veux-tu visiter ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Софі́йський собо́р і музе́й. Ти ча́сто хо́диш у музе́ї?",
+     "La cathédrale Sainte-Sophie et un musée. Tu vas souvent au musée ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Так, щомі́сяця. А вве́чері пі́демо в кафе́!",
+     "Oui, chaque mois. Et le soir, on ira au café !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Я приї́ду в п’я́тницю",
+    "Щасли́вої доро́ги!"
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À voix haute"
+  },
+  {
+   "t": "texte",
+   "x": "L’appli ne t’entend pas : fais cette partie seul à voix haute, puis avec ton amie."
+  },
+  {
+   "t": "texte",
+   "x": "Raconte ton voyage à Kyiv en une minute : quand tu pars, comment, à quelle heure le train arrive, où tu dors, ce que tu visites."
+  },
+  {
+   "t": "texte",
+   "x": "Joue la scène de l’hôtel : réservation, nom, prénom, heure du petit-déjeuner, clé."
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Tu es dans le train pour Kyiv. Ton amie demande : Де ти?",
+   "r": [
+    "Я ї́ду до Ки́єва.",
+    "Я ї́жджу до Ки́єва.",
+    "Я йду до Ки́єва.",
+    "Я ви́їхав з Ки́єва."
+   ],
+   "e": "En route, en véhicule, un seul trajet : ї́ду."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Мій та́то щоти́жня ___ до Льво́ва маши́ною. (ї́хати / ї́здити)",
+   "rep": [
+    "їздить"
+   ],
+   "e": "Chaque semaine : habitude."
+  },
+  {
+   "t": "saisie",
+   "q": "Au guichet, écris « Un billet pour Odesa ».",
+   "rep": [
+    "Один квиток до Одеси",
+    "Квиток до Одеси",
+    "Один квиток до Одеси будь ласка",
+    "Квиток до Одеси будь ласка"
+   ],
+   "e": "До + génitif : Оде́са, до Оде́си."
+  },
+  {
+   "t": "choix",
+   "q": "Quelle colonne te dit quand ton train quitte la gare ?",
+   "r": [
+    "Відпра́влення",
+    "Прибуття́",
+    "Переса́дка",
+    "Платфо́рма"
+   ],
+   "e": "Відпра́влення : le départ."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Я прийду́ на вокза́л.",
+   "r": [
+    "Je viendrai à la gare.",
+    "Je suis parti de la gare.",
+    "Je vais souvent à la gare.",
+    "Je suis à la gare."
+   ],
+   "e": "Прийду́ : futur de прийти́, venir."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au passé : Оле́на ___ з до́му о сьо́мій. (ви́йти)",
+   "rep": [
+    "вийшла"
+   ],
+   "e": "Une femme : ви́йшла."
+  },
+  {
+   "t": "choix",
+   "q": "Luc Martin remplit la fiche. Que met-il à la ligne « Ім’я́ » ?",
+   "r": [
+    "Люк",
+    "Марте́н",
+    "Фра́нція",
+    "францу́з"
+   ],
+   "e": "Ім’я́ : le prénom."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « J’ai une réservation pour trois nuits. »",
+   "rep": [
+    "У мене бронювання на три ночі",
+    "На три ночі у мене бронювання",
+    "Бронювання у мене на три ночі"
+   ],
+   "e": "На + durée prévue."
+  },
+  {
+   "t": "choix",
+   "q": "« Olena vient d’Ukraine. »",
+   "r": [
+    "Оле́на з Украї́ни.",
+    "Оле́на в Украї́ні.",
+    "Оле́на з Украї́на.",
+    "Оле́на на Украї́ні."
+   ],
+   "e": "Origine : з + génitif en -и."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Моя́ сестра́ живе́ в ___ . (Аме́рика)",
+   "rep": [
+    "Америці",
+    "в Америці"
+   ],
+   "e": "К devient ц devant -і."
+  },
+  {
+   "t": "choix",
+   "q": "Luc est rentré et raconte sa soirée : « Я ___ у кіно́. »",
+   "r": [
+    "ходи́в",
+    "пішо́в",
+    "піду́",
+    "йду"
+   ],
+   "e": "Aller et retour : ходи́в. Пішо́в dirait qu’il n’est pas revenu."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au passé : Іва́на нема́є, він ___ на робо́ту пі́шки. (піти́ / прийти́)",
+   "rep": [
+    "пішов"
+   ],
+   "e": "Il n’est plus là : по-, à pied."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Ми хо́чемо відві́дати ___ . (бабу́ся)",
+   "rep": [
+    "бабусю"
+   ],
+   "e": "Complément direct : accusatif, sans préposition."
+  },
+  {
+   "t": "choix",
+   "q": "« Elle prend l’avion chaque mois. »",
+   "r": [
+    "Вона́ щомі́сяця літа́є.",
+    "Вона́ щомі́сяця лети́ть.",
+    "Вона́ щомі́сяця літа́ють.",
+    "Вона́ щомі́сяця хо́дить."
+   ],
+   "e": "Щомі́сяця : habitude. En avion : літа́ти."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "О котрі́й прибува́є по́тяг?",
+   "rep": [
+    "О котрій прибуває потяг"
+   ],
+   "fr": "à quelle heure arrive le train ?",
+   "e": "Прибува́є : при-, comme прибуття́."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Ми вже в ___ . (аеропо́рт)",
+   "rep": [
+    "аеропорту",
+    "в аеропорту"
+   ],
+   "e": "Position : locatif en -у́."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "аеропорт",
+   "fr": "aéroport",
+   "e": "Quatre voyelles : а, е, о, о."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "Я ї́ду до Ки́єва.",
+   "r": [
+    "Я їду до Києва.",
+    "Я їжджу до Києва.",
+    "Я йду до Києва.",
+    "Я їду до Харкова."
+   ],
+   "cursif": true,
+   "e": "Ї́ду : un ї avec ses deux points, puis д et у."
+  }
+ ],
+ "date": "2026-06-14",
+ "version": 1
+}

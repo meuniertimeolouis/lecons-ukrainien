@@ -1,0 +1,309 @@
+{
+ "id": "m22-4-na-zhal",
+ "module": "22. Demander et inviter",
+ "titre": "Accepter, refuser, déplacer",
+ "but": "Répondre à une invitation sans vexer.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "arbre",
+   "q": "On t’invite. Que réponds-tu ?",
+   "l": [
+    [
+     "Oui",
+     "Із задово́ленням!",
+     "avec plaisir"
+    ],
+    [
+     "Non",
+     "На жаль, не мо́жу.",
+     "malheureusement, je ne peux pas"
+    ],
+    [
+     "Un autre jour",
+     "Мо́же, за́втра?",
+     "demain, peut-être ?"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Un refus poli tient en trois temps."
+  },
+  {
+   "t": "frise",
+   "l": [
+    [
+     "Le regret",
+     "На жаль, не мо́жу.",
+     "Malheureusement, je ne peux pas."
+    ],
+    [
+     "La raison",
+     "У субо́ту я за́йнятий.",
+     "Samedi, je suis pris."
+    ],
+    [
+     "L’autre date",
+     "Мо́же, в неді́лю?",
+     "Dimanche, peut-être ?"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "За́йнятий (pris) et ві́льний (libre) s’accordent : Luc est за́йнятий, Olena est за́йнята. Pour déplacer : перенести́ зу́стріч на + accusatif."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Із задово́ленням!",
+     "Avec plaisir !"
+    ],
+    [
+     "Домо́вилися!",
+     "Entendu !"
+    ],
+    [
+     "На жаль, не мо́жу.",
+     "Malheureusement, je ne peux pas."
+    ],
+    [
+     "Я за́йнята.",
+     "Je suis prise."
+    ],
+    [
+     "Дя́кую за запро́шення.",
+     "Merci pour l’invitation."
+    ],
+    [
+     "І́ншим ра́зом!",
+     "Une autre fois !"
+    ],
+    [
+     "Мо́жемо перенести́ зу́стріч?",
+     "On peut déplacer le rendez-vous ?"
+    ],
+    [
+     "Вона́ пого́дилася.",
+     "Elle a accepté. (пого́дитися)"
+    ],
+    [
+     "Він відмо́вився.",
+     "Il a refusé. (відмо́витися)"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Ні tout seul est correct, mais sec : ton amie croira que tu ne veux pas la voir. Commence par Дя́кую ou На жаль, et propose une autre date."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Compte sur trois doigts : regret, raison, autre date. На жаль, не мо́жу. Я за́йнятий. Мо́же, за́втра?"
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Оле́но, запро́шую тебе́ на конце́рт у п’я́тницю!",
+     "Olena, je t’invite à un concert vendredi !"
+    ],
+    [
+     "Olena",
+     "f",
+     "Дя́кую за запро́шення! На жаль, у п’я́тницю я за́йнята.",
+     "Merci pour l’invitation ! Malheureusement, je suis prise vendredi."
+    ],
+    [
+     "Luc",
+     "m",
+     "А в субо́ту ти ві́льна?",
+     "Et samedi, tu es libre ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Так, у субо́ту ві́льна.",
+     "Oui, samedi, je suis libre."
+    ],
+    [
+     "Luc",
+     "m",
+     "Тоді́ ході́мо на ви́ставку!",
+     "Alors allons à l’exposition !"
+    ],
+    [
+     "Olena",
+     "f",
+     "Із задово́ленням! О котрі́й?",
+     "Avec plaisir ! À quelle heure ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "О тре́тій, бі́ля музе́ю.",
+     "À trois heures, près du musée."
+    ],
+    [
+     "Olena",
+     "f",
+     "Домо́вилися!",
+     "Entendu !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Із задово́ленням!",
+    "На жаль, не мо́жу",
+    "Дя́кую за запро́шення"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Olena t’invite au cinéma et tu en as très envie.",
+   "r": [
+    "Із задово́ленням!",
+    "І́ншим ра́зом!",
+    "Нема́ за що!",
+    "На жаль, не мо́жу."
+   ],
+   "e": "Avec plaisir : із задово́ленням."
+  },
+  {
+   "t": "choix",
+   "q": "Olena t’invite samedi, tu es pris. Quelle réponse est polie ?",
+   "r": [
+    "На жаль, не мо́жу. Мо́же, в неді́лю?",
+    "Ні, не хо́чу. Я йду в кіно́ з Іва́ном.",
+    "Ні, в субо́ту не мо́жу. Бува́й!",
+    "Із задово́ленням! До субо́ти!"
+   ],
+   "e": "Un regret, puis une autre date. La dernière réponse accepte."
+  },
+  {
+   "t": "saisie",
+   "q": "Luc parle. Écris « Je suis pris. »",
+   "rep": [
+    "Я зайнятий",
+    "Зайнятий"
+   ],
+   "e": "Un homme : -ий."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec за́йнятий : Оле́на не мо́же, вона́ ___ .",
+   "rep": [
+    "зайнята"
+   ],
+   "e": "Une femme : -а."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Malheureusement, je ne peux pas. »",
+   "rep": [
+    "На жаль не можу",
+    "На жаль я не можу",
+    "Я на жаль не можу"
+   ],
+   "e": "На жаль en deux mots, puis не devant le verbe."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : Мо́жемо перенести́ зу́стріч ___",
+   "r": [
+    "на субо́ту?",
+    "на субо́ті?",
+    "до субо́та?",
+    "субо́та?"
+   ],
+   "e": "Déplacer à : на + accusatif."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Merci pour l’invitation, mais je suis prise. »",
+   "rep": [
+    "Дякую за запрошення але я зайнята",
+    "Дякую за запрошення але зайнята я"
+   ],
+   "e": "Дя́кую за + accusatif. Запро́шення ne change pas."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Вона́ відмо́вилася.",
+   "r": [
+    "Elle a refusé.",
+    "Elle a accepté.",
+    "Elle est prise.",
+    "Elle a oublié."
+   ],
+   "e": "Відмо́витися : refuser. Accepter : пого́дитися."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au passé : Я запроси́в Оле́ну, і вона́ ___ . (пого́дитися)",
+   "rep": [
+    "погодилася",
+    "погодилась"
+   ],
+   "e": "Passé, une femme : -ла, puis -ся."
+  },
+  {
+   "t": "choix",
+   "q": "L’heure et le lieu sont fixés. Tu conclus :",
+   "r": [
+    "Домо́вилися!",
+    "Перепро́шую!",
+    "На жаль!",
+    "Смачно́го!"
+   ],
+   "e": "Mot à mot : « nous nous sommes mis d’accord »."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Demain, peut-être ? » en deux mots.",
+   "rep": [
+    "Може завтра",
+    "Завтра може",
+    "Можливо завтра",
+    "Завтра можливо"
+   ],
+   "e": "Мо́же, une virgule, puis le jour."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "На жаль, я за́йнятий.",
+   "rep": [
+    "На жаль я зайнятий"
+   ],
+   "fr": "malheureusement, je suis pris",
+   "e": "Un homme parle : за́йнятий."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "запрошення",
+   "fr": "invitation",
+   "e": "Ш a trois jambages reliés par le bas. Deux н se suivent."
+  }
+ ],
+ "date": "2026-06-01",
+ "version": 1
+}

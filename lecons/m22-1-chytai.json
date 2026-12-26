@@ -1,0 +1,296 @@
+{
+ "id": "m22-1-chytai",
+ "module": "22. Demander et inviter",
+ "titre": "Чита́й, пиши́, пий : donner une consigne",
+ "but": "Former l’ordre à partir de вони́.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Prends la forme de вони́ et enlève la fin. Le plus souvent, le son qui reste décide."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "вони́",
+    "Il reste",
+    "ти",
+    "ви"
+   ],
+   "l": [
+    [
+     "чита́ють",
+     "une voyelle",
+     "чита́**й**",
+     "чита́**йте**"
+    ],
+    [
+     "пи́шуть",
+     "une consonne, et я accentue la fin : пишу́",
+     "пиш**и́**",
+     "пиш**і́ть**"
+    ],
+    [
+     "ся́дуть",
+     "une consonne, et я n’accentue pas la fin : ся́ду",
+     "сяд**ь**",
+     "ся́д**ьте**"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Dans le dernier cas, д, т, з, с, н, л prennent un ь. Les autres consonnes ne prennent rien : порі́жуть, порі́ж. Un л ajouté disparaît : ку́плять, купи́, купі́ть."
+  },
+  {
+   "t": "texte",
+   "x": "À part : пи́ти, пий ; дава́ти, дава́й ; ї́сти, їж. Avec -ся, la fin se place avant : диви́ся, диві́ться."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Захо́дь!",
+     "Entre !"
+    ],
+    [
+     "Сіда́й! Сіда́йте!",
+     "Assieds-toi ! Asseyez-vous !"
+    ],
+    [
+     "Пиши́ мені́!",
+     "Écris-moi !"
+    ],
+    [
+     "Купи́ хліб, будь ла́ска.",
+     "Achète du pain, s’il te plaît."
+    ],
+    [
+     "Візьми́! Візьмі́ть!",
+     "Prends ! Prenez !"
+    ],
+    [
+     "Порі́ж сир.",
+     "Coupe le fromage."
+    ],
+    [
+     "Пий чай.",
+     "Bois ton thé."
+    ],
+    [
+     "Їж!",
+     "Mange !"
+    ],
+    [
+     "Зачека́й хвили́нку.",
+     "Attends une minute."
+    ],
+    [
+     "Диви́ся!",
+     "Regarde !"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "L’infinitif te trompe : купува́ти donnerait купува́й, qui n’existe pas. Вони́ купу́ють, donc купу́й. De même, працюва́ти donne працю́й."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Dis вони́ dans ta tête, coupe, ajoute : купу́ють, купу́й. S’il reste une consonne, demande à я où tombe l’accent."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Захо́дь! Чай уже́ гото́вий.",
+     "Entre ! Le thé est déjà prêt."
+    ],
+    [
+     "Luc",
+     "m",
+     "Дя́кую! Тобі́ допомогти́?",
+     "Merci ! Je peux t’aider ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Так. Візьми́ ніж і порі́ж сир, будь ла́ска.",
+     "Oui. Prends un couteau et coupe le fromage, s’il te plaît."
+    ],
+    [
+     "Luc",
+     "m",
+     "А де ніж?",
+     "Et où est le couteau ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Ось він, на столі́.",
+     "Le voici, sur la table."
+    ],
+    [
+     "Luc",
+     "m",
+     "Гото́во! А що тепе́р?",
+     "C’est fait ! Et maintenant ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Тепе́р сіда́й, їж і пий чай!",
+     "Maintenant, assieds-toi, mange et bois ton thé !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Захо́дь і сіда́й",
+    "Зачека́й хвили́нку",
+    "Пиши́ мені́!"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Écris l’impératif de чита́ти, avec ти.",
+   "rep": [
+    "читай"
+   ],
+   "e": "Чита́ють : sans -ють, il reste une voyelle, donc -й."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris l’impératif de купува́ти, avec ти.",
+   "rep": [
+    "купуй"
+   ],
+   "e": "Вони́ купу́ють : on coupe, on ajoute -й. L’infinitif ne compte pas."
+  },
+  {
+   "t": "choix",
+   "q": "« Écris-moi ! » à une amie",
+   "r": [
+    "Пиши́ мені́!",
+    "Пи́шеш мені́!",
+    "Пиші́ть мені́!",
+    "Писа́ти мені́!"
+   ],
+   "e": "Пи́шуть, пишу́ : consonne et accent à la fin, donc -и́. Пиші́ть vouvoie."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets au vouvoiement : візьми́.",
+   "rep": [
+    "візьміть"
+   ],
+   "e": "-и́ devient -і́ть, comme dans скажі́ть."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets au vouvoiement : сіда́й.",
+   "rep": [
+    "сідайте"
+   ],
+   "e": "Après -й, on ajoute -те."
+  },
+  {
+   "t": "choix",
+   "q": "Я ся́ду, вони́ ся́дуть. « Assieds-toi ! »",
+   "r": [
+    "Сядь!",
+    "Сяди́!",
+    "Ся́деш!",
+    "Сяду́й!"
+   ],
+   "e": "Я n’accentue pas la fin : pas de -и, seulement un ь après д."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Attends une minute, s’il te plaît. »",
+   "rep": [
+    "Зачекай хвилинку будь ласка",
+    "Будь ласка зачекай хвилинку",
+    "Зачекай будь ласка хвилинку"
+   ],
+   "e": "Зачека́ють, зачека́й."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Порі́ж хліб, будь ла́ска.",
+   "r": [
+    "Coupe le pain, s’il te plaît.",
+    "Achète du pain, s’il te plaît.",
+    "Prends le pain, s’il te plaît.",
+    "Mange le pain, s’il te plaît."
+   ],
+   "e": "Порі́жуть, я порі́жу : accent fixe, donc порі́ж, sans rien."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Achète du pain, s’il te plaît. » à Olena.",
+   "rep": [
+    "Купи хліб будь ласка",
+    "Купи будь ласка хліб",
+    "Будь ласка купи хліб",
+    "Купи хліба будь ласка",
+    "Купи будь ласка хліба",
+    "Будь ласка купи хліба"
+   ],
+   "e": "Ку́плять, куплю́ : le л disparaît et l’accent donne -и́."
+  },
+  {
+   "t": "choix",
+   "q": "Tu sers du thé à une dame âgée : « Buvez ! »",
+   "r": [
+    "Пи́йте!",
+    "Пий!",
+    "Пи́ти!",
+    "П’єте́!"
+   ],
+   "e": "Пий, puis -те pour ви. П’єте́ constate : « vous buvez »."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Regarde ! » à un ami, avec диви́тися.",
+   "rep": [
+    "Дивися",
+    "Дивись"
+   ],
+   "e": "Дивлю́ся : accent à la fin, donc -и́, puis -ся."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Сіда́й і пий чай.",
+   "rep": [
+    "Сідай і пий чай"
+   ],
+   "fr": "assieds-toi et bois ton thé",
+   "e": "Deux ordres, deux й à la fin."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "зачекай",
+   "fr": "attends",
+   "e": "З a la forme d’un 3, ч ressemble à un 4 ouvert."
+  }
+ ],
+ "date": "2026-05-29",
+ "version": 1
+}

@@ -1,0 +1,298 @@
+{
+ "id": "m24-6-vidvidaty",
+ "module": "24. Voyager",
+ "titre": "Visiter une ville",
+ "but": "Dire ce qu’on veut voir, sans préposition de trop.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "decoupe",
+   "fr": "Je veux visiter un musée.",
+   "l": [
+    [
+     "Я",
+     "je"
+    ],
+    [
+     "хо́чу",
+     "veux"
+    ],
+    [
+     "відві́дати",
+     "visiter"
+    ],
+    [
+     "музе́й",
+     "musée"
+    ]
+   ],
+   "son": "Я хо́чу відві́дати музе́й."
+  },
+  {
+   "t": "texte",
+   "x": "Відві́дати prend un complément direct, à l’accusatif. Aucune préposition. Il sert pour un lieu et pour une personne."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Visiter",
+    "Aller"
+   ],
+   "l": [
+    [
+     "відві́дати музе́й",
+     "піти́ в музе́й"
+    ],
+    [
+     "відві́дати за́мок",
+     "пої́хати в за́мок"
+    ],
+    [
+     "відві́дати Оде́су",
+     "пої́хати в Оде́су"
+    ],
+    [
+     "відві́дати бабу́сю",
+     "піти́ до бабу́сі"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Ce verbe est perfectif. Futur : я відві́даю, ти відві́даєш, він відві́дає, ми відві́даємо, ви відві́даєте, вони́ відві́дають. Passé : відві́дав, відві́дала, відві́дали."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "па́м’ятка",
+     "monument, site à voir"
+    ],
+    [
+     "за́мок",
+     "château"
+    ],
+    [
+     "пло́ща",
+     "place"
+    ],
+    [
+     "собо́р",
+     "cathédrale"
+    ],
+    [
+     "центр мі́ста",
+     "centre-ville"
+    ],
+    [
+     "ка́рта мі́ста",
+     "plan de la ville"
+    ],
+    [
+     "піти́ на екску́рсію",
+     "faire une visite guidée"
+    ],
+    [
+     "Скі́льки ко́штує вхід?",
+     "Combien coûte l’entrée ?"
+    ],
+    [
+     "Тут мо́жна фотографува́ти?",
+     "On peut prendre des photos ici ?"
+    ],
+    [
+     "Що ти ра́диш відві́дати?",
+     "Que conseilles-tu de visiter ?"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Хо́чу відві́дати в музе́й est une faute : le в vient de « aller au musée ». Autre piège : ка́рта est un plan, ка́ртка une carte bancaire."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "En français aussi, « visiter » n’a pas de préposition. Visiter un musée : відві́дати музе́й, mot pour mot."
+  },
+  {
+   "t": "culture",
+   "titre": "Софі́йський собо́р",
+   "x": "La cathédrale Sainte-Sophie de Kyiv date du XIe siècle. Avec la Laure des Grottes, elle forme le premier site ukrainien inscrit par l’Unesco, en 1990."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Що ти ра́диш відві́дати в Ки́єві?",
+     "Que conseilles-tu de visiter à Kyiv ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Споча́тку Софі́йський собо́р. Це ду́же га́рна па́м’ятка.",
+     "D’abord la cathédrale Sainte-Sophie. C’est un très beau monument."
+    ],
+    [
+     "Luc",
+     "m",
+     "А скі́льки ко́штує вхід?",
+     "Et combien coûte l’entrée ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Не зна́ю. По́тім пі́демо на пло́щу, там є кафе́.",
+     "Je ne sais pas. Ensuite, on ira sur la place, il y a un café."
+    ],
+    [
+     "Luc",
+     "m",
+     "У те́бе є ка́рта мі́ста?",
+     "Tu as un plan de la ville ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Так, у телефо́ні. А за́втра відві́даємо музе́й.",
+     "Oui, dans mon téléphone. Et demain, on visitera un musée."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Я хо́чу відві́дати музе́й",
+    "Ка́рта мі́ста"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Je veux visiter un musée. »",
+   "r": [
+    "Я хо́чу відві́дати музе́й.",
+    "Я хо́чу відві́дати в музе́й.",
+    "Я хо́чу відві́дати музе́ю.",
+    "Я хо́чу відві́дати до музе́ю."
+   ],
+   "e": "Complément direct, sans préposition. Музе́й ne change pas à l’accusatif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Ми хо́чемо відві́дати ___ . (Оде́са)",
+   "rep": [
+    "Одесу"
+   ],
+   "e": "Accusatif : -а devient -у."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : За́втра ми пі́демо ___ екску́рсію.",
+   "r": [
+    "на",
+    "в",
+    "до",
+    "з"
+   ],
+   "e": "Une activité : піти́ на + accusatif, comme на конце́рт."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au passé : Оле́на вчо́ра ___ музе́й. (відві́дати)",
+   "rep": [
+    "відвідала"
+   ],
+   "e": "Une femme : -ла."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Combien coûte l’entrée ? »",
+   "rep": [
+    "Скільки коштує вхід",
+    "Вхід скільки коштує"
+   ],
+   "e": "La formule du prix, avec вхід."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Тут мо́жна фотографува́ти?",
+   "r": [
+    "On peut prendre des photos ici ?",
+    "On peut entrer ici ?",
+    "On peut payer ici ?",
+    "Où sont les photos ?"
+   ],
+   "e": "Мо́жна + infinitif demande la permission."
+  },
+  {
+   "t": "choix",
+   "q": "« Un plan de la ville »",
+   "r": [
+    "ка́рта мі́ста",
+    "ка́ртка мі́ста",
+    "ка́рта мі́сця",
+    "ка́рта мі́сто"
+   ],
+   "e": "Ка́ртка : carte bancaire. Мі́сця : de la place, du lieu."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au futur : За́втра я ___ за́мок. (відві́дати)",
+   "rep": [
+    "відвідаю"
+   ],
+   "e": "Perfectif : la forme conjuguée est un futur."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Ми хо́чемо піти́ ___ музе́й.",
+   "rep": [
+    "в",
+    "у"
+   ],
+   "e": "Avec піти́, la préposition revient : в + accusatif."
+  },
+  {
+   "t": "choix",
+   "q": "« Nous avons rendu visite à grand-mère. »",
+   "r": [
+    "Ми відві́дали бабу́сю.",
+    "Ми відві́дали до бабу́сі.",
+    "Ми відві́дали бабу́ся.",
+    "Ми відві́дали в бабу́сі."
+   ],
+   "e": "Une personne aussi est complément direct : accusatif en -ю."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Де центр мі́ста?",
+   "rep": [
+    "Де центр міста"
+   ],
+   "fr": "où est le centre-ville ?",
+   "e": "Мі́ста : génitif de мі́сто."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "пам’ятка",
+   "fr": "monument",
+   "e": "L’apostrophe suit le м, le т a trois jambages reliés par le haut."
+  }
+ ],
+ "date": "2026-06-13",
+ "version": 1
+}

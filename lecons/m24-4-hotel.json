@@ -1,0 +1,325 @@
+{
+ "id": "m24-4-hotel",
+ "module": "24. Voyager",
+ "titre": "L’hôtel et la fiche d’arrivée",
+ "but": "Prendre sa chambre et remplir la fiche.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "decoupe",
+   "fr": "J’ai une réservation pour deux nuits.",
+   "l": [
+    [
+     "У ме́не",
+     "chez moi"
+    ],
+    [
+     "бронюва́ння",
+     "réservation"
+    ],
+    [
+     "на",
+     "pour"
+    ],
+    [
+     "дві но́чі",
+     "deux nuits"
+    ]
+   ],
+   "son": "У ме́не бронюва́ння на дві но́чі."
+  },
+  {
+   "t": "texte",
+   "x": "Pour une durée prévue, на + accusatif : на одну́ ніч, на дві но́чі, на п’ять ноче́й."
+  },
+  {
+   "t": "texte",
+   "x": "Puis on te donne une fiche, анке́та."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Ligne",
+    "Sens",
+    "Exemple"
+   ],
+   "l": [
+    [
+     "Прі́звище",
+     "nom de famille",
+     "Марте́н"
+    ],
+    [
+     "Ім’я́",
+     "prénom",
+     "Люк"
+    ],
+    [
+     "По ба́тькові",
+     "patronyme",
+     "tu laisses vide"
+    ],
+    [
+     "Да́та наро́дження",
+     "date de naissance",
+     "12.04.2004"
+    ],
+    [
+     "Громадя́нство",
+     "nationalité",
+     "Фра́нція"
+    ],
+    [
+     "Пі́дпис",
+     "signature",
+     "ta signature"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Le patronyme vient du prénom du père : Іва́нович pour le fils d’Ivan, Іва́нівна pour sa fille. Un Français n’en a pas."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "готе́ль",
+     "hôtel"
+    ],
+    [
+     "но́мер",
+     "chambre d’hôtel, numéro"
+    ],
+    [
+     "но́мер на одно́го",
+     "chambre pour une personne"
+    ],
+    [
+     "но́мер на двох",
+     "chambre pour deux"
+    ],
+    [
+     "забронюва́ти но́мер",
+     "réserver une chambre"
+    ],
+    [
+     "ключ",
+     "clé"
+    ],
+    [
+     "сніда́нок",
+     "petit-déjeuner"
+    ],
+    [
+     "О котрі́й сніда́нок?",
+     "À quelle heure est le petit-déjeuner ?"
+    ],
+    [
+     "Запо́вніть анке́ту, будь ла́ска.",
+     "Remplissez la fiche, s’il vous plaît."
+    ],
+    [
+     "Ва́ше прі́звище?",
+     "Votre nom de famille ?"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Прі́звище n’est pas le prénom, c’est le nom de famille. À Ва́ше прі́звище? Luc Martin répond Марте́н. À Ва́ше ім’я́? il répond Люк."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Ім’я́ : celui que ton amie crie dans la rue. Прі́звище : celui que toute ta famille partage."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "До́брий ве́чір! У ме́не бронюва́ння на дві но́чі.",
+     "Bonsoir ! J’ai une réservation pour deux nuits."
+    ],
+    [
+     "Réception",
+     "f",
+     "Ва́ше прі́звище, будь ла́ска?",
+     "Votre nom, s’il vous plaît ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Марте́н. Ім’я́ – Люк.",
+     "Martin. Prénom : Luc."
+    ],
+    [
+     "Réception",
+     "f",
+     "Дя́кую. Запо́вніть анке́ту, будь ла́ска.",
+     "Merci. Remplissez la fiche, s’il vous plaît."
+    ],
+    [
+     "Luc",
+     "m",
+     "До́бре. О котрі́й сніда́нок?",
+     "D’accord. À quelle heure est le petit-déjeuner ?"
+    ],
+    [
+     "Réception",
+     "f",
+     "З во́сьмої до деся́тої. Ось ваш ключ.",
+     "De huit à dix heures. Voici votre clé."
+    ],
+    [
+     "Luc",
+     "m",
+     "Дя́кую! На добра́ніч!",
+     "Merci ! Bonne nuit !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "У ме́не бронюва́ння",
+    "Прі́звище та ім’я́"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Luc Martin est à la réception. On lui demande : Ва́ше прі́звище?",
+   "r": [
+    "Марте́н",
+    "Люк",
+    "Фра́нція",
+    "францу́з"
+   ],
+   "e": "Прі́звище : le nom de famille."
+  },
+  {
+   "t": "saisie",
+   "q": "Sur la fiche, quel mot ukrainien annonce le prénom ?",
+   "rep": [
+    "ім’я",
+    "ваше ім’я"
+   ],
+   "e": "Ім’я́ : l’apostrophe sépare м et я."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « J’ai une réservation. »",
+   "rep": [
+    "У мене бронювання",
+    "У мене є бронювання",
+    "В мене бронювання",
+    "В мене є бронювання",
+    "Я маю бронювання",
+    "Маю бронювання"
+   ],
+   "e": "Ce que tu as est « chez toi » : у ме́не."
+  },
+  {
+   "t": "choix",
+   "q": "« Pour deux nuits »",
+   "r": [
+    "на дві но́чі",
+    "на два но́чі",
+    "на дві ніч",
+    "на дві ноче́й"
+   ],
+   "e": "Ніч est féminin : дві. Après 2, 3 et 4 : но́чі."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Запо́вніть анке́ту, будь ла́ска.",
+   "r": [
+    "Remplissez la fiche, s’il vous plaît.",
+    "Donnez la clé, s’il vous plaît.",
+    "Montrez votre passeport, s’il vous plaît.",
+    "Écrivez votre adresse, s’il vous plaît."
+   ],
+   "e": "Анке́та : la fiche à remplir."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « À quelle heure est le petit-déjeuner ? »",
+   "rep": [
+    "О котрій сніданок",
+    "Сніданок о котрій"
+   ],
+   "e": "Aucun mot pour « est »."
+  },
+  {
+   "t": "choix",
+   "q": "Que mets-tu à la ligne « По ба́тькові » ?",
+   "r": [
+    "rien, tu n’as pas de patronyme",
+    "ton nom de famille",
+    "ton lieu de naissance",
+    "le nom de ta mère"
+   ],
+   "e": "По ба́тькові se forme sur le prénom du père. Le système français n’en a pas."
+  },
+  {
+   "t": "choix",
+   "q": "Tu voyages avec un ami et vous partagez la chambre. Tu demandes…",
+   "r": [
+    "но́мер на двох",
+    "но́мер на одно́го",
+    "но́мер два",
+    "но́мер на дру́ге"
+   ],
+   "e": "На двох : pour deux personnes. Но́мер два serait la chambre numéro deux, на дру́ге « pour le 2 du mois »."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète (réserver) : Я хо́чу ___ но́мер на одно́го.",
+   "rep": [
+    "забронювати",
+    "замовити"
+   ],
+   "e": "Хо́чу + infinitif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : на п’ять ___ (ніч)",
+   "rep": [
+    "ночей",
+    "на п’ять ночей"
+   ],
+   "e": "À partir de cinq, génitif pluriel : ноче́й."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Ось ваш ключ.",
+   "rep": [
+    "Ось ваш ключ"
+   ],
+   "fr": "voici votre clé",
+   "e": "Ось : с mou, avec ь."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "прізвище",
+   "fr": "nom de famille",
+   "e": "Щ a une petite queue, ш n’en a pas."
+  }
+ ],
+ "date": "2026-06-11",
+ "version": 1
+}

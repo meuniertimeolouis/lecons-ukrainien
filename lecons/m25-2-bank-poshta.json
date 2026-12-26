@@ -1,0 +1,338 @@
+{
+ "id": "m25-2-bank-poshta",
+ "module": "25. Se loger et les services",
+ "titre": "Banque, poste, bibliothèque",
+ "but": "Demander un service au guichet.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Lieu",
+    "Де ти?",
+    "Куди́ ти йдеш?"
+   ],
+   "l": [
+    [
+     "банк",
+     "у ба́нку",
+     "у банк"
+    ],
+    [
+     "бібліоте́ка",
+     "у бібліоте́ці",
+     "у бібліоте́ку"
+    ],
+    [
+     "по́шта",
+     "**на** по́шті",
+     "**на** по́шту"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "По́шта prend на, comme робо́та et вокза́л. Au guichet, dis Я хо́чу + un perfectif, car tu demandes une action précise."
+  },
+  {
+   "t": "frise",
+   "l": [
+    [
+     "À la banque",
+     "зня́ти гро́ші",
+     "retirer de l’argent"
+    ],
+    [
+     "Au change",
+     "обміня́ти є́вро",
+     "changer des euros"
+    ],
+    [
+     "À la poste",
+     "надісла́ти поси́лку",
+     "envoyer un colis"
+    ],
+    [
+     "À la poste",
+     "отри́мати лист",
+     "recevoir une lettre"
+    ],
+    [
+     "À la bibliothèque",
+     "взя́ти кни́гу",
+     "emprunter un livre"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Au futur, avec я : зніму́, обміня́ю, надішлю́, отри́маю, візьму́."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "відкри́ти раху́нок",
+     "ouvrir un compte"
+    ],
+    [
+     "ка́ртка",
+     "carte bancaire"
+    ],
+    [
+     "банкома́т",
+     "distributeur de billets"
+    ],
+    [
+     "о́бмін валю́т",
+     "change, bureau de change"
+    ],
+    [
+     "поси́лка",
+     "colis"
+    ],
+    [
+     "лист",
+     "lettre"
+    ],
+    [
+     "ма́рка",
+     "timbre"
+    ],
+    [
+     "конве́рт",
+     "enveloppe"
+    ],
+    [
+     "чита́цький квито́к",
+     "carte de bibliothèque"
+    ],
+    [
+     "Де тут банкома́т?",
+     "Où y a-t-il un distributeur ici ?"
+    ],
+    [
+     "З вас сімдеся́т гри́вень.",
+     "Vous devez soixante-dix hryvnias."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Я на ба́нку est une faute : une banque prend у ou в, à l’intérieur. Et раху́нок a deux sens : l’addition au restaurant, le compte à la banque."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "По́шта, робо́та, вокза́л : на. Banque et bibliothèque : tu pousses la porte et tu es dedans, у."
+  },
+  {
+   "t": "culture",
+   "titre": "Deux postes",
+   "x": "Укрпо́шта est la poste publique, Нова́ по́шта une entreprise privée. Un colis arrive souvent dans une agence, відді́лення, qui porte un numéro. Demande-le à ton amie avant d’envoyer."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "До́брий день! Я хо́чу надісла́ти поси́лку до Льво́ва.",
+     "Bonjour ! Je veux envoyer un colis à Lviv."
+    ],
+    [
+     "L’employée",
+     "f",
+     "До́брий день! Що в поси́лці?",
+     "Bonjour ! Qu’y a-t-il dans le colis ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Кни́га і листі́вка.",
+     "Un livre et une carte."
+    ],
+    [
+     "L’employée",
+     "f",
+     "Яка́ адре́са?",
+     "Quelle est l’adresse ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ву́лиця Шевче́нка, буди́нок два́дцять.",
+     "Rue Chevtchenko, numéro vingt."
+    ],
+    [
+     "L’employée",
+     "f",
+     "З вас сімдеся́т гри́вень.",
+     "Vous devez soixante-dix hryvnias."
+    ],
+    [
+     "Luc",
+     "m",
+     "Мо́жна ка́рткою?",
+     "Je peux payer par carte ?"
+    ],
+    [
+     "L’employée",
+     "f",
+     "Так, звича́йно.",
+     "Oui, bien sûr."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "надісла́ти поси́лку",
+    "Де тут банкома́т?",
+    "чита́цький квито́к"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Je suis à la banque. »",
+   "r": [
+    "Я в ба́нку.",
+    "Я на ба́нку.",
+    "Я в банк.",
+    "Я на банк."
+   ],
+   "e": "Dedans : в + locatif, ici en -у."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète en deux mots : Оле́на за́раз ___ . (по́шта)",
+   "rep": [
+    "на пошті"
+   ],
+   "e": "По́шта prend на. Position : -і."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot : Я йду ___ по́шту.",
+   "rep": [
+    "на"
+   ],
+   "e": "Même préposition pour y être et pour y aller."
+  },
+  {
+   "t": "choix",
+   "q": "Tu n’as plus d’espèces. Que cherches-tu dans la rue ?",
+   "r": [
+    "банкома́т",
+    "конве́рт",
+    "чита́цький квито́к",
+    "лист"
+   ],
+   "e": "Банкома́т : le distributeur de billets."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Je veux envoyer un colis. »",
+   "rep": [
+    "Я хочу надіслати посилку",
+    "Хочу надіслати посилку",
+    "Я хочу відправити посилку",
+    "Хочу відправити посилку",
+    "Я хочу послати посилку",
+    "Хочу послати посилку",
+    "Я хочу вислати посилку",
+    "Хочу вислати посилку",
+    "Я хочу відіслати посилку",
+    "Хочу відіслати посилку"
+   ],
+   "e": "Хо́чу + infinitif, puis l’accusatif : поси́лку."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au futur : За́втра я ___ гро́ші в банкома́ті. (зня́ти)",
+   "rep": [
+    "зніму"
+   ],
+   "e": "Зня́ти donne зніму́ : un і apparaît."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Де мо́жна обміня́ти є́вро?",
+   "r": [
+    "Où peut-on changer des euros ?",
+    "Où peut-on retirer des euros ?",
+    "Où peut-on payer en euros ?",
+    "Combien coûte un euro ?"
+   ],
+   "e": "Обміня́ти : échanger."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Où y a-t-il un distributeur ici ? »",
+   "rep": [
+    "Де тут банкомат",
+    "Де банкомат тут"
+   ],
+   "e": "Де ouvre la question, sans mot pour « y a-t-il »."
+  },
+  {
+   "t": "choix",
+   "q": "Tu veux emprunter un livre. Que te demande la bibliothécaire ?",
+   "r": [
+    "чита́цький квито́к",
+    "о́бмін валю́т",
+    "поси́лку",
+    "конве́рт"
+   ],
+   "e": "Чита́цький vient de чита́ти : la carte du lecteur."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Я чита́ю в ___ . (бібліоте́ка)",
+   "rep": [
+    "бібліотеці"
+   ],
+   "e": "Position : locatif. Devant -і, к devient ц."
+  },
+  {
+   "t": "choix",
+   "q": "Que colles-tu sur l’enveloppe ?",
+   "r": [
+    "ма́рку",
+    "ка́ртку",
+    "ка́су",
+    "поси́лку"
+   ],
+   "e": "Ма́рка : le timbre. Ка́ртка : la carte."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Я хо́чу відкри́ти раху́нок.",
+   "rep": [
+    "Я хочу відкрити рахунок"
+   ],
+   "fr": "je veux ouvrir un compte",
+   "e": "Раху́нок : х, comme la jota."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "конверт",
+   "fr": "enveloppe",
+   "e": "В monte, р descend, т a trois jambages."
+  }
+ ],
+ "date": "2026-06-16",
+ "version": 1
+}

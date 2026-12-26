@@ -1,0 +1,304 @@
+{
+ "id": "m23-4-spochatku-potim",
+ "module": "23. Relier ses phrases",
+ "titre": "Raconter : споча́тку, по́тім, наре́шті",
+ "but": "Raconter une journée ou expliquer un plan dans l’ordre.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Donne un mot d’ordre à chaque étape. Pour chaque action finie, prends le perfectif : l’histoire avance d’un pas à chaque verbe."
+  },
+  {
+   "t": "frise",
+   "l": [
+    [
+     "1",
+     "Споча́тку я пообі́дав.",
+     "D’abord, j’ai déjeuné."
+    ],
+    [
+     "2",
+     "По́тім купи́в квито́к.",
+     "Ensuite, j’ai acheté un billet."
+    ],
+    [
+     "3",
+     "Наре́шті подиви́вся фільм.",
+     "Enfin, j’ai regardé le film."
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Deux autres mots tiennent le récit : тому́ (donc) annonce la conséquence, напри́клад (par exemple) amène un exemple."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Mot",
+    "Il introduit",
+    "Exemple"
+   ],
+   "l": [
+    [
+     "бо, тому́ що",
+     "la cause",
+     "Я вдо́ма, бо йде дощ."
+    ],
+    [
+     "тому́",
+     "la conséquence",
+     "Йде дощ, тому́ я вдо́ма."
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "споча́тку",
+     "d’abord"
+    ],
+    [
+     "по́тім",
+     "ensuite"
+    ],
+    [
+     "да́лі",
+     "ensuite, la suite"
+    ],
+    [
+     "наре́шті",
+     "enfin"
+    ],
+    [
+     "тому́",
+     "donc, c’est pourquoi"
+    ],
+    [
+     "напри́клад",
+     "par exemple"
+    ],
+    [
+     "поба́чити",
+     "voir (perfectif de ба́чити)"
+    ],
+    [
+     "пообі́дати",
+     "déjeuner (perfectif de обі́дати)"
+    ],
+    [
+     "Ми подиви́лися фільм.",
+     "Nous avons regardé un film."
+    ],
+    [
+     "Поча́вся дощ.",
+     "Il s’est mis à pleuvoir."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Relier toutes les étapes par і donne un récit d’enfant : « et j’ai mangé, et je suis parti, et… ». Garde і pour deux choses liées. Pour la suite, dis по́тім ou да́лі."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Compte sur trois doigts avant de parler : споча́тку, по́тім, наре́шті. Un doigt, un verbe perfectif."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Що ти роби́в у Льво́ві?",
+     "Qu’est-ce que tu as fait à Lviv ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Споча́тку я погуля́в у це́нтрі, а по́тім пообі́дав.",
+     "D’abord, je me suis promené dans le centre, puis j’ai déjeuné."
+    ],
+    [
+     "Olena",
+     "f",
+     "А да́лі?",
+     "Et ensuite ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Поча́вся дощ, тому́ я пішо́в у музе́й.",
+     "Il s’est mis à pleuvoir, donc je suis allé au musée."
+    ],
+    [
+     "Olena",
+     "f",
+     "І що ти там поба́чив?",
+     "Et qu’est-ce que tu y as vu ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Бага́то ціка́вого! Напри́клад, старі́ кни́ги.",
+     "Plein de choses intéressantes ! Par exemple, de vieux livres."
+    ],
+    [
+     "Olena",
+     "f",
+     "А льві́вська ка́ва?",
+     "Et le café de Lviv ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так, уве́чері я наре́шті ви́пив льві́вської ка́ви!",
+     "Oui, le soir, j’ai enfin bu un café de Lviv !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Споча́тку я пообі́дав",
+    "А да́лі?",
+    "По́тім купи́в квито́к"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "___ я купи́в квито́к, а по́тім подиви́вся фільм.",
+   "r": [
+    "Споча́тку",
+    "Наре́шті",
+    "Тому́",
+    "Напри́клад"
+   ],
+   "e": "По́тім annonce la deuxième étape : il manque la première."
+  },
+  {
+   "t": "saisie",
+   "q": "Action finie, un homme parle. Complète avec обі́дати ou пообі́дати au passé : Споча́тку я ___, а по́тім пішо́в у музе́й.",
+   "rep": [
+    "пообідав"
+   ],
+   "e": "Une étape terminée avant la suivante : perfectif."
+  },
+  {
+   "t": "choix",
+   "q": "Йде дощ, ___ я вдо́ма.",
+   "r": [
+    "тому́",
+    "тому́ що",
+    "бо",
+    "щоб"
+   ],
+   "e": "La pluie est la cause, rester à la maison est la conséquence : тому́."
+  },
+  {
+   "t": "choix",
+   "q": "Я вдо́ма, ___ йде дощ.",
+   "r": [
+    "бо",
+    "тому́",
+    "щоб",
+    "напри́клад"
+   ],
+   "e": "La cause vient après бо."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « D’abord, nous avons déjeuné, et ensuite nous avons regardé un film. »",
+   "rep": [
+    "Спочатку ми пообідали а потім подивилися фільм",
+    "Ми спочатку пообідали а потім подивилися фільм",
+    "Спочатку ми пообідали а потім фільм подивилися",
+    "Спочатку пообідали ми а потім подивилися фільм"
+   ],
+   "e": "Споча́тку, puis а по́тім : deux perfectifs."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « par exemple ».",
+   "rep": [
+    "наприклад"
+   ],
+   "e": "Un seul mot, entre virgules dans la phrase."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Поча́вся дощ, тому́ я пішо́в у музе́й.",
+   "r": [
+    "Il s’est mis à pleuvoir, donc je suis allé au musée.",
+    "Je suis allé au musée, puis il s’est mis à pleuvoir.",
+    "Il pleuvait parce que j’étais au musée.",
+    "Il s’est mis à pleuvoir quand j’étais au musée."
+   ],
+   "e": "Тому́ : donc."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète par « donc » : Я забу́в телефо́н, ___ не подзвони́в.",
+   "rep": [
+    "тому",
+    "тож",
+    "отже"
+   ],
+   "e": "Тому́ seul : la conséquence. Тому́ що : la cause."
+  },
+  {
+   "t": "choix",
+   "q": "Trois étapes finies. Вона́ ___ кни́гу, ___ її́ за день і написа́ла мені́.",
+   "r": [
+    "купи́ла, прочита́ла",
+    "купува́ла, чита́ла",
+    "купи́ла, чита́ла",
+    "купува́ла, прочита́ла"
+   ],
+   "e": "Chaque étape est terminée : deux perfectifs."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "По́тім ми пообі́дали.",
+   "rep": [
+    "Потім ми пообідали"
+   ],
+   "fr": "ensuite, nous avons déjeuné",
+   "e": "По- + обі́дали : l’étape est finie."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "спочатку",
+   "fr": "d’abord",
+   "e": "С et п au début, sans espace."
+  },
+  {
+   "t": "choix",
+   "q": "Dans quel ordre viennent ces trois mots dans un récit ?",
+   "r": [
+    "споча́тку, по́тім, наре́шті",
+    "по́тім, споча́тку, наре́шті",
+    "наре́шті, по́тім, споча́тку",
+    "споча́тку, наре́шті, по́тім"
+   ],
+   "e": "D’abord, ensuite, enfin."
+  }
+ ],
+ "date": "2026-06-06",
+ "version": 1
+}

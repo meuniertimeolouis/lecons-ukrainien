@@ -1,0 +1,366 @@
+{
+ "id": "m25-1-kvartyra",
+ "module": "25. Se loger et les services",
+ "titre": "Louer un appartement",
+ "but": "Lire une annonce et appeler le propriétaire.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "« Louer » a deux verbes en ukrainien, un pour chaque côté du contrat."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "",
+    "Le locataire",
+    "Le propriétaire"
+   ],
+   "l": [
+    [
+     "louer",
+     "орендува́ти",
+     "здава́ти"
+    ],
+    [
+     "я",
+     "оренду́ю",
+     "здаю́"
+    ],
+    [
+     "ти",
+     "оренду́єш",
+     "здає́ш"
+    ],
+    [
+     "він, вона́",
+     "оренду́є",
+     "здає́"
+    ],
+    [
+     "ви",
+     "оренду́єте",
+     "здаєте́"
+    ],
+    [
+     "вони́",
+     "оренду́ють",
+     "здаю́ть"
+    ],
+    [
+     "une fois, perfectif",
+     "орендува́ти",
+     "зда́ти"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Здава́ти perd -ва- au présent, comme встава́ти, встаю́. Орендува́ти sert pour les deux aspects. Tu entendras partout зніма́ти кварти́ру : même sens, mais familier et critiqué par les ouvrages de style. Винайма́ти кварти́ру est la forme soignée."
+  },
+  {
+   "t": "frise",
+   "l": [
+    [
+     "Le titre",
+     "Здає́ться кварти́ра",
+     "appartement à louer"
+    ],
+    [
+     "Où",
+     "тре́тій по́верх, є ліфт",
+     "troisième niveau, ascenseur"
+    ],
+    [
+     "Le prix",
+     "15 000 грн на мі́сяць",
+     "15 000 hryvnias par mois"
+    ],
+    [
+     "En plus",
+     "комуна́льні по́слуги окре́мо",
+     "charges non comprises"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "оре́нда",
+     "location"
+    ],
+    [
+     "хазя́їн, хазя́йка",
+     "propriétaire (homme, femme)"
+    ],
+    [
+     "по́верх",
+     "étage, niveau"
+    ],
+    [
+     "ліфт",
+     "ascenseur"
+    ],
+    [
+     "ме́блі",
+     "meubles (toujours au pluriel)"
+    ],
+    [
+     "комуна́льні по́слуги",
+     "charges : eau, gaz, chauffage"
+    ],
+    [
+     "до́говір",
+     "contrat"
+    ],
+    [
+     "райо́н",
+     "quartier"
+    ],
+    [
+     "Кварти́ра ще ві́льна?",
+     "L’appartement est encore libre ?"
+    ],
+    [
+     "Скі́льки на мі́сяць?",
+     "Combien par mois ?"
+    ],
+    [
+     "Мо́жна подиви́тися кварти́ру?",
+     "Je peux visiter l’appartement ?"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Я здаю́ кварти́ру fait de toi le propriétaire. Tu cherches un toit ? Dis Я хо́чу орендува́ти кварти́ру. Autre piège : on visite un musée avec відві́дати, un appartement avec подиви́тися."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Здава́ти contient дава́ти, « donner » : c’est celui qui donne les clés. L’autre, celui qui paie, оренду́є."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "До́брий день! Ви здаєте́ кварти́ру?",
+     "Bonjour ! Vous louez un appartement ?"
+    ],
+    [
+     "La propriétaire",
+     "f",
+     "До́брий день! Так, здаю́.",
+     "Bonjour ! Oui."
+    ],
+    [
+     "Luc",
+     "m",
+     "Вона́ ще ві́льна?",
+     "Il est encore libre ?"
+    ],
+    [
+     "La propriétaire",
+     "f",
+     "Так. Тре́тій по́верх, є ліфт і ме́блі.",
+     "Oui. Troisième niveau, il y a un ascenseur et des meubles."
+    ],
+    [
+     "Luc",
+     "m",
+     "А скі́льки на мі́сяць?",
+     "Et combien par mois ?"
+    ],
+    [
+     "La propriétaire",
+     "f",
+     "П’ятна́дцять ти́сяч гри́вень. Комуна́льні по́слуги окре́мо.",
+     "Quinze mille hryvnias. Charges non comprises."
+    ],
+    [
+     "Luc",
+     "m",
+     "Мо́жна подиви́тися кварти́ру за́втра?",
+     "Je peux visiter l’appartement demain ?"
+    ],
+    [
+     "La propriétaire",
+     "f",
+     "Так, прихо́дьте о п’я́тій.",
+     "Oui, venez à cinq heures."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Здає́ться кварти́ра",
+    "Скі́льки на мі́сяць?",
+    "Я хо́чу орендува́ти кварти́ру"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Tu cherches un logement. Que dis-tu ?",
+   "r": [
+    "Я хо́чу орендува́ти кварти́ру.",
+    "Я хо́чу зда́ти кварти́ру.",
+    "Я здаю́ кварти́ру.",
+    "Я хо́чу орендува́ти кварти́ра."
+   ],
+   "e": "Le locataire : орендува́ти + accusatif. Avec зда́ти, tu serais le propriétaire."
+  },
+  {
+   "t": "choix",
+   "q": "Ivan a deux appartements et habite dans un seul. Que fait-il de l’autre ?",
+   "r": [
+    "Він її́ здає́.",
+    "Він її́ оренду́є.",
+    "Він її́ купу́є.",
+    "Він її́ шука́є."
+   ],
+   "e": "Il donne les clés à quelqu’un : здава́ти."
+  },
+  {
+   "t": "saisie",
+   "q": "Conjugue au présent : я ___ (здава́ти).",
+   "rep": [
+    "здаю",
+    "я здаю"
+   ],
+   "e": "-ва- tombe, comme dans встаю́."
+  },
+  {
+   "t": "saisie",
+   "q": "Tu es locataire. Complète au présent : Я ___ кварти́ру в це́нтрі.",
+   "rep": [
+    "орендую",
+    "винаймаю",
+    "знімаю"
+   ],
+   "e": "Орендува́ти, оренду́ю : -ува́ти devient -у́ю, comme dans працю́ю."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Combien par mois ? » en trois mots.",
+   "rep": [
+    "Скільки на місяць",
+    "Скільки за місяць"
+   ],
+   "e": "Un prix régulier : на мі́сяць."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Комуна́льні по́слуги окре́мо.",
+   "r": [
+    "Les charges ne sont pas comprises.",
+    "Les charges sont comprises.",
+    "Les meubles ne sont pas compris.",
+    "L’ascenseur ne marche pas."
+   ],
+   "e": "Окре́мо : à part, donc en plus du loyer."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « L’appartement est encore libre ? »",
+   "rep": [
+    "Квартира ще вільна",
+    "Ще вільна квартира"
+   ],
+   "e": "Ще : encore. Aucun mot pour « est »."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : Тут нові́ ___ .",
+   "r": [
+    "ме́блі",
+    "ме́бля",
+    "ме́блів",
+    "ме́блю"
+   ],
+   "e": "Ме́блі s’emploie toujours au pluriel, comme гро́ші."
+  },
+  {
+   "t": "saisie",
+   "q": "Au téléphone avec la propriétaire, écris « Il y a un ascenseur ? »",
+   "rep": [
+    "Є ліфт",
+    "Ліфт є",
+    "А ліфт є",
+    "А є ліфт",
+    "Чи є ліфт",
+    "Тут є ліфт",
+    "Там є ліфт",
+    "Чи є там ліфт",
+    "Чи є тут ліфт",
+    "У будинку є ліфт",
+    "В будинку є ліфт",
+    "Чи є у будинку ліфт",
+    "Чи є в будинку ліфт",
+    "У вас є ліфт",
+    "Чи є у вас ліфт"
+   ],
+   "e": "Є : il y a. La voix fait la question."
+  },
+  {
+   "t": "choix",
+   "q": "L’appartement te plaît. Que signes-tu avec la propriétaire ?",
+   "r": [
+    "до́говір",
+    "по́верх",
+    "райо́н",
+    "ліфт"
+   ],
+   "e": "До́говір : le contrat."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Je peux visiter l’appartement ? »",
+   "rep": [
+    "Можна подивитися квартиру",
+    "Можна подивитись квартиру",
+    "Чи можна подивитися квартиру",
+    "Можна квартиру подивитися",
+    "Можна мені подивитися квартиру",
+    "Можна оглянути квартиру",
+    "Чи можна оглянути квартиру",
+    "Я можу подивитися квартиру",
+    "Чи можу я подивитися квартиру",
+    "Можу я подивитися квартиру"
+   ],
+   "e": "Мо́жна + infinitif, puis l’accusatif."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Я оренду́ю кварти́ру.",
+   "rep": [
+    "Я орендую квартиру"
+   ],
+   "fr": "je loue un appartement (locataire)",
+   "e": "Оренду́ю se termine par у, puis ю."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "хазяйка",
+   "fr": "propriétaire (une femme)",
+   "e": "Х se croise, з a la forme d’un 3, й porte son petit arc."
+  }
+ ],
+ "date": "2026-06-15",
+ "version": 1
+}
