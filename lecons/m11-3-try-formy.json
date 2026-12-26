@@ -1,0 +1,280 @@
+{
+ "id": "m11-3-try-formy",
+ "module": "11. Compter, l’heure, la date",
+ "titre": "1, 2 à 4, 5 et plus : trois formes",
+ "but": "Mettre le nom à la bonne forme après un nombre.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Le dernier mot du nombre décide de la forme du nom. À partir de 5, l’ukrainien dit « cinq de frères », un peu comme « une dizaine de » en français : c’est le génitif pluriel."
+  },
+  {
+   "t": "arbre",
+   "q": "Quel est le dernier mot du nombre ?",
+   "l": [
+    [
+     "Un",
+     "оди́н брат",
+     "singulier : 1, 21, 31…"
+    ],
+    [
+     "Deux, trois, quatre",
+     "два бра́ти",
+     "pluriel : 2, 3, 4, 22, 34…"
+    ],
+    [
+     "Tout le reste",
+     "п’ять браті́в",
+     "génitif pluriel : 5 à 20, 25, 30, 100…"
+    ]
+   ]
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Un",
+    "Deux, trois, quatre",
+    "Cinq et plus"
+   ],
+   "l": [
+    [
+     "одна́ кни́га",
+     "дві кни́ги",
+     "п’ять книг"
+    ],
+    [
+     "одне́ я́блуко",
+     "два я́блука",
+     "п’ять я́блук"
+    ],
+    [
+     "оди́н рік",
+     "два ро́ки",
+     "п’ять ро́ків"
+    ],
+    [
+     "одна́ гри́вня",
+     "дві гри́вні",
+     "п’ять гри́вень"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Оди́н s’accorde : оди́н, одна́, одне́. Два sert au masculin et au neutre, дві au féminin. Три et чоти́ри ne changent pas."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "одна́ сестра́",
+     "une sœur"
+    ],
+    [
+     "дві сестри́",
+     "deux sœurs"
+    ],
+    [
+     "п’ять сесте́р",
+     "cinq sœurs"
+    ],
+    [
+     "чоти́ри студе́нти",
+     "quatre étudiants"
+    ],
+    [
+     "де́сять студе́нтів",
+     "dix étudiants"
+    ],
+    [
+     "два́дцять одна́ кни́га",
+     "21 livres"
+    ],
+    [
+     "двана́дцять ро́ків",
+     "12 ans"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Два сестри́ est une faute : сестра́ est féminin, donc дві. L’accent surprend aussi. Seul, le pluriel se dit брати́, се́стри ; après 2, 3, 4, on dit два бра́ти, дві сестри́."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Cache tout le nombre sauf son dernier mot. 21 : il reste оди́н ou одна́, donc singulier. 12 : il reste двана́дцять, un seul mot, donc groupe de 5 et plus."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Лю́ку, у те́бе є брати́?",
+     "Luc, tu as des frères ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так, у ме́не два бра́ти. А в те́бе?",
+     "Oui, j’ai deux frères. Et toi ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "У ме́не одна́ сестра́. Вона́ студе́нтка.",
+     "J’ai une sœur. Elle est étudiante."
+    ],
+    [
+     "Luc",
+     "m",
+     "У її́ гру́пі є хло́пці?",
+     "Il y a des garçons dans son groupe ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Так! Два́дцять одна́ студе́нтка і п’ять студе́нтів.",
+     "Oui ! Vingt et une étudiantes et cinq étudiants."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "два бра́ти",
+    "дві сестри́",
+    "п’ять ро́ків"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Deux sœurs »",
+   "r": [
+    "дві сестри́",
+    "два сестри́",
+    "дві сесте́р",
+    "дві сестра́"
+   ],
+   "e": "Féminin : дві. Après 2 : pluriel."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « deux frères ».",
+   "rep": [
+    "два брати",
+    "двоє братів"
+   ],
+   "e": "Masculin : два. L’accent est sur бра́ти."
+  },
+  {
+   "t": "choix",
+   "q": "« Cinq frères »",
+   "r": [
+    "п’ять браті́в",
+    "п’ять брати́",
+    "п’ять бра́та"
+   ],
+   "e": "À partir de 5 : génitif pluriel, браті́в."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « une pomme », avec le nombre 1 en lettres.",
+   "rep": [
+    "одне яблуко",
+    "одно яблуко"
+   ],
+   "e": "Я́блуко est neutre : одне́."
+  },
+  {
+   "t": "choix",
+   "q": "« 21 livres »",
+   "r": [
+    "два́дцять одна́ кни́га",
+    "два́дцять одна́ кни́ги",
+    "два́дцять оди́н кни́га",
+    "два́дцять одна́ книг"
+   ],
+   "e": "Le dernier mot est одна́ : singulier, là où le français met un pluriel."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « 5 hryvnias », le nombre en lettres.",
+   "rep": [
+    "п’ять гривень"
+   ],
+   "e": "Гри́вня donne гри́вень après 5."
+  },
+  {
+   "t": "choix",
+   "q": "« 12 ans »",
+   "r": [
+    "двана́дцять ро́ків",
+    "двана́дцять ро́ки",
+    "двана́дцять рік",
+    "двана́дцять ро́ку"
+   ],
+   "e": "Двана́дцять est un seul mot. Il ne suit pas два."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « J’ai deux frères et une sœur. »",
+   "rep": [
+    "У мене два брати і одна сестра",
+    "У мене одна сестра і два брати"
+   ],
+   "e": "У ме́не, puis ce qu’on a. Є peut manquer devant un nombre."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "чоти́ри студе́нти",
+   "r": [
+    "quatre étudiants",
+    "quatorze étudiants",
+    "quatre étudiantes",
+    "un étudiant"
+   ],
+   "e": "Чоти́ри fait 4, чотирна́дцять fait 14 et demanderait студе́нтів."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec 2 en lettres : ___ кни́ги.",
+   "rep": [
+    "дві"
+   ],
+   "e": "Кни́га est féminin : дві."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « 22 hryvnias », le nombre en lettres.",
+   "rep": [
+    "двадцять дві гривні"
+   ],
+   "e": "Le dernier mot est дві : pluriel, гри́вні."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "чоти́ри кни́ги",
+   "rep": [
+    "чотири книги"
+   ],
+   "fr": "quatre livres",
+   "e": "Après 4 : pluriel, кни́ги."
+  }
+ ],
+ "date": "2026-03-18",
+ "version": 1
+}

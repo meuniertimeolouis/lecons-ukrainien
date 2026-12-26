@@ -1,0 +1,317 @@
+{
+ "id": "m11-1-nul-dvadtsiat",
+ "module": "11. Compter, l’heure, la date",
+ "titre": "De 0 à 20",
+ "but": "Compter jusqu’à 20 et écrire chaque nombre sans faute.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "De 0 à 10, tout s’apprend par cœur. De 11 à 19, prends le chiffre et colle -на́дцять, qui veut dire « sur dix » : оди́н + на́дцять, un sur dix, onze. L’accent tombe toujours sur ce на."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "нуль",
+     "0"
+    ],
+    [
+     "оди́н",
+     "1"
+    ],
+    [
+     "два",
+     "2"
+    ],
+    [
+     "три",
+     "3"
+    ],
+    [
+     "чоти́ри",
+     "4"
+    ],
+    [
+     "п’ять",
+     "5"
+    ],
+    [
+     "шість",
+     "6"
+    ],
+    [
+     "сім",
+     "7"
+    ],
+    [
+     "ві́сім",
+     "8"
+    ],
+    [
+     "де́в’ять",
+     "9"
+    ],
+    [
+     "де́сять",
+     "10"
+    ],
+    [
+     "два́дцять",
+     "20"
+    ],
+    [
+     "кварти́ра",
+     "appartement"
+    ],
+    [
+     "но́мер",
+     "numéro"
+    ],
+    [
+     "код",
+     "code"
+    ]
+   ]
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Nombre",
+    "Ukrainien",
+    "Ce qui change"
+   ],
+   "l": [
+    [
+     "11",
+     "одина́дцять",
+     "un seul н, pas deux"
+    ],
+    [
+     "12",
+     "двана́дцять",
+     "rien"
+    ],
+    [
+     "13",
+     "трина́дцять",
+     "rien"
+    ],
+    [
+     "14",
+     "чотирна́дцять",
+     "le и final tombe"
+    ],
+    [
+     "15",
+     "п’ятна́дцять",
+     "le ь du milieu tombe"
+    ],
+    [
+     "16",
+     "шістна́дцять",
+     "le ь du milieu tombe"
+    ],
+    [
+     "17",
+     "сімна́дцять",
+     "rien"
+    ],
+    [
+     "18",
+     "вісімна́дцять",
+     "rien"
+    ],
+    [
+     "19",
+     "дев’ятна́дцять",
+     "le ь du milieu tombe"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "L’apostrophe de п’ять et de де́в’ять reste dans п’ятна́дцять et дев’ятна́дцять. Le ь, lui, ne s’écrit qu’à la fin : шістьна́дцять est une faute, шістна́дцять est juste."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Compte à voix haute de 0 à 20, puis de 20 à 0. Pour 12 et 20, écoute le milieu : двана́дцять contient на, два́дцять non."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Оле́но, я вже тут! Яка́ кварти́ра?",
+     "Olena, je suis déjà là ! Quel appartement ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Кварти́ра п’ятна́дцять.",
+     "Appartement quinze."
+    ],
+    [
+     "Luc",
+     "m",
+     "П’ять?",
+     "Cinq ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Ні, не п’ять, а п’ятна́дцять!",
+     "Non, pas cinq, mais quinze !"
+    ],
+    [
+     "Luc",
+     "m",
+     "А яки́й код?",
+     "Et quel est le code ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Оди́н, нуль, сім, де́в’ять.",
+     "Un, zéro, sept, neuf."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "сім, ві́сім, де́в’ять",
+    "кварти́ра двана́дцять"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Écris 5 en lettres.",
+   "rep": [
+    "п’ять"
+   ],
+   "e": "П, l’apostrophe, puis я. Le ь est à la fin."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "двана́дцять",
+   "r": [
+    "12",
+    "2",
+    "10",
+    "20"
+   ],
+   "e": "On entend на : 12. Два́дцять, sans на, fait 20."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris 15 en lettres.",
+   "rep": [
+    "п’ятнадцять"
+   ],
+   "e": "П’ять perd son ь, garde l’apostrophe, puis prend -на́дцять."
+  },
+  {
+   "t": "choix",
+   "q": "Comment écrit-on 16 ?",
+   "r": [
+    "шістна́дцять",
+    "шістьна́дцять",
+    "шісна́дцять",
+    "шість"
+   ],
+   "e": "Le т reste à l’écrit, le ь du milieu disparaît."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "дев’ятна́дцять",
+   "r": [
+    "19",
+    "9",
+    "18",
+    "20"
+   ],
+   "e": "Де́в’ять + на́дцять."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris 14 en lettres.",
+   "rep": [
+    "чотирнадцять"
+   ],
+   "e": "Чоти́ри perd son и final."
+  },
+  {
+   "t": "choix",
+   "q": "Quelle suite compte à rebours sans erreur ?",
+   "r": [
+    "сім, шість, п’ять",
+    "сім, п’ять, шість",
+    "ві́сім, шість, сім",
+    "де́в’ять, сім, ві́сім"
+   ],
+   "e": "7, 6, 5. Сім et ві́сім se ressemblent : ві́сім est 8."
+  },
+  {
+   "t": "saisie",
+   "q": "Combien font 7 + 4 ? Écris le résultat en lettres.",
+   "rep": [
+    "одинадцять"
+   ],
+   "e": "Оди́н + на́дцять, avec un seul н."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Non, pas cinq, mais quinze. »",
+   "rep": [
+    "Ні не п’ять а п’ятнадцять"
+   ],
+   "e": "Ні répond, не nie п’ять, а introduit la correction."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "де́сять",
+   "r": [
+    "десять",
+    "дев’ять",
+    "двадцять",
+    "шість"
+   ],
+   "cursif": true,
+   "e": "Д, е, с : la fin -сять distingue 10 de 9."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "вісім",
+   "fr": "huit",
+   "e": "В monte, deux і avec leur point, puis м."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "два́дцять",
+   "rep": [
+    "двадцять"
+   ],
+   "fr": "vingt",
+   "e": "On entend un ts long, on écrit д puis ц."
+  }
+ ],
+ "date": "2026-03-16",
+ "version": 1
+}

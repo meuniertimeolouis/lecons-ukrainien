@@ -1,0 +1,295 @@
+{
+ "id": "m13-3-ecrire",
+ "module": "13. Contrôle A1",
+ "titre": "Écrire : une fiche et une carte de vœux",
+ "but": "Remplir une fiche et écrire une carte sans faute.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Une fiche demande des mots seuls, sans phrase. Une carte tient en quatre morceaux : tu appelles la personne, tu nommes la fête, tu fais un vœu, tu signes."
+  },
+  {
+   "t": "titre",
+   "x": "La fiche"
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "прі́звище",
+     "nom de famille"
+    ],
+    [
+     "ім’я́",
+     "prénom"
+    ],
+    [
+     "да́та наро́дження",
+     "date de naissance"
+    ],
+    [
+     "громадя́нство",
+     "nationalité (sur une fiche)"
+    ],
+    [
+     "адре́са",
+     "adresse"
+    ],
+    [
+     "пі́дпис",
+     "signature"
+    ]
+   ]
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Case",
+    "Réponse"
+   ],
+   "l": [
+    [
+     "Прі́звище",
+     "Ковале́нко"
+    ],
+    [
+     "Ім’я́",
+     "Оле́на"
+    ],
+    [
+     "Да́та наро́дження",
+     "15.03.2004"
+    ],
+    [
+     "Громадя́нство",
+     "Украї́на"
+    ],
+    [
+     "Мі́сто",
+     "Ки́їв"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "La carte modèle"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Appel",
+     "m",
+     "Дорога́ Оле́но!",
+     "Chère Olena,"
+    ],
+    [
+     "Fête",
+     "m",
+     "З днем наро́дження!",
+     "Joyeux anniversaire !"
+    ],
+    [
+     "Vœu",
+     "m",
+     "Бажа́ю тобі́ ща́стя і здоро́в’я.",
+     "Je te souhaite du bonheur et la santé."
+    ],
+    [
+     "Signature",
+     "m",
+     "Твій друг Люк",
+     "Ton ami Luc"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Дорога́ Оле́на! garde le nominatif : c’est une faute. L’appel demande le vocatif, Дорога́ Оле́но! Dans Приві́т, Оле́но! une virgule sépare le salut du prénom. Entre дорога́ et le prénom, pas de virgule."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Relis trois fois, avec un seul but à chaque fois : les fins de mots, les virgules, les majuscules."
+  },
+  {
+   "t": "titre",
+   "x": "À faire sur papier"
+  },
+  {
+   "t": "texte",
+   "x": "Écris une carte de Noël à Iryna, la mère d’Olena. Tu la vouvoies. Appelle-la, nomme la fête, fais deux vœux, signe. Vérifie : le vocatif, вам, la majuscule de Різдво́. Compare ensuite."
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Appel",
+     "m",
+     "Дорога́ па́ні Іри́но!",
+     "Chère madame Iryna,"
+    ],
+    [
+     "Fête",
+     "m",
+     "З Різдво́м!",
+     "Joyeux Noël !"
+    ],
+    [
+     "Vœu",
+     "m",
+     "Бажа́ю вам здоро́в’я і ми́ру.",
+     "Je vous souhaite la santé et la paix."
+    ],
+    [
+     "Signature",
+     "m",
+     "Люк",
+     "Luc"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Дорога́ Оле́но!",
+    "З днем наро́дження!",
+    "Твій друг Люк"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Fiche : dans la case « Прі́звище », Оле́на Ковале́нко écrit…",
+   "r": [
+    "Ковале́нко",
+    "Оле́на",
+    "Украї́на",
+    "Ки́їв"
+   ],
+   "e": "Прі́звище : le nom de famille. Ім’я́ : le prénom."
+  },
+  {
+   "t": "saisie",
+   "q": "Fiche : Luc remplit la case « Ім’я́ ». Qu’écrit-il, en lettres ukrainiennes ?",
+   "rep": [
+    "Люк"
+   ],
+   "e": "Ім’я́ : le prénom."
+  },
+  {
+   "t": "choix",
+   "q": "Fiche : dans quelle case écris-tu « Фра́нція » ?",
+   "r": [
+    "Громадя́нство",
+    "Прі́звище",
+    "Да́та наро́дження",
+    "Пі́дпис"
+   ],
+   "e": "Громадя́нство : le pays dont tu es citoyen."
+  },
+  {
+   "t": "saisie",
+   "q": "Ouvre une carte : « Chère Olena ! »",
+   "rep": [
+    "Дорога Олено",
+    "Люба Олено",
+    "Мила Олено"
+   ],
+   "e": "Оле́на devient Оле́но."
+  },
+  {
+   "t": "choix",
+   "q": "Quel début de message est bien écrit ?",
+   "r": [
+    "Приві́т, Оле́но!",
+    "Приві́т Оле́но!",
+    "Приві́т, Оле́на!",
+    "Приві́т Оле́на!"
+   ],
+   "e": "Une virgule avant le prénom, et le prénom au vocatif."
+  },
+  {
+   "t": "saisie",
+   "q": "Carte d’anniversaire : écris « Joyeux anniversaire ! »",
+   "rep": [
+    "з днем народження",
+    "Вітаю з днем народження",
+    "Вітаю тебе з днем народження",
+    "Вітаю вас з днем народження"
+   ],
+   "e": "З днем, « avec le jour », puis наро́дження, qui ne bouge pas."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Je vous souhaite la santé et la paix. »",
+   "rep": [
+    "Бажаю вам здоров’я і миру",
+    "Бажаю вам миру і здоров’я"
+   ],
+   "e": "La personne d’abord, les vœux ensuite."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "адреса",
+   "fr": "adresse",
+   "e": "Д descend et р aussi."
+  },
+  {
+   "t": "choix",
+   "q": "Tu signes la carte d’Olena : « Ton ami Luc ».",
+   "r": [
+    "Твій друг Люк",
+    "Твоя́ друг Люк",
+    "Ваш друг Люк",
+    "Твій дру́же Люк"
+   ],
+   "e": "Tu parles de toi : друг reste au nominatif. À une amie, твій."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris à la mère d’Olena : « Je vous souhaite du bonheur. »",
+   "rep": [
+    "бажаю вам щастя",
+    "Я бажаю вам щастя"
+   ],
+   "e": "Ви donne вам. Ща́стя garde sa forme."
+  },
+  {
+   "t": "choix",
+   "q": "Quel mot garde sa majuscule au milieu d’une phrase ?",
+   "r": [
+    "Різдво́",
+    "Студе́нт",
+    "Украї́нка",
+    "Францу́з"
+   ],
+   "e": "Les grandes fêtes prennent une majuscule. Les nationalités et les métiers, non."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "З Різдво́м! Бажа́ю вам ми́ру.",
+   "rep": [
+    "З Різдвом Бажаю вам миру"
+   ],
+   "fr": "joyeux Noël, je vous souhaite la paix",
+   "e": "З, puis -ом. Après бажа́ю, мир devient ми́ру."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "прізвище",
+   "fr": "nom de famille",
+   "e": "Р descend, з a la forme d’un 3, щ a une petite queue."
+  }
+ ],
+ "date": "2026-04-03",
+ "version": 1
+}

@@ -1,0 +1,292 @@
+{
+ "id": "m12-6-bo",
+ "module": "12. Hier et demain",
+ "titre": "Relier : і, але́, бо, тому́",
+ "but": "Donner une raison, une suite, une objection.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Mot",
+    "Sens",
+    "Exemple"
+   ],
+   "l": [
+    [
+     "і, й",
+     "et",
+     "Я чита́ю і слу́хаю."
+    ],
+    [
+     "але́",
+     "mais",
+     "Я хо́чу, але́ не мо́жу."
+    ],
+    [
+     "бо, тому́ що",
+     "parce que",
+     "Він удо́ма, бо працю́є."
+    ],
+    [
+     "тому́",
+     "donc",
+     "Він працю́є, тому́ він удо́ма."
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Бо et тому́ що ont le même sens. Бо est plus court et domine à l’oral."
+  },
+  {
+   "t": "texte",
+   "x": "La virgule est obligatoire avant але́, бо, тому́ що et тому́. Avant і, mets-la surtout entre deux phrases qui ont chacune leur sujet : Я чита́ю, і вона́ чита́є."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Чому́ ти не спиш?",
+     "Pourquoi ne dors-tu pas ?"
+    ],
+    [
+     "Бо я хо́чу чита́ти.",
+     "Parce que je veux lire."
+    ],
+    [
+     "Я хоті́в спа́ти, але́ працюва́в.",
+     "Je voulais dormir, mais je travaillais. (un homme)"
+    ],
+    [
+     "Я не мо́жу, бо працю́ю.",
+     "Je ne peux pas, parce que je travaille."
+    ],
+    [
+     "Він не міг, тому́ що працюва́в.",
+     "Il ne pouvait pas, parce qu’il travaillait."
+    ],
+    [
+     "Я працюва́ла, тому́ не гуля́ла.",
+     "Je travaillais, donc je ne me promenais pas. (une femme)"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Тому́ що annonce la cause, тому́ seul annonce la conséquence. Тому́ existe aussi après une durée : рік тому́, « il y a un an ». Regarde ce qui l’entoure."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Demande-toi ce qui vient après le mot. Une raison : бо. Un résultat : тому́."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Ivan",
+     "m",
+     "Лю́ку, чому́ ти вчиш украї́нську?",
+     "Luc, pourquoi apprends-tu l’ukrainien ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Бо моя́ по́друга украї́нка, і ми бага́то гово́римо.",
+     "Parce que mon amie est ukrainienne, et nous parlons beaucoup."
+    ],
+    [
+     "Ivan",
+     "m",
+     "Ти бага́то чита́єш?",
+     "Tu lis beaucoup ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так, але́ сього́дні не мо́жу.",
+     "Oui, mais aujourd’hui je ne peux pas."
+    ],
+    [
+     "Ivan",
+     "m",
+     "Чому́?",
+     "Pourquoi ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Бо я пога́но спав. Тому́ п’ю ка́ву.",
+     "Parce que j’ai mal dormi. Donc je bois du café."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Я хо́чу, але́ не мо́жу",
+    "Бо я працю́ю"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« J’étais à la maison parce que je travaillais. » Complète : Я був удо́ма, ___ працюва́в.",
+   "r": [
+    "бо",
+    "тому́",
+    "але́",
+    "і"
+   ],
+   "e": "Une raison suit : бо."
+  },
+  {
+   "t": "choix",
+   "q": "« Je travaillais, donc je ne me promenais pas. » Complète : Я працюва́в, ___ не гуля́в.",
+   "r": [
+    "тому́",
+    "тому́ що",
+    "бо",
+    "але́"
+   ],
+   "e": "Un résultat suit : тому́ seul."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Je voulais dormir, mais je travaillais. » (un homme parle)",
+   "rep": [
+    "Я хотів спати але я працював",
+    "Я хотів спати але працював",
+    "Я хотів спати та я працював",
+    "Я хотів спати та працював",
+    "Я хотів спати проте я працював",
+    "Я хотів спати проте працював",
+    "хотів спати але я працював",
+    "хотів спати але працював",
+    "хотів спати та я працював",
+    "хотів спати та працював",
+    "хотів спати проте я працював",
+    "хотів спати проте працював"
+   ],
+   "e": "Mais : але́, après une virgule."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Elle est à la maison parce qu’elle travaille. »",
+   "rep": [
+    "Вона вдома бо працює",
+    "Вдома вона бо працює"
+   ],
+   "e": "Le fait, puis бо, puis la raison."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Він не міг, бо працюва́в.",
+   "r": [
+    "Il ne pouvait pas, parce qu’il travaillait.",
+    "Il ne pouvait pas, donc il travaillait.",
+    "Il ne pouvait pas, mais il travaillait.",
+    "Il ne peut pas, parce qu’il travaille."
+   ],
+   "e": "Бо : parce que. Міг et працюва́в : le passé."
+  },
+  {
+   "t": "choix",
+   "q": "Où la virgule est-elle bien placée ?",
+   "r": [
+    "Він не міг, тому́ що працюва́в.",
+    "Він не міг тому́ що працюва́в.",
+    "Він не міг тому́ що, працюва́в.",
+    "Він, не міг тому́ що працюва́в."
+   ],
+   "e": "La virgule précède le mot de liaison."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Je ne peux pas, parce que je travaille. »",
+   "rep": [
+    "Я не можу бо я працюю",
+    "Я не можу бо працюю",
+    "Я не можу тому що я працюю",
+    "Я не можу тому що працюю",
+    "Я не можу оскільки я працюю",
+    "Я не можу оскільки працюю",
+    "не можу бо я працюю",
+    "не можу бо працюю",
+    "не можу тому що я працюю",
+    "не можу тому що працюю",
+    "не можу оскільки я працюю",
+    "не можу оскільки працюю",
+    "Я не можу бо я зараз працюю",
+    "Я не можу бо зараз працюю",
+    "Я не можу тому що я зараз працюю",
+    "Я не можу тому що зараз працюю",
+    "не можу бо я зараз працюю",
+    "не можу бо зараз працюю",
+    "не можу тому що я зараз працюю",
+    "не можу тому що зараз працюю"
+   ],
+   "e": "Бо ou тому́ що, au choix."
+  },
+  {
+   "t": "choix",
+   "q": "Dans quelle phrase тому́ veut-il dire « donc » ?",
+   "r": [
+    "Я працюва́в, тому́ не гуля́в.",
+    "Він був тут рік тому́.",
+    "Я не гуля́в, тому́ що працюва́в."
+   ],
+   "e": "Après une durée : « il y a ». Avec що : « parce que »."
+  },
+  {
+   "t": "saisie",
+   "q": "Relie avec « donc » : Я працюва́ла. Я не гуля́ла.",
+   "rep": [
+    "Я працювала тому я не гуляла",
+    "Я працювала тому не гуляла",
+    "Я працювала тож я не гуляла",
+    "Я працювала тож не гуляла",
+    "працювала тому я не гуляла",
+    "працювала тому не гуляла",
+    "працювала тож я не гуляла",
+    "працювала тож не гуляла"
+   ],
+   "e": "La seconde phrase est le résultat : тому́."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "Я чита́ю і слу́хаю.",
+   "r": [
+    "Я читаю і слухаю.",
+    "Я читав і слухав.",
+    "Я читаю, але слухаю.",
+    "Я гуляю і слухаю."
+   ],
+   "cursif": true,
+   "e": "Ч ressemble à un 4 ouvert, х est une croix."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Я хо́чу, але́ не мо́жу.",
+   "rep": [
+    "Я хочу але не можу"
+   ],
+   "fr": "je veux, mais je ne peux pas",
+   "e": "Virgule avant але́."
+  }
+ ],
+ "date": "2026-03-30",
+ "version": 1
+}

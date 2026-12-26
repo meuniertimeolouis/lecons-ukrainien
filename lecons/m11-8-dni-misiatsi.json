@@ -1,0 +1,388 @@
+{
+ "id": "m11-8-dni-misiatsi",
+ "module": "11. Compter, l’heure, la date",
+ "titre": "Jours, mois, saisons",
+ "but": "Dire quand : le jour, le mois, la saison.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "« Lundi », « en mai », « en été » : trois constructions. Le jour prend у + accusatif, le mois у + locatif, la saison un seul mot sans préposition. Après une voyelle, у devient le plus souvent в."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Jour",
+    "Ukrainien",
+    "Quand ?"
+   ],
+   "l": [
+    [
+     "lundi",
+     "понеді́лок",
+     "у понеді́лок"
+    ],
+    [
+     "mardi",
+     "вівто́рок",
+     "у вівто́рок"
+    ],
+    [
+     "mercredi",
+     "середа́",
+     "у се́реду"
+    ],
+    [
+     "jeudi",
+     "четве́р",
+     "у четве́р"
+    ],
+    [
+     "vendredi",
+     "п’я́тниця",
+     "у п’я́тницю"
+    ],
+    [
+     "samedi",
+     "субо́та",
+     "у субо́ту"
+    ],
+    [
+     "dimanche",
+     "неді́ля",
+     "у неді́лю"
+    ]
+   ]
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Mois",
+    "Ukrainien",
+    "Quand ?"
+   ],
+   "l": [
+    [
+     "janvier",
+     "сі́чень",
+     "у сі́чні"
+    ],
+    [
+     "février",
+     "лю́тий",
+     "у лю́тому"
+    ],
+    [
+     "mars",
+     "бе́резень",
+     "у бе́резні"
+    ],
+    [
+     "avril",
+     "кві́тень",
+     "у кві́тні"
+    ],
+    [
+     "mai",
+     "тра́вень",
+     "у тра́вні"
+    ],
+    [
+     "juin",
+     "че́рвень",
+     "у че́рвні"
+    ],
+    [
+     "juillet",
+     "ли́пень",
+     "у ли́пні"
+    ],
+    [
+     "août",
+     "се́рпень",
+     "у се́рпні"
+    ],
+    [
+     "septembre",
+     "ве́ресень",
+     "у ве́ресні"
+    ],
+    [
+     "octobre",
+     "жо́втень",
+     "у жо́втні"
+    ],
+    [
+     "novembre",
+     "листопа́д",
+     "у листопа́ді"
+    ],
+    [
+     "décembre",
+     "гру́день",
+     "у гру́дні"
+    ]
+   ]
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Saison",
+    "Ukrainien",
+    "Quand ?"
+   ],
+   "l": [
+    [
+     "hiver",
+     "зима́",
+     "взи́мку"
+    ],
+    [
+     "printemps",
+     "весна́",
+     "навесні́"
+    ],
+    [
+     "été",
+     "лі́то",
+     "влі́тку"
+    ],
+    [
+     "automne",
+     "о́сінь",
+     "восени́"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "сього́дні",
+     "aujourd’hui"
+    ],
+    [
+     "за́втра",
+     "demain"
+    ],
+    [
+     "вчо́ра",
+     "hier"
+    ],
+    [
+     "ти́ждень",
+     "semaine"
+    ],
+    [
+     "мі́сяць",
+     "mois"
+    ],
+    [
+     "Яки́й сього́дні день?",
+     "Quel jour sommes-nous ?"
+    ],
+    [
+     "Сього́дні п’я́тниця.",
+     "C’est vendredi aujourd’hui."
+    ],
+    [
+     "ві́льний, ві́льна",
+     "libre (homme, femme)"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Неді́ля veut dire « dimanche », ти́ждень « semaine ». Et le jour en -а change : середа́, mais у се́реду, avec l’accent qui recule."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Compte les jours : понеді́лок vient après неді́ля, вівто́рок est le deuxième, середа́ le milieu, четве́р le quatrième, п’я́тниця le cinquième. Pour un mois en -ень, enlève le е et finis en -ні."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Що ти ро́биш у субо́ту?",
+     "Que fais-tu samedi ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "У субо́ту я працю́ю. А в неді́лю я ві́льна.",
+     "Samedi, je travaille. Mais dimanche, je suis libre."
+    ],
+    [
+     "Luc",
+     "m",
+     "Чудо́во! Я теж ві́льний.",
+     "Super ! Moi aussi, je suis libre."
+    ],
+    [
+     "Olena",
+     "f",
+     "А влі́тку ми ї́демо в Оде́су!",
+     "Et cet été, nous allons à Odesa !"
+    ],
+    [
+     "Luc",
+     "m",
+     "У ли́пні чи в се́рпні?",
+     "En juillet ou en août ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "У се́рпні.",
+     "En août."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "у се́реду",
+    "у тра́вні",
+    "Сього́дні п’я́тниця"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Écris « samedi » (le nom du jour).",
+   "rep": [
+    "субота"
+   ],
+   "e": "Le nom seul, sans préposition : субо́та."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : « Mercredi, je travaille. » ___ я працю́ю.",
+   "r": [
+    "У се́реду",
+    "У середа́",
+    "На се́реду",
+    "Середа́"
+   ],
+   "e": "Jour : у + accusatif. На се́реду voudrait dire « pour mercredi »."
+  },
+  {
+   "t": "choix",
+   "q": "Que veut dire неді́ля ?",
+   "r": [
+    "dimanche",
+    "semaine",
+    "lundi",
+    "samedi"
+   ],
+   "e": "La semaine se dit ти́ждень."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « en mai ».",
+   "rep": [
+    "у травні",
+    "в травні"
+   ],
+   "e": "Тра́вень perd son е : тра́вні."
+  },
+  {
+   "t": "choix",
+   "q": "« En été »",
+   "r": [
+    "влі́тку",
+    "у лі́то",
+    "на лі́то",
+    "влі́то"
+   ],
+   "e": "La saison tient en un seul mot. На лі́то voudrait dire « pour l’été »."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "у лю́тому",
+   "r": [
+    "en février",
+    "en juin",
+    "en juillet",
+    "en mars"
+   ],
+   "e": "Лю́тий est un adjectif, d’où -ому."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Dimanche, je suis libre. » (un homme parle)",
+   "rep": [
+    "У неділю я вільний",
+    "Я вільний у неділю",
+    "Я у неділю вільний",
+    "У неділю вільний я"
+   ],
+   "e": "У неді́лю, puis la phrase sans verbe « être »."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « en hiver ».",
+   "rep": [
+    "взимку",
+    "узимку",
+    "зимою"
+   ],
+   "e": "Зима́ donne взи́мку."
+  },
+  {
+   "t": "choix",
+   "q": "Quel jour vient après вівто́рок ?",
+   "r": [
+    "середа́",
+    "понеді́лок",
+    "четве́р",
+    "неді́ля"
+   ],
+   "e": "Вівто́рок est mardi, середа́ mercredi, le milieu."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « C’est vendredi aujourd’hui. »",
+   "rep": [
+    "Сьогодні п’ятниця",
+    "П’ятниця сьогодні"
+   ],
+   "e": "Deux mots, sans verbe. Le nom du jour reste au nominatif."
+  },
+  {
+   "t": "choix",
+   "q": "« En novembre »",
+   "r": [
+    "у листопа́ді",
+    "у листопа́д",
+    "у листопа́ду",
+    "у листопа́да"
+   ],
+   "e": "Mois : у + locatif, -і."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "у понеді́лок",
+   "rep": [
+    "у понеділок"
+   ],
+   "fr": "lundi (quand ?)",
+   "e": "Понеді́лок ne change pas à l’accusatif."
+  }
+ ],
+ "date": "2026-03-23",
+ "version": 1
+}

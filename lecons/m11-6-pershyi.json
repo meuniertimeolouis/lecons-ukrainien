@@ -1,0 +1,316 @@
+{
+ "id": "m11-6-pershyi",
+ "module": "11. Compter, l’heure, la date",
+ "titre": "Premier, deuxième, troisième",
+ "but": "Dire un rang et l’accorder.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Un rang est un adjectif. Il se met devant le nom et s’accorde : -ий, -а, -е. Seul тре́тій a une fin molle : тре́тій, тре́тя, тре́тє."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Rang",
+    "Masculin",
+    "Rang",
+    "Masculin"
+   ],
+   "l": [
+    [
+     "1",
+     "пе́рший",
+     "7",
+     "сьо́мий"
+    ],
+    [
+     "2",
+     "дру́гий",
+     "8",
+     "во́сьмий"
+    ],
+    [
+     "3",
+     "тре́тій",
+     "9",
+     "дев’я́тий"
+    ],
+    [
+     "4",
+     "четве́ртий",
+     "10",
+     "деся́тий"
+    ],
+    [
+     "5",
+     "п’я́тий",
+     "11",
+     "одина́дцятий"
+    ],
+    [
+     "6",
+     "шо́стий",
+     "12",
+     "двана́дцятий"
+    ]
+   ]
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Masculin",
+    "Féminin",
+    "Neutre"
+   ],
+   "l": [
+    [
+     "пе́рший день",
+     "пе́рша зупи́нка",
+     "пе́рше сло́во"
+    ],
+    [
+     "тре́тій день",
+     "тре́тя зупи́нка",
+     "тре́тє сло́во"
+    ],
+    [
+     "четве́ртий день",
+     "четве́рта зупи́нка",
+     "четве́рте сло́во"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Au-delà de 20, seul le dernier mot devient un rang : два́дцять пе́рший."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "пе́рший раз",
+     "la première fois"
+    ],
+    [
+     "пе́рше сло́во",
+     "le premier mot"
+    ],
+    [
+     "дру́гий по́верх",
+     "le deuxième niveau"
+    ],
+    [
+     "тре́тя зупи́нка",
+     "le troisième arrêt"
+    ],
+    [
+     "двана́дцята кварти́ра",
+     "l’appartement 12"
+    ],
+    [
+     "буди́нок",
+     "immeuble, maison"
+    ],
+    [
+     "ліво́руч",
+     "à gauche"
+    ],
+    [
+     "два́дцять пе́рший день",
+     "le 21e jour"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Тре́тий est une faute : і à la fin, тре́тій. Attention aussi à l’accent de 9 et 10 : де́в’ять, mais дев’я́тий ; де́сять, mais деся́тий."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "De 1 à 8, récite les rangs par cœur. De 9 à 20, enlève le ь du nombre et ajoute -ий, -а ou -е selon le nom."
+  },
+  {
+   "t": "culture",
+   "titre": "Les étages",
+   "x": "En Ukraine, le rez-de-chaussée est le пе́рший по́верх. Le дру́гий по́верх est donc notre premier étage."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Оле́но, це твій буди́нок?",
+     "Olena, c’est ton immeuble ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Так. Мій по́верх — тре́тій.",
+     "Oui. Mon étage est le troisième (le deuxième en France)."
+    ],
+    [
+     "Luc",
+     "m",
+     "А яка́ кварти́ра?",
+     "Et quel appartement ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Двана́дцята, ліво́руч.",
+     "Le douze, à gauche."
+    ],
+    [
+     "Luc",
+     "m",
+     "Це твоя́ пе́рша кварти́ра?",
+     "C’est ton premier appartement ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Ні, вже тре́тя!",
+     "Non, déjà le troisième !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "пе́рший раз",
+    "тре́тя зупи́нка"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Mets пе́рший au féminin.",
+   "rep": [
+    "перша"
+   ],
+   "e": "Adjectif : -ий devient -а."
+  },
+  {
+   "t": "choix",
+   "q": "« Le troisième jour »",
+   "r": [
+    "тре́тій день",
+    "тре́тий день",
+    "тре́тя день",
+    "три день"
+   ],
+   "e": "День est masculin, et тре́тій finit en -ій."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec « troisième » : ___ зупи́нка.",
+   "rep": [
+    "третя"
+   ],
+   "e": "Зупи́нка est féminin : тре́тя, avec я."
+  },
+  {
+   "t": "choix",
+   "q": "« Deuxième », devant по́верх (masculin)",
+   "r": [
+    "дру́гий по́верх",
+    "дру́га по́верх",
+    "дру́ге по́верх",
+    "два по́верхи"
+   ],
+   "e": "Masculin : -ий. Два по́верхи veut dire « deux niveaux »."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "сьо́мий",
+   "r": [
+    "septième",
+    "sixième",
+    "huitième",
+    "sept"
+   ],
+   "e": "Сім donne сьо́мий, ві́сім donne во́сьмий."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « neuvième » au masculin.",
+   "rep": [
+    "дев’ятий"
+   ],
+   "e": "Де́в’ять perd son ь et prend -ий."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec « premier » : ___ сло́во.",
+   "rep": [
+    "перше"
+   ],
+   "e": "Сло́во est neutre : -е."
+  },
+  {
+   "t": "choix",
+   "q": "« Le 21e jour »",
+   "r": [
+    "два́дцять пе́рший день",
+    "двадця́тий пе́рший день",
+    "два́дцять оди́н день",
+    "двадця́тий оди́н день"
+   ],
+   "e": "Seul le dernier mot est un rang. Два́дцять оди́н день : « vingt et un jours »."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « quatrième » au féminin.",
+   "rep": [
+    "четверта"
+   ],
+   "e": "Четве́ртий, четве́рта."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « C’est mon premier appartement. »",
+   "rep": [
+    "Це моя перша квартира",
+    "Це перша моя квартира"
+   ],
+   "e": "Tout s’accorde avec кварти́ра, féminin."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "во́сьмий",
+   "r": [
+    "восьмий",
+    "сьомий",
+    "шостий",
+    "перший"
+   ],
+   "cursif": true,
+   "e": "В monte au début, puis о, с et un petit ь."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "двана́дцята кварти́ра",
+   "rep": [
+    "дванадцята квартира"
+   ],
+   "fr": "l’appartement 12",
+   "e": "Deux mots au féminin : -а, -а."
+  }
+ ],
+ "date": "2026-03-21",
+ "version": 1
+}

@@ -1,0 +1,295 @@
+{
+ "id": "m12-5-tomu",
+ "module": "12. Hier et demain",
+ "titre": "Il y a une heure, dans une heure",
+ "but": "Situer un fait avant ou après maintenant.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "frise",
+   "l": [
+    [
+     "Avant-hier",
+     "позавчо́ра",
+     "J-2"
+    ],
+    [
+     "Hier",
+     "вчо́ра",
+     "J-1"
+    ],
+    [
+     "Aujourd’hui",
+     "сього́дні",
+     "le jour même"
+    ],
+    [
+     "Demain",
+     "за́втра",
+     "J+1"
+    ],
+    [
+     "Après-demain",
+     "післяза́втра",
+     "J+2"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "« Il y a » se dit тому́, placé après la durée. « Dans » se dit че́рез, placé avant la durée."
+  },
+  {
+   "t": "decoupe",
+   "fr": "il y a une heure",
+   "l": [
+    [
+     "годи́ну",
+     "une heure"
+    ],
+    [
+     "тому́",
+     "il y a"
+    ]
+   ],
+   "son": "Годи́ну тому́."
+  },
+  {
+   "t": "decoupe",
+   "fr": "dans une heure",
+   "l": [
+    [
+     "че́рез",
+     "dans"
+    ],
+    [
+     "годи́ну",
+     "une heure"
+    ]
+   ],
+   "son": "Че́рез годи́ну."
+  },
+  {
+   "t": "texte",
+   "x": "La durée est à l’accusatif des deux côtés : годи́на devient годи́ну, ти́ждень et рік ne bougent pas."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "ти́ждень тому́",
+     "il y a une semaine"
+    ],
+    [
+     "два дні тому́",
+     "il y a deux jours"
+    ],
+    [
+     "рік тому́",
+     "il y a un an"
+    ],
+    [
+     "че́рез п’ять хвили́н",
+     "dans cinq minutes"
+    ],
+    [
+     "че́рез ти́ждень",
+     "dans une semaine"
+    ],
+    [
+     "мину́лого ти́жня",
+     "la semaine dernière"
+    ],
+    [
+     "насту́пного ти́жня",
+     "la semaine prochaine"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Le français met « il y a » devant, l’ukrainien met тому́ derrière. Тому́ ти́ждень est une faute, ти́ждень тому́ est juste."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Pour le passé, la durée d’abord. Pour le futur, че́рез d’abord. Le verbe suit : був avec тому́, бу́ду avec че́рез."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Оле́но, ти де?",
+     "Olena, tu es où ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Я бу́ду че́рез де́сять хвили́н. А Іва́н?",
+     "Je serai là dans dix minutes. Et Ivan ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Він був тут годи́ну тому́.",
+     "Il était ici il y a une heure."
+    ],
+    [
+     "Olena",
+     "f",
+     "А де він за́раз?",
+     "Et où est-il maintenant ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Удо́ма. Він бу́де тут післяза́втра.",
+     "À la maison. Il sera ici après-demain."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "годи́ну тому́",
+    "Я бу́ду че́рез де́сять хвили́н"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« il y a une semaine »",
+   "r": [
+    "ти́ждень тому́",
+    "тому́ ти́ждень",
+    "че́рез ти́ждень",
+    "ти́жня тому́"
+   ],
+   "e": "La durée, puis тому́."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « dans une heure ».",
+   "rep": [
+    "через годину",
+    "за годину"
+   ],
+   "e": "Че́рез, puis годи́ну avec -у."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « il y a deux jours ».",
+   "rep": [
+    "два дні тому",
+    "дві доби тому"
+   ],
+   "e": "Два дні, puis тому́."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Je serai à la maison dans une heure. »",
+   "rep": [
+    "Я буду вдома через годину",
+    "Через годину я буду вдома",
+    "Я через годину буду вдома",
+    "Я буду через годину вдома",
+    "Через годину буду я вдома",
+    "Через годину буду вдома я",
+    "Буду я вдома через годину",
+    "Вдома я буду через годину"
+   ],
+   "e": "Че́рез reste collé à годи́ну."
+  },
+  {
+   "t": "choix",
+   "q": "On est lundi. Quel jour est-ce, післяза́втра?",
+   "r": [
+    "mercredi",
+    "mardi",
+    "samedi",
+    "dimanche"
+   ],
+   "e": "За́втра : mardi. Післяза́втра : mercredi."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Він був тут годи́ну тому́.",
+   "r": [
+    "Il était ici il y a une heure.",
+    "Il sera ici dans une heure.",
+    "Il est ici depuis une heure.",
+    "Il était ici hier."
+   ],
+   "e": "Був et тому́ : le passé."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : « Elle sera ici dans cinq minutes. » Вона́ бу́де тут ___ п’ять хвили́н.",
+   "rep": [
+    "через",
+    "за"
+   ],
+   "e": "Че́рез devant la durée."
+  },
+  {
+   "t": "choix",
+   "q": "Luc parle. Complète : Я ___ тут рік тому́.",
+   "r": [
+    "був",
+    "бу́ду",
+    "була́",
+    "було́"
+   ],
+   "e": "Тому́ demande le passé, et Luc est un homme."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « après-demain ».",
+   "rep": [
+    "післязавтра"
+   ],
+   "e": "Пі́сля : après. За́втра : demain. Un seul mot."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "позавчора",
+   "fr": "avant-hier",
+   "e": "По́за, puis вчо́ра. Le з a la forme d’un 3, le ч d’un 4 ouvert."
+  },
+  {
+   "t": "choix",
+   "q": "Il est 15 heures. Quelle heure était-il дві годи́ни тому́?",
+   "r": [
+    "13 heures",
+    "17 heures",
+    "14 heures",
+    "3 heures"
+   ],
+   "e": "Дві годи́ни тому́ : il y a deux heures."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Че́рез ти́ждень ми бу́демо вдо́ма.",
+   "rep": [
+    "Через тиждень ми будемо вдома"
+   ],
+   "fr": "dans une semaine, nous serons à la maison",
+   "e": "Че́рез, puis la durée."
+  }
+ ],
+ "date": "2026-03-29",
+ "version": 1
+}

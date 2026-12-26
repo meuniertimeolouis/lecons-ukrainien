@@ -1,0 +1,335 @@
+{
+ "id": "m11-5-tsina-vik",
+ "module": "11. Compter, l’heure, la date",
+ "titre": "Le prix et l’âge",
+ "but": "Demander un prix, dire son âge, comprendre la réponse.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "Le prix"
+  },
+  {
+   "t": "decoupe",
+   "fr": "Combien coûte le café ?",
+   "l": [
+    [
+     "Скі́льки",
+     "combien"
+    ],
+    [
+     "ко́штує",
+     "coûte"
+    ],
+    [
+     "ка́ва",
+     "le café"
+    ]
+   ],
+   "son": "Скі́льки ко́штує ка́ва?"
+  },
+  {
+   "t": "texte",
+   "x": "Une chose : ко́штує. Plusieurs : ко́штують. La réponse suit la règle des trois formes. Le prix est le complément du verbe : avec 1, dis ко́штує одну́ гри́вню. Є́вро ne change jamais : два є́вро, п’ять є́вро."
+  },
+  {
+   "t": "titre",
+   "x": "L’âge"
+  },
+  {
+   "t": "decoupe",
+   "fr": "J’ai vingt ans.",
+   "l": [
+    [
+     "Мені́",
+     "à moi"
+    ],
+    [
+     "два́дцять",
+     "vingt"
+    ],
+    [
+     "ро́ків",
+     "ans"
+    ]
+   ],
+   "son": "Мені́ два́дцять ро́ків."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "À qui",
+    "Ukrainien"
+   ],
+   "l": [
+    [
+     "à toi",
+     "тобі́"
+    ],
+    [
+     "à vous",
+     "вам"
+    ],
+    [
+     "à lui",
+     "йому́"
+    ],
+    [
+     "à elle",
+     "їй"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Скі́льки це ко́штує?",
+     "Combien ça coûte ?"
+    ],
+    [
+     "Скі́льки ко́штують квитки́?",
+     "Combien coûtent les billets ?"
+    ],
+    [
+     "Це до́рого.",
+     "C’est cher."
+    ],
+    [
+     "Це де́шево.",
+     "Ce n’est pas cher."
+    ],
+    [
+     "Скі́льки тобі́ ро́ків?",
+     "Quel âge as-tu ?"
+    ],
+    [
+     "Скі́льки вам ро́ків?",
+     "Quel âge avez-vous ?"
+    ],
+    [
+     "Мені́ два́дцять оди́н рік.",
+     "J’ai 21 ans."
+    ],
+    [
+     "Йому́ два́дцять два ро́ки.",
+     "Il a 22 ans."
+    ],
+    [
+     "Їй три́дцять ро́ків.",
+     "Elle a 30 ans."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Я 20 ро́ків est une faute. En ukrainien, les années sont « à toi » : Мені́ 20 ро́ків, sans aucun verbe. Tu liras parfois Я ма́ю 20 ро́ків : c’est correct, mais plus rare."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Prix : dis le nombre, écoute son dernier mot, puis choisis гри́вня, гри́вні ou гри́вень. Âge : commence par мені́, et finis par рік, ро́ки ou ро́ків."
+  },
+  {
+   "t": "titre",
+   "x": "Au café"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "До́брий день! Скі́льки ко́штує ка́ва?",
+     "Bonjour ! Combien coûte le café ?"
+    ],
+    [
+     "La vendeuse",
+     "f",
+     "Шістдеся́т дві гри́вні.",
+     "62 hryvnias."
+    ],
+    [
+     "Luc",
+     "m",
+     "А чай?",
+     "Et le thé ?"
+    ],
+    [
+     "La vendeuse",
+     "f",
+     "Со́рок п’ять гри́вень.",
+     "45 hryvnias."
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Entre amis"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Лю́ку, скі́льки тобі́ ро́ків?",
+     "Luc, quel âge as-tu ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Мені́ два́дцять. А тобі́?",
+     "J’ai vingt ans. Et toi ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Мені́ два́дцять два ро́ки. А це мій брат Іва́н.",
+     "J’ai 22 ans. Et voici mon frère Ivan."
+    ],
+    [
+     "Luc",
+     "m",
+     "Скі́льки йому́ ро́ків?",
+     "Quel âge a-t-il ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Два́дцять оди́н рік.",
+     "21 ans."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Скі́льки це ко́штує?",
+    "Мені́ два́дцять ро́ків"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Écris « Combien coûte le café ? »",
+   "rep": [
+    "Скільки коштує кава",
+    "Скільки кава коштує"
+   ],
+   "e": "Une seule chose : ко́штує."
+  },
+  {
+   "t": "choix",
+   "q": "« Combien coûtent les billets ? »",
+   "r": [
+    "Скі́льки ко́штують квитки́?",
+    "Скі́льки ко́штує квитки́?",
+    "Скі́льки ко́штують квитка́?",
+    "Як ко́штують квитки́?"
+   ],
+   "e": "Plusieurs billets : ко́штують, avec le pluriel квитки́."
+  },
+  {
+   "t": "choix",
+   "q": "« J’ai vingt ans. »",
+   "r": [
+    "Мені́ два́дцять ро́ків.",
+    "У ме́не два́дцять ро́ків.",
+    "Я два́дцять ро́ків.",
+    "Мене́ два́дцять ро́ків."
+   ],
+   "e": "« À moi vingt ans » : мені́."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « J’ai 21 ans », le nombre en lettres.",
+   "rep": [
+    "Мені двадцять один рік"
+   ],
+   "e": "Le dernier mot est оди́н : singulier, рік."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : шістдеся́т чоти́ри ___",
+   "r": [
+    "гри́вні",
+    "гри́вень",
+    "гри́вня",
+    "гри́вню"
+   ],
+   "e": "Le dernier mot est чоти́ри : pluriel."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec la bonne forme de рік : Йому́ два́дцять три ___.",
+   "rep": [
+    "роки"
+   ],
+   "e": "Après три : ро́ки."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Quel âge as-tu ? »",
+   "rep": [
+    "Скільки тобі років",
+    "Скільки років тобі",
+    "Тобі скільки років"
+   ],
+   "e": "Скі́льки demande ро́ків."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Їй три́дцять ро́ків.",
+   "r": [
+    "Elle a 30 ans.",
+    "Il a 30 ans.",
+    "Elle a 13 ans.",
+    "Tu as 30 ans."
+   ],
+   "e": "Їй : à elle. Три́дцять fait 30, трина́дцять fait 13."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Quel âge avez-vous ? » en vouvoyant.",
+   "rep": [
+    "Скільки вам років",
+    "Скільки років вам"
+   ],
+   "e": "Ви devient вам."
+  },
+  {
+   "t": "choix",
+   "q": "« Cinq euros »",
+   "r": [
+    "п’ять є́вро",
+    "п’ять є́вра",
+    "п’ять є́ври",
+    "п’ять є́вров"
+   ],
+   "e": "Є́вро ne change jamais."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Скі́льки це ко́штує?",
+   "rep": [
+    "Скільки це коштує"
+   ],
+   "fr": "combien ça coûte ?",
+   "e": "La phrase à garder pour toutes les boutiques."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Le café coûte 62 hryvnias. »",
+   "rep": [
+    "Кава коштує шістдесят дві гривні",
+    "Шістдесят дві гривні коштує кава"
+   ],
+   "e": "Гри́вня est féminin : дві, puis гри́вні."
+  }
+ ],
+ "date": "2026-03-20",
+ "version": 1
+}

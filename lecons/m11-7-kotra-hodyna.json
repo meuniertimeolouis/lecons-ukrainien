@@ -1,0 +1,310 @@
+{
+ "id": "m11-7-kotra-hodyna",
+ "module": "11. Compter, l’heure, la date",
+ "titre": "Котра́ годи́на? О котрі́й?",
+ "but": "Dire l’heure et fixer une heure de rendez-vous.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "L’heure est un rang au féminin, car годи́на est féminin : тре́тя годи́на, « la troisième heure », trois heures. Pour dire « à », mets о et la fin -ій."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Котра́ годи́на?",
+    "О котрі́й?",
+    "Sens"
+   ],
+   "l": [
+    [
+     "пе́рша",
+     "о пе́ршій",
+     "1 h, à 1 h"
+    ],
+    [
+     "дру́га",
+     "о дру́гій",
+     "2 h, à 2 h"
+    ],
+    [
+     "тре́тя",
+     "о тре́тій",
+     "3 h, à 3 h"
+    ],
+    [
+     "сьо́ма",
+     "о сьо́мій",
+     "7 h, à 7 h"
+    ],
+    [
+     "одина́дцята",
+     "об одина́дцятій",
+     "11 h, à 11 h"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Devant une voyelle, о devient об. À partir du quart, on regarde l’heure qui vient. Tu entendras aussi п’я́та три́дцять, « cinq heures trente »."
+  },
+  {
+   "t": "frise",
+   "l": [
+    [
+     "5 h",
+     "п’я́та",
+     "la cinquième"
+    ],
+    [
+     "5 h 15",
+     "чверть на шо́сту",
+     "un quart vers la sixième"
+    ],
+    [
+     "5 h 30",
+     "пів на шо́сту",
+     "une demie vers la sixième"
+    ],
+    [
+     "5 h 45",
+     "за чверть шо́ста",
+     "dans un quart, la sixième"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Котра́ годи́на?",
+     "Quelle heure est-il ?"
+    ],
+    [
+     "За́раз тре́тя годи́на.",
+     "Il est trois heures."
+    ],
+    [
+     "О котрі́й годи́ні?",
+     "À quelle heure ?"
+    ],
+    [
+     "о сьо́мій ра́нку",
+     "à 7 h du matin"
+    ],
+    [
+     "о дев’я́тій ве́чора",
+     "à 9 h du soir"
+    ],
+    [
+     "о пів на дев’я́ту",
+     "à 8 h 30"
+    ],
+    [
+     "полови́на",
+     "la moitié"
+    ],
+    [
+     "чверть",
+     "le quart"
+    ],
+    [
+     "п’ять хвили́н",
+     "cinq minutes"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Пів на шо́сту n’est pas 6 h 30, mais 5 h 30. Et pour demander l’heure, Яки́й час? est un calque : dis Котра́ годи́на?"
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "À la demie, nomme l’heure suivante : 7 h 30 va vers la huitième, пів на во́сьму. Pour un rendez-vous, о appelle -ій."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "О котрі́й ми зустріча́ємося?",
+     "À quelle heure on se retrouve ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "О шо́стій.",
+     "À six heures."
+    ],
+    [
+     "Luc",
+     "m",
+     "А котра́ за́раз годи́на?",
+     "Et quelle heure est-il maintenant ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Пів на шо́сту.",
+     "Cinq heures et demie."
+    ],
+    [
+     "Luc",
+     "m",
+     "Чудо́во! У ме́не ще три́дцять хвили́н.",
+     "Super ! J’ai encore trente minutes."
+    ],
+    [
+     "Olena",
+     "f",
+     "А я вже тут!",
+     "Et moi, je suis déjà là !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Котра́ годи́на?",
+    "о сьо́мій ве́чора"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Écris « Quelle heure est-il ? »",
+   "rep": [
+    "Котра година",
+    "Котра зараз година",
+    "Котра година зараз",
+    "Котра тепер година"
+   ],
+   "e": "« La quantième heure ? » : котра́, au féminin."
+  },
+  {
+   "t": "choix",
+   "q": "« Il est trois heures. »",
+   "r": [
+    "Тре́тя годи́на.",
+    "Три годи́ни.",
+    "Тре́тій годи́на.",
+    "О тре́тій."
+   ],
+   "e": "Un rang au féminin. Три годи́ни dit une durée, о тре́тій veut dire « à trois heures »."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « à sept heures », l’heure en lettres.",
+   "rep": [
+    "о сьомій",
+    "о сьомій годині"
+   ],
+   "e": "О + -ій."
+  },
+  {
+   "t": "choix",
+   "q": "Il est 17 h 30.",
+   "r": [
+    "пів на шо́сту",
+    "пів на п’я́ту",
+    "шо́ста три́дцять",
+    "чверть на шо́сту"
+   ],
+   "e": "La demie va vers l’heure suivante, la sixième."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "О дев’я́тій.",
+   "r": [
+    "À neuf heures.",
+    "Il est neuf heures.",
+    "À dix heures.",
+    "Pendant neuf heures."
+   ],
+   "e": "О + -ій répond à О котрі́й?"
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « À quelle heure on se retrouve ? »",
+   "rep": [
+    "О котрій ми зустрічаємося",
+    "Ми зустрічаємося о котрій"
+   ],
+   "e": "La question en tête, puis le sujet et le verbe."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « à deux heures », l’heure en lettres.",
+   "rep": [
+    "о другій",
+    "о другій годині"
+   ],
+   "e": "Дру́га devient дру́гій."
+  },
+  {
+   "t": "choix",
+   "q": "« À onze heures »",
+   "r": [
+    "об одина́дцятій",
+    "о одина́дцятій",
+    "об одина́дцята",
+    "об одина́дцять"
+   ],
+   "e": "Devant une voyelle : об. La fin reste -ій."
+  },
+  {
+   "t": "saisie",
+   "q": "Il est 8 h 30. Complète : пів на ___.",
+   "rep": [
+    "дев’яту"
+   ],
+   "e": "La demie va vers la neuvième. На demande -у."
+  },
+  {
+   "t": "choix",
+   "q": "Il est 7 h 45.",
+   "r": [
+    "за чверть во́сьма",
+    "чверть на во́сьму",
+    "за чверть сьо́ма",
+    "пів на во́сьму"
+   ],
+   "e": "Dans un quart d’heure, ce sera la huitième. Чверть на во́сьму : 7 h 15."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "чверть на тре́тю",
+   "r": [
+    "2 h 15",
+    "3 h 15",
+    "2 h 45",
+    "2 h 30"
+   ],
+   "e": "Un quart vers la troisième : deux heures et quart."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "О котрі́й годи́ні?",
+   "rep": [
+    "О котрій годині"
+   ],
+   "fr": "à quelle heure ?",
+   "e": "Котра́ devient котрі́й après о."
+  }
+ ],
+ "date": "2026-03-22",
+ "version": 1
+}

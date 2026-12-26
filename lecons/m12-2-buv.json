@@ -1,0 +1,280 @@
+{
+ "id": "m12-2-buv",
+ "module": "12. Hier et demain",
+ "titre": "Був, ішо́в, міг, їв : les passés à part",
+ "but": "Employer au passé les verbes « être », « aller », « pouvoir », « manger ».",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "« Être » revient au passé : Я вдо́ма, mais Я був удо́ма. Ces quatre verbes très courants s’apprennent par cœur."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Infinitif",
+    "Un homme",
+    "Une femme",
+    "Plusieurs"
+   ],
+   "l": [
+    [
+     "бу́ти",
+     "був",
+     "була́",
+     "були́"
+    ],
+    [
+     "іти́",
+     "ішо́в",
+     "ішла́",
+     "ішли́"
+    ],
+    [
+     "могти́",
+     "міг",
+     "могла́",
+     "могли́"
+    ],
+    [
+     "ї́сти",
+     "їв",
+     "ї́ла",
+     "ї́ли"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Міг prend un і parce que rien ne suit le г. Dès qu’une fin s’ajoute, le о revient, comme dans Львів, у Льво́ві. Après une voyelle, on dit йшов, йшла, йшли : Я йшов. « C’était intéressant », « c’était bon » : prends le neutre, Це було́ ціка́во."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Я був удо́ма.",
+     "J’étais à la maison. (un homme)"
+    ],
+    [
+     "Де ти була́?",
+     "Où étais-tu ? (à une femme)"
+    ],
+    [
+     "Це було́ ціка́во.",
+     "C’était intéressant."
+    ],
+    [
+     "Я не міг.",
+     "Je ne pouvais pas. (un homme)"
+    ],
+    [
+     "Вона́ йшла додо́му.",
+     "Elle rentrait à la maison, à pied."
+    ],
+    [
+     "Що ти ї́ла?",
+     "Qu’as-tu mangé ? (à une femme)"
+    ],
+    [
+     "Я ду́же хоті́ла спа́ти.",
+     "J’avais très envie de dormir. (une femme)"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Мог et ідти́в n’existent pas : c’est міг et ішо́в. Autre piège : Я йшов у парк veut dire que tu étais en chemin. Pour « je suis allé au parc », visite finie, dis Я був у па́рку."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Apprends le trio homme, femme, plusieurs d’un seul souffle : був, була́, були́ ; міг, могла́, могли́."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Приві́т! Де ти був учо́ра?",
+     "Salut ! Où étais-tu hier ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Я був удо́ма. А ти де була́?",
+     "J’étais à la maison. Et toi, où étais-tu ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Я була́ в кафе́, ї́ла борщ.",
+     "J’étais au café, j’ai mangé du borchtch."
+    ],
+    [
+     "Luc",
+     "m",
+     "Було́ сма́чно?",
+     "C’était bon ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Так, ду́же! Іва́н теж хоті́в, але́ не міг.",
+     "Oui, très ! Ivan voulait venir aussi, mais il ne pouvait pas."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Де ти була́?",
+    "Я був удо́ма"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Je ne pouvais pas. » (un homme parle)",
+   "r": [
+    "Я не міг.",
+    "Я не мог.",
+    "Я не могла́.",
+    "Я не мо́жу."
+   ],
+   "e": "Un homme : міг, avec і."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Où étais-tu ? » (à une amie)",
+   "rep": [
+    "Де ти була",
+    "Де була ти",
+    "Ти де була",
+    "А де ти була",
+    "А ти де була"
+   ],
+   "e": "Une femme : була́."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « J’étais à la maison. » (un homme parle)",
+   "rep": [
+    "Я був удома",
+    "Я був вдома",
+    "Я був дома",
+    "був удома",
+    "був вдома",
+    "був дома"
+   ],
+   "e": "Un homme : був."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : Іва́н ___ додо́му.",
+   "r": [
+    "ішо́в",
+    "ідти́в",
+    "ішла́",
+    "іти́в"
+   ],
+   "e": "Іти́ donne ішо́в pour un homme."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Що ти ї́ла?",
+   "r": [
+    "Qu’as-tu mangé ? (à une femme)",
+    "Qu’as-tu mangé ? (à un homme)",
+    "Qu’as-tu bu ? (à une femme)",
+    "Que manges-tu ?"
+   ],
+   "e": "Ї́ла vient de ї́сти, la fin -ла désigne une femme."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au passé : Оле́на й Іва́н ___ борщ. (ї́сти)",
+   "rep": [
+    "їли",
+    "з’їли"
+   ],
+   "e": "Їв, ї́ла, ї́ли."
+  },
+  {
+   "t": "choix",
+   "q": "« C’était intéressant. »",
+   "r": [
+    "Це було́ ціка́во.",
+    "Це був ціка́во.",
+    "Це була́ ціка́во.",
+    "Це ціка́во."
+   ],
+   "e": "Devant ціка́во, le neutre : було́."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets au passé : Вона́ мо́же.",
+   "rep": [
+    "Вона могла"
+   ],
+   "e": "Le о revient dès qu’une fin s’ajoute."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « J’avais très envie de dormir. » (une femme)",
+   "rep": [
+    "Я дуже хотіла спати",
+    "Дуже я хотіла спати",
+    "Я хотіла дуже спати",
+    "Спати я дуже хотіла",
+    "Я спати дуже хотіла",
+    "Дуже хотіла я спати"
+   ],
+   "e": "Хоті́ти est régulier : хоті́ла."
+  },
+  {
+   "t": "choix",
+   "q": "Hier, Luc a visité le parc puis il est rentré. Il dit…",
+   "r": [
+    "Я був у па́рку.",
+    "Я йшов у парк.",
+    "Я йшла в парк."
+   ],
+   "e": "Я йшов у парк raconte le chemin, pas la visite."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "Я був удо́ма.",
+   "r": [
+    "Я був удома.",
+    "Я була вдома.",
+    "Він був удома.",
+    "Я буду вдома."
+   ],
+   "cursif": true,
+   "e": "Був, un seul bloc court."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Вона́ йшла додо́му.",
+   "rep": [
+    "Вона йшла додому"
+   ],
+   "fr": "elle rentrait à la maison",
+   "e": "Après une voyelle, йшла commence par й."
+  }
+ ],
+ "date": "2026-03-26",
+ "version": 1
+}

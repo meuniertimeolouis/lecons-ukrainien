@@ -1,0 +1,286 @@
+{
+ "id": "m12-4-den",
+ "module": "12. Hier et demain",
+ "titre": "Une journée ordinaire",
+ "but": "Raconter sa journée, du réveil au coucher.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Raconte dans l’ordre, avec un repère de temps en tête de phrase."
+  },
+  {
+   "t": "frise",
+   "l": [
+    [
+     "D’abord",
+     "Споча́тку я встаю́.",
+     "D’abord, je me lève."
+    ],
+    [
+     "Ensuite",
+     "По́тім я сні́даю.",
+     "Ensuite, je prends le petit déjeuner."
+    ],
+    [
+     "Le soir",
+     "Уве́чері я відпочива́ю.",
+     "Le soir, je me repose."
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Встава́ти perd -ва- au présent : встаю́, встає́ш, встає́, встаємо́, встаєте́, встаю́ть. Le passé le garde : встава́в, встава́ла."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "прокида́тися",
+     "se réveiller"
+    ],
+    [
+     "встава́ти",
+     "se lever"
+    ],
+    [
+     "вмива́тися",
+     "se laver le visage"
+    ],
+    [
+     "одяга́тися",
+     "s’habiller"
+    ],
+    [
+     "сні́дати",
+     "prendre le petit déjeuner"
+    ],
+    [
+     "обі́дати",
+     "déjeuner"
+    ],
+    [
+     "поверта́тися додо́му",
+     "rentrer à la maison"
+    ],
+    [
+     "Він поверта́ється о шо́стій.",
+     "Il rentre à six heures."
+    ],
+    [
+     "вече́ряти",
+     "dîner"
+    ],
+    [
+     "ляга́ти спа́ти",
+     "se coucher"
+    ],
+    [
+     "зустріча́тися",
+     "se retrouver"
+    ],
+    [
+     "вра́нці",
+     "le matin"
+    ],
+    [
+     "уве́чері, вве́чері",
+     "le soir"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Le « se » français ne correspond pas toujours à -ся. Я прокида́юся et Я вмива́юся le prennent, Я встаю́ et Я ляга́ю ne le prennent pas. Et on dit встаю́, jamais встава́ю."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Un verbe par repas : сні́даю, обі́даю, вече́ряю. N’ajoute ni « prendre » ni « faire »."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "О котрі́й ти встає́ш?",
+     "À quelle heure te lèves-tu ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "О сьо́мій. Споча́тку вмива́юся, по́тім сні́даю.",
+     "À sept heures. D’abord je me lave, ensuite je prends le petit déjeuner."
+    ],
+    [
+     "Olena",
+     "f",
+     "А я вра́нці не сні́даю.",
+     "Moi, le matin, je ne mange pas."
+    ],
+    [
+     "Luc",
+     "m",
+     "А коли́ ти обі́даєш?",
+     "Et quand déjeunes-tu ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "О пе́ршій. А вве́чері вече́ряю вдо́ма.",
+     "À une heure. Et le soir, je dîne à la maison."
+    ],
+    [
+     "Luc",
+     "m",
+     "І о котрі́й ляга́єш спа́ти?",
+     "Et à quelle heure te couches-tu ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "О двана́дцятій.",
+     "À minuit."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Я встаю́ о сьо́мій",
+    "Уве́чері ми вече́ряємо вдо́ма"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Je me lève à sept heures. »",
+   "r": [
+    "Я встаю́ о сьо́мій.",
+    "Я встава́ю о сьо́мій.",
+    "Я встаю́ся о сьо́мій.",
+    "Я прокида́юся о сьо́мій."
+   ],
+   "e": "Sans -ва- et sans -ся. Прокида́юся : je me réveille."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Je me réveille. »",
+   "rep": [
+    "Я прокидаюся",
+    "Я прокидаюсь",
+    "прокидаюся",
+    "прокидаюсь"
+   ],
+   "e": "Прокида́тися garde -ся à toutes les personnes."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au présent : Вра́нці вона́ ___ о шо́стій. (встава́ти)",
+   "rep": [
+    "встає"
+   ],
+   "e": "Встава́ти perd -ва- : встаю́, встає́ш, встає́."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « D’abord je me lave, ensuite je prends le petit déjeuner. »",
+   "rep": [
+    "Спочатку я вмиваюся потім снідаю",
+    "Я спочатку вмиваюся потім снідаю",
+    "Спочатку вмиваюся я потім снідаю",
+    "Спочатку вмиваюся потім я снідаю",
+    "Спочатку вмиваюся потім снідаю я",
+    "Спочатку я вмиваюся снідаю потім"
+   ],
+   "e": "Споча́тку ouvre, по́тім suit."
+  },
+  {
+   "t": "choix",
+   "q": "Quelle suite respecte l’ordre d’une journée ?",
+   "r": [
+    "прокида́юся, сні́даю, обі́даю, вече́ряю",
+    "прокида́юся, обі́даю, сні́даю, вече́ряю",
+    "сні́даю, прокида́юся, вече́ряю, обі́даю",
+    "прокида́юся, вече́ряю, обі́даю, сні́даю"
+   ],
+   "e": "Le matin сні́дати, à midi обі́дати, le soir вече́ряти."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Я ляга́ю спа́ти.",
+   "r": [
+    "Je me couche.",
+    "Je me lève.",
+    "Je me réveille.",
+    "Je m’habille."
+   ],
+   "e": "Mot à mot : je me couche dormir."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Elle rentre à la maison. » (поверта́тися)",
+   "rep": [
+    "Вона повертається додому",
+    "Вона додому повертається"
+   ],
+   "e": "Вона́ : -ється. Vers la maison : додо́му."
+  },
+  {
+   "t": "choix",
+   "q": "« Nous dînons à la maison. »",
+   "r": [
+    "Ми вече́ряємо вдо́ма.",
+    "Ми обі́даємо вдо́ма.",
+    "Ми сні́даємо вдо́ма.",
+    "Ми вече́ряти вдо́ма."
+   ],
+   "e": "Le repas du soir : вече́ряти."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets au passé, une femme parle : Я встаю́.",
+   "rep": [
+    "Я вставала",
+    "Вставала"
+   ],
+   "e": "Au passé, -ва- revient : встава́ла."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "По́тім я одяга́юся.",
+   "r": [
+    "Потім я одягаюся.",
+    "Потім я обідаю.",
+    "Потім я вмиваюся.",
+    "Потім він одягається."
+   ],
+   "cursif": true,
+   "e": "Д descend, г est une vague."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Споча́тку я сні́даю.",
+   "rep": [
+    "Спочатку я снідаю"
+   ],
+   "fr": "d’abord, je prends le petit déjeuner",
+   "e": "Споча́тку s’écrit en un seul mot."
+  }
+ ],
+ "date": "2026-03-28",
+ "version": 1
+}

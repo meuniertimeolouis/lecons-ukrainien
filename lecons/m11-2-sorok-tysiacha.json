@@ -1,0 +1,315 @@
+{
+ "id": "m11-2-sorok-tysiacha",
+ "module": "11. Compter, l’heure, la date",
+ "titre": "De 20 à 1 000",
+ "but": "Lire et dire un nombre à trois chiffres.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Lis le nombre de gauche à droite et mets les mots à la suite, sans « et » ni trait d’union : 345, три́ста со́рок п’ять. Trois mots sont à part, car leur chiffre n’y est pas ou s’y cache : со́рок, дев’яно́сто, сто."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Dizaine",
+    "Ukrainien",
+    "Centaine",
+    "Ukrainien"
+   ],
+   "l": [
+    [
+     "10",
+     "де́сять",
+     "100",
+     "сто"
+    ],
+    [
+     "20",
+     "два́дцять",
+     "200",
+     "дві́сті"
+    ],
+    [
+     "30",
+     "три́дцять",
+     "300",
+     "три́ста"
+    ],
+    [
+     "40",
+     "со́рок",
+     "400",
+     "чоти́риста"
+    ],
+    [
+     "50",
+     "п’ятдеся́т",
+     "500",
+     "п’ятсо́т"
+    ],
+    [
+     "60",
+     "шістдеся́т",
+     "600",
+     "шістсо́т"
+    ],
+    [
+     "70",
+     "сімдеся́т",
+     "700",
+     "сімсо́т"
+    ],
+    [
+     "80",
+     "вісімдеся́т",
+     "800",
+     "вісімсо́т"
+    ],
+    [
+     "90",
+     "дев’яно́сто",
+     "900",
+     "дев’ятсо́т"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "20 et 30 finissent par ь. De 50 à 80, aucun ь, ni au milieu ni à la fin, et l’accent est sur la dernière syllabe."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "ти́сяча",
+     "1 000"
+    ],
+    [
+     "два́дцять оди́н",
+     "21"
+    ],
+    [
+     "со́рок сім",
+     "47"
+    ],
+    [
+     "сімдеся́т п’ять",
+     "75"
+    ],
+    [
+     "дев’яно́сто ві́сім",
+     "98"
+    ],
+    [
+     "сто двана́дцять",
+     "112"
+    ],
+    [
+     "дві́сті п’ятдеся́т",
+     "250"
+    ],
+    [
+     "но́мер телефо́ну",
+     "numéro de téléphone"
+    ],
+    [
+     "но́мер",
+     "numéro ; chambre d’hôtel"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Le français additionne, « soixante-quinze », « quatre-vingt-dix ». L’ukrainien suit les chiffres : 75 est « sept dizaines, cinq », сімдеся́т п’ять. Шістдеся́т п’ятна́дцять n’existe pas."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Écris le nombre en chiffres, puis lis chaque chiffre à sa place. Pour 40, pense со́рок ; pour 90, дев’яно́сто."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue à l’hôtel"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "До́брий ве́чір! Мене́ зва́ти Люк.",
+     "Bonsoir ! Je m’appelle Luc."
+    ],
+    [
+     "Iryna",
+     "f",
+     "До́брий ве́чір! Ваш но́мер — три́ста со́рок п’ять.",
+     "Bonsoir ! Votre chambre est la 345."
+    ],
+    [
+     "Luc",
+     "m",
+     "Три́ста п’ятдеся́т чоти́ри?",
+     "354 ?"
+    ],
+    [
+     "Iryna",
+     "f",
+     "Ні, три́ста со́рок п’ять.",
+     "Non, 345."
+    ],
+    [
+     "Luc",
+     "m",
+     "Дя́кую. А яки́й код?",
+     "Merci. Et quel est le code ?"
+    ],
+    [
+     "Iryna",
+     "f",
+     "Сімдеся́т п’ять, дев’яно́сто ві́сім.",
+     "75, 98."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "со́рок п’ять",
+    "ти́сяча",
+    "дві́сті два́дцять"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Écris 40 en lettres.",
+   "rep": [
+    "сорок"
+   ],
+   "e": "40 est à part : со́рок ne contient pas чоти́ри."
+  },
+  {
+   "t": "choix",
+   "q": "Comment dit-on 75 ?",
+   "r": [
+    "сімдеся́т п’ять",
+    "шістдеся́т п’ятна́дцять",
+    "сімдеся́т і п’ять",
+    "сімна́дцять п’ять"
+   ],
+   "e": "7 dizaines, puis 5, sans « et »."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris 90 en lettres.",
+   "rep": [
+    "дев’яносто"
+   ],
+   "e": "Il finit en -сто, comme сто, et garde l’apostrophe."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "шістдеся́т",
+   "r": [
+    "60",
+    "16",
+    "70",
+    "600"
+   ],
+   "e": "-деся́т : dizaines. -на́дцять : 16. -со́т : 600."
+  },
+  {
+   "t": "choix",
+   "q": "Comment écrit-on 50 ?",
+   "r": [
+    "п’ятдеся́т",
+    "п’ятдеся́ть",
+    "п’ятьдеся́т",
+    "п’ятна́дцять"
+   ],
+   "e": "De 50 à 80, aucun ь."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris 28 en lettres.",
+   "rep": [
+    "двадцять вісім"
+   ],
+   "e": "Deux mots, sans trait d’union."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "дві́сті двана́дцять",
+   "r": [
+    "212",
+    "202",
+    "220",
+    "222"
+   ],
+   "e": "Двана́дцять fait 12. 220 serait дві́сті два́дцять."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris 300 en lettres.",
+   "rep": [
+    "триста"
+   ],
+   "e": "200, 300 et 400 ont leur propre fin : дві́сті, три́ста, чоти́риста."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Ma chambre est la 345. »",
+   "rep": [
+    "Мій номер триста сорок п’ять"
+   ],
+   "e": "Centaine, dizaine, unité."
+  },
+  {
+   "t": "choix",
+   "q": "Combien font п’ятсо́т + дві́сті ?",
+   "r": [
+    "сімсо́т",
+    "сімдеся́т",
+    "сімна́дцять",
+    "дев’ятсо́т"
+   ],
+   "e": "500 + 200 = 700. Сімдеся́т fait 70."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "сорок",
+   "fr": "quarante",
+   "e": "С, о, р, о, к : р descend sous la ligne."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "со́рок сім",
+   "rep": [
+    "сорок сім"
+   ],
+   "fr": "quarante-sept",
+   "e": "Со́рок, puis le chiffre."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris 1 000 en lettres.",
+   "rep": [
+    "тисяча",
+    "одна тисяча"
+   ],
+   "e": "И après т, puis я après с."
+  }
+ ],
+ "date": "2026-03-17",
+ "version": 1
+}

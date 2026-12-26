@@ -295,6 +295,90 @@
   {
    "id": "m10-bilan",
    "version": 1
+  },
+  {
+   "id": "m11-1-nul-dvadtsiat",
+   "version": 1
+  },
+  {
+   "id": "m11-2-sorok-tysiacha",
+   "version": 1
+  },
+  {
+   "id": "m11-3-try-formy",
+   "version": 1
+  },
+  {
+   "id": "m11-4-bahato",
+   "version": 1
+  },
+  {
+   "id": "m11-5-tsina-vik",
+   "version": 1
+  },
+  {
+   "id": "m11-6-pershyi",
+   "version": 1
+  },
+  {
+   "id": "m11-7-kotra-hodyna",
+   "version": 1
+  },
+  {
+   "id": "m11-8-dni-misiatsi",
+   "version": 1
+  },
+  {
+   "id": "m11-bilan",
+   "version": 1
+  },
+  {
+   "id": "m12-1-chytav",
+   "version": 1
+  },
+  {
+   "id": "m12-2-buv",
+   "version": 1
+  },
+  {
+   "id": "m12-3-budu",
+   "version": 1
+  },
+  {
+   "id": "m12-4-den",
+   "version": 1
+  },
+  {
+   "id": "m12-5-tomu",
+   "version": 1
+  },
+  {
+   "id": "m12-6-bo",
+   "version": 1
+  },
+  {
+   "id": "m12-bilan",
+   "version": 1
+  },
+  {
+   "id": "m13-1-ecouter",
+   "version": 1
+  },
+  {
+   "id": "m13-2-lire",
+   "version": 1
+  },
+  {
+   "id": "m13-3-ecrire",
+   "version": 1
+  },
+  {
+   "id": "m13-4-parler",
+   "version": 1
+  },
+  {
+   "id": "m13-bilan",
+   "version": 1
   }
  ]
 }

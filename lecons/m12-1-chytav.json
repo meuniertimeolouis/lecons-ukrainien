@@ -1,0 +1,259 @@
+{
+ "id": "m12-1-chytav",
+ "module": "12. Hier et demain",
+ "titre": "Le passé : чита́в, чита́ла, чита́ли",
+ "but": "Raconter au passé en accordant avec la bonne personne.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Au passé, le verbe ne dit plus « je, tu, il ». Il dit si l’on parle d’un homme, d’une femme ou de plusieurs personnes, comme « allé, allée, allés ». Enlève -ти et ajoute la fin."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "чита́**ти**",
+     "чита́**в**",
+     "un homme : я, ти, він"
+    ],
+    [
+     "чита́**ти**",
+     "чита́**ла**",
+     "une femme : я, ти, вона́"
+    ],
+    [
+     "чита́**ти**",
+     "чита́**ло**",
+     "un nom neutre"
+    ],
+    [
+     "чита́**ти**",
+     "чита́**ли**",
+     "plusieurs personnes, ou ви"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Avec -ся, la fin du passé se met avant : диви́вся, диви́лася, диви́лися. Чита́в se traduit par « je lisais » ou par « j’ai lu », selon la phrase."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Що ти роби́ла вчо́ра?",
+     "Qu’as-tu fait hier ? (à une femme)"
+    ],
+    [
+     "Я гуля́в у па́рку.",
+     "Je me suis promené dans le parc. (un homme)"
+    ],
+    [
+     "Вона́ слу́хала му́зику.",
+     "Elle écoutait de la musique."
+    ],
+    [
+     "Він не працюва́в.",
+     "Il n’a pas travaillé."
+    ],
+    [
+     "Ми відпочива́ли.",
+     "Nous nous sommes reposés."
+    ],
+    [
+     "Вони́ диви́лися фільм.",
+     "Ils ont regardé un film."
+    ],
+    [
+     "Ви працюва́ли вчо́ра?",
+     "Vous avez travaillé hier ?"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Olena dit Я чита́ла, Luc dit Я чита́в : le même я, deux formes. Avec ви, c’est toujours -ли, même face à une seule personne : Ви працюва́ли?, jamais Ви працюва́ла?"
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Imagine la personne dont tu parles. Un homme : -в. Une femme : -ла. Plusieurs, ou ви : -ли."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Приві́т, Оле́но! Що ти роби́ла вчо́ра?",
+     "Salut, Olena ! Qu’as-tu fait hier ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Я гуля́ла в па́рку. А ти?",
+     "Je me suis promenée dans le parc. Et toi ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Я працюва́в, а вве́чері диви́вся фільм.",
+     "J’ai travaillé, et le soir j’ai regardé un film."
+    ],
+    [
+     "Olena",
+     "f",
+     "А Окса́на й Іва́н?",
+     "Et Oksana et Ivan ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Вони́ відпочива́ли.",
+     "Ils se sont reposés."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Що ти роби́ла вчо́ра?",
+    "Я гуля́в у па́рку"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Olena raconte sa soirée d’hier : Я ___ фільм.",
+   "r": [
+    "диви́лася",
+    "диви́вся",
+    "диви́лися",
+    "диви́ла"
+   ],
+   "e": "Une femme : -ла, puis -ся."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « J’ai travaillé. » (un homme parle)",
+   "rep": [
+    "Я працював",
+    "працював",
+    "Я попрацював",
+    "попрацював"
+   ],
+   "e": "Працюва́ти : -ти tombe, -в arrive."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Elle lisait. »",
+   "rep": [
+    "Вона читала"
+   ],
+   "e": "Une femme : чита́ла."
+  },
+  {
+   "t": "choix",
+   "q": "Tu vouvoies une femme : « Vous avez travaillé hier ? »",
+   "r": [
+    "Ви працюва́ли вчо́ра?",
+    "Ви працюва́ла вчо́ра?",
+    "Ви працюва́в вчо́ра?",
+    "Ти працюва́ла вчо́ра?"
+   ],
+   "e": "Ви demande -ли, même pour une seule personne."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Він не працюва́в.",
+   "r": [
+    "Il n’a pas travaillé.",
+    "Elle n’a pas travaillé.",
+    "Il ne travaille pas.",
+    "Ils n’ont pas travaillé."
+   ],
+   "e": "Він, puis -в : un homme, au passé."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Nous nous sommes promenés dans le parc. »",
+   "rep": [
+    "Ми гуляли в парку",
+    "Ми в парку гуляли",
+    "Гуляли ми в парку",
+    "В парку ми гуляли"
+   ],
+   "e": "Ми : plusieurs personnes, donc -ли."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets au passé : Окса́на слу́хає му́зику.",
+   "rep": [
+    "Оксана слухала музику"
+   ],
+   "e": "Окса́на est une femme : слу́хала."
+  },
+  {
+   "t": "choix",
+   "q": "Qui a écrit Я гуля́в у мі́сті?",
+   "r": [
+    "un homme",
+    "une femme",
+    "plusieurs personnes",
+    "on ne peut pas savoir"
+   ],
+   "e": "La fin -в le dit."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au passé : Вони́ ___ фільм. (диви́тися)",
+   "rep": [
+    "дивилися",
+    "дивились"
+   ],
+   "e": "Plusieurs personnes : -ли, puis -ся."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "Ми відпочива́ли.",
+   "r": [
+    "Ми відпочивали.",
+    "Ви відпочивали.",
+    "Ми відпочиваємо.",
+    "Він відпочивав."
+   ],
+   "cursif": true,
+   "e": "М commence par un crochet, et la fin est -ли."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "гуляли",
+   "fr": "se promenaient",
+   "e": "Le г est une vague, le л une pointe avec son crochet."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Що ти роби́ла вчо́ра?",
+   "rep": [
+    "Що ти робила вчора"
+   ],
+   "fr": "qu’as-tu fait hier ? (à une femme)",
+   "e": "-ла : on parle à une femme."
+  }
+ ],
+ "date": "2026-03-25",
+ "version": 1
+}

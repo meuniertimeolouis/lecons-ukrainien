@@ -1,0 +1,343 @@
+{
+ "id": "m13-2-lire",
+ "module": "13. Contrôle A1",
+ "titre": "Lire : panneaux, menu, billet, message",
+ "but": "Trouver l’information utile sans tout comprendre.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Un panneau, un menu ou un billet se lit par morceaux. Repère les nombres, puis les mots que tu connais, puis la case qui répond à la question. Un mot inconnu attend."
+  },
+  {
+   "t": "titre",
+   "x": "Les panneaux"
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Вхід",
+     "Entrée"
+    ],
+    [
+     "Ви́хід",
+     "Sortie"
+    ],
+    [
+     "Відчи́нено",
+     "Ouvert"
+    ],
+    [
+     "Зачи́нено",
+     "Fermé"
+    ],
+    [
+     "Ка́са",
+     "Caisse"
+    ],
+    [
+     "Не кури́ти!",
+     "Interdit de fumer"
+    ],
+    [
+     "Обере́жно!",
+     "Attention !"
+    ],
+    [
+     "Ро́зклад",
+     "Horaires"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Un menu"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Меню́",
+    "Prix",
+    "Sens"
+   ],
+   "l": [
+    [
+     "Борщ",
+     "120 грн",
+     "borchtch"
+    ],
+    [
+     "Варе́ники",
+     "95 грн",
+     "ravioles"
+    ],
+    [
+     "Сала́т",
+     "80 грн",
+     "salade"
+    ],
+    [
+     "Ка́ва",
+     "45 грн",
+     "café"
+    ],
+    [
+     "Чай",
+     "30 грн",
+     "thé"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Грн abrège гри́вня, la monnaie."
+  },
+  {
+   "t": "titre",
+   "x": "Un billet de train"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Case",
+    "Exemple",
+    "Sens"
+   ],
+   "l": [
+    [
+     "Квито́к",
+     "№ 048",
+     "billet"
+    ],
+    [
+     "По́тяг",
+     "№ 91",
+     "train"
+    ],
+    [
+     "Відпра́влення",
+     "21:40",
+     "départ"
+    ],
+    [
+     "Прибуття́",
+     "06:05",
+     "arrivée"
+    ],
+    [
+     "Ваго́н",
+     "7",
+     "voiture"
+    ],
+    [
+     "Мі́сце",
+     "23",
+     "place"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Відчи́нено et зачи́нено finissent pareil : seul le début compte. Від- ouvre, за- ferme. De même, вхід fait entrer, ви́хід fait sortir. Ne devine jamais un panneau à sa fin."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Nombres, mots connus, question. Si un mot inconnu te bloque, passe : reviens-y seulement si la question porte sur lui."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "texte",
+   "x": "Olena et Luc s’écrivent. Question : que commande Luc ?"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Я вже в кафе́. А ти де?",
+     "Je suis déjà au café. Et toi, où es-tu ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Я ще в метро́. Що є в меню́?",
+     "Je suis encore dans le métro. Qu’y a-t-il au menu ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Борщ, варе́ники й сала́т.",
+     "Du borchtch, des varenyky et de la salade."
+    ],
+    [
+     "Luc",
+     "m",
+     "Скі́льки ко́штує борщ?",
+     "Combien coûte le borchtch ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Сто два́дцять гри́вень.",
+     "Cent vingt hryvnias."
+    ],
+    [
+     "Luc",
+     "m",
+     "До́бре. Я хо́чу борщ і чай.",
+     "D’accord. Je veux un borchtch et un thé."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Відчи́нено",
+    "Зачи́нено",
+    "Я вже в кафе́"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Sur la porte d’un magasin : « Зачи́нено ». Que comprends-tu ?",
+   "r": [
+    "C’est fermé.",
+    "C’est ouvert.",
+    "C’est l’entrée.",
+    "C’est la sortie."
+   ],
+   "e": "За- ferme, від- ouvre."
+  },
+  {
+   "t": "saisie",
+   "q": "Le panneau du magasin dit « Ouvert ». Écris-le en ukrainien.",
+   "rep": [
+    "Відчинено"
+   ],
+   "e": "Від- ouvre : відчи́нено."
+  },
+  {
+   "t": "choix",
+   "q": "Tu veux quitter le musée. Quelle porte prends-tu ?",
+   "r": [
+    "Ви́хід",
+    "Вхід",
+    "Ка́са",
+    "Ро́зклад"
+   ],
+   "e": "Ви́хід : la sortie. Вхід : l’entrée."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "зачинено",
+   "fr": "fermé",
+   "e": "З a la forme d’un 3, ч d’un 4 ouvert."
+  },
+  {
+   "t": "choix",
+   "q": "Menu : борщ 120 грн, варе́ники 95 грн, ка́ва 45 грн, чай 30 грн. Tu as 130 hryvnias. Que peux-tu commander ?",
+   "r": [
+    "Варе́ники й чай",
+    "Борщ і чай",
+    "Варе́ники й ка́ву",
+    "Борщ і ка́ву"
+   ],
+   "e": "95 + 30 = 125. Les trois autres dépassent 130."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Le musée est fermé aujourd’hui. »",
+   "rep": [
+    "Музей сьогодні не працює",
+    "Сьогодні музей не працює",
+    "Музей не працює сьогодні",
+    "Сьогодні не працює музей"
+   ],
+   "e": "Не reste juste devant le verbe. Сього́дні peut se déplacer."
+  },
+  {
+   "t": "choix",
+   "q": "Billet : відпра́влення 21:40, прибуття́ 06:05, ваго́н 7, мі́сце 23. Quel est le numéro de ta place ?",
+   "r": [
+    "23",
+    "7",
+    "21",
+    "6"
+   ],
+   "e": "Мі́сце : la place. Ваго́н : la voiture."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris le panneau « Entrée » en ukrainien.",
+   "rep": [
+    "Вхід"
+   ],
+   "e": "Ви́хід serait la sortie."
+  },
+  {
+   "t": "choix",
+   "q": "Message d’Olena : « Сього́дні я вдо́ма. За́втра вра́нці я в університе́ті, а вве́чері в теа́трі. » Où est-elle demain soir ?",
+   "r": [
+    "Au théâtre",
+    "Chez elle",
+    "À l’université",
+    "Au cinéma"
+   ],
+   "e": "За́втра vaut pour les deux moments : вра́нці, puis вве́чері."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "вихід",
+   "fr": "sortie",
+   "e": "В monte, и a deux creux, д descend."
+  },
+  {
+   "t": "choix",
+   "q": "Affiche : « Музе́й. Вівто́рок — неді́ля: 9:00–18:00. Понеді́лок: зачи́нено. » Quand peux-tu entrer ?",
+   "r": [
+    "Mardi à 10 heures",
+    "Lundi à 10 heures",
+    "Mardi à 8 heures",
+    "Dimanche à 19 heures"
+   ],
+   "e": "Fermé le lundi, ouvert de 9 h à 18 h les autres jours."
+  },
+  {
+   "t": "saisie",
+   "q": "Olena t’écrit : « Ти де? » Réponds : « Je suis déjà au café. »",
+   "rep": [
+    "Я вже в кафе",
+    "Я вже у кафе",
+    "Я уже в кафе",
+    "Я уже у кафе",
+    "вже в кафе",
+    "вже у кафе",
+    "уже в кафе",
+    "уже у кафе"
+   ],
+   "e": "Вже : déjà. Кафе́ ne change jamais de forme."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "розклад",
+   "fr": "horaires",
+   "e": "Р descend sous la ligne, д aussi. З a la forme d’un 3."
+  }
+ ],
+ "date": "2026-04-02",
+ "version": 1
+}

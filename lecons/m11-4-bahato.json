@@ -1,0 +1,296 @@
+{
+ "id": "m11-4-bahato",
+ "module": "11. Compter, l’heure, la date",
+ "titre": "Cinq, combien, beaucoup : -ів, rien, -ей",
+ "but": "Former le génitif pluriel des noms courants.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Trois déclencheurs : un nombre du groupe « 5 et plus », скі́льки (combien) et бага́то (beaucoup). La dernière lettre du nom au singulier donne le plus souvent la forme."
+  },
+  {
+   "t": "arbre",
+   "q": "Comment finit le nom ?",
+   "l": [
+    [
+     "Par une consonne",
+     "студе́нтів",
+     "ajoute -ів, ou -їв si le nom finit en -й"
+    ],
+    [
+     "Par une voyelle",
+     "книг",
+     "enlève-la"
+    ],
+    [
+     "Quelques mots à part",
+     "люде́й",
+     "-ей, à savoir par cœur"
+    ]
+   ]
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "студе́нт",
+     "студе́нт**ів**",
+     "masculin : + -ів"
+    ],
+    [
+     "музе́**й**",
+     "музе́**їв**",
+     "-й : -їв"
+    ],
+    [
+     "кни́г**а**",
+     "книг",
+     "-а tombe"
+    ],
+    [
+     "я́блук**о**",
+     "я́блук",
+     "-о tombe"
+    ],
+    [
+     "сестр**а́**",
+     "сест**е́**р",
+     "un е sépare т et р"
+    ],
+    [
+     "гри́вн**я**",
+     "гри́в**е**нь",
+     "un е, et ь rappelle le я"
+    ],
+    [
+     "студе́нтк**а**",
+     "студе́нт**о**к",
+     "un о sépare т et к"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Quand la voyelle tombe et que la fin devient imprononçable, un е ou un о se glisse entre les deux consonnes."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Скі́льки тут люде́й?",
+     "Combien y a-t-il de personnes ici ?"
+    ],
+    [
+     "бага́то діте́й",
+     "beaucoup d’enfants"
+    ],
+    [
+     "сім ноче́й",
+     "sept nuits"
+    ],
+    [
+     "бага́то дру́зів",
+     "beaucoup d’amis"
+    ],
+    [
+     "шість днів",
+     "six jours"
+    ],
+    [
+     "бага́то слів",
+     "beaucoup de mots (о devient і)"
+    ],
+    [
+     "бага́то гро́шей",
+     "beaucoup d’argent"
+    ],
+    [
+     "ма́ло",
+     "peu"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Кни́гів et сестрі́в sont des fautes. -ів ne va pas aux noms en -а. Après бага́то, n’écris pas non plus le pluriel simple : бага́то люде́й, jamais бага́то лю́ди."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Voyelle à la fin ? Enlève-la. Consonne ? Ajoute -ів. Люде́й, діте́й, ноче́й : récite-les ensemble."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Оле́но, скі́льки тут люде́й?",
+     "Olena, combien y a-t-il de personnes ici ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Два́дцять: п’ятна́дцять студе́нток і п’ять студе́нтів.",
+     "Vingt : quinze étudiantes et cinq étudiants."
+    ],
+    [
+     "Luc",
+     "m",
+     "А скі́льки я́блук?",
+     "Et combien de pommes ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Де́сять.",
+     "Dix."
+    ],
+    [
+     "Luc",
+     "m",
+     "Ма́ло!",
+     "C’est peu !"
+    ],
+    [
+     "Olena",
+     "f",
+     "Але́ в нас бага́то цуке́рок!",
+     "Mais nous avons beaucoup de bonbons !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "бага́то люде́й",
+    "п’ять студе́нтів",
+    "де́сять книг"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Complète : п’ять ___ (студе́нт).",
+   "rep": [
+    "студентів"
+   ],
+   "e": "Consonne : on ajoute -ів."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : де́сять ___ (кни́га).",
+   "rep": [
+    "книг"
+   ],
+   "e": "Le -а tombe, rien ne le remplace."
+  },
+  {
+   "t": "choix",
+   "q": "« Beaucoup de gens »",
+   "r": [
+    "бага́то люде́й",
+    "бага́то лю́ди",
+    "бага́то люді́в",
+    "бага́то люди́на"
+   ],
+   "e": "Люде́й s’apprend par cœur."
+  },
+  {
+   "t": "choix",
+   "q": "« Six sœurs »",
+   "r": [
+    "шість сесте́р",
+    "шість сестр",
+    "шість сестрі́в",
+    "шість сестри́"
+   ],
+   "e": "Le -а tombe, un е sépare т et р."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "бага́то дру́зів",
+   "r": [
+    "beaucoup d’amis",
+    "beaucoup d’amies",
+    "peu d’amis",
+    "deux amis"
+   ],
+   "e": "Дру́зів vient de дру́зі. « D’amies » serait по́друг."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : сто ___ (гри́вня).",
+   "rep": [
+    "гривень"
+   ],
+   "e": "Сто est dans le groupe de 5 et plus. Un е se glisse, ь reste."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : п’ять ___ (студе́нтка).",
+   "rep": [
+    "студенток"
+   ],
+   "e": "Un о sépare т et к."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Combien y a-t-il de personnes ici ? »",
+   "rep": [
+    "Скільки тут людей",
+    "Скільки людей тут"
+   ],
+   "e": "Скі́льки demande le génitif pluriel. « Il y a » ne se dit pas."
+  },
+  {
+   "t": "choix",
+   "q": "Quelle série est juste ?",
+   "r": [
+    "книг, студе́нтів, ноче́й",
+    "кни́гів, студе́нтів, ноче́й",
+    "книг, студе́нтів, но́чів",
+    "книг, студе́нтей, ноче́й"
+   ],
+   "e": "Voyelle : on retire. Masculin : -ів. Ніч : ноче́й, par cœur."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : ві́сім ___ (музе́й).",
+   "rep": [
+    "музеїв"
+   ],
+   "e": "-й devient -їв."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : сім ___ (день).",
+   "rep": [
+    "днів"
+   ],
+   "e": "День perd son е : дні, днів."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "бага́то діте́й",
+   "rep": [
+    "багато дітей"
+   ],
+   "fr": "beaucoup d’enfants",
+   "e": "Діте́й, comme люде́й."
+  }
+ ],
+ "date": "2026-03-19",
+ "version": 1
+}

@@ -1,0 +1,305 @@
+{
+ "id": "m12-3-budu",
+ "module": "12. Hier et demain",
+ "titre": "Le futur : бу́ду чита́ти",
+ "but": "Dire ce que tu feras demain.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "decoupe",
+   "fr": "Je lirai.",
+   "l": [
+    [
+     "Я",
+     "je"
+    ],
+    [
+     "бу́ду",
+     "serai"
+    ],
+    [
+     "чита́ти",
+     "lire"
+    ]
+   ],
+   "son": "Я бу́ду чита́ти."
+  },
+  {
+   "t": "texte",
+   "x": "Бу́ду change avec la personne, le second verbe reste à l’infinitif. Seul, бу́ду veut dire « je serai »."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Personne",
+    "Forme",
+    "Exemple"
+   ],
+   "l": [
+    [
+     "я",
+     "бу́ду",
+     "Я бу́ду працюва́ти."
+    ],
+    [
+     "ти",
+     "бу́деш",
+     "Ти бу́деш спа́ти."
+    ],
+    [
+     "він, вона́",
+     "бу́де",
+     "Вона́ бу́де вдо́ма."
+    ],
+    [
+     "ми",
+     "бу́демо",
+     "Ми бу́демо гуля́ти."
+    ],
+    [
+     "ви",
+     "бу́дете",
+     "Ви бу́дете чита́ти."
+    ],
+    [
+     "вони́",
+     "бу́дуть",
+     "Вони́ бу́дуть тут."
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Що ти бу́деш роби́ти за́втра?",
+     "Que feras-tu demain ?"
+    ],
+    [
+     "За́втра я бу́ду працюва́ти.",
+     "Demain, je travaillerai."
+    ],
+    [
+     "Я бу́ду вдо́ма.",
+     "Je serai à la maison."
+    ],
+    [
+     "Я не бу́ду вече́ряти.",
+     "Je ne dînerai pas."
+    ],
+    [
+     "Ми бу́демо гуля́ти в мі́сті.",
+     "Nous nous promènerons en ville."
+    ],
+    [
+     "Усе́ бу́де до́бре!",
+     "Tout ira bien !"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Бу́ду чита́ю est une faute : deux verbes conjugués de suite. Ne traduis pas non plus « je vais lire » par іду́ чита́ти, qui veut dire que tu pars lire. Le futur, c’est бу́ду."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Dis бу́ду, puis le mot du dictionnaire, tel quel. Pour nier, не se met devant бу́ду. Si tu lis чита́тиму, reconnais le même futur en un mot."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Що ти бу́деш роби́ти в субо́ту?",
+     "Que feras-tu samedi ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Я бу́ду вдо́ма. Бу́ду чита́ти й слу́хати му́зику.",
+     "Je serai à la maison. Je lirai et j’écouterai de la musique."
+    ],
+    [
+     "Luc",
+     "m",
+     "А Іва́н?",
+     "Et Ivan ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Він бу́де працюва́ти. А ти?",
+     "Il travaillera. Et toi ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Я бу́ду вчи́ти украї́нську!",
+     "J’apprendrai l’ukrainien !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Що ти бу́деш роби́ти?",
+    "Усе́ бу́де до́бре!"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Je lirai. »",
+   "r": [
+    "Я бу́ду чита́ти.",
+    "Я бу́ду чита́ю.",
+    "Я бу́ти чита́ти.",
+    "Я бу́ду чита́в."
+   ],
+   "e": "Бу́ду, puis l’infinitif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au futur : Вони́ ___ працюва́ти.",
+   "rep": [
+    "будуть"
+   ],
+   "e": "Вони́ : бу́дуть."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Demain, je travaillerai. »",
+   "rep": [
+    "Завтра я буду працювати",
+    "Завтра буду працювати",
+    "Я завтра буду працювати",
+    "Я буду завтра працювати",
+    "Я буду працювати завтра",
+    "Буду працювати завтра",
+    "Завтра я працюватиму",
+    "Завтра працюватиму",
+    "Я працюватиму завтра",
+    "Я завтра працюватиму"
+   ],
+   "e": "За́втра + бу́ду + infinitif."
+  },
+  {
+   "t": "choix",
+   "q": "Dans « je vais travailler demain », « je vais » se dit…",
+   "r": [
+    "бу́ду",
+    "іду́",
+    "ї́ду",
+    "був"
+   ],
+   "e": "Іду́ et ї́ду sont de vrais déplacements."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Ми бу́демо вдо́ма.",
+   "r": [
+    "Nous serons à la maison.",
+    "Vous serez à la maison.",
+    "Nous étions à la maison.",
+    "Ils seront à la maison."
+   ],
+   "e": "Ми : бу́демо."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Que feras-tu demain ? »",
+   "rep": [
+    "Що ти будеш робити завтра",
+    "Що ти завтра будеш робити",
+    "Що ти будеш завтра робити",
+    "Що будеш ти робити завтра",
+    "Що будеш робити ти завтра",
+    "Що завтра ти будеш робити",
+    "Що завтра будеш ти робити",
+    "Завтра що ти будеш робити",
+    "Ти що будеш робити завтра",
+    "Ти що завтра будеш робити",
+    "Що будеш робити завтра ти",
+    "Що будеш завтра робити ти"
+   ],
+   "e": "Ти бу́деш, puis роби́ти à l’infinitif."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets au futur : Вона́ чита́є.",
+   "rep": [
+    "Вона буде читати",
+    "Вона читатиме"
+   ],
+   "e": "Вона́ : бу́де, puis чита́ти."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Je serai à la maison. »",
+   "rep": [
+    "Я буду вдома",
+    "Я буду удома",
+    "Я буду дома",
+    "буду вдома",
+    "буду удома",
+    "буду дома"
+   ],
+   "e": "Бу́ду seul : je serai."
+  },
+  {
+   "t": "choix",
+   "q": "« Tout ira bien ! »",
+   "r": [
+    "Усе́ бу́де до́бре!",
+    "Усе́ бу́дуть до́бре!",
+    "Усе́ було́ до́бре!",
+    "Усе́ до́бре!"
+   ],
+   "e": "Усе́ est un neutre singulier : бу́де."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au futur : Що ви ___ роби́ти?",
+   "rep": [
+    "будете"
+   ],
+   "e": "Ви : бу́дете."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "Ми бу́демо гуля́ти.",
+   "r": [
+    "Ми будемо гуляти.",
+    "Ви будете гуляти.",
+    "Ми будемо говорити.",
+    "Ми любимо гуляти."
+   ],
+   "cursif": true,
+   "e": "Б dépasse la ligne, avec une queue vers le haut."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Я не бу́ду працюва́ти.",
+   "rep": [
+    "Я не буду працювати"
+   ],
+   "fr": "je ne travaillerai pas",
+   "e": "Не se met devant бу́ду."
+  }
+ ],
+ "date": "2026-03-27",
+ "version": 1
+}

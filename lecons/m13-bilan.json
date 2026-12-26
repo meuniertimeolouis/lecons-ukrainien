@@ -1,0 +1,467 @@
+{
+ "id": "m13-bilan",
+ "module": "13. Contrôle A1",
+ "titre": "Bilan du module",
+ "but": "Vérifier que tout l’A1 tient, dans les quatre épreuves.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La fiche"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Épreuve",
+    "Premier geste",
+    "Piège"
+   ],
+   "l": [
+    [
+     "Écouter",
+     "lire la question",
+     "prendre le premier mot reconnu"
+    ],
+    [
+     "Lire",
+     "repérer nombres et mots connus",
+     "s’arrêter au mot inconnu"
+    ],
+    [
+     "Écrire",
+     "compter les morceaux demandés",
+     "oublier le vocatif"
+    ],
+    [
+     "Parler",
+     "suivre les cinq points",
+     "réciter un texte"
+    ]
+   ]
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Question",
+    "Forme",
+    "Exemple"
+   ],
+   "l": [
+    [
+     "Зві́дки?",
+     "з + -и, -ії, -а",
+     "з Украї́ни"
+    ],
+    [
+     "Де?",
+     "в, на + -і, -ії",
+     "в Украї́ні"
+    ],
+    [
+     "Куди́?",
+     "в, на + accusatif",
+     "у шко́лу"
+    ],
+    [
+     "Кого́? Що?",
+     "accusatif",
+     "ба́чу Іва́на, п’ю ка́ву"
+    ],
+    [
+     "О котрі́й?",
+     "о + -ій",
+     "о тре́тій"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Дорога́ Іри́но!",
+     "Chère Iryna !"
+    ],
+    [
+     "У ме́не є брат.",
+     "J’ai un frère."
+    ],
+    [
+     "Скі́льки тобі́ ро́ків?",
+     "Quel âge as-tu ?"
+    ],
+    [
+     "Вчо́ра я був удо́ма.",
+     "Hier, j’étais à la maison. (un homme)"
+    ],
+    [
+     "За́втра я бу́ду працюва́ти.",
+     "Demain, je travaillerai."
+    ],
+    [
+     "Я не розумі́ю.",
+     "Je ne comprends pas."
+    ],
+    [
+     "сло́во",
+     "mot"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "texte",
+   "x": "Luc rencontre Iryna, la mère d’Olena. Cache le français et trouve : d’où il vient, où il vit, ce qu’il a fait hier."
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Iryna",
+     "f",
+     "До́брий день! Ви Люк?",
+     "Bonjour ! Vous êtes Luc ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так. Ду́же приє́мно, па́ні Іри́но!",
+     "Oui. Enchanté, madame Iryna !"
+    ],
+    [
+     "Iryna",
+     "f",
+     "Зві́дки ви?",
+     "D’où venez-vous ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Я з Фра́нції, але́ за́раз живу́ у Льво́ві.",
+     "Je viens de France, mais maintenant j’habite à Lviv."
+    ],
+    [
+     "Iryna",
+     "f",
+     "Ви працю́єте?",
+     "Vous travaillez ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ні, я студе́нт. Я вивча́ю украї́нську мо́ву.",
+     "Non, je suis étudiant. J’étudie la langue ukrainienne."
+    ],
+    [
+     "Iryna",
+     "f",
+     "А що ви роби́ли вчо́ра?",
+     "Et qu’avez-vous fait hier ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Вра́нці чита́в кни́жку, а вве́чері був у теа́трі.",
+     "Le matin, j’ai lu un livre, et le soir j’étais au théâtre."
+    ],
+    [
+     "Iryna",
+     "f",
+     "За́втра ми бу́демо в кафе́. Хо́чете з на́ми?",
+     "Demain, nous serons au café. Vous voulez venir avec nous ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так, ду́же дя́кую!",
+     "Oui, merci beaucoup !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Я не розумі́ю",
+    "Дорога́ Іри́но!",
+    "Скі́льки тобі́ ро́ків?"
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Le contrôle ne demande aucune forme nouvelle. Une question ratée te renvoie à un module : note lequel, et refais sa leçon avant le module 14."
+  },
+  {
+   "t": "titre",
+   "x": "À voix haute"
+  },
+  {
+   "t": "texte",
+   "x": "L’appli ne t’entend pas : fais cette partie seul à voix haute, puis avec ton amie."
+  },
+  {
+   "t": "texte",
+   "x": "Présente-toi une minute avec les cinq points, sans feuille. Enregistre-toi, puis compte les points que tu as dits."
+  },
+  {
+   "t": "texte",
+   "x": "Pose à ton amie cinq questions : son nom, son origine, sa ville, ses études ou son travail, ce qu’elle aime. Répète chaque réponse avec вона́."
+  }
+ ],
+ "test": [
+  {
+   "t": "ecoute",
+   "q": "Écoute. À quelle heure Olena est-elle libre ?",
+   "son": "Приві́т, це Оле́на! За́раз я працю́ю. Я ві́льна о четве́ртій.",
+   "r": [
+    "À quatre heures",
+    "À trois heures",
+    "À cinq heures",
+    "À six heures"
+   ],
+   "e": "О четве́ртій : à la quatrième heure."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute. Que veut faire Olena ?",
+   "son": "Приві́т, це Оле́на! Я хо́чу гуля́ти в па́рку. А ти?",
+   "r": [
+    "Se promener au parc",
+    "Aller au cinéma",
+    "Travailler au parc",
+    "Rester à la maison"
+   ],
+   "e": "Гуля́ти : se promener. У па́рку : au parc."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute. Où est la poste ?",
+   "son": "Іді́ть пря́мо, по́тім ліво́руч. По́шта там.",
+   "r": [
+    "Tout droit, puis à gauche",
+    "Tout droit, puis à droite",
+    "À gauche, puis tout droit",
+    "À droite, puis tout droit"
+   ],
+   "e": "Пря́мо : tout droit. Ліво́руч : à gauche."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute. Qui compose la fratrie d’Oksana, sans la compter ?",
+   "son": "Мене́ зва́ти Окса́на. У ме́не є брат і дві сестри́.",
+   "r": [
+    "Un frère et deux sœurs",
+    "Deux frères et une sœur",
+    "Un frère et une sœur",
+    "Deux frères et deux sœurs"
+   ],
+   "e": "Дві est le féminin de два : il va avec сестри́."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Вчо́ра я була́ в теа́трі.",
+   "rep": [
+    "Вчора я була в театрі"
+   ],
+   "fr": "hier, j’étais au théâtre",
+   "e": "Une femme parle : була́. Lieu : в теа́трі."
+  },
+  {
+   "t": "choix",
+   "q": "Au café : борщ 120 грн, чай 35 грн, ка́ва 45 грн, вода́ 25 грн. Qu’est-ce qui coûte le moins cher ?",
+   "r": [
+    "L’eau",
+    "Le thé",
+    "Le café",
+    "Le borchtch"
+   ],
+   "e": "Вода́, 25 hryvnias."
+  },
+  {
+   "t": "choix",
+   "q": "Message d’Andriy : « Приві́т! Я вже на вокза́лі. По́тяг о во́сьмій. А ти де? » Où est Andriy ?",
+   "r": [
+    "À la gare",
+    "Dans le train",
+    "Chez lui",
+    "Au travail"
+   ],
+   "e": "На вокза́лі : à la gare. Le train part à huit heures."
+  },
+  {
+   "t": "choix",
+   "q": "Fiche : « Прі́звище: Бо́йко. Ім’я́: Андрі́й. Громадя́нство: Украї́на. Мі́сто: Оде́са. » Quel est son nom de famille ?",
+   "r": [
+    "Бо́йко",
+    "Андрі́й",
+    "Оде́са",
+    "Украї́на"
+   ],
+   "e": "Прі́звище : le nom de famille."
+  },
+  {
+   "t": "choix",
+   "q": "Message d’Olena : « Вчо́ра я працюва́ла, сього́дні чита́ю, а за́втра бу́ду відпочива́ти. » Quand se repose-t-elle ?",
+   "r": [
+    "Demain",
+    "Hier",
+    "Aujourd’hui",
+    "Après-demain"
+   ],
+   "e": "Бу́ду відпочива́ти est un futur, avec за́втра."
+  },
+  {
+   "t": "choix",
+   "q": "Sur un mur : « Не кури́ти! » Que dit ce panneau ?",
+   "r": [
+    "Interdit de fumer",
+    "Interdit d’entrer",
+    "Zone fumeurs",
+    "Interdit de manger"
+   ],
+   "e": "Не + infinitif sur un panneau : une interdiction."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "працюю",
+   "fr": "je travaille",
+   "e": "П a deux arrondis, ц a une queue, les deux ю finissent par un rond."
+  },
+  {
+   "t": "saisie",
+   "q": "Ouvre une carte pour une amie : « Chère Iryna ! »",
+   "rep": [
+    "Дорога Ірино",
+    "Люба Ірино",
+    "Мила Ірино"
+   ],
+   "e": "Іри́на devient Іри́но."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris le vœu « Bonne année ! »",
+   "rep": [
+    "з Новим роком",
+    "Вітаю з Новим роком",
+    "Вітаю тебе з Новим роком",
+    "Вітаю вас з Новим роком"
+   ],
+   "e": "Les deux mots changent : Нови́м ро́ком."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « J’ai un frère. »",
+   "rep": [
+    "У мене є брат",
+    "В мене є брат",
+    "Я маю брата",
+    "маю брата"
+   ],
+   "e": "« Chez moi il y a » : у ме́не є, puis le nominatif."
+  },
+  {
+   "t": "saisie",
+   "q": "Luc écrit « Hier, j’étais à la maison. »",
+   "rep": [
+    "Вчора я був удома",
+    "Вчора я був вдома",
+    "Вчора я був дома",
+    "Вчора був удома",
+    "Вчора був вдома",
+    "Вчора був дома",
+    "Учора я був удома",
+    "Учора я був вдома",
+    "Учора я був дома",
+    "Учора був удома",
+    "Учора був вдома",
+    "Учора був дома",
+    "Я вчора був удома",
+    "Я вчора був вдома",
+    "Я вчора був дома",
+    "Я учора був удома",
+    "Я учора був вдома",
+    "Я учора був дома",
+    "Я був удома вчора",
+    "Я був удома учора",
+    "Я був вдома вчора",
+    "Я був вдома учора",
+    "Я був дома вчора",
+    "Я був дома учора",
+    "був удома вчора",
+    "був удома учора",
+    "був вдома вчора",
+    "був вдома учора",
+    "був дома вчора",
+    "був дома учора"
+   ],
+   "e": "Un homme parle : був. Position : вдо́ма."
+  },
+  {
+   "t": "choix",
+   "q": "« Demain, je lirai un livre. »",
+   "r": [
+    "За́втра я бу́ду чита́ти кни́жку.",
+    "За́втра я бу́ду чита́ю кни́жку.",
+    "За́втра я чита́в кни́жку.",
+    "За́втра я бу́ду чита́ти кни́жка."
+   ],
+   "e": "Бу́ду + infinitif, puis le complément à l’accusatif."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Je vois Olena et Ivan. »",
+   "rep": [
+    "Я бачу Олену і Івана",
+    "Я бачу Олену й Івана",
+    "Я бачу Олену та Івана",
+    "бачу Олену і Івана",
+    "бачу Олену й Івана",
+    "бачу Олену та Івана",
+    "Я бачу Івана і Олену",
+    "Я бачу Івана й Олену",
+    "Я бачу Івана та Олену",
+    "бачу Івана і Олену",
+    "бачу Івана й Олену",
+    "бачу Івана та Олену"
+   ],
+   "e": "Deux personnes, deux accusatifs : Оле́ну, Іва́на."
+  },
+  {
+   "t": "ordre",
+   "q": "À l’oral, tu bloques. Remets dans l’ordre : « Je ne comprends pas ce mot. »",
+   "rep": [
+    "Я не розумію це слово",
+    "Я це слово не розумію",
+    "Це слово я не розумію",
+    "Не розумію я це слово"
+   ],
+   "e": "Не se place devant le verbe."
+  },
+  {
+   "t": "choix",
+   "q": "On te demande : « О котрі́й зу́стріч? » Réponds.",
+   "r": [
+    "О п’я́тій.",
+    "П’ять годи́н.",
+    "П’я́та годи́на.",
+    "У п’ять."
+   ],
+   "e": "À la question о котрі́й, on répond avec о et le locatif."
+  },
+  {
+   "t": "saisie",
+   "q": "À un ami : « Quel âge as-tu ? »",
+   "rep": [
+    "Скільки тобі років",
+    "Тобі скільки років",
+    "А Скільки тобі років",
+    "А Тобі скільки років"
+   ],
+   "e": "« Combien à toi d’années » : тобі́."
+  }
+ ],
+ "date": "2026-04-05",
+ "version": 1
+}

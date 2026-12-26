@@ -1,0 +1,311 @@
+{
+ "id": "m13-4-parler",
+ "module": "13. Contrôle A1",
+ "titre": "Parler : se présenter une minute",
+ "but": "Parler de soi une minute sans texte appris.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Une minute, cinq points, toujours dans le même ordre. Prépare le début de chaque phrase, et change la fin selon ta vie. Note cinq mots au plus."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Point",
+    "Début de phrase",
+    "Question qui l’appelle"
+   ],
+   "l": [
+    [
+     "1. Nom",
+     "Мене́ зва́ти…",
+     "Як вас зва́ти?"
+    ],
+    [
+     "2. Origine",
+     "Я з…",
+     "Зві́дки ви?"
+    ],
+    [
+     "3. Ville",
+     "Я живу́ в…",
+     "Де ви живете́?"
+    ],
+    [
+     "4. Études",
+     "Я вивча́ю…",
+     "Що ви вивча́єте?"
+    ],
+    [
+     "5. Goûts",
+     "Я люблю́…",
+     "Що ви лю́бите роби́ти?"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Exemple complet"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Nom",
+     "m",
+     "До́брий день! Мене́ зва́ти Люк.",
+     "Bonjour ! Je m’appelle Luc."
+    ],
+    [
+     "Origine",
+     "m",
+     "Я францу́з, я з Фра́нції.",
+     "Je suis français, je viens de France."
+    ],
+    [
+     "Ville",
+     "m",
+     "Я живу́ в Пари́жі.",
+     "J’habite à Paris."
+    ],
+    [
+     "Études",
+     "m",
+     "Я студе́нт. Я вивча́ю украї́нську мо́ву.",
+     "Je suis étudiant. J’étudie la langue ukrainienne."
+    ],
+    [
+     "Goûts",
+     "m",
+     "Я люблю́ му́зику. Мені́ подо́бається Ки́їв.",
+     "J’aime la musique. Kyiv me plaît."
+    ],
+    [
+     "Fin",
+     "m",
+     "Дя́кую!",
+     "Merci !"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Quand on t’interroge"
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Як вас зва́ти?",
+     "Comment vous appelez-vous ?"
+    ],
+    [
+     "Зві́дки ви?",
+     "D’où venez-vous ?"
+    ],
+    [
+     "Де ви живете́?",
+     "Où habitez-vous ?"
+    ],
+    [
+     "Скі́льки вам ро́ків?",
+     "Quel âge avez-vous ?"
+    ],
+    [
+     "Мені́ два́дцять ро́ків.",
+     "J’ai vingt ans."
+    ],
+    [
+     "Що ви лю́бите роби́ти?",
+     "Qu’aimez-vous faire ?"
+    ],
+    [
+     "Повторі́ть, будь ла́ска.",
+     "Répétez, s’il vous plaît."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Un texte récité s’arrête au premier trou. Et la première phrase reste piégeuse sous le stress : Я зва́ти Люк est faux, dis Мене́ зва́ти Люк."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Une main, cinq doigts : nom, origine, ville, études, goûts. Un doigt, une phrase. Si un doigt reste vide, passe au suivant."
+  },
+  {
+   "t": "titre",
+   "x": "À faire à voix haute"
+  },
+  {
+   "t": "texte",
+   "x": "Chronomètre une minute, debout, sans feuille. Puis fais lire les questions du tableau dans le désordre et réponds en une phrase."
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Мене́ зва́ти Люк",
+    "Я вивча́ю украї́нську мо́ву"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Point 1. Luc dit « Je m’appelle Luc. »",
+   "rep": [
+    "Мене звати Люк",
+    "Мене звуть Люк",
+    "Я Люк"
+   ],
+   "e": "Moi, on m’appelle : мене́."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute l’examinatrice. Que demande-t-elle ?",
+   "son": "Зві́дки ви?",
+   "r": [
+    "D’où venez-vous ?",
+    "Où habitez-vous ?",
+    "Où allez-vous ?",
+    "Qui êtes-vous ?"
+   ],
+   "e": "Зві́дки : d’où. Де : où. Куди́ : vers où."
+  },
+  {
+   "t": "saisie",
+   "q": "Point 2. Luc dit « Je viens de France. »",
+   "rep": [
+    "Я з Франції",
+    "Я із Франції",
+    "з Франції",
+    "із Франції",
+    "Я родом з Франції",
+    "Я родом із Франції"
+   ],
+   "e": "Фра́нція devient Фра́нції après з."
+  },
+  {
+   "t": "saisie",
+   "q": "Point 3. Luc dit « J’habite à Paris. »",
+   "rep": [
+    "Я живу в Парижі",
+    "Я живу у Парижі",
+    "Я проживаю в Парижі",
+    "Я проживаю у Парижі",
+    "Я мешкаю в Парижі",
+    "Я мешкаю у Парижі",
+    "живу в Парижі",
+    "живу у Парижі",
+    "проживаю в Парижі",
+    "проживаю у Парижі",
+    "мешкаю в Парижі",
+    "мешкаю у Парижі"
+   ],
+   "e": "Пари́ж devient Пари́жі."
+  },
+  {
+   "t": "choix",
+   "q": "L’examinatrice demande : « Де ви живете́? » Réponds.",
+   "r": [
+    "Я живу́ у Фра́нції.",
+    "Я з Фра́нції.",
+    "Я живу́ з Фра́нції.",
+    "Я живу́ у Фра́нція."
+   ],
+   "e": "Де appelle в ou у et le locatif. З dirait d’où tu viens."
+  },
+  {
+   "t": "ordre",
+   "q": "Point 4. Remets dans l’ordre : « J’étudie la langue ukrainienne. »",
+   "rep": [
+    "Я вивчаю українську мову",
+    "Я українську мову вивчаю",
+    "Українську мову я вивчаю",
+    "Українську мову вивчаю я"
+   ],
+   "e": "Deux mots, deux -у : украї́нську мо́ву."
+  },
+  {
+   "t": "choix",
+   "q": "L’examinatrice demande : « Скі́льки вам ро́ків? » Réponds.",
+   "r": [
+    "Мені́ два́дцять ро́ків.",
+    "Я два́дцять ро́ків.",
+    "Мене́ два́дцять ро́ків.",
+    "Мій два́дцять ро́ків."
+   ],
+   "e": "L’âge est « à moi » : мені́."
+  },
+  {
+   "t": "saisie",
+   "q": "Point 5. Luc dit « J’aime la musique. »",
+   "rep": [
+    "Я люблю музику",
+    "люблю музику",
+    "Мені подобається музика"
+   ],
+   "e": "Му́зика devient му́зику après люблю́."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute l’examinatrice. Que demande-t-elle ?",
+   "son": "Що ви лю́бите роби́ти?",
+   "r": [
+    "Qu’aimez-vous faire ?",
+    "Que faites-vous ?",
+    "Que voulez-vous faire ?",
+    "Qui aimez-vous ?"
+   ],
+   "e": "Лю́бите : vous aimez. Роби́ти : faire."
+  },
+  {
+   "t": "choix",
+   "q": "Olena se présente. Quelle phrase est juste ?",
+   "r": [
+    "Я студе́нтка, я украї́нка.",
+    "Я студе́нт, я украї́нка.",
+    "Я студе́нтка, я украї́нець.",
+    "Я студе́нтка, я Украї́нка."
+   ],
+   "e": "Deux féminins en -ка, et une minuscule à украї́нка."
+  },
+  {
+   "t": "saisie",
+   "q": "Tu n’as pas compris la question. Écris « Répétez, s’il vous plaît. »",
+   "rep": [
+    "Повторіть будь ласка",
+    "Будь ласка повторіть"
+   ],
+   "e": "-іть marque le vouvoiement."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Де ви живете́?",
+   "rep": [
+    "Де ви живете"
+   ],
+   "fr": "où habitez-vous ?",
+   "e": "Ви живете́ : trois fois е, dont deux dans le verbe."
+  },
+  {
+   "t": "choix",
+   "q": "En pleine présentation, tu oublies le mot du point 4. Que fais-tu ?",
+   "r": [
+    "Je passe aux goûts",
+    "Je reprends au début",
+    "Je continue en français",
+    "Je me tais"
+   ],
+   "e": "Les cinq points sont indépendants : saute, puis reviens si le mot revient."
+  }
+ ],
+ "date": "2026-04-04",
+ "version": 1
+}

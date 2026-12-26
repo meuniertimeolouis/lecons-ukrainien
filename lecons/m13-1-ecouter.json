@@ -1,0 +1,310 @@
+{
+ "id": "m13-1-ecouter",
+ "module": "13. Contrôle A1",
+ "titre": "Écouter : annonces et courts dialogues",
+ "but": "Trouver une information précise dans un message court.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Au contrôle, tu ne traduis pas : tu cherches une réponse. Lis d’abord la question. Elle te dit quel type de mot guetter, un lieu, une heure ou un prix. Ensuite seulement, écoute."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "La question",
+    "Ce que tu guettes",
+    "Sens"
+   ],
+   "l": [
+    [
+     "Où ?",
+     "у па́рку",
+     "в, у ou на, puis un lieu"
+    ],
+    [
+     "Quel chemin ?",
+     "пря́мо, право́руч",
+     "tout droit, à droite"
+    ],
+    [
+     "Quel jour ?",
+     "у се́реду",
+     "в ou у, puis un jour"
+    ],
+    [
+     "À quelle heure ?",
+     "о сьо́мій",
+     "о ou об, puis un rang"
+    ],
+    [
+     "Combien ?",
+     "сто гри́вень",
+     "un nombre, puis la monnaie"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Annonces à écouter"
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Ува́га!",
+     "Attention !"
+    ],
+    [
+     "Обере́жно, две́рі зачиня́ються!",
+     "Attention, les portes se ferment !"
+    ],
+    [
+     "Насту́пна ста́нція — «Університе́т».",
+     "Prochaine station : Universytet."
+    ],
+    [
+     "Ви́хід право́руч.",
+     "La sortie est à droite."
+    ],
+    [
+     "Іді́ть пря́мо, по́тім ліво́руч.",
+     "Allez tout droit, puis à gauche."
+    ],
+    [
+     "Магази́н зачи́нено.",
+     "Le magasin est fermé."
+    ],
+    [
+     "Музе́й сього́дні не працю́є.",
+     "Le musée est fermé aujourd’hui."
+    ],
+    [
+     "По́тяг о во́сьмій.",
+     "Le train est à huit heures."
+    ],
+    [
+     "Оди́н квито́к ко́штує сто гри́вень.",
+     "Un billet coûte cent hryvnias."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Le premier mot reconnu est souvent un leurre. Dans Не в п’я́тницю, а в субо́ту, tu entends d’abord « vendredi », mais la réponse est « samedi ». Dès que tu entends не, attends la suite après а."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Question, type de mot, écoute. À la première écoute, choisis un seul mot. À la seconde, vérifie-le."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "texte",
+   "x": "Question : à quelle heure Luc retrouve-t-il Olena ? Tu guettes о, puis un rang."
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Приві́т, Лю́ку! Що ти ро́биш за́втра?",
+     "Salut, Luc ! Que fais-tu demain ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Вра́нці я працю́ю. А що?",
+     "Le matin, je travaille. Pourquoi ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Хо́чеш у кіно́? Фільм о сьо́мій.",
+     "Tu veux aller au cinéma ? Le film est à sept heures."
+    ],
+    [
+     "Luc",
+     "m",
+     "Так! Де зу́стріч? У кіно́?",
+     "Oui ! Où est le rendez-vous ? Au cinéma ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Не в кіно́, а в кафе́, о шо́стій.",
+     "Pas au cinéma, mais au café, à six heures."
+    ],
+    [
+     "Luc",
+     "m",
+     "До́бре. До за́втра!",
+     "D’accord. À demain !"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Tu as entendu deux heures. О сьо́мій va avec фільм, о шо́стій avec зу́стріч. La réponse est « à six heures »."
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Зу́стріч о шо́стій",
+    "Магази́н зачи́нено"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "ecoute",
+   "q": "Écoute. À quelle heure est le rendez-vous ?",
+   "son": "Приві́т! Зу́стріч за́втра о п’я́тій, у па́рку.",
+   "r": [
+    "À cinq heures",
+    "À six heures",
+    "À neuf heures",
+    "À quatre heures"
+   ],
+   "e": "О п’я́тій : à cinq heures. Neuf heures serait о дев’я́тій."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Ви́хід право́руч.",
+   "rep": [
+    "Вихід праворуч"
+   ],
+   "fr": "la sortie est à droite",
+   "e": "Ви́хід : la sortie. Право́руч : à droite."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute. Quel jour est le film ?",
+   "son": "Ува́га! Фільм не в п’я́тницю, а в субо́ту.",
+   "r": [
+    "Samedi",
+    "Vendredi",
+    "Dimanche",
+    "Mercredi"
+   ],
+   "e": "Не écarte vendredi, а donne le bon jour."
+  },
+  {
+   "t": "saisie",
+   "q": "Tu notes l’heure d’un film. Écris « à sept heures ».",
+   "rep": [
+    "о сьомій",
+    "о сьомій годині"
+   ],
+   "e": "О, puis le rang au locatif : сьо́ма, о сьо́мій."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute. Combien coûte le billet ?",
+   "son": "Оди́н квито́к ко́штує сто два́дцять гри́вень.",
+   "r": [
+    "120 hryvnias",
+    "112 hryvnias",
+    "20 hryvnias",
+    "220 hryvnias"
+   ],
+   "e": "Сто два́дцять : 120. Сто двана́дцять ferait 112."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Pas au cinéma, mais au café. »",
+   "rep": [
+    "Не в кіно а в кафе"
+   ],
+   "e": "Не devant ce qu’on écarte, а devant ce qui est vrai."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute. Où est la banque ?",
+   "son": "Іді́ть пря́мо, по́тім право́руч. Банк там.",
+   "r": [
+    "Tout droit, puis à droite",
+    "Tout droit, puis à gauche",
+    "À droite, puis tout droit",
+    "À gauche, puis tout droit"
+   ],
+   "e": "По́тім : ensuite. Garde l’ordre des deux mots de chemin."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Магази́н зачи́нено.",
+   "rep": [
+    "Магазин зачинено"
+   ],
+   "fr": "le magasin est fermé",
+   "e": "Зачи́нено : fermé. Ouvert se dit відчи́нено."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute. Pourquoi Olena ne va-t-elle pas au parc ?",
+   "son": "Приві́т, це Оле́на! Я сього́дні не йду в парк, бо працю́ю.",
+   "r": [
+    "Elle travaille",
+    "Elle est malade",
+    "Elle est au café",
+    "Elle étudie"
+   ],
+   "e": "Pour « pourquoi », guette бо : la cause vient juste après."
+  },
+  {
+   "t": "saisie",
+   "q": "On t’a parlé trop vite. Écris « Encore une fois, s’il vous plaît. »",
+   "rep": [
+    "Ще раз будь ласка",
+    "Будь ласка ще раз"
+   ],
+   "e": "Ще раз : encore une fois. Будь ла́ска en deux mots."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "Ви́хід ліво́руч.",
+   "r": [
+    "Вихід ліворуч.",
+    "Вихід праворуч.",
+    "Вхід ліворуч.",
+    "Вхід праворуч."
+   ],
+   "cursif": true,
+   "e": "Ви́хід a и entre в et х. Ліво́руч commence par л."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute. Quel jour le magasin est-il fermé ?",
+   "son": "Наш магази́н працю́є в субо́ту. У неді́лю ми не працю́ємо.",
+   "r": [
+    "Le dimanche",
+    "Le samedi",
+    "Le lundi",
+    "Le samedi et le dimanche"
+   ],
+   "e": "Не працю́ємо : nous sommes fermés. Субо́та va avec працю́є."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Зу́стріч о шо́стій.",
+   "rep": [
+    "Зустріч о шостій"
+   ],
+   "fr": "le rendez-vous est à six heures",
+   "e": "Шо́ста, о шо́стій."
+  }
+ ],
+ "date": "2026-04-01",
+ "version": 1
+}
