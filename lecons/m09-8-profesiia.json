@@ -257,7 +257,8 @@
    "t": "saisie",
    "q": "Écris « Il est avocat. »",
    "rep": [
-    "Він адвокат"
+    "Він адвокат",
+    "Він працює адвокатом"
    ],
    "e": "Він, puis le métier, sans verbe."
   },
@@ -277,7 +278,9 @@
    "q": "Écris « Mon père est ingénieur. »",
    "rep": [
     "Мій тато інженер",
-    "Мій батько інженер"
+    "Мій батько інженер",
+    "Мій тато працює інженером",
+    "Мій батько працює інженером"
    ],
    "e": "Entre deux noms, l’écrit soigné met un tiret : Мій та́то — інжене́р."
   },
@@ -299,6 +302,6 @@
    "e": "Le л part d’un petit crochet, le р descend."
   }
  ],
- "date": "2026-03-06",
- "version": 2
+ "date": "2026-03-07",
+ "version": 3
 }

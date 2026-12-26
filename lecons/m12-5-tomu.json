@@ -106,6 +106,14 @@
     [
      "насту́пного ти́жня",
      "la semaine prochaine"
+    ],
+    [
+     "давно́",
+     "il y a longtemps, depuis longtemps"
+    ],
+    [
+     "неда́вно, нещода́вно",
+     "récemment"
     ]
    ]
   },
@@ -191,6 +199,7 @@
    "q": "Écris « il y a deux jours ».",
    "rep": [
     "два дні тому",
+    "2 дні тому",
     "дві доби тому"
    ],
    "e": "Два дні, puis тому́."
@@ -254,6 +263,17 @@
    "e": "Тому́ demande le passé, et Luc est un homme."
   },
   {
+   "t": "choix",
+   "q": "« Je l’ai vue récemment. » (un homme parle)",
+   "r": [
+    "Я неда́вно її́ ба́чив.",
+    "Я давно́ її́ ба́чив.",
+    "Я ча́сто її́ ба́чив.",
+    "Я ще не ба́чив її́."
+   ],
+   "e": "Неда́вно : il y a peu. Давно́ : il y a longtemps."
+  },
+  {
    "t": "saisie",
    "q": "Écris « après-demain ».",
    "rep": [
@@ -290,6 +310,6 @@
    "e": "Че́рез, puis la durée."
   }
  ],
- "date": "2026-03-29",
- "version": 1
+ "date": "2026-03-31",
+ "version": 2
 }

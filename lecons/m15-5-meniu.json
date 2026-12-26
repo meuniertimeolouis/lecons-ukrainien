@@ -88,7 +88,7 @@
   },
   {
    "t": "attention",
-   "x": "З n’a pas toujours le sens « avec ». Suivi du génitif, il dit de quoi c’est fait : сік з я́блук, « jus de pommes ». Regarde donc la fin du mot : -ом, -ем, -ою, -ею, -ами veulent dire « avec »."
+   "x": "З n’a pas toujours le sens « avec ». Suivi du génitif, il dit de quoi c’est fait : сік з я́блук, « jus de pommes ». Regarde donc la fin du mot : -ом, -ем, -ою, -ею, -ами, -ями veulent dire « avec »."
   },
   {
    "t": "culture",
@@ -229,7 +229,8 @@
    "t": "saisie",
    "q": "Écris « un café au lait ».",
    "rep": [
-    "кава з молоком"
+    "кава з молоком",
+    "кава із молоком"
    ],
    "e": "Avec du lait : з молоко́м."
   },
@@ -274,6 +275,6 @@
    "e": "Sans : смета́ни. Avec : смета́ною."
   }
  ],
- "date": "2026-04-18",
- "version": 1
+ "date": "2026-04-20",
+ "version": 2
 }

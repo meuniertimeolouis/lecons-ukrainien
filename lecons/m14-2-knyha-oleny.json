@@ -63,6 +63,10 @@
    ]
   },
   {
+   "t": "texte",
+   "x": "Tu entendras aussi Оле́нина кни́га, avec un adjectif tiré du prénom. Le sens est le même."
+  },
+  {
    "t": "mots",
    "l": [
     [
@@ -167,7 +171,9 @@
    "q": "Écris « le livre d’Olena ».",
    "rep": [
     "книга Олени",
-    "книжка Олени"
+    "книжка Олени",
+    "Оленина книга",
+    "Оленина книжка"
    ],
    "e": "Оле́на devient Оле́ни, sans préposition."
   },
@@ -284,6 +290,6 @@
    "e": "Deux н à la fin de наро́дження, avant я."
   }
  ],
- "date": "2026-04-07",
- "version": 1
+ "date": "2026-04-09",
+ "version": 2
 }

@@ -39,6 +39,10 @@
    ]
   },
   {
+   "t": "texte",
+   "x": "Pour demander si quelqu’un a déjà vu ou lu quelque chose, sans parler de la fin, l’imperfectif suffit : Ти диви́вся цей фільм?"
+  },
+  {
    "t": "mots",
    "l": [
     [
@@ -56,6 +60,10 @@
     [
      "до кінця́",
      "jusqu’à la fin (кіне́ць : la fin)"
+    ],
+    [
+     "Ти диви́вся цей фільм?",
+     "Tu as vu ce film ? (à un homme)"
     ],
     [
      "серіа́л",
@@ -266,8 +274,20 @@
     "Учо́ра вона́ писа́в дві годи́ни."
    ],
    "e": "« Pendant » annonce une durée : писа́ла."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Ти чита́в цю кни́гу?",
+   "r": [
+    "Tu as lu ce livre ?",
+    "Tu lis ce livre ?",
+    "Tu vas lire ce livre ?",
+    "Tu as aimé ce livre ?"
+   ],
+   "e": "On demande si tu connais le livre, pas si tu es allé jusqu’au bout : imperfectif."
   }
  ],
- "date": "2026-04-23",
- "version": 1
+ "date": "2026-04-25",
+ "version": 2
 }

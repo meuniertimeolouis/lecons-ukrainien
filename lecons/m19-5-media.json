@@ -44,7 +44,7 @@
   },
   {
    "t": "texte",
-   "x": "Нови́ни est un pluriel : нови́ни ціка́ві. Ра́діо ne change jamais, comme кіно́."
+   "x": "Нови́ни est un pluriel : нови́ни ціка́ві. Ра́діо ne change jamais, comme кіно́. Соцмере́жі abrège соціа́льні мере́жі."
   },
   {
    "t": "texte",
@@ -80,6 +80,22 @@
     [
      "газе́та",
      "journal"
+    ],
+    [
+     "журна́л",
+     "magazine, revue"
+    ],
+    [
+     "телеба́чення",
+     "télévision (le média)"
+    ],
+    [
+     "програ́ма",
+     "émission, programme"
+    ],
+    [
+     "рекла́ма",
+     "publicité"
     ],
     [
      "Що ти ди́вишся?",
@@ -245,7 +261,9 @@
    "q": "Écris « Qu’est-ce que tu regardes ? » en tutoyant.",
    "rep": [
     "Що ти дивишся",
-    "Що дивишся"
+    "Що дивишся",
+    "Ти що дивишся",
+    "Що ти зараз дивишся"
    ],
    "e": "Дивлю́ся, ди́вишся. La question est що, sans на."
   },
@@ -287,8 +305,19 @@
     "ціка́вий"
    ],
    "e": "Нови́ни est un pluriel : -і."
+  },
+  {
+   "t": "choix",
+   "q": "Que veut dire рекла́ма ?",
+   "r": [
+    "publicité",
+    "réclamation",
+    "informations",
+    "réseau"
+   ],
+   "e": "Faux ami : une réclamation se dit ска́рга."
   }
  ],
- "date": "2026-05-15",
- "version": 1
+ "date": "2026-05-18",
+ "version": 2
 }

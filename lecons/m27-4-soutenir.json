@@ -10,7 +10,7 @@
   },
   {
    "t": "texte",
-   "x": "Une amie qui souffre a d’abord besoin d’être entendue. Suis trois marches, dans l’ordre."
+   "x": "Une amie qui souffre a d’abord besoin d’être entendue. Suis trois étapes, dans l’ordre."
   },
   {
    "t": "frise",
@@ -172,7 +172,9 @@
    "q": "Écris « Tiens bon ! » à une amie.",
    "rep": [
     "Тримайся",
-    "Тримайсь"
+    "Тримайсь",
+    "Кріпися",
+    "Кріпись"
    ],
    "e": "Трима́йся : mot à mot, « tiens-toi »."
   },
@@ -231,7 +233,9 @@
     "Хочеш поговорити про це",
     "Ти хочеш поговорити про це",
     "Хочеш про це поговорити",
-    "Ти хочеш про це поговорити"
+    "Ти хочеш про це поговорити",
+    "Не хочеш поговорити",
+    "Чи не хочеш поговорити"
    ],
    "e": "Поговори́ти : parler un moment, avoir une conversation."
   },
@@ -266,7 +270,12 @@
     "Я тут",
     "Я поряд",
     "Я поруч з тобою",
-    "Я поруч із тобою"
+    "Я поруч із тобою",
+    "Я з тобою поруч",
+    "Я поряд з тобою",
+    "Я поряд із тобою",
+    "Я біля тебе",
+    "Я завжди поруч"
    ],
    "e": "По́руч : à côté, même à distance."
   },
@@ -288,6 +297,6 @@
    "e": "Г est une vague simple, р descend, т a trois arrondis."
   }
  ],
- "date": "2026-06-27",
- "version": 1
+ "date": "2026-07-01",
+ "version": 2
 }

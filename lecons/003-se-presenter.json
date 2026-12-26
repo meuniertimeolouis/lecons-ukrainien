@@ -144,6 +144,10 @@
      "Moi de même !"
     ],
     [
+     "Дозво́льте відрекомендува́тися.",
+     "Permettez-moi de me présenter. (très poli, à reconnaître)"
+    ],
+    [
      "Це моя́ по́друга.",
      "C’est mon amie."
     ],
@@ -390,7 +394,9 @@
    "t": "saisie",
    "q": "Écris « Je viens de France. »",
    "rep": [
-    "Я з Франції"
+    "Я з Франції",
+    "Я із Франції",
+    "З Франції"
    ],
    "e": "З + génitif : Фра́нція devient Фра́нції."
   },
@@ -476,7 +482,7 @@
     "я́блуко",
     "дя́кую",
     "пі́сня",
-    "свя́то"
+    "земля́"
    ],
    "e": "En début de mot, я vaut ya. Après une consonne, il la mouille."
   },
@@ -499,7 +505,6 @@
   }
  ],
  "module": "4. Se présenter",
- "version": 4,
  "videos": [
   {
    "id": "8KD67WKyUQI",
@@ -514,5 +519,6 @@
     "Quels âges entends-tu dans le dialogue final ?"
    ]
   }
- ]
+ ],
+ "version": 5
 }

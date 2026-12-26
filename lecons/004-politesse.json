@@ -113,7 +113,7 @@
   {
    "t": "culture",
    "titre": "Dire merci",
-   "x": "Дя́кую a la même origine que danke : le mot est venu de l’allemand par le polonais. Tu entendras aussi спаси́бі, plus familier, né de « que Dieu sauve »."
+   "x": "Дя́кую a la même origine que danke : le mot est venu de l’allemand par le polonais. Tu entendras aussi спаси́бі, ukrainien lui aussi, né de « que Dieu sauve »."
   },
   {
    "t": "titre",
@@ -284,6 +284,47 @@
   },
   {
    "t": "titre",
+   "x": "Demander la permission, lire un panneau"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Phrase",
+    "Sens"
+   ],
+   "l": [
+    [
+     "Мо́жна запита́ти?",
+     "Je peux demander quelque chose ?"
+    ],
+    [
+     "Тут не мо́жна.",
+     "C’est interdit ici."
+    ],
+    [
+     "Да́йте, будь ла́ска, чай.",
+     "Donnez-moi un thé, s’il vous plaît."
+    ],
+    [
+     "Допоможі́ть!",
+     "Au secours !"
+    ],
+    [
+     "вхід, ви́хід",
+     "entrée, sortie"
+    ],
+    [
+     "відчи́нено, зачи́нено",
+     "ouvert, fermé"
+    ],
+    [
+     "Не кури́ти!",
+     "défense de fumer"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
    "x": "Parler une langue"
   },
   {
@@ -449,12 +490,11 @@
   },
   {
    "t": "choix",
-   "q": "Où est l’accent quand про́шу veut dire « de rien » ?",
+   "q": "On te remercie. Quelle réponse porte l’accent au bon endroit ?",
    "r": [
-    "Sur о",
-    "Sur у",
-    "Sur les deux",
-    "Il n’y en a pas"
+    "Про́шу.",
+    "Прошу́.",
+    "Будь ласка́."
    ],
    "e": "Прошу́, accentué sur у, veut dire « je demande »."
   },
@@ -489,6 +529,40 @@
    "e": "Le и devient і devant -ть : повторі́ть."
   },
   {
+   "t": "choix",
+   "q": "« Je peux demander quelque chose ? »",
+   "r": [
+    "Мо́жна запита́ти?",
+    "Я мо́жна запита́ти?",
+    "Мо́жна запита́й?",
+    "Мене́ мо́жна запита́ти?"
+   ],
+   "e": "Мо́жна n’a pas de sujet et veut l’infinitif."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Допоможі́ть!",
+   "r": [
+    "Au secours !",
+    "Montrez-moi !",
+    "Attention !",
+    "Répétez !"
+   ],
+   "e": "Mot à mot : « aidez ! »."
+  },
+  {
+   "t": "choix",
+   "q": "Le café affiche зачи́нено. Que fais-tu ?",
+   "r": [
+    "Tu reviens plus tard.",
+    "Tu entres.",
+    "Tu cherches la caisse.",
+    "Tu éteins ta cigarette."
+   ],
+   "e": "Зачи́нено : fermé. Відчи́нено : ouvert."
+  },
+  {
    "t": "dictee",
    "q": "Écoute et écris ce que tu entends.",
    "son": "Ду́же дя́кую!",
@@ -507,7 +581,6 @@
   }
  ],
  "module": "6. Rester poli et se débrouiller",
- "version": 4,
  "videos": [
   {
    "id": "1LjpiybXYn0",
@@ -522,5 +595,6 @@
     "À quel moment peut-on proposer de passer au ти ?"
    ]
   }
- ]
+ ],
+ "version": 5
 }

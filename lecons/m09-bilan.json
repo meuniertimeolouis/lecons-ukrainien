@@ -101,6 +101,10 @@
    ]
   },
   {
+   "t": "texte",
+   "x": "Après у et про, « lui », « elle » et « eux » prennent un н : у ньо́го, про ньо́го, про не́ї, про них."
+  },
+  {
    "t": "culture",
    "titre": "Le réflexe",
    "x": "Quatre questions : qui a ? у ме́не є. Qui voit qui ? мене́. À qui plaît, quel âge ? мені́. Deux verbes ? Le second en -ти."
@@ -135,6 +139,10 @@
     [
      "Я їх ду́же люблю́.",
      "Je les aime beaucoup."
+    ],
+    [
+     "Про що ти ду́маєш?",
+     "À quoi penses-tu ?"
     ]
    ]
   },
@@ -364,6 +372,21 @@
    "e": "Та́то est un homme : мого́ та́та."
   },
   {
+   "t": "saisie",
+   "q": "Écris « Je pense souvent à elle. »",
+   "rep": [
+    "Я часто думаю про неї",
+    "Часто думаю про неї",
+    "Я часто про неї думаю",
+    "Часто про неї думаю",
+    "Я про неї часто думаю",
+    "Про неї я часто думаю",
+    "Я думаю про неї часто",
+    "Часто я думаю про неї"
+   ],
+   "e": "« Penser à » : ду́мати про. Après про, її́ devient не́ї."
+  },
+  {
    "t": "ecoute",
    "q": "Écoute, puis choisis le mot manuscrit.",
    "son": "Це мої́ батьки́.",
@@ -404,6 +427,6 @@
    "e": "Д, р, у descendent. Ж : deux courbes adossées à un trait central."
   }
  ],
- "date": "2026-03-07",
- "version": 1
+ "date": "2026-03-08",
+ "version": 2
 }

@@ -199,7 +199,6 @@
   }
  ],
  "date": "2026-01-09",
- "version": 1,
  "videos": [
   {
    "id": "hi6-qANr0lA",
@@ -214,5 +213,6 @@
     "D’après lui, existe-t-il un style manuscrit plus beau que tous les autres ? Pourquoi ?"
    ]
   }
- ]
+ ],
+ "version": 1
 }

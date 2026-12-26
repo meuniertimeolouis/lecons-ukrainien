@@ -122,11 +122,15 @@
   {
    "t": "culture",
    "titre": "Le réflexe",
-   "x": "Lis la fin du nom avant de traduire з. En -ом, -ем, -ою, -ею, -ами : « avec ». En -а, -у, -и, -і, -ї : « de »."
+   "x": "Lis la fin du nom avant de traduire з. En -ом, -ем, -ою, -ею, -ами, -ями : « avec ». En -а, -у, -и, -і, -ї : « de »."
   },
   {
    "t": "texte",
    "x": "Quand le possesseur est le sujet, l’ukrainien se passe souvent de « mon » : Я живу́ з бра́том."
+  },
+  {
+   "t": "texte",
+   "x": "Оди́н change aussi : з одни́м дру́гом, з одніє́ю по́другою. Aux autres cas : одного́, одному́ ; одніє́ї, одні́й. Tu verras aussi одно́ю, одно́ї."
   },
   {
    "t": "titre",
@@ -312,8 +316,16 @@
    ],
    "fr": "j’y vais avec une amie",
    "e": "По́друга, avec une amie : -ою."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets au bon cas : Я живу́ з ___ дру́гом. (оди́н)",
+   "rep": [
+    "одним"
+   ],
+   "e": "Оди́н prend la fin de l’adjectif : одни́м дру́гом, comme нови́м дру́гом."
   }
  ],
- "date": "2026-05-05",
- "version": 2
+ "date": "2026-05-07",
+ "version": 3
 }

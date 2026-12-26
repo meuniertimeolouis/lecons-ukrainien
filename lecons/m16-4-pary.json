@@ -121,7 +121,7 @@
   },
   {
    "t": "attention",
-   "x": "Le préfixe ne se devine pas : **на**писа́ти, **про**чита́ти, **з**роби́ти, **по**диви́тися, **ви́**вчити. Un autre préfixe peut changer le sens : переписа́ти veut dire « réécrire ». Tu entendras aussi каза́ти, « dire », l’autre imperfectif de сказа́ти."
+   "x": "Le préfixe ne se devine pas : **на**писа́ти, **про**чита́ти, **з**роби́ти, **по**диви́тися, **ви́**вчити. Un autre préfixe peut changer le sens : переписа́ти veut dire « réécrire », почита́ти « lire un peu ». Tu entendras aussi каза́ти, « dire », l’autre imperfectif de сказа́ти."
   },
   {
    "t": "culture",
@@ -249,7 +249,12 @@
     "Я куплю хліб завтра",
     "Я куплю завтра хліб",
     "Хліб я куплю завтра",
-    "Завтра хліб куплю я"
+    "Завтра хліб куплю я",
+    "Завтра я хліб куплю",
+    "Я завтра хліб куплю",
+    "Завтра хліб я куплю",
+    "Хліб я завтра куплю",
+    "Хліб завтра я куплю"
    ],
    "e": "Куплю́ : un futur en un mot."
   },
@@ -291,6 +296,6 @@
    "e": "Почну́, почне́ш : le а disparaît."
   }
  ],
- "date": "2026-04-25",
- "version": 1
+ "date": "2026-04-27",
+ "version": 2
 }

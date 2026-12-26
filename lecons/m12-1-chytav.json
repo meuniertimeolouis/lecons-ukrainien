@@ -10,7 +10,7 @@
   },
   {
    "t": "texte",
-   "x": "Au passé, le verbe ne dit plus « je, tu, il ». Il dit si l’on parle d’un homme, d’une femme ou de plusieurs personnes, comme « allé, allée, allés ». Enlève -ти et ajoute la fin."
+   "x": "Au passé, le verbe ne dit plus « je, tu, il ». Il dit si l’on parle d’un homme, d’une femme ou de plusieurs personnes, comme « allé, allée, allés ». Le plus souvent, enlève -ти et ajoute la fin."
   },
   {
    "t": "transfo",
@@ -254,6 +254,6 @@
    "e": "-ла : on parle à une femme."
   }
  ],
- "date": "2026-03-25",
- "version": 1
+ "date": "2026-03-27",
+ "version": 2
 }

@@ -70,7 +70,7 @@
   },
   {
    "t": "texte",
-   "x": "Tu entendras aussi хо́чу ка́ви, « je veux du café » : c’est un génitif, vu au module 15."
+   "x": "Tu entendras aussi хо́чу ка́ви, « je veux du café » : c’est un génitif, que tu verras au module 15."
   },
   {
    "t": "mots",
@@ -295,5 +295,5 @@
   }
  ],
  "date": "2026-03-04",
- "version": 1
+ "version": 2
 }

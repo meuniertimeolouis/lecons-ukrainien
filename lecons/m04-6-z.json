@@ -25,7 +25,7 @@
   },
   {
    "t": "texte",
-   "x": "« De » se dit з, et le lieu change de fin. C’est la dernière lettre qui compte."
+   "x": "« De » se dit з, et le lieu change de fin. C’est la dernière lettre qui compte. Les villes étrangères en -о ne changent pas : з Бордо́. Дніпро́ change : з Дніпра́."
   },
   {
    "t": "transfo",
@@ -160,7 +160,9 @@
    "t": "saisie",
    "q": "Écris « Je viens de France. »",
    "rep": [
-    "Я з Франції"
+    "Я з Франції",
+    "Я із Франції",
+    "З Франції"
    ],
    "e": "Фра́нція devient Фра́нції."
   },
@@ -168,7 +170,8 @@
    "t": "saisie",
    "q": "Écris « Elle vient d’Ukraine. »",
    "rep": [
-    "Вона з України"
+    "Вона з України",
+    "Вона із України"
    ],
    "e": "Украї́на devient Украї́ни."
   },
@@ -279,7 +282,6 @@
   }
  ],
  "date": "2026-01-25",
- "version": 1,
  "videos": [
   {
    "id": "YAnjHOcTc04",
@@ -294,5 +296,6 @@
     "Pour la nationalité ukrainienne, quels sont les trois mots donnés : un homme, une femme, un groupe ?"
    ]
   }
- ]
+ ],
+ "version": 2
 }

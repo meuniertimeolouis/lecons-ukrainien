@@ -76,6 +76,14 @@
      "revenir, rentrer"
     ],
     [
+     "боро́тися",
+     "lutter (я борю́ся, ти бо́решся)"
+    ],
+    [
+     "Украї́на бо́реться.",
+     "L’Ukraine se bat."
+    ],
+    [
      "хвилюва́тися",
      "s’inquiéter"
     ],
@@ -128,8 +136,8 @@
     [
      "Luc",
      "m",
-     "Він сього́дні не вчи́ться?",
-     "Il n’étudie pas aujourd’hui ?"
+     "А твоя́ сестра́ сього́дні не вчи́ться?",
+     "Et ta sœur, elle n’étudie pas aujourd’hui ?"
     ],
     [
      "Olena",
@@ -227,6 +235,14 @@
    "e": "Вчиш + ся."
   },
   {
+   "t": "saisie",
+   "q": "Complète : Вона́ ___ за свобо́ду, « pour la liberté ». (боро́тися)",
+   "rep": [
+    "бореться"
+   ],
+   "e": "1re conjugaison : -е, puis -ть devant -ся. L’accent recule après борю́ся."
+  },
+  {
    "t": "choix",
    "q": "Comment se dit -ться dans сміє́ться ?",
    "r": [
@@ -274,5 +290,5 @@
   }
  ],
  "date": "2026-02-23",
- "version": 1
+ "version": 2
 }

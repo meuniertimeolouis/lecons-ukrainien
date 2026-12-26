@@ -116,6 +116,10 @@
    ]
   },
   {
+   "t": "texte",
+   "x": "Pour dire où, après на, в, у, мені́ et тобі́ restent les mêmes. Les autres changent : у ньо́му, у ній, у них, на нас, на вас. Ось моя́ су́мка, у ній па́спорт."
+  },
+  {
    "t": "mots",
    "l": [
     [
@@ -357,8 +361,16 @@
    "mot": "допоможи",
    "fr": "aide",
    "e": "Д descend, п a deux arrondis, ж deux courbes adossées à un trait central."
+  },
+  {
+   "t": "saisie",
+   "q": "Dans ton sac, il y a ton téléphone. Complète : Ось моя́ су́мка. У ___ телефо́н. (вона́)",
+   "rep": [
+    "ній"
+   ],
+   "e": "Où ? Dans elle : у ній. Їй, sans н, veut dire « à elle »."
   }
  ],
- "date": "2026-04-29",
- "version": 1
+ "date": "2026-05-01",
+ "version": 2
 }

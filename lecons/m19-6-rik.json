@@ -1,0 +1,328 @@
+{
+ "id": "m19-6-rik",
+ "module": "19. Études, travail, loisirs",
+ "titre": "En quelle année ? Ma vie en cinq dates",
+ "but": "Dire l’année d’un événement et raconter ton parcours.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "decoupe",
+   "fr": "En 2004.",
+   "l": [
+    [
+     "У",
+     "en"
+    ],
+    [
+     "дві ти́сячі",
+     "deux mille"
+    ],
+    [
+     "четве́ртому",
+     "quatrième"
+    ],
+    [
+     "ро́ці",
+     "an"
+    ]
+   ],
+   "son": "У дві ти́сячі четве́ртому ро́ці."
+  },
+  {
+   "t": "texte",
+   "x": "L’année est un rang, comme le jour dans une date. Tout le nombre reste figé, sauf le dernier mot : il se met au locatif, avec ро́ці."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "À l’écrit",
+    "À voix haute"
+   ],
+   "l": [
+    [
+     "у 1998 ро́ці",
+     "у ти́сяча дев’ятсо́т дев’яно́сто во́сьм**ому** ро́ці"
+    ],
+    [
+     "у 2020 ро́ці",
+     "у дві ти́сячі двадця́т**ому** ро́ці"
+    ],
+    [
+     "у 2023 ро́ці",
+     "у дві ти́сячі два́дцять тре́т**ьому** ро́ці"
+    ],
+    [
+     "у 2000 ро́ці",
+     "у двохти́сячн**ому** ро́ці"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Avec le jour, l’année passe au génitif, comme le mois : деся́того тра́вня 2004 ро́ку. À voix haute : дві ти́сячі четве́ртого ро́ку."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "У яко́му ро́ці ти народи́вся?",
+     "En quelle année es-tu né ?"
+    ],
+    [
+     "Вона́ народи́лася в Ки́єві.",
+     "Elle est née à Kyiv."
+    ],
+    [
+     "Я закінчи́в шко́лу.",
+     "J’ai fini le lycée. (un homme ; закінчи́ти)"
+    ],
+    [
+     "вступи́ти до університе́ту",
+     "entrer à l’université"
+    ],
+    [
+     "Ми познайо́милися.",
+     "Nous avons fait connaissance."
+    ],
+    [
+     "мину́лого ро́ку",
+     "l’an dernier"
+    ],
+    [
+     "цього́ ро́ку",
+     "cette année"
+    ],
+    [
+     "Ми листу́ємося щодня́.",
+     "Nous nous écrivons tous les jours. (листува́тися)"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "У дві ти́сячі чоти́ри laisse l’année telle quelle : il faut четве́ртому ро́ці. L’excès inverse est faux aussi : dans у двох ти́сячах четве́ртому, tu as décliné le début."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Fige tout le début. Dernier mot de l’année et ро́ці : deux fins sœurs, -ому et -і."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Oksana",
+     "f",
+     "Лю́ку, у яко́му ро́ці ти народи́вся?",
+     "Luc, en quelle année es-tu né ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "У дві ти́сячі п’я́тому, у Пари́жі. А ти?",
+     "En 2005, à Paris. Et toi ?"
+    ],
+    [
+     "Oksana",
+     "f",
+     "У дві ти́сячі тре́тьому. А коли́ ти закінчи́в шко́лу?",
+     "En 2003. Et quand as-tu fini le lycée ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "У дві ти́сячі два́дцять тре́тьому ро́ці. По́тім вступи́в до університе́ту.",
+     "En 2023. Ensuite, je suis entré à l’université."
+    ],
+    [
+     "Oksana",
+     "f",
+     "А коли́ ви з Оле́ною познайо́милися?",
+     "Et quand avez-vous fait connaissance, Olena et toi ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Мину́лого ро́ку. Влі́тку ми листува́лися щодня́.",
+     "L’an dernier. Pendant l’été, on s’est écrit tous les jours."
+    ],
+    [
+     "Oksana",
+     "f",
+     "Украї́нською?",
+     "En ukrainien ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Споча́тку францу́зькою, а тепе́р украї́нською!",
+     "D’abord en français, et maintenant en ukrainien !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Я народи́вся в Пари́жі",
+    "Ми познайо́милися мину́лого ро́ку"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Complète : у дві ти́сячі два́дцять ___ ро́ці. (тре́тій)",
+   "rep": [
+    "третьому"
+   ],
+   "e": "Seul le dernier mot change : тре́тьому, avec ь."
+  },
+  {
+   "t": "choix",
+   "q": "« en 2004 »",
+   "r": [
+    "у дві ти́сячі четве́ртому ро́ці",
+    "у дві ти́сячі чоти́ри ро́ці",
+    "у двох ти́сячах четве́ртому ро́ці",
+    "у дві ти́сячі четве́ртий рік"
+   ],
+   "e": "Дві ти́сячі reste figé, четве́ртому et ро́ці sont au locatif."
+  },
+  {
+   "t": "saisie",
+   "q": "Demande à Olena : « En quelle année es-tu née ? » Commence par « У ».",
+   "rep": [
+    "У якому році ти народилася",
+    "У якому році ти народилась",
+    "У якому році народилася ти",
+    "У якому році народилася",
+    "У якому році народилась"
+   ],
+   "e": "У яко́му ро́ці, puis народи́лася pour une femme."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "у дві ти́сячі два́дцять дру́гому ро́ці",
+   "r": [
+    "en 2022",
+    "en 2002",
+    "en 2012",
+    "en 2020"
+   ],
+   "e": "Два́дцять, puis дру́гому : vingt et deuxième."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Nous avons fait connaissance en 2020. »",
+   "rep": [
+    "Ми познайомилися у дві тисячі двадцятому році",
+    "У дві тисячі двадцятому році ми познайомилися",
+    "Ми у дві тисячі двадцятому році познайомилися",
+    "У дві тисячі двадцятому році познайомилися ми"
+   ],
+   "e": "Двадця́тому est le dernier mot du nombre, juste avant ро́ці."
+  },
+  {
+   "t": "choix",
+   "q": "« le 5 mai 2004 », le jour d’une fête",
+   "r": [
+    "п’я́того тра́вня 2004 ро́ку",
+    "п’я́того тра́вня 2004 ро́ці",
+    "п’я́того тра́вень 2004 ро́ку",
+    "п’ять тра́вня 2004 рік"
+   ],
+   "e": "Avec le jour, tout est au génitif : п’я́того, тра́вня, ро́ку."
+  },
+  {
+   "t": "saisie",
+   "q": "Luc parle. Écris « Je suis né à Paris. »",
+   "rep": [
+    "Я народився в Парижі",
+    "Народився я в Парижі",
+    "Я в Парижі народився",
+    "Я народився у Парижі",
+    "Народився я у Парижі",
+    "Я у Парижі народився",
+    "Народився в парижі",
+    "В парижі народився",
+    "Народився у парижі",
+    "У парижі народився"
+   ],
+   "e": "Un homme : народи́вся. Le lieu est au locatif."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Вона́ закінчи́ла шко́лу мину́лого ро́ку.",
+   "r": [
+    "Elle a fini le lycée l’an dernier.",
+    "Elle finira le lycée l’an prochain.",
+    "Elle finit le lycée cette année.",
+    "Elle est entrée à l’université l’an dernier."
+   ],
+   "e": "Закінчи́ла : c’est fini. Мину́лого ро́ку : l’an dernier."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets au bon cas : Ми познайо́милися ___ ро́ку. (мину́лий)",
+   "rep": [
+    "минулого"
+   ],
+   "e": "« L’an dernier » se dit au génitif, sans préposition, comme мину́лого ти́жня."
+  },
+  {
+   "t": "choix",
+   "q": "Він народи́вся у двохти́сячному ро́ці. En quelle année ?",
+   "r": [
+    "en 2000",
+    "en 2002",
+    "en 2010",
+    "en 2020"
+   ],
+   "e": "Двохти́сячний : le « deux-millième », en un seul mot."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Nous nous écrivons tous les jours. » (листува́тися)",
+   "rep": [
+    "Ми листуємося щодня",
+    "Ми листуємось щодня",
+    "Листуємося щодня",
+    "Листуємось щодня",
+    "Ми щодня листуємося",
+    "Ми щодня листуємось",
+    "Щодня ми листуємося",
+    "Ми листуємося кожного дня",
+    "Ми листуємося кожен день"
+   ],
+   "e": "-ува- devient -у- : листу́ємося, comme працю́ємо."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Я закінчи́в шко́лу.",
+   "rep": [
+    "Я закінчив школу"
+   ],
+   "fr": "j’ai fini le lycée",
+   "e": "Закінчи́ти est perfectif : l’école est derrière toi."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "народився",
+   "fr": "il est né",
+   "e": "Р descend, д aussi, в monte."
+  }
+ ],
+ "date": "2026-05-19",
+ "version": 1
+}

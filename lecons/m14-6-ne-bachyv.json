@@ -43,7 +43,7 @@
   },
   {
    "t": "texte",
-   "x": "Un nom d’homme ou d’animal masculin ne change pas : son accusatif est déjà un génitif. Я ба́чу бра́та, я не ба́чу бра́та."
+   "x": "Un nom d’homme ou d’animal masculin ne change pas : son accusatif est déjà un génitif. Я ба́чу бра́та, я не ба́чу бра́та. Au pluriel, c’est vrai de toutes les personnes, hommes ou femmes : Я ба́чу дру́зів. Я зна́ю цих люде́й."
   },
   {
    "t": "mots",
@@ -154,7 +154,8 @@
    "q": "Mets à la forme négative, avec le génitif : Я ма́ю час.",
    "rep": [
     "Я не маю часу",
-    "Не маю часу"
+    "Не маю часу",
+    "Я часу не маю"
    ],
    "e": "Час devient ча́су."
   },
@@ -163,7 +164,8 @@
    "q": "Mets à la forme négative, avec le génitif : Я п’ю ка́ву.",
    "rep": [
     "Я не п’ю кави",
-    "Не п’ю кави"
+    "Не п’ю кави",
+    "Я кави не п’ю"
    ],
    "e": "Ка́ву devient ка́ви."
   },
@@ -243,11 +245,25 @@
    "e": "Бра́та sert déjà d’accusatif et de génitif."
   },
   {
+   "t": "choix",
+   "q": "« Je vois mes amis. »",
+   "r": [
+    "Я ба́чу мої́х дру́зів.",
+    "Я ба́чу мої́ дру́зі.",
+    "Я ба́чу мої́м дру́зям.",
+    "Я ба́чу мої́ дру́зів."
+   ],
+   "e": "Des personnes au pluriel : la même forme qu’au génitif, pour les deux mots."
+  },
+  {
    "t": "saisie",
    "q": "Écris « Je ne bois pas de lait. », avec le génitif.",
    "rep": [
     "Я не п’ю молока",
-    "Не п’ю молока"
+    "Не п’ю молока",
+    "Я молока не п’ю",
+    "Молока я не п’ю",
+    "Молока не п’ю"
    ],
    "e": "Молоко́ devient молока́ : « pas de lait »."
   },
@@ -273,7 +289,7 @@
    "e": "Адре́са devient адре́си."
   }
  ],
- "date": "2026-04-11",
+ "date": "2026-04-13",
  "videos": [
   {
    "id": "FafVwRIxhpg",
@@ -289,5 +305,5 @@
    ]
   }
  ],
- "version": 2
+ "version": 3
 }

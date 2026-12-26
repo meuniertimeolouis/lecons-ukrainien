@@ -54,7 +54,7 @@
   },
   {
    "t": "texte",
-   "x": "L’apostrophe se met surtout après б, п, в, м, ф, р, quand on entend un y juste derrière : м’яч se dit m, puis yatch."
+   "x": "L’apostrophe se met surtout après б, п, в, м, ф, р, quand on entend un y juste derrière : м’яч se dit m, puis yatch. Свя́то s’en passe : une autre consonne précède le в."
   },
   {
    "t": "mots",
@@ -307,5 +307,5 @@
   }
  ],
  "date": "2026-01-29",
- "version": 1
+ "version": 2
 }

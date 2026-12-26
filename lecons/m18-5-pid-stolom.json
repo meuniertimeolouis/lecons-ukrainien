@@ -90,7 +90,7 @@
   },
   {
    "t": "attention",
-   "x": "Під столі́ est une faute. Le locatif va avec в et на : на столі́, mais під столо́м. Et бі́ля, « près de », garde le génitif : бі́ля лі́жка."
+   "x": "Під столі́ est une faute. Le locatif va avec в et на : на столі́, mais під столо́м. Et бі́ля, « près de », garde le génitif : бі́ля лі́жка. Avec un mouvement, під et за prennent l’accusatif, comme в : Кіт іде́ під стіл."
   },
   {
    "t": "culture",
@@ -274,6 +274,6 @@
    "e": "Лі́жко, під лі́жком : -о devient -ом."
   }
  ],
- "date": "2026-05-08",
- "version": 1
+ "date": "2026-05-11",
+ "version": 2
 }

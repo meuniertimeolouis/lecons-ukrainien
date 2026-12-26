@@ -10,7 +10,7 @@
   },
   {
    "t": "texte",
-   "x": "Це veut dire « c’est » et « ce sont ». Il ne change jamais, quel que soit ce qui suit."
+   "x": "Це veut dire « c’est » et « ce sont ». Pour présenter, il ne change jamais, quel que soit ce qui suit."
   },
   {
    "t": "tableau",
@@ -174,7 +174,9 @@
    "t": "saisie",
    "q": "Écris « Qu’est-ce que c’est ? »",
    "rep": [
-    "Що це"
+    "Що це",
+    "Що це таке",
+    "А що це"
    ],
    "e": "Deux mots, comme Хто це?"
   },
@@ -203,7 +205,10 @@
    "t": "saisie",
    "q": "Écris « Qui est-ce ? »",
    "rep": [
-    "Хто це"
+    "Хто це",
+    "Хто це такий",
+    "Хто це така",
+    "А хто це"
    ],
    "e": "Хто : qui."
   },
@@ -219,5 +224,5 @@
   }
  ],
  "date": "2026-01-21",
- "version": 1
+ "version": 2
 }

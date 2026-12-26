@@ -29,7 +29,7 @@
     [
      "qu’un autre le fasse",
      "хай + він, вона́, вони́",
-     "Хай він при́йде!"
+     "Хай він при́йде! Хай ді́ти відпочива́ють!"
     ],
     [
      "inviter",
@@ -40,7 +40,7 @@
   },
   {
    "t": "texte",
-   "x": "Entre amis, tu entendras aussi Дава́й пі́демо! Comprends-le, mais les ouvrages de style y voient un calque du russe : à l’écrit et à l’examen, prends Ході́мо."
+   "x": "Entre amis, tu entendras aussi Дава́й пі́демо! Comprends-le, mais les ouvrages de style y voient un calque du russe : à l’écrit et à l’examen, prends Ході́мо. La fin -мо s’ajoute à d’autres verbes : чита́ймо, говорі́мо (lisons, parlons)."
   },
   {
    "t": "texte",
@@ -82,12 +82,20 @@
      "Je propose de se retrouver à six heures."
     ],
     [
+     "Пропону́ю піти́ в кіно́.",
+     "Je propose d’aller au cinéma."
+    ],
+    [
      "Прихо́дь до ме́не!",
      "Viens chez moi !"
     ],
     [
      "Хай він подзво́нить.",
      "Qu’il appelle."
+    ],
+    [
+     "Хай вони́ при́йдуть.",
+     "Qu’ils viennent."
     ],
     [
      "Хай щасти́ть!",
@@ -216,11 +224,33 @@
   },
   {
    "t": "saisie",
-   "q": "« Qu’ils parlent ! » Complète : Хай вони́ ___ ! (говори́ти)",
+   "q": "Écris « Qu’ils viennent aussi ! »",
    "rep": [
-    "говорять"
+    "Хай вони теж прийдуть",
+    "Нехай вони теж прийдуть",
+    "Хай вони прийдуть теж",
+    "Нехай вони прийдуть теж",
+    "Хай теж прийдуть",
+    "Нехай теж прийдуть",
+    "Хай вони також прийдуть",
+    "Нехай вони також прийдуть",
+    "Хай і вони прийдуть",
+    "Нехай і вони прийдуть",
+    "Хай вони теж приходять",
+    "Нехай вони теж приходять",
+    "Хай вони теж приїдуть",
+    "Нехай вони теж приїдуть"
    ],
-   "e": "Après хай, garde la forme de вони́ : гово́рять."
+   "e": "Après хай, garde la forme de вони́ : при́йдуть."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Je propose d’aller prendre un café. »",
+   "rep": [
+    "Пропоную піти на каву",
+    "Пропоную на каву піти"
+   ],
+   "e": "Пропону́ю + infinitif. Aucun mot pour « de »."
   },
   {
    "t": "ordre",
@@ -252,7 +282,9 @@
     "Я запрошую тебе на концерт",
     "Запрошую тебе на концерт",
     "Я тебе запрошую на концерт",
-    "Я запрошую на концерт тебе"
+    "Я запрошую на концерт тебе",
+    "Запрошую на концерт тебе",
+    "Тебе запрошую на концерт"
    ],
    "e": "Запро́шую + тебе́ + на конце́рт."
   },
@@ -285,6 +317,6 @@
    "e": "Т a trois jambages reliés par le haut, в monte."
   }
  ],
- "date": "2026-05-31",
- "version": 1
+ "date": "2026-06-04",
+ "version": 2
 }

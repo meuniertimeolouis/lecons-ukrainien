@@ -1,0 +1,327 @@
+{
+ "id": "m10-8-lezhyt",
+ "module": "10. La maison et la ville",
+ "titre": "Debout, à plat, accroché : стої́ть, лежи́ть, ви́сить",
+ "but": "Dire comment une chose est posée, et la poser.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Ла́мпа на столі́ suffit pour dire où est une chose. L’ukrainien ajoute volontiers comment elle se tient, là où le français dit « est » ou « il y a »."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Position",
+    "Une chose",
+    "Plusieurs"
+   ],
+   "l": [
+    [
+     "debout, sur son pied ou son fond",
+     "Ла́мпа стої́ть на столі́.",
+     "стоя́ть"
+    ],
+    [
+     "à plat",
+     "Кни́га лежи́ть на столі́.",
+     "лежа́ть"
+    ],
+    [
+     "accroché",
+     "Карти́на ви́сить на стіні́.",
+     "ви́сять"
+    ],
+    [
+     "assis",
+     "Кіт сиди́ть у крі́слі.",
+     "сидя́ть"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Un meuble, une tasse, une assiette, une voiture : стої́ть. Des livres rangés droits aussi : Кни́ги стоя́ть у ша́фі. L’accent de ви́сить varie : tu entendras souvent виси́ть."
+  },
+  {
+   "t": "titre",
+   "x": "Quand tu poses la chose"
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "Кни́га лежи́ть на стол**і́**.",
+     "Я кладу́ кни́гу на ст**і**л.",
+     "elle y est, puis tu l’y mets"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Le geste est un mouvement : accusatif, comme у шко́лу. Кладу́ vaut pour ce qui sera à plat. Pour une tasse ou une lampe, tu entendras Я ста́влю ча́шку на стіл."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "стіна́, на стіні́",
+     "mur, au mur"
+    ],
+    [
+     "підло́га, на підло́зі",
+     "sol, par terre"
+    ],
+    [
+     "крі́сло, у крі́слі",
+     "fauteuil, dans le fauteuil"
+    ],
+    [
+     "ки́лим",
+     "tapis"
+    ],
+    [
+     "телеві́зор",
+     "télévision (l’appareil)"
+    ],
+    [
+     "карти́на",
+     "tableau"
+    ],
+    [
+     "ча́шка",
+     "tasse"
+    ],
+    [
+     "Гро́ші лежа́ть на столі́.",
+     "L’argent est sur la table."
+    ],
+    [
+     "Що там ви́сить?",
+     "Qu’est-ce qui est accroché là-bas ?"
+    ],
+    [
+     "Я кладу́ ключі́ на стіл.",
+     "Je pose les clés sur la table."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Я кладу́ кни́гу на столі́ est une faute : на столі́ dit où elle est, на стіл où tu la mets. Et Кни́га стої́ть на столі́ fait voir un livre debout. À plat, dis лежи́ть."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Montre la chose avec la main. Main debout : стої́ть. Main à plat : лежи́ть. Main qui pend : ви́сить."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Це моя́ віта́льня.",
+     "Voici mon salon."
+    ],
+    [
+     "Luc",
+     "m",
+     "Га́рна! А що там ви́сить на стіні́?",
+     "Il est beau ! Et qu’est-ce qui est accroché au mur, là-bas ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Це карти́на. А на підло́зі лежи́ть нови́й ки́лим.",
+     "C’est un tableau. Et par terre, il y a un nouveau tapis."
+    ],
+    [
+     "Luc",
+     "m",
+     "А де твій кіт?",
+     "Et où est ton chat ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Він сиди́ть у крі́слі.",
+     "Il est assis dans le fauteuil."
+    ],
+    [
+     "Luc",
+     "m",
+     "А мій телефо́н?",
+     "Et mon téléphone ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Лежи́ть на столі́. Там, де стої́ть ла́мпа.",
+     "Il est sur la table. Là où il y a la lampe."
+    ],
+    [
+     "Luc",
+     "m",
+     "Дя́кую! Я кладу́ ключі́ на стіл.",
+     "Merci ! Je pose les clés sur la table."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Кни́га лежи́ть на столі́",
+    "Карти́на ви́сить на стіні́",
+    "Я кладу́ ключі́ на стіл"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Complète : Ки́лим ___ на підло́зі.",
+   "r": [
+    "лежи́ть",
+    "ви́сить",
+    "стої́ть",
+    "сиди́ть"
+   ],
+   "e": "Un tapis par terre est à plat : лежи́ть."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec стої́ть, лежи́ть ou ви́сить : Карти́на ___ на стіні́.",
+   "rep": [
+    "висить"
+   ],
+   "e": "Accroché au mur : ви́сить."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets le mot à la bonne forme : Я кладу́ кни́гу на ___. (стіл)",
+   "rep": [
+    "стіл"
+   ],
+   "e": "Tu poses la chose, donc accusatif. Un masculin comme стіл ne change pas."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Ча́шка стої́ть на столі́.",
+   "r": [
+    "La tasse est sur la table.",
+    "La tasse est par terre.",
+    "Je pose la tasse sur la table.",
+    "Les tasses sont sur la table."
+   ],
+   "e": "Стої́ть : une seule chose, posée sur son fond."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « L’argent est sur la table. »",
+   "rep": [
+    "Гроші лежать на столі",
+    "Гроші є на столі",
+    "Гроші на столі",
+    "На столі лежать гроші",
+    "На столі є гроші",
+    "На столі гроші",
+    "Гроші на столі лежать"
+   ],
+   "e": "Гро́ші est toujours au pluriel, donc лежа́ть."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets le mot à la bonne forme : Твій телефо́н лежи́ть на ___. (підло́га)",
+   "rep": [
+    "підлозі"
+   ],
+   "e": "Position : -і, et г devient з."
+  },
+  {
+   "t": "choix",
+   "q": "« Ivan est assis dans le fauteuil. »",
+   "r": [
+    "Іва́н сиди́ть у крі́слі.",
+    "Іва́н сиди́ть у крі́сло.",
+    "Іва́н стої́ть у крі́слі.",
+    "Іва́н лежи́ть у крі́слі."
+   ],
+   "e": "Assis : сиди́ть. Il y est déjà : у крі́слі."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets au pluriel : Кни́га лежи́ть на столі́.",
+   "rep": [
+    "Книги лежать на столі",
+    "Книжки лежать на столі",
+    "На столі лежать книги"
+   ],
+   "e": "Le nom et le verbe changent : кни́ги лежа́ть."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « La télévision est accrochée au mur. »",
+   "rep": [
+    "Телевізор висить на стіні",
+    "На стіні висить телевізор",
+    "Телевізор на стіні висить",
+    "На стіні телевізор висить",
+    "Висить телевізор на стіні",
+    "Висить на стіні телевізор"
+   ],
+   "e": "Ви́сить, puis на стіні́."
+  },
+  {
+   "t": "choix",
+   "q": "« Je pose le téléphone sur la chaise. »",
+   "r": [
+    "Я кладу́ телефо́н на стіле́ць.",
+    "Я кладу́ телефо́н на стільці́.",
+    "Телефо́н лежи́ть на стільці́.",
+    "Я кладу́ телефо́н у стіле́ць."
+   ],
+   "e": "Tu le mets : на + accusatif. На стільці́ dit qu’il y est déjà."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "лежи́ть",
+   "r": [
+    "лежить",
+    "висить",
+    "стоїть",
+    "сидить"
+   ],
+   "cursif": true,
+   "e": "Ж : deux courbes adossées à un trait central."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "стіна",
+   "fr": "mur",
+   "e": "Т a trois jambages reliés par le haut."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Кіт лежи́ть на дива́ні.",
+   "rep": [
+    "Кіт лежить на дивані"
+   ],
+   "fr": "le chat est couché sur le canapé",
+   "e": "Лежи́ть dit aussi « est couché ». Дива́н, puis -і."
+  }
+ ],
+ "date": "2026-03-14",
+ "version": 1
+}

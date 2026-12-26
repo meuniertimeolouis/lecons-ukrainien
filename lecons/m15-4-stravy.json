@@ -46,6 +46,10 @@
    "x": "Au masculin, -ий : сма́жений сир. Une tasse, un verre, une assiette sont des quantités, donc suivies du génitif : ча́шка ча́ю, тарі́лка борщу́."
   },
   {
+   "t": "texte",
+   "x": "Pour dire ce que tu fais, trois verbes : вари́ти, я варю́ (à l’eau) ; сма́жити, я сма́жу, ти сма́жиш (à la poêle) ; пекти́, я печу́, ти пече́ш (au four)."
+  },
+  {
    "t": "mots",
    "l": [
     [
@@ -71,6 +75,10 @@
     [
      "ніж",
      "couteau"
+    ],
+    [
+     "серве́тка",
+     "serviette de table"
     ],
     [
      "суп",
@@ -290,8 +298,16 @@
    ],
    "fr": "c’est très bon",
    "e": "Сма́чно est l’adverbe : il ne s’accorde pas."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Я ___ ри́бу на вече́рю. (сма́жити)",
+   "rep": [
+    "смажу"
+   ],
+   "e": "Le ж reste : сма́жу, сма́жиш."
   }
  ],
- "date": "2026-04-17",
- "version": 1
+ "date": "2026-04-19",
+ "version": 2
 }

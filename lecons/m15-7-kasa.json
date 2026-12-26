@@ -95,6 +95,14 @@
      "dentifrice"
     ],
     [
+     "туале́тний папі́р",
+     "papier toilette"
+    ],
+    [
+     "копі́йка",
+     "kopeck, centième de hryvnia"
+    ],
+    [
      "Вам потрі́бен паке́т?",
      "Avez-vous besoin d’un sac ?"
     ]
@@ -301,6 +309,6 @@
    "e": "Зуб : la dent. Зубна́ s’accorde avec па́ста."
   }
  ],
- "date": "2026-04-20",
- "version": 1
+ "date": "2026-04-22",
+ "version": 2
 }

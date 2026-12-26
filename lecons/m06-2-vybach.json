@@ -53,6 +53,10 @@
      "Excusez-moi !"
     ],
     [
+     "Проба́ч! Проба́чте!",
+     "Pardon ! (même sens, souvent pour une faute plus sérieuse)"
+    ],
+    [
      "Нічо́го страшно́го.",
      "Ce n’est pas grave."
     ],
@@ -168,7 +172,7 @@
     "Пробач",
     "Перепрошую"
    ],
-   "e": "Avec ти : ви́бач."
+   "e": "Avec ти : ви́бач ou проба́ч, sans -те."
   },
   {
    "t": "ecoute",
@@ -191,6 +195,17 @@
    "e": "Ви́бач + -те."
   },
   {
+   "t": "choix",
+   "q": "Tu as cassé un vase chez une dame que tu vouvoies.",
+   "r": [
+    "Проба́чте!",
+    "Проба́ч!",
+    "Про́шу!",
+    "Приві́т!"
+   ],
+   "e": "Проба́ч suit ви́бач : -те avec ви."
+  },
+  {
    "t": "ecoute",
    "q": "Écoute, puis choisis le sens.",
    "son": "Усе́ гара́зд.",
@@ -207,7 +222,8 @@
    "q": "Remets dans l’ordre : « Dites-moi, s’il vous plaît, où est le métro ? »",
    "rep": [
     "Скажіть будь ласка де метро",
-    "Скажіть де метро будь ласка"
+    "Скажіть де метро будь ласка",
+    "Будь ласка скажіть де метро"
    ],
    "e": "Скажі́ть : dites. Де : où."
   },
@@ -262,5 +278,5 @@
   }
  ],
  "date": "2026-02-03",
- "version": 1
+ "version": 2
 }

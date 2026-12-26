@@ -10,7 +10,7 @@
   },
   {
    "t": "texte",
-   "x": "Le nom de nationalité ou de métier change selon la personne. Le plus souvent, le féminin prend -ка."
+   "x": "Le nom de nationalité ou de métier change selon la personne. Le plus souvent, le féminin prend -ка. Францу́женка est à retenir telle quelle."
   },
   {
    "t": "tableau",
@@ -176,11 +176,11 @@
    "q": "Le féminin de францу́з est…",
    "r": [
     "францу́женка",
-    "францу́зка",
+    "францу́жка",
     "францу́зька",
     "францу́за"
    ],
-   "e": "Le з devient ж : францу́женка."
+   "e": "Le з devient ж et -ен- s’ajoute : францу́женка. Францу́зька est l’adjectif, comme dans « la langue française »."
   },
   {
    "t": "ecoute",
@@ -215,5 +215,5 @@
   }
  ],
  "date": "2026-01-24",
- "version": 1
+ "version": 2
 }

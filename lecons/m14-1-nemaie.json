@@ -40,6 +40,11 @@
      "-а : -и"
     ],
     [
+     "пло́щ**а**",
+     "пло́щ**і**",
+     "-а après ж, ч, ш, щ : -і"
+    ],
+    [
      "ку́хн**я**",
      "ку́хн**і**",
      "-я : -і"
@@ -92,6 +97,11 @@
      "Un bâtiment, un lieu de la ville",
      "теа́тру, вокза́лу, па́рку",
      "-у, -ю : le plus souvent"
+    ],
+    [
+     "Le nom d’une ville",
+     "Ки́єва, Пари́жа",
+     "-а : le plus souvent"
     ]
    ]
   },
@@ -135,7 +145,7 @@
   {
    "t": "culture",
    "titre": "Le réflexe",
-   "x": "Après нема́є, regarde la dernière lettre. -а ? Dis -и. Consonne masculine ? Demande-toi si tu peux tenir la chose dans la main et la compter : oui, -а ; non, -у."
+   "x": "Après нема́є, regarde la dernière lettre. -а ? Dis -и (-і après ж, ч, ш, щ). Consonne masculine ? Demande-toi si tu peux tenir la chose dans la main et la compter : oui, -а ; non, -у."
   },
   {
    "t": "titre",
@@ -311,10 +321,14 @@
    "q": "Écris « Olena n’est pas là. »",
    "rep": [
     "Олени немає",
+    "Тут немає Олени",
+    "Тут Олени немає",
     "Олени тут немає",
     "Олени немає тут",
     "Немає Олени",
     "Олени нема",
+    "Тут нема Олени",
+    "Тут Олени нема",
     "Олени тут нема",
     "Олени нема тут",
     "Нема Олени"
@@ -345,6 +359,6 @@
    "e": "À la fin, on entend а : квитка́."
   }
  ],
- "date": "2026-04-06",
- "version": 1
+ "date": "2026-04-08",
+ "version": 2
 }

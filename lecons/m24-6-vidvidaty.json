@@ -62,7 +62,11 @@
   },
   {
    "t": "texte",
-   "x": "Ce verbe est perfectif. Futur : я відві́даю, ти відві́даєш, він відві́дає, ми відві́даємо, ви відві́даєте, вони́ відві́дають. Passé : відві́дав, відві́дала, відві́дали."
+   "x": "Ce verbe est perfectif. Futur : я відві́даю, ти відві́даєш, він відві́дає, ми відві́даємо, ви відві́даєте, вони́ відві́дають. Passé : відві́дав, відві́дала, відві́дали. Pour une habitude, prends відві́дувати : Я ча́сто відві́дую музе́ї."
+  },
+  {
+   "t": "texte",
+   "x": "Pour te promener dans un lieu, sans but : по + locatif. Гуля́ти по мі́сту, ходи́ти по музе́ю. Tu entendras aussi гуля́ти мі́стом."
   },
   {
    "t": "mots",
@@ -111,7 +115,7 @@
   },
   {
    "t": "attention",
-   "x": "Хо́чу відві́дати в музе́й est une faute : le в vient de « aller au musée ». Autre piège : ка́рта est un plan, ка́ртка une carte bancaire."
+   "x": "Хо́чу відві́дати в музе́й est une faute : le в vient de « aller au musée ». Autre piège : ка́рта est un plan, ка́ртка une carte bancaire. Et за́мок, le château, a l’accent au début : замо́к est une serrure."
   },
   {
    "t": "culture",
@@ -122,6 +126,11 @@
    "t": "culture",
    "titre": "Софі́йський собо́р",
    "x": "La cathédrale Sainte-Sophie de Kyiv date du XIe siècle. Avec la Laure des Grottes, elle forme le premier site ukrainien inscrit par l’Unesco, en 1990."
+  },
+  {
+   "t": "culture",
+   "titre": "Le livre d’or",
+   "x": "À la sortie d’un musée, écris deux lignes : Ду́же ціка́вий музе́й! Дя́куємо! Люк, Фра́нція. Essaie sur papier, pour ta dernière visite."
   },
   {
    "t": "titre",
@@ -276,6 +285,14 @@
    "e": "Une personne aussi est complément direct : accusatif en -ю."
   },
   {
+   "t": "saisie",
+   "q": "Mets au bon cas : Ми гуля́ємо по ___. (парк)",
+   "rep": [
+    "парку"
+   ],
+   "e": "По + locatif. Au masculin et au neutre, prends -у : по па́рку, по мі́сту."
+  },
+  {
    "t": "dictee",
    "q": "Écoute et écris ce que tu entends.",
    "son": "Де центр мі́ста?",
@@ -293,6 +310,6 @@
    "e": "L’apostrophe suit le м, le т a trois jambages reliés par le haut."
   }
  ],
- "date": "2026-06-13",
- "version": 1
+ "date": "2026-06-17",
+ "version": 2
 }

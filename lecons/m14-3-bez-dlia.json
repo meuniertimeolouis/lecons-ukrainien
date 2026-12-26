@@ -51,7 +51,7 @@
   },
   {
    "t": "texte",
-   "x": "« De » se dit від pour une personne, з pour un lieu d’où l’on sort."
+   "x": "« De » se dit від pour une personne, з pour un lieu d’où l’on sort. Від sert aussi pour la distance : недале́ко від вокза́лу."
   },
   {
    "t": "titre",
@@ -109,7 +109,7 @@
   },
   {
    "t": "attention",
-   "x": "Для її́ est une faute. Après une préposition, його́, її́, їх prennent un н : для ньо́го, для не́ї, для них. Avec ме́не et те́бе, c’est l’accent qui recule."
+   "x": "Для її́ est une faute. Après une préposition, його́, її́, їх prennent un н : для ньо́го, для не́ї, для них. Avec ме́не et те́бе, c’est l’accent qui recule. Devant un nom, « son, sa » ne prend pas de н : для її́ бра́та."
   },
   {
    "t": "culture",
@@ -300,6 +300,6 @@
    "e": "Теа́тр, un bâtiment : -у."
   }
  ],
- "date": "2026-04-08",
- "version": 2
+ "date": "2026-04-10",
+ "version": 3
 }

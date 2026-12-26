@@ -2,27 +2,27 @@
  "lecons": [
   {
    "id": "001-saluer",
-   "version": 4
-  },
-  {
-   "id": "002-noel",
    "version": 5
   },
   {
+   "id": "002-noel",
+   "version": 6
+  },
+  {
    "id": "003-se-presenter",
-   "version": 4
+   "version": 5
   },
   {
    "id": "004-politesse",
-   "version": 4
+   "version": 5
   },
   {
    "id": "005-present",
-   "version": 6
+   "version": 7
   },
   {
    "id": "006-genre",
-   "version": 6
+   "version": 7
   },
   {
    "id": "m01-1-t-p-y",
@@ -66,59 +66,59 @@
   },
   {
    "id": "m02-2-bonjour",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m02-3-partir",
-   "version": 2
+   "version": 3
   },
   {
    "id": "m02-4-nouvelles",
-   "version": 1
-  },
-  {
-   "id": "m02-5-appeler-femme",
-   "version": 1
-  },
-  {
-   "id": "m02-6-appeler-homme",
    "version": 2
   },
   {
+   "id": "m02-5-appeler-femme",
+   "version": 2
+  },
+  {
+   "id": "m02-6-appeler-homme",
+   "version": 3
+  },
+  {
    "id": "m03-1-z-sviatom",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m03-2-bazhaiu",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m04-1-ya-student",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m04-2-tse",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m04-3-questions",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m04-4-zvaty",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m04-5-ukrainka",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m04-6-z",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m04-7-zhyvu",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m05-1-y-i",
@@ -126,15 +126,15 @@
   },
   {
    "id": "m05-2-mou",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m05-3-h-dz",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m05-4-naholos",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m05-bilan",
@@ -142,11 +142,11 @@
   },
   {
    "id": "m06-1-diakuiu",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m06-2-vybach",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m06-3-ne-rozumiiu",
@@ -154,11 +154,11 @@
   },
   {
    "id": "m06-4-yak-tse-bude",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m06-5-mozhna",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m07-1-fin-du-mot",
@@ -166,7 +166,7 @@
   },
   {
    "id": "m07-2-exceptions",
-   "version": 2
+   "version": 3
   },
   {
    "id": "m07-3-miy-tviy",
@@ -178,7 +178,7 @@
   },
   {
    "id": "m07-5-adjectif",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m07-6-tsey-toy",
@@ -186,11 +186,11 @@
   },
   {
    "id": "m07-7-pluriel",
-   "version": 2
+   "version": 3
   },
   {
    "id": "m07-8-accord-pluriel",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m08-1-chytaiu",
@@ -198,11 +198,11 @@
   },
   {
    "id": "m08-2-pratsiuiu",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m08-3-hovoriu",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m08-4-liubliu",
@@ -214,11 +214,11 @@
   },
   {
    "id": "m08-6-zhyvu",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m08-7-sia",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m08-8-nikoly",
@@ -226,15 +226,15 @@
   },
   {
    "id": "m08-9-pytannia",
-   "version": 1
-  },
-  {
-   "id": "m09-1-simia",
    "version": 2
   },
   {
+   "id": "m09-1-simia",
+   "version": 3
+  },
+  {
    "id": "m09-2-u-mene-ye",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m09-3-rechi",
@@ -246,11 +246,11 @@
   },
   {
    "id": "m09-5-moiu-novu",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m09-6-khochu",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m09-7-podobaietsia",
@@ -258,11 +258,15 @@
   },
   {
    "id": "m09-8-profesiia",
-   "version": 2
+   "version": 3
+  },
+  {
+   "id": "m09-9-pro",
+   "version": 1
   },
   {
    "id": "m09-bilan",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m10-1-na-stoli",
@@ -274,27 +278,31 @@
   },
   {
    "id": "m10-3-kvartyra",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m10-4-misto",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m10-5-de-kudy",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m10-6-yikhaty",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m10-7-shliakh",
    "version": 1
   },
   {
-   "id": "m10-bilan",
+   "id": "m10-8-lezhyt",
    "version": 1
+  },
+  {
+   "id": "m10-bilan",
+   "version": 2
   },
   {
    "id": "m11-1-nul-dvadtsiat",
@@ -306,23 +314,23 @@
   },
   {
    "id": "m11-3-try-formy",
-   "version": 2
+   "version": 3
   },
   {
    "id": "m11-4-bahato",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m11-5-tsina-vik",
-   "version": 2
+   "version": 3
   },
   {
    "id": "m11-6-pershyi",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m11-7-kotra-hodyna",
-   "version": 2
+   "version": 3
   },
   {
    "id": "m11-8-dni-misiatsi",
@@ -330,15 +338,15 @@
   },
   {
    "id": "m11-bilan",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m12-1-chytav",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m12-2-buv",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m12-3-budu",
@@ -346,51 +354,51 @@
   },
   {
    "id": "m12-4-den",
-   "version": 2
+   "version": 3
   },
   {
    "id": "m12-5-tomu",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m12-6-bo",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m12-bilan",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m13-1-ecouter",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m13-2-lire",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m13-3-ecrire",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m13-4-parler",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m13-bilan",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m14-1-nemaie",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m14-2-knyha-oleny",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m14-3-bez-dlia",
-   "version": 2
+   "version": 3
   },
   {
    "id": "m14-4-do",
@@ -398,15 +406,15 @@
   },
   {
    "id": "m14-5-moho-brata",
-   "version": 1
-  },
-  {
-   "id": "m14-6-ne-bachyv",
    "version": 2
   },
   {
+   "id": "m14-6-ne-bachyv",
+   "version": 3
+  },
+  {
    "id": "m14-7-data",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m14-bilan",
@@ -414,43 +422,43 @@
   },
   {
    "id": "m15-1-kafe",
-   "version": 2
+   "version": 3
   },
   {
    "id": "m15-2-kilohram",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m15-3-rynok",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m15-4-stravy",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m15-5-meniu",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m15-6-odiah",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m15-7-kasa",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m15-bilan",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m16-1-rezultat",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m16-2-mynule",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m16-3-maibutnie",
@@ -458,11 +466,11 @@
   },
   {
    "id": "m16-4-pary",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m16-5-slova-chasu",
-   "version": 2
+   "version": 3
   },
   {
    "id": "m16-6-ne-prochytav",
@@ -474,19 +482,19 @@
   },
   {
    "id": "m17-1-meni-tobi",
-   "version": 1
-  },
-  {
-   "id": "m17-2-oleni-bratovi",
-   "version": 1
-  },
-  {
-   "id": "m17-3-meni-kholodno",
    "version": 2
   },
   {
+   "id": "m17-2-oleni-bratovi",
+   "version": 2
+  },
+  {
+   "id": "m17-3-meni-kholodno",
+   "version": 3
+  },
+  {
    "id": "m17-4-vpevnenyi",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m17-bilan",
@@ -494,11 +502,11 @@
   },
   {
    "id": "m18-1-zi-mnoiu",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m18-2-z-podruhoiu",
-   "version": 2
+   "version": 3
   },
   {
    "id": "m18-3-ruchkoiu",
@@ -506,43 +514,51 @@
   },
   {
    "id": "m18-4-yurystom",
-   "version": 2
+   "version": 3
   },
   {
    "id": "m18-5-pid-stolom",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m18-6-tsikavytysia",
+   "version": 2
+  },
+  {
+   "id": "m18-7-druziam",
    "version": 1
   },
   {
    "id": "m18-bilan",
-   "version": 1
-  },
-  {
-   "id": "m19-1-vchyty",
-   "version": 1
-  },
-  {
-   "id": "m19-2-pravo",
-   "version": 1
-  },
-  {
-   "id": "m19-3-robota",
-   "version": 1
-  },
-  {
-   "id": "m19-4-hraty",
    "version": 2
   },
   {
+   "id": "m19-1-vchyty",
+   "version": 2
+  },
+  {
+   "id": "m19-2-pravo",
+   "version": 2
+  },
+  {
+   "id": "m19-3-robota",
+   "version": 2
+  },
+  {
+   "id": "m19-4-hraty",
+   "version": 3
+  },
+  {
    "id": "m19-5-media",
+   "version": 2
+  },
+  {
+   "id": "m19-6-rik",
    "version": 1
   },
   {
    "id": "m19-bilan",
-   "version": 2
+   "version": 3
   },
   {
    "id": "m20-1-tilo",
@@ -550,51 +566,51 @@
   },
   {
    "id": "m20-2-bolyt",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m20-3-khvoriiu",
-   "version": 2
+   "version": 3
   },
   {
    "id": "m20-4-apteka",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m20-bilan",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m21-1-synii",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m21-2-dobre",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m21-3-volossia",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m21-4-kharakter",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m21-5-novishyi",
-   "version": 2
+   "version": 3
   },
   {
    "id": "m21-6-krashchyi",
-   "version": 1
-  },
-  {
-   "id": "m21-bilan",
    "version": 2
   },
   {
+   "id": "m21-bilan",
+   "version": 3
+  },
+  {
    "id": "m22-1-chytai",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m22-2-ne-zabud",
@@ -602,7 +618,7 @@
   },
   {
    "id": "m22-3-zaproshuiu",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m22-4-na-zhal",
@@ -614,47 +630,47 @@
   },
   {
    "id": "m23-1-shcho-de",
-   "version": 2
+   "version": 3
   },
   {
    "id": "m23-2-shchob",
-   "version": 1
-  },
-  {
-   "id": "m23-3-dumaiu-radzhu",
-   "version": 1
-  },
-  {
-   "id": "m23-4-spochatku-potim",
-   "version": 1
-  },
-  {
-   "id": "m23-bilan",
-   "version": 1
-  },
-  {
-   "id": "m24-1-khodyty",
-   "version": 1
-  },
-  {
-   "id": "m24-2-pity",
-   "version": 1
-  },
-  {
-   "id": "m24-3-vokzal",
    "version": 2
   },
   {
+   "id": "m23-3-dumaiu-radzhu",
+   "version": 2
+  },
+  {
+   "id": "m23-4-spochatku-potim",
+   "version": 2
+  },
+  {
+   "id": "m23-bilan",
+   "version": 2
+  },
+  {
+   "id": "m24-1-khodyty",
+   "version": 2
+  },
+  {
+   "id": "m24-2-pity",
+   "version": 2
+  },
+  {
+   "id": "m24-3-vokzal",
+   "version": 3
+  },
+  {
    "id": "m24-4-hotel",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m24-5-kordon",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m24-6-vidvidaty",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m24-bilan",
@@ -662,99 +678,99 @@
   },
   {
    "id": "m25-1-kvartyra",
-   "version": 2
+   "version": 3
   },
   {
    "id": "m25-2-bank-poshta",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m25-3-zapysatysia",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m25-bilan",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m26-1-pohoda",
-   "version": 2
+   "version": 3
   },
   {
    "id": "m26-2-pryroda",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m26-3-sviata",
-   "version": 2
+   "version": 3
   },
   {
    "id": "m26-4-podarunok",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m26-bilan",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m27-1-message",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m27-2-reagir",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m27-3-compliments",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m27-4-soutenir",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m27-5-paires",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m27-6-mots-russes",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m27-7-telephone",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m27-bilan",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m28-1-slukhaty",
-   "version": 2
+   "version": 3
   },
   {
    "id": "m28-2-chytaty",
-   "version": 2
+   "version": 3
   },
   {
    "id": "m28-3-lyst",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m28-4-tekst",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m28-5-hovoryty",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m28-6-ispyt",
-   "version": 2
+   "version": 3
   },
   {
    "id": "m28-bilan",
-   "version": 2
+   "version": 3
   }
  ]
 }

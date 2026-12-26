@@ -76,6 +76,29 @@
   {
    "t": "tableau",
    "tete": [
+    "Au pluriel",
+    "À qui ?",
+    "Avec",
+    "Où ?"
+   ],
+   "l": [
+    [
+     "дру́зі",
+     "дру́зям",
+     "з дру́зями",
+     "на дру́зях"
+    ],
+    [
+     "міста́",
+     "міста́м",
+     "з міста́ми",
+     "у міста́х"
+    ]
+   ]
+  },
+  {
+   "t": "tableau",
+   "tete": [
     "Quand ?",
     "Avec quoi devant ?",
     "Exemple"
@@ -402,8 +425,16 @@
    ],
    "fr": "je bois un thé au citron",
    "e": "Apostrophe dans п’ю, puis з et -ом."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets au bon cas : Оле́на дзво́нить ___. (дру́зі)",
+   "rep": [
+    "друзям"
+   ],
+   "e": "À qui, au pluriel : -ям. Avec eux serait з дру́зями."
   }
  ],
- "date": "2026-05-10",
- "version": 1
+ "date": "2026-05-13",
+ "version": 2
 }

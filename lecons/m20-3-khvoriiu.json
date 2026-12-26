@@ -96,7 +96,7 @@
      "Je me sens mal."
     ],
     [
-     "Як ти почу́ваєшся?",
+     "Як ти почува́єшся?",
      "Comment te sens-tu ?"
     ],
     [
@@ -106,6 +106,18 @@
     [
      "Я йду до лі́каря.",
      "Je vais chez le médecin."
+    ],
+    [
+     "Лі́кар ліку́є люде́й.",
+     "Le médecin soigne les gens. (лікува́ти)"
+    ],
+    [
+     "Я злама́в ру́ку.",
+     "Je me suis cassé le bras. (un homme parle)"
+    ],
+    [
+     "Я порі́зав па́лець.",
+     "Je me suis coupé le doigt. (un homme parle)"
     ]
    ]
   },
@@ -222,11 +234,15 @@
     "Мене температурить",
     "Маю температуру",
     "Я маю температуру",
+    "У мене підвищена температура",
+    "Температура у мене",
+    "Температура в мене",
     "В мене температура",
     "В мене висока температура",
     "В мене є температура",
     "В мене гарячка",
-    "В мене жар"
+    "В мене жар",
+    "В мене підвищена температура"
    ],
    "e": "У ме́не, puis le symptôme. Є n’est pas nécessaire."
   },
@@ -284,12 +300,12 @@
    "t": "choix",
    "q": "Olena est au lit depuis deux jours. Tu prends de ses nouvelles.",
    "r": [
-    "Як ти почу́ваєшся?",
+    "Як ти почува́єшся?",
     "Як ти хворі́єш?",
     "Що ти хво́ра?",
     "Яка́ ти?"
    ],
-   "e": "Почу́ваєшся : tu te sens. Яка́ ти? demanderait quel genre de personne elle est."
+   "e": "Почува́єшся : tu te sens. Яка́ ти? demanderait quel genre de personne elle est."
   },
   {
    "t": "dictee",
@@ -300,6 +316,16 @@
    ],
    "fr": "je vais chez le médecin",
    "e": "Une personne : до + génitif."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Le médecin soigne les gens. »",
+   "rep": [
+    "Лікар лікує людей",
+    "Лікарі лікують людей",
+    "Людей лікує лікар"
+   ],
+   "e": "Лікува́ти, comme працюва́ти : ліку́є. Люде́й : accusatif pluriel d’êtres vivants."
   },
   {
    "t": "manuscrit",
@@ -320,7 +346,7 @@
    "e": "Avec б, tu annonces un champignon."
   }
  ],
- "date": "2026-05-19",
+ "date": "2026-05-23",
  "videos": [
   {
    "id": "joyRboUuAIQ",
@@ -336,5 +362,5 @@
    ]
   }
  ],
- "version": 2
+ "version": 3
 }

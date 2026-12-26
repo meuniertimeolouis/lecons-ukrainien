@@ -179,14 +179,14 @@
  "test": [
   {
    "t": "choix",
-   "q": "___ я купи́в квито́к, а по́тім подиви́вся фільм.",
+   "q": "« D’abord, j’ai acheté un billet, puis j’ai regardé un film. » ___ я купи́в квито́к, а по́тім подиви́вся фільм.",
    "r": [
     "Споча́тку",
     "Наре́шті",
     "Тому́",
-    "Напри́клад"
+    "Да́лі"
    ],
-   "e": "По́тім annonce la deuxième étape : il manque la première."
+   "e": "Споча́тку ouvre le récit, по́тім annonce la deuxième étape."
   },
   {
    "t": "saisie",
@@ -299,6 +299,6 @@
    "e": "D’abord, ensuite, enfin."
   }
  ],
- "date": "2026-06-06",
- "version": 1
+ "date": "2026-06-10",
+ "version": 2
 }

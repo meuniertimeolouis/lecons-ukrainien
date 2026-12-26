@@ -10,7 +10,7 @@
   },
   {
    "t": "texte",
-   "x": "Chaque déplacement a deux verbes. Le premier montre un seul trajet, dans un seul sens : tu es en route, ou le départ est prévu. Le second sert pour ce qui se répète et pour l’aller-retour."
+   "x": "Chaque déplacement a deux verbes. Le premier montre un seul trajet, dans un seul sens : tu es en route, ou le départ est prévu. Le second sert pour ce qui se répète, pour l’aller-retour et pour le déplacement en général : Я люблю́ літа́ти."
   },
   {
    "t": "tableau",
@@ -279,7 +279,8 @@
    "rep": [
     "Ти часто їздиш додому",
     "Ти їздиш додому часто",
-    "Часто ти їздиш додому"
+    "Часто ти їздиш додому",
+    "Додому ти часто їздиш"
    ],
    "e": "Ча́сто annonce ї́здити. Додо́му se passe de préposition."
   },
@@ -339,6 +340,6 @@
    "e": "Д descend sous la ligne, ж a deux courbes adossées à un trait central."
   }
  ],
- "date": "2026-06-08",
- "version": 1
+ "date": "2026-06-12",
+ "version": 2
 }

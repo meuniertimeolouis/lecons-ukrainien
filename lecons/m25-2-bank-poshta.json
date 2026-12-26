@@ -35,7 +35,7 @@
   },
   {
    "t": "texte",
-   "x": "По́шта prend на, comme робо́та et вокза́л. Au guichet, dis Я хо́чу + un perfectif, car tu demandes une action précise."
+   "x": "По́шта prend на, comme робо́та et вокза́л. Au guichet, dis Я хо́чу + un perfectif, car tu demandes une action précise. Pour y aller, tu peux dire aussi до ба́нку, до бібліоте́ки."
   },
   {
    "t": "frise",
@@ -72,6 +72,31 @@
    "x": "Au futur, avec я : зніму́, обміня́ю, надішлю́, отри́маю, візьму́."
   },
   {
+   "t": "tableau",
+   "tete": [
+    "Sur l’enveloppe",
+    "Exemple"
+   ],
+   "l": [
+    [
+     "Кому́ (à qui)",
+     "Оле́ні Ковале́нко"
+    ],
+    [
+     "Ву́лиця, буди́нок, кварти́ра",
+     "Ву́лиця Шевче́нка, 20, кварти́ра 5"
+    ],
+    [
+     "Мі́сто, і́ндекс",
+     "Львів, 79000"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Le destinataire est au datif. Un nom de famille en -ко ne change pas pour une femme."
+  },
+  {
    "t": "mots",
    "l": [
     [
@@ -105,6 +130,10 @@
     [
      "конве́рт",
      "enveloppe"
+    ],
+    [
+     "і́ндекс",
+     "code postal"
     ],
     [
      "чита́цький квито́к",
@@ -316,6 +345,17 @@
    "e": "Ма́рка : le timbre. Ка́ртка : la carte."
   },
   {
+   "t": "choix",
+   "q": "Tu écris l’adresse sur l’enveloppe. Complète la ligne « Кому́ » :",
+   "r": [
+    "Оле́ні Ковале́нко",
+    "Оле́на Ковале́нко",
+    "Оле́ну Ковале́нко",
+    "Оле́ни Ковале́нко"
+   ],
+   "e": "Кому́? À qui : datif. Оле́на devient Оле́ні, Ковале́нко ne bouge pas."
+  },
+  {
    "t": "dictee",
    "q": "Écoute et écris ce que tu entends.",
    "son": "Я хо́чу відкри́ти раху́нок.",
@@ -333,6 +373,6 @@
    "e": "В monte, р descend, т a trois jambages."
   }
  ],
- "date": "2026-06-16",
- "version": 1
+ "date": "2026-06-20",
+ "version": 2
 }

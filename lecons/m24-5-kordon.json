@@ -79,6 +79,10 @@
      "douane"
     ],
     [
+     "ми́тний контро́ль",
+     "contrôle douanier"
+    ],
+    [
      "Ваш па́спорт, будь ла́ска.",
      "Votre passeport, s’il vous plaît."
     ],
@@ -106,7 +110,7 @@
   },
   {
    "t": "attention",
-   "x": "Ne dis jamais на Украї́ні. Ce tour ancien, courant en russe, parle du pays comme d’une région, et il blesse. Un État prend в ou у : в Украї́ні, comme у Фра́нції."
+   "x": "Ne dis jamais на Украї́ні. Ce tour ancien, courant en russe, parle du pays comme d’une région, et il blesse. Un État prend в ou у : в Украї́ні, comme у Фра́нції. Seules quelques îles prennent на : на Кі́прі, à Chypre."
   },
   {
    "t": "culture",
@@ -299,6 +303,6 @@
    "e": "М commence par un crochet, т a trois jambages reliés par le haut."
   }
  ],
- "date": "2026-06-12",
- "version": 1
+ "date": "2026-06-16",
+ "version": 2
 }

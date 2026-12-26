@@ -79,6 +79,10 @@
   },
   {
    "t": "texte",
+   "x": "Devant un infinitif, вчи́тися veut dire « apprendre à » : Я вчу́ся готува́ти."
+  },
+  {
+   "t": "texte",
    "x": "Tu entendras aussi вчу украї́нську. C’est courant. Dans la langue soignée, вивча́ю est plus sûr pour une langue ou une matière."
   },
   {
@@ -322,6 +326,6 @@
    "e": "Une matière : що et вивча́ти. Де ти вчи́шся? demande le lieu, Як ти вчи́шся? demande si ça marche bien."
   }
  ],
- "date": "2026-05-11",
- "version": 1
+ "date": "2026-05-14",
+ "version": 2
 }

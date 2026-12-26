@@ -55,6 +55,11 @@
      "film, série",
      "диви́тися + accusatif",
      "дивлю́ся серіа́л"
+    ],
+    [
+     "en 2004",
+     "seul le dernier mot change",
+     "у дві ти́сячі четве́ртому ро́ці"
     ]
    ]
   },
@@ -183,6 +188,10 @@
   {
    "t": "texte",
    "x": "Demande à ton amie ce qu’elle étudie ou fait comme travail, puis à quoi elle joue ou ce qu’elle regarde. Pose au moins quatre questions en ukrainien."
+  },
+  {
+   "t": "texte",
+   "x": "Raconte ta vie en huit phrases, avec trois années : où tu es né, quand tu as fini le lycée, ce que tu étudies, qui tu as rencontré."
   }
  ],
  "test": [
@@ -360,8 +369,16 @@
     "в му́зиці"
    ],
    "e": "Слу́хати prend un complément direct."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Я закінчи́в шко́лу в дві ти́сячі два́дцять ___ ро́ці. (дру́гий)",
+   "rep": [
+    "другому"
+   ],
+   "e": "Seul le dernier mot de l’année change : дру́гому ро́ці."
   }
  ],
- "date": "2026-05-16",
- "version": 2
+ "date": "2026-05-20",
+ "version": 3
 }

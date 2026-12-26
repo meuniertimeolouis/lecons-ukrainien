@@ -251,7 +251,7 @@
     "Скільки тут людей",
     "Скільки людей тут"
    ],
-   "e": "Скі́льки demande le génitif pluriel. « Il y a » ne se dit pas."
+   "e": "Скі́льки demande le génitif pluriel. « Il y a » peut rester sous-entendu."
   },
   {
    "t": "choix",
@@ -291,6 +291,6 @@
    "e": "Діте́й, comme люде́й."
   }
  ],
- "date": "2026-03-19",
- "version": 1
+ "date": "2026-03-21",
+ "version": 2
 }

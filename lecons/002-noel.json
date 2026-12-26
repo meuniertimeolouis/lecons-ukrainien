@@ -185,6 +185,11 @@
      "neutre en -о : -ом"
     ],
     [
+     "день",
+     "з дн**ем**",
+     "masculin en -ь : -ем"
+    ],
+    [
      "перемо́г**а**",
      "з перемо́г**ою**",
      "féminin en -а : -ою"
@@ -396,7 +401,13 @@
    "q": "Écris « Bonne année ! ».",
    "rep": [
     "З Новим роком",
-    "Щасливого Нового року"
+    "Щасливого Нового року",
+    "З Новим роком тебе",
+    "З Новим роком вас",
+    "Вітаю з Новим роком",
+    "Вітаю тебе з Новим роком",
+    "Вітаю вас з Новим роком",
+    "Вітаю вас із Новим роком"
    ],
    "e": "З + instrumental : Нови́м ро́ком. Рік devient ро́ком."
   },
@@ -430,9 +441,9 @@
     "On souhaite « à » quelqu’un : datif",
     "Тебе́ est du vouvoiement",
     "Тобі́ est le sujet",
-    "Les deux sont corrects"
+    "Les deux ont le même sens"
    ],
-   "e": "La personne est au datif (тобі́), la chose souhaitée au génitif."
+   "e": "La personne est au datif (тобі́), la chose souhaitée au génitif. Бажа́ю тебе́ voudrait dire « je te désire »."
   },
   {
    "t": "ecoute",
@@ -495,5 +506,5 @@
   }
  ],
  "module": "3. Souhaiter",
- "version": 5
+ "version": 6
 }

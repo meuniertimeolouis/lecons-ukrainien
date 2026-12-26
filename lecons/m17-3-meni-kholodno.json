@@ -25,7 +25,7 @@
   },
   {
    "t": "texte",
-   "x": "La sensation vient à toi : tu n’es pas le sujet. Le second mot finit en -о et ne change jamais. Au passé, ajoute було́, au futur бу́де."
+   "x": "La sensation vient à toi : tu n’es pas le sujet. Le second mot finit le plus souvent en -о (mais Мені́ до́бре, je me sens bien) et ne change jamais. Au passé, ajoute було́, au futur бу́де."
   },
   {
    "t": "mots",
@@ -94,13 +94,17 @@
    ]
   },
   {
+   "t": "texte",
+   "x": "Tu liras aussi Я ма́ю працюва́ти, « je dois travailler ». Avec ма́ти + infinitif, celui qui doit redevient le sujet."
+  },
+  {
    "t": "attention",
    "x": "Я холо́дний veut dire « je suis froid », comme un marbre ou comme un cœur dur. Pour la température que tu ressens : Мені́ хо́лодно. Et тре́ба n’a pas de sujet : Я тре́ба працюва́ти est une faute."
   },
   {
    "t": "culture",
    "titre": "Le réflexe",
-   "x": "« J’ai froid, je m’ennuie, je dois » : ne commence pas par я. Commence par мені́."
+   "x": "« J’ai froid, je m’ennuie, il me faut » : ne commence pas par я. Commence par мені́."
   },
   {
    "t": "titre",
@@ -185,7 +189,8 @@
    "q": "Écris « Elle s’ennuie. »",
    "rep": [
     "Їй нудно",
-    "Вона нудьгує"
+    "Вона нудьгує",
+    "Вона нудиться"
    ],
    "e": "Їй, puis le mot en -о."
   },
@@ -239,17 +244,22 @@
     "Мені треба подзвонити Олені",
     "Мені треба Олені подзвонити",
     "Треба мені подзвонити Олені",
-    "Олені мені треба подзвонити"
+    "Олені мені треба подзвонити",
+    "Треба мені Олені подзвонити",
+    "Мені Олені треба подзвонити"
    ],
    "e": "Мені́ : qui doit. Оле́ні : qui reçoit l’appel."
   },
   {
-   "t": "saisie",
-   "q": "Complète : ___ тре́ба спа́ти. (він)",
-   "rep": [
-    "Йому"
+   "t": "choix",
+   "q": "Que veut dire Я ма́ю бага́то працюва́ти ?",
+   "r": [
+    "Je dois beaucoup travailler.",
+    "J’ai beaucoup de travail.",
+    "J’aime beaucoup travailler.",
+    "Je travaille déjà beaucoup."
    ],
-   "e": "Celui qui doit est au datif."
+   "e": "Ма́ти suivi d’un infinitif dit l’obligation. « J’ai beaucoup de travail » se dit У ме́не бага́то робо́ти."
   },
   {
    "t": "saisie",
@@ -301,7 +311,7 @@
    "e": "Ж : deux courbes adossées à un trait central. Р descend."
   }
  ],
- "date": "2026-05-01",
+ "date": "2026-05-03",
  "videos": [
   {
    "id": "Gm15PMtJAow",
@@ -317,5 +327,5 @@
    ]
   }
  ],
- "version": 2
+ "version": 3
 }

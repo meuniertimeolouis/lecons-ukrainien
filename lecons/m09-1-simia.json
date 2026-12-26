@@ -83,6 +83,22 @@
     [
      "моя́ ді́вчина",
      "ma petite amie"
+    ],
+    [
+     "Він одру́жений.",
+     "Il est marié."
+    ],
+    [
+     "Вона́ замі́жня.",
+     "Elle est mariée."
+    ],
+    [
+     "ону́к, ону́ка",
+     "petit-fils, petite-fille"
+    ],
+    [
+     "мої́ ро́дичі",
+     "ma famille au sens large : oncles, cousins…"
     ]
    ]
   },
@@ -117,8 +133,8 @@
     [
      "Luc",
      "m",
-     "А це твій ста́рший брат?",
-     "Et là, c’est ton grand frère ?"
+     "А це твій діду́сь?",
+     "Et là, c’est ton grand-père ?"
     ],
     [
      "Olena",
@@ -227,6 +243,17 @@
    "e": "Deux personnes : le pluriel мої́."
   },
   {
+   "t": "choix",
+   "q": "Que veut dire мої́ ро́дичі ?",
+   "r": [
+    "les gens de ma famille",
+    "mon père et ma mère",
+    "mes enfants",
+    "mes amis"
+   ],
+   "e": "Père et mère : мої́ батьки́. Ро́дичі compte aussi les oncles, les tantes et les cousins."
+  },
+  {
    "t": "ecoute",
    "q": "Écoute, puis choisis le sens.",
    "son": "Це її́ чолові́к.",
@@ -291,5 +318,5 @@
    ]
   }
  ],
- "version": 2
+ "version": 3
 }

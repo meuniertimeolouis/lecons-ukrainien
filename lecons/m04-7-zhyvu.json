@@ -110,7 +110,7 @@
   },
   {
    "t": "attention",
-   "x": "Compare : з Ки́єва (de Kyiv), в Ки́єві (à Kyiv). Une lettre change, et le sens avec elle. В et у veulent dire la même chose : у se met devant в, ф ou un groupe de consonnes, pour que ça se prononce."
+   "x": "Compare : з Ки́єва (de Kyiv), в Ки́єві (à Kyiv). Une lettre change, et le sens avec elle. В et у veulent dire la même chose : у se met entre deux consonnes, et devant в, ф ou un groupe comme льв, pour que ça se prononce."
   },
   {
    "t": "culture",
@@ -159,7 +159,8 @@
    "rep": [
     "Я живу в Парижі",
     "Живу в Парижі",
-    "Я живу у Парижі"
+    "Я живу у Парижі",
+    "Живу у Парижі"
    ],
    "e": "Пари́ж devient Пари́жі."
   },
@@ -179,7 +180,9 @@
    "q": "Écris « Où habites-tu ? »",
    "rep": [
     "Де ти живеш",
-    "Де живеш"
+    "Де живеш",
+    "А де ти живеш",
+    "Ти де живеш"
    ],
    "e": "Де : où."
   },
@@ -259,5 +262,5 @@
   }
  ],
  "date": "2026-01-26",
- "version": 1
+ "version": 2
 }

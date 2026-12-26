@@ -68,7 +68,7 @@
   },
   {
    "t": "texte",
-   "x": "Il existe une forme plus courte, aussi juste : бра́ту, Іва́ну, дру́гу, Андрі́ю. L’appli accepte les deux."
+   "x": "Un prénom d’homme en -а suit les femmes : Мико́ла, Мико́лі. Il existe aussi une forme plus courte, tout aussi juste, pour les autres : бра́ту, Іва́ну, дру́гу, Андрі́ю. L’appli accepte les deux."
   },
   {
    "t": "tableau",
@@ -93,6 +93,10 @@
   {
    "t": "texte",
    "x": "Si c’est le frère du sujet lui-même, dis своє́му, свої́й : Я дзвоню́ своє́му бра́тові."
+  },
+  {
+   "t": "texte",
+   "x": "Pour une personne, la forme en -ові sert aussi après на : На бра́тові нова́ ку́ртка, « mon frère porte une veste neuve »."
   },
   {
    "t": "mots",
@@ -314,8 +318,19 @@
    ],
    "fr": "appelle Andriy !",
    "e": "Le й tombe, puis -єві."
+  },
+  {
+   "t": "choix",
+   "q": "« Mon frère porte une veste neuve. »",
+   "r": [
+    "На бра́тові нова́ ку́ртка.",
+    "На брат нова́ ку́ртка.",
+    "На бра́та нова́ ку́ртка.",
+    "На бра́том нова́ ку́ртка."
+   ],
+   "e": "Le vêtement est « sur » lui : на + locatif, ici бра́тові."
   }
  ],
- "date": "2026-04-30",
- "version": 1
+ "date": "2026-05-02",
+ "version": 2
 }

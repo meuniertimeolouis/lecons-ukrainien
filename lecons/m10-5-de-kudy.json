@@ -40,6 +40,10 @@
      "Я йду в музе́й."
     ],
     [
+     "Я в мі́ст**і**.",
+     "Я йду в мі́ст**о**."
+    ],
+    [
      "Я в Ки́єв**і**.",
      "Я ї́ду в Ки́їв."
     ]
@@ -117,7 +121,7 @@
   {
    "t": "culture",
    "titre": "Le réflexe",
-   "x": "Écoute ton verbe. Il bouge ? La fin en -а devient -у, le masculin reste nu. Il ne bouge pas ? Locatif, le plus souvent -і."
+   "x": "Écoute ton verbe. Il bouge ? La fin en -а devient -у, le masculin et le neutre ne bougent pas. Il ne bouge pas ? Locatif, le plus souvent -і."
   },
   {
    "t": "titre",
@@ -273,7 +277,9 @@
     "Ми завтра йдемо в театр",
     "Ми йдемо завтра в театр",
     "Ми йдемо в театр завтра",
-    "В театр ми йдемо завтра"
+    "В театр ми йдемо завтра",
+    "Завтра ми в театр йдемо",
+    "Ми завтра в театр йдемо"
    ],
    "e": "Теа́тр reste nu : on y va."
   },
@@ -310,6 +316,6 @@
    "e": "Ри́нок : elle y va. На ри́нку : elle y est."
   }
  ],
- "date": "2026-03-12",
- "version": 1
+ "date": "2026-03-13",
+ "version": 2
 }

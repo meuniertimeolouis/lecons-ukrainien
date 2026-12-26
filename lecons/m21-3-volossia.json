@@ -116,6 +116,10 @@
      "barbe"
     ],
     [
+     "обли́ччя",
+     "visage (neutre, comme воло́сся)"
+    ],
+    [
      "Він но́сить окуля́ри.",
      "Il porte des lunettes."
     ],
@@ -241,10 +245,10 @@
    "r": [
     "Він висо́кий.",
     "Він вели́кий.",
-    "Він до́вгий.",
+    "Він висо́ко.",
     "Він низьки́й."
    ],
-   "e": "La taille d’une personne : висо́кий. До́вгий se dit d’un objet long."
+   "e": "La taille d’une personne : l’adjectif висо́кий. Вели́кий parle du volume ou de l’importance, et висо́ко est un adverbe."
   },
   {
    "t": "saisie",
@@ -317,6 +321,6 @@
    "e": "Deux с dans воло́сся."
   }
  ],
- "date": "2026-05-24",
- "version": 1
+ "date": "2026-05-28",
+ "version": 2
 }

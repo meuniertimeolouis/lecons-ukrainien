@@ -95,7 +95,11 @@
   },
   {
    "t": "texte",
-   "x": "Après ніж, le mot garde le cas de celui auquel tu le compares. Après за, il passe à l’accusatif. Ви́щий, ніж брат. Ви́щий за бра́та."
+   "x": "Après ніж, le mot garde le cas de celui auquel tu le compares. Après за, il passe à l’accusatif. Ви́щий, ніж брат. Ви́щий за бра́та. Tu liras aussi ви́щий від бра́та, avec le génitif."
+  },
+  {
+   "t": "texte",
+   "x": "Un adverbe fait son comparatif en -ше ou -іше : шви́дше, голосні́ше."
   },
   {
    "t": "mots",
@@ -321,6 +325,6 @@
    "e": "Шви́дко donne шви́дше."
   }
  ],
- "date": "2026-05-27",
- "version": 1
+ "date": "2026-05-31",
+ "version": 2
 }

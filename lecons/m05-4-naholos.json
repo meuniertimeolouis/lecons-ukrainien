@@ -10,7 +10,7 @@
   },
   {
    "t": "texte",
-   "x": "En français, l’accent tombe à la fin du groupe de mots, et personne n’y pense. En ukrainien, il tombe sur n’importe quelle syllabe et il fait partie du mot. Il peut changer le sens."
+   "x": "En français, l’accent tombe à la fin du groupe de mots, et personne n’y pense. En ukrainien, il tombe sur n’importe quelle syllabe et il fait partie du mot. Il peut changer le sens. Un mot a autant de syllabes que de voyelles : мо-ло-ко en a trois."
   },
   {
    "t": "tableau",
@@ -117,6 +117,10 @@
      "Où est l’accent ?"
     ]
    ]
+  },
+  {
+   "t": "texte",
+   "x": "Quelques mots admettent deux accents : по́милка ou поми́лка (erreur), за́вжди ou завжди́ (toujours)."
   },
   {
    "t": "attention",
@@ -306,18 +310,17 @@
   },
   {
    "t": "choix",
-   "q": "Un ami t’envoie un message. Où l’accent est-il écrit ?",
+   "q": "Combien de syllabes dans доро́га ?",
    "r": [
-    "Nulle part",
-    "Sur chaque mot",
-    "Sur les mots longs",
-    "Sur les noms"
+    "Trois",
+    "Deux",
+    "Quatre",
+    "Six"
    ],
-   "e": "Les manuels et les dictionnaires l’écrivent, pas les gens."
+   "e": "Trois voyelles, о, о, а, donc trois syllabes. Celle du milieu porte l’accent."
   }
  ],
  "date": "2026-01-31",
- "version": 1,
  "videos": [
   {
    "id": "6Je8sdEPnDk",
@@ -332,5 +335,6 @@
     "Quels sont les trois conseils d’Inna pour retenir l’accent d’un mot ?"
    ]
   }
- ]
+ ],
+ "version": 2
 }

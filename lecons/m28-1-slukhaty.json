@@ -200,7 +200,8 @@
     "третьої колії",
     "з третьої колії",
     "третя",
-    "третя колія"
+    "третя колія",
+    "3"
    ],
    "fr": "attention, le train pour Lviv part à neuf heures de la voie trois",
    "e": "Deux rangs dans le texte : l’heure, дев’я́та, et la voie, тре́тя."
@@ -328,7 +329,7 @@
    "e": "Ім’я́ : le prénom. Прі́звище : le nom de famille."
   }
  ],
- "date": "2026-07-02",
+ "date": "2026-07-06",
  "videos": [
   {
    "id": "GoKE5dvECz4",
@@ -344,5 +345,5 @@
    ]
   }
  ],
- "version": 2
+ "version": 3
 }

@@ -42,6 +42,10 @@
    "x": "Après поча́ти et почина́ти, l’infinitif est toujours imperfectif : on commence une activité, on ne commence pas un résultat."
   },
   {
+   "t": "texte",
+   "x": "Exception à la durée : quelques perfectifs en по- veulent dire « un peu ». Ми погуля́ли годи́ну : nous nous sommes promenés une heure."
+  },
+  {
    "t": "decoupe",
    "fr": "Il a commencé à écrire.",
    "l": [
@@ -281,6 +285,6 @@
    "e": "За годи́ну : fini en une heure, donc perfectif."
   }
  ],
- "date": "2026-04-26",
- "version": 2
+ "date": "2026-04-28",
+ "version": 3
 }

@@ -75,6 +75,10 @@
   },
   {
    "t": "texte",
+   "x": "Deux retouches : après ж, ч, ш, щ, le neutre en -е prend -а : прі́звище, прі́звища. Quelques noms de personnes en -р prennent -і : лі́кар, лікарі́."
+  },
+  {
+   "t": "texte",
    "x": "Dans quelques noms courts, і devient о ou е quand on ajoute une fin. D’autres le gardent : ліс, ліси́ (forêt). L’accent aussi peut bouger."
   },
   {
@@ -333,5 +337,5 @@
   }
  ],
  "date": "2026-02-14",
- "version": 2
+ "version": 3
 }

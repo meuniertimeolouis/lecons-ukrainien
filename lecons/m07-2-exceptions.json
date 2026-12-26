@@ -98,7 +98,7 @@
   {
    "t": "culture",
    "titre": "Le réflexe",
-   "x": "Récite trois paires : мій день, моя́ ніч, моє́ ім’я́. Pour ніч, pense à На добра́ніч! On y entend до́бра, le féminin de до́брий."
+   "x": "Récite trois paires : мій день, моя́ ніч, моє́ ім’я́. Pour ніч, pense à На добра́ніч! On y reconnaît до́бра, le féminin de до́брий."
   },
   {
    "t": "titre",
@@ -176,7 +176,7 @@
     "та́то",
     "ім’я́"
    ],
-   "e": "Pense à На добра́ніч! : on y entend до́бра, un féminin."
+   "e": "Pense à На добра́ніч! : on y reconnaît до́бра, un féminin."
   },
   {
    "t": "choix",
@@ -281,5 +281,5 @@
    ]
   }
  ],
- "version": 2
+ "version": 3
 }

@@ -306,7 +306,6 @@
   }
  ],
  "date": "2026-01-28",
- "version": 1,
  "videos": [
   {
    "id": "Cu5TBqS6nfs",
@@ -321,5 +320,6 @@
     "Quel est le dernier mot de la leçon, et que veut-il dire ?"
    ]
   }
- ]
+ ],
+ "version": 1
 }

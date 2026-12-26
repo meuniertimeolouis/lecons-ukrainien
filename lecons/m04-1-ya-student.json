@@ -25,7 +25,7 @@
   },
   {
    "t": "texte",
-   "x": "Au présent, « suis », « es », « est » ne se disent pas. « Un », « une », « le », « la » n’existent pas. Il reste le sujet et ce qu’il est."
+   "x": "Au présent, « suis », « es », « est » ne se disent presque jamais. « Un », « une », « le », « la » n’existent pas. Il reste le sujet et ce qu’il est."
   },
   {
    "t": "tableau",
@@ -231,5 +231,5 @@
   }
  ],
  "date": "2026-01-20",
- "version": 1
+ "version": 2
 }

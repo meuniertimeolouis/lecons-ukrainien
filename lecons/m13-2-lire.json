@@ -40,8 +40,16 @@
      "Caisse"
     ],
     [
-     "Не кури́ти!",
+     "Не кури́ти! Не пали́ти!",
      "Interdit de fumer"
+    ],
+    [
+     "Не сміти́ти!",
+     "Ne jetez rien par terre"
+    ],
+    [
+     "Стоя́нку заборо́нено",
+     "Stationnement interdit"
     ],
     [
      "Обере́жно!",
@@ -229,14 +237,14 @@
   },
   {
    "t": "choix",
-   "q": "Tu veux quitter le musée. Quelle porte prends-tu ?",
+   "q": "Panneau dans la rue : « Стоя́нку заборо́нено ». Que comprends-tu ?",
    "r": [
-    "Ви́хід",
-    "Вхід",
-    "Ка́са",
-    "Ро́зклад"
+    "Tu ne peux pas te garer ici.",
+    "Le parking est gratuit.",
+    "Tu ne peux pas fumer ici.",
+    "Le parking est plein."
    ],
-   "e": "Ви́хід : la sortie. Вхід : l’entrée."
+   "e": "Заборо́нено : interdit, avec la même fin que зачи́нено."
   },
   {
    "t": "manuscrit",
@@ -320,13 +328,21 @@
    "q": "Olena t’écrit : « Ти де? » Réponds : « Je suis déjà au café. »",
    "rep": [
     "Я вже в кафе",
+    "Я вже в кав’ярні",
     "Я вже у кафе",
+    "Я вже у кав’ярні",
     "Я уже в кафе",
+    "Я уже в кав’ярні",
     "Я уже у кафе",
+    "Я уже у кав’ярні",
     "вже в кафе",
+    "вже в кав’ярні",
     "вже у кафе",
+    "вже у кав’ярні",
     "уже в кафе",
-    "уже у кафе"
+    "уже в кав’ярні",
+    "уже у кафе",
+    "уже у кав’ярні"
    ],
    "e": "Вже : déjà. Кафе́ ne change jamais de forme."
   },
@@ -338,6 +354,6 @@
    "e": "Р descend sous la ligne, д aussi. З a la forme d’un 3."
   }
  ],
- "date": "2026-04-02",
- "version": 1
+ "date": "2026-04-04",
+ "version": 2
 }

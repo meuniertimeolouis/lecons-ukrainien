@@ -60,6 +60,22 @@
      "nourriture"
     ],
     [
+     "о́вочі",
+     "légumes"
+    ],
+    [
+     "фру́кти",
+     "fruits"
+    ],
+    [
+     "моло́чні проду́кти",
+     "laitages"
+    ],
+    [
+     "кілогра́м о́вочів",
+     "un kilo de légumes"
+    ],
+    [
      "хліб",
      "pain"
     ],
@@ -246,7 +262,9 @@
    "q": "Au vendeur : « Un poulet, s’il vous plaît. » Commence par « Мені́ ».",
    "rep": [
     "Мені будь ласка курку",
-    "Мені курку будь ласка"
+    "Мені курку будь ласка",
+    "Мені будь ласка одну курку",
+    "Мені одну курку будь ласка"
    ],
    "e": "Ку́рка devient ку́рку."
   },
@@ -281,6 +299,17 @@
    "e": "М’я́са au génitif, après не. L’apostrophe sépare м et я."
   },
   {
+   "t": "choix",
+   "q": "Quels aliments ranges-tu sous le mot о́вочі ?",
+   "r": [
+    "мо́рква, огіро́к, капу́ста",
+    "я́блуко, бана́н, лимо́н",
+    "молоко́, сир, ма́сло",
+    "м’я́со, ку́рка, ри́ба"
+   ],
+   "e": "О́вочі : les légumes. Les fruits sont фру́кти, les laitages моло́чні проду́кти."
+  },
+  {
    "t": "saisie",
    "q": "Écris « Combien coûtent les oignons ? »",
    "rep": [
@@ -291,6 +320,6 @@
    "e": "Цибу́ля est au singulier : ко́штує."
   }
  ],
- "date": "2026-04-16",
- "version": 1
+ "date": "2026-04-18",
+ "version": 2
 }

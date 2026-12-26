@@ -237,9 +237,11 @@
    "q": "Remets dans l’ordre : « Merci beaucoup à toi ! »",
    "rep": [
     "Дуже дякую тобі",
-    "Дуже тобі дякую"
+    "Дуже тобі дякую",
+    "Тобі дуже дякую",
+    "Дякую тобі дуже"
    ],
-   "e": "Ду́же se place devant."
+   "e": "Ду́же se place d’ordinaire devant le verbe."
   },
   {
    "t": "ecoute",
@@ -284,7 +286,6 @@
   }
  ],
  "date": "2026-02-02",
- "version": 1,
  "videos": [
   {
    "id": "gKVs40fZjng",
@@ -299,5 +300,6 @@
     "Que disent les deux présentateurs tout à la fin, avant de partir ?"
    ]
   }
- ]
+ ],
+ "version": 2
 }

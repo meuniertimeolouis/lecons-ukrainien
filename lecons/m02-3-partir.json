@@ -130,7 +130,7 @@
     "Приві́т!",
     "Па-па́!"
    ],
-   "e": "Бува́й et Па-па́ demandent le tutoiement."
+   "e": "Бува́й s’adresse à quelqu’un qu’on tutoie, et Па-па́ ne se dit qu’entre proches."
   },
   {
    "t": "saisie",
@@ -200,7 +200,8 @@
    "t": "ordre",
    "q": "Remets dans l’ordre : « Au revoir, madame Maria ! »",
    "rep": [
-    "До побачення пані Маріє"
+    "До побачення пані Маріє",
+    "Пані Маріє до побачення"
    ],
    "e": "До поба́чення : jusqu’à la prochaine vue."
   },
@@ -216,5 +217,5 @@
   }
  ],
  "date": "2026-01-12",
- "version": 2
+ "version": 3
 }

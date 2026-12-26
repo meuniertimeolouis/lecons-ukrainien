@@ -42,6 +42,14 @@
     [
      "пі́дпис",
      "signature"
+    ],
+    [
+     "Приві́т із Ки́єва!",
+     "Bonjour de Kyiv ! (carte postale)"
+    ],
+    [
+     "Ласка́во про́симо!",
+     "Bienvenue !"
     ]
    ]
   },
@@ -165,14 +173,14 @@
  "test": [
   {
    "t": "choix",
-   "q": "Fiche : dans la case « Прі́звище », Оле́на Ковале́нко écrit…",
+   "q": "Tu envoies à Olena une carte postale depuis Kyiv. Comment commences-tu ?",
    "r": [
-    "Ковале́нко",
-    "Оле́на",
-    "Украї́на",
-    "Ки́їв"
+    "Приві́т із Ки́єва!",
+    "Приві́т у Ки́єві!",
+    "Приві́т, Ки́їв!",
+    "Приві́т із Ки́єві!"
    ],
-   "e": "Прі́звище : le nom de famille. Ім’я́ : le prénom."
+   "e": "Із, variante de з, dit d’où tu écris : із Ки́єва, comme Я з Ки́єва."
   },
   {
    "t": "saisie",
@@ -290,6 +298,6 @@
    "e": "Р descend, з a la forme d’un 3, щ a une petite queue."
   }
  ],
- "date": "2026-04-03",
- "version": 1
+ "date": "2026-04-05",
+ "version": 2
 }

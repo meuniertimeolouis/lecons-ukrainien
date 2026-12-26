@@ -151,8 +151,8 @@
     [
      "Olena",
      "f",
-     "Так! Рома́н теж її́ лю́бить.",
-     "Oui ! Roman l’aime aussi."
+     "Так! Тара́с теж її́ лю́бить.",
+     "Oui ! Taras l’aime aussi."
     ],
     [
      "Luc",
@@ -163,8 +163,8 @@
     [
      "Olena",
      "f",
-     "Ти не зна́єш мого́ ста́ршого бра́та?",
-     "Tu ne connais pas mon grand frère ?"
+     "Ти не зна́єш мого́ до́брого дру́га Тара́са?",
+     "Tu ne connais pas mon bon ami Taras ?"
     ],
     [
      "Luc",
@@ -308,5 +308,5 @@
   }
  ],
  "date": "2026-03-03",
- "version": 1
+ "version": 2
 }

@@ -29,34 +29,40 @@
   },
   {
    "t": "texte",
-   "x": "Le possessif et l’adjectif passent au génitif avec le nom. Masculin et neutre finissent en -ого, féminin en -ої (-єї pour моя́, твоя́, ця et та)."
+   "x": "Le possessif et l’adjectif passent au génitif avec le nom. Masculin et neutre finissent en -ого, féminin en -ої (-єї pour моя́, твоя́, ця et та), pluriel en -их ou -їх : бага́то нови́х слів."
   },
   {
    "t": "tableau",
    "tete": [
     "Masculin, neutre",
-    "Féminin"
+    "Féminin",
+    "Pluriel"
    ],
    "l": [
     [
      "мого́, твого́",
-     "моє́ї, твоє́ї"
+     "моє́ї, твоє́ї",
+     "мої́х, твої́х"
     ],
     [
      "на́шого, ва́шого",
-     "на́шої, ва́шої"
+     "на́шої, ва́шої",
+     "на́ших, ва́ших"
     ],
     [
      "ї́хнього",
-     "ї́хньої"
+     "ї́хньої",
+     "ї́хніх"
     ],
     [
      "цього́, того́",
-     "ціє́ї, тіє́ї"
+     "ціє́ї, тіє́ї",
+     "цих, тих"
     ],
     [
      "ново́го, старо́го",
-     "ново́ї, старо́ї"
+     "ново́ї, старо́ї",
+     "нови́х, стари́х"
     ]
    ]
   },
@@ -90,6 +96,10 @@
     [
      "Нема́є гаря́чої води́.",
      "Il n’y a pas d’eau chaude."
+    ],
+    [
+     "телефо́н мої́х батькі́в",
+     "le téléphone de mes parents"
     ]
    ]
   },
@@ -118,8 +128,8 @@
     [
      "Olena",
      "f",
-     "Це син моє́ї сестри́.",
-     "C’est le fils de ma sœur."
+     "Це син моє́ї по́други.",
+     "C’est le fils de mon amie."
     ],
     [
      "Luc",
@@ -158,7 +168,7 @@
  "test": [
   {
    "t": "saisie",
-   "q": "Écris « l’anniversaire de mon frère ».",
+   "q": "Écris « l’anniversaire de mon frère », avec le possessif.",
    "rep": [
     "день народження мого брата"
    ],
@@ -246,7 +256,15 @@
   },
   {
    "t": "saisie",
-   "q": "Écris « pour ma sœur ».",
+   "q": "Complète : бага́то ___ слів (нови́й).",
+   "rep": [
+    "нових"
+   ],
+   "e": "Pluriel : нови́х, comme мої́х et цих."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « pour ma sœur », avec le possessif.",
    "rep": [
     "для моєї сестри"
    ],
@@ -276,6 +294,6 @@
    "e": "Моє́ї : є, puis ї."
   }
  ],
- "date": "2026-04-10",
- "version": 1
+ "date": "2026-04-12",
+ "version": 2
 }

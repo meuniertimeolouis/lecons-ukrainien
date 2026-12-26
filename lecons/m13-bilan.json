@@ -2,7 +2,7 @@
  "id": "m13-bilan",
  "module": "13. Contrôle A1",
  "titre": "Bilan du module",
- "but": "Vérifier que tout l’A1 tient, dans les quatre épreuves.",
+ "but": "Vérifier que les modules 1 à 13 tiennent, dans les quatre épreuves.",
  "cours": [
   {
    "t": "titre",
@@ -247,8 +247,8 @@
   },
   {
    "t": "ecoute",
-   "q": "Écoute. Qui compose la fratrie d’Oksana, sans la compter ?",
-   "son": "Мене́ зва́ти Окса́на. У ме́не є брат і дві сестри́.",
+   "q": "Écoute. Qui compose la fratrie de Sofia, sans la compter ?",
+   "son": "Мене́ зва́ти Софі́я. У ме́не є брат і дві сестри́.",
    "r": [
     "Un frère et deux sœurs",
     "Deux frères et une sœur",
@@ -344,9 +344,16 @@
    "q": "Écris le vœu « Bonne année ! »",
    "rep": [
     "з Новим роком",
+    "із Новим роком",
     "Вітаю з Новим роком",
+    "Вітаю із Новим роком",
     "Вітаю тебе з Новим роком",
-    "Вітаю вас з Новим роком"
+    "Вітаю тебе із Новим роком",
+    "Вітаю вас з Новим роком",
+    "Вітаю вас із Новим роком",
+    "З Новим роком тебе",
+    "З Новим роком вас",
+    "Щасливого Нового року"
    ],
    "e": "Les deux mots changent : Нови́м ро́ком."
   },
@@ -355,9 +362,15 @@
    "q": "Écris « J’ai un frère. »",
    "rep": [
     "У мене є брат",
+    "У мене є один брат",
+    "У мене один брат",
     "В мене є брат",
+    "В мене є один брат",
+    "В мене один брат",
     "Я маю брата",
-    "маю брата"
+    "Я маю одного брата",
+    "маю брата",
+    "маю одного брата"
    ],
    "e": "« Chez moi il y a » : у ме́не є, puis le nominatif."
   },
@@ -462,6 +475,6 @@
    "e": "« Combien à toi d’années » : тобі́."
   }
  ],
- "date": "2026-04-05",
- "version": 1
+ "date": "2026-04-07",
+ "version": 2
 }

@@ -56,7 +56,7 @@
   {
    "t": "culture",
    "titre": "Les numéros",
-   "x": "En Ukraine, le 103 appelle une ambulance. Le 112, numéro d’urgence unique, l’envoie aussi, dans toutes les régions."
+   "x": "En Ukraine, le 103 appelle une ambulance, le 102 la police. Le 112, numéro d’urgence unique, envoie l’une ou l’autre, dans toutes les régions."
   },
   {
    "t": "mots",
@@ -64,6 +64,10 @@
     [
      "Ви́кличте швидку́, будь ла́ска!",
      "Appelez une ambulance, s’il vous plaît !"
+    ],
+    [
+     "Ви́кличте полі́цію!",
+     "Appelez la police !"
     ],
     [
      "Мої́й по́друзі пога́но.",
@@ -193,7 +197,13 @@
     "Мені болить горло",
     "Мене болить горло",
     "Горло у мене болить",
+    "Горло болить у мене",
+    "Болить у мене горло",
+    "Мені горло болить",
+    "Мене горло болить",
     "Горло в мене болить",
+    "Горло болить в мене",
+    "Болить в мене горло",
     "В мене болить горло",
     "В мене горло болить"
    ],
@@ -296,6 +306,16 @@
    "e": "Les deux mots finissent par ь."
   },
   {
+   "t": "choix",
+   "q": "On vient de te voler ton sac. Que cries-tu ?",
+   "r": [
+    "Ви́кличте полі́цію!",
+    "Ви́кличте швидку́!",
+    "Ви́кличте таксі́!"
+   ],
+   "e": "Полі́ція : la police, au 102. Швидка́ : l’ambulance."
+  },
+  {
    "t": "ecoute",
    "q": "Écoute, puis choisis le sens.",
    "son": "Дві́чі на день.",
@@ -314,7 +334,8 @@
     "Вам треба пити багато води",
     "Вам треба багато води пити",
     "Вам треба багато пити води",
-    "Багато води вам треба пити"
+    "Багато води вам треба пити",
+    "Треба вам пити багато води"
    ],
    "e": "Тре́ба + infinitif, бага́то + génitif."
   },
@@ -359,6 +380,6 @@
    "e": "Qu’est-ce qui te fait mal ? Що est le sujet."
   }
  ],
- "date": "2026-05-21",
- "version": 1
+ "date": "2026-05-25",
+ "version": 2
 }

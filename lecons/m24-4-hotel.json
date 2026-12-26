@@ -65,11 +65,21 @@
     [
      "Да́та наро́дження",
      "date de naissance",
-     "12.04.2004"
+     "12.04.2005"
+    ],
+    [
+     "Мі́сце наро́дження",
+     "lieu de naissance",
+     "Ліо́н"
+    ],
+    [
+     "Стать",
+     "sexe",
+     "чолові́ча (жіно́ча pour une femme)"
     ],
     [
      "Громадя́нство",
-     "nationalité",
+     "nationalité du passeport",
      "Фра́нція"
     ],
     [
@@ -81,7 +91,7 @@
   },
   {
    "t": "texte",
-   "x": "Le patronyme vient du prénom du père : Іва́нович pour le fils d’Ivan, Іва́нівна pour sa fille. Un Français n’en a pas."
+   "x": "Le patronyme vient du prénom du père : Іва́нович pour le fils d’Ivan, Іва́нівна pour sa fille. Un Français n’en a pas. D’autres fiches demandent вік, ton âge, ou націона́льність, ton origine."
   },
   {
    "t": "mots",
@@ -285,11 +295,23 @@
    "e": "На двох : pour deux personnes. Но́мер два serait la chambre numéro deux, на дру́ге « pour le 2 du mois »."
   },
   {
+   "t": "choix",
+   "q": "Luc arrive à la ligne « Стать ». Que met-il ?",
+   "r": [
+    "чолові́ча",
+    "Фра́нція",
+    "Люк",
+    "два́дцять"
+   ],
+   "e": "Стать : le sexe. Le mot est féminin, d’où чолові́ча et жіно́ча."
+  },
+  {
    "t": "saisie",
    "q": "Complète (réserver) : Я хо́чу ___ но́мер на одно́го.",
    "rep": [
     "забронювати",
-    "замовити"
+    "замовити",
+    "зарезервувати"
    ],
    "e": "Хо́чу + infinitif."
   },
@@ -320,6 +342,6 @@
    "e": "Щ a une petite queue, ш n’en a pas."
   }
  ],
- "date": "2026-06-11",
- "version": 1
+ "date": "2026-06-15",
+ "version": 2
 }

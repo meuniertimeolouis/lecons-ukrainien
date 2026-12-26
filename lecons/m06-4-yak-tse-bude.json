@@ -200,7 +200,8 @@
    "t": "saisie",
    "q": "Tu montres un objet. Écris « Qu’est-ce que c’est ? »",
    "rep": [
-    "Що це"
+    "Що це",
+    "Що це таке"
    ],
    "e": "Що : quoi. Pas de verbe."
   },
@@ -243,7 +244,7 @@
    "rep": [
     "слово"
    ],
-   "e": "С, л, о, в, о."
+   "e": "Deux о, et l’accent sur le premier."
   },
   {
    "t": "ecoute",
@@ -303,5 +304,5 @@
   }
  ],
  "date": "2026-02-05",
- "version": 1
+ "version": 2
 }

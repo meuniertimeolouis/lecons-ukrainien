@@ -127,7 +127,7 @@
   },
   {
    "t": "attention",
-   "x": "Тре́тий est une faute : і à la fin, тре́тій. Attention aussi à l’accent de 9 et 10 : де́в’ять, mais дев’я́тий ; де́сять, mais деся́тий."
+   "x": "Тре́тий est une faute : і à la fin, тре́тій. L’accent avance pour 9, 10, 20 et 30 : де́в’ять, дев’я́тий ; де́сять, деся́тий ; два́дцять, двадця́тий ; три́дцять, тридця́тий."
   },
   {
    "t": "culture",
@@ -155,8 +155,8 @@
     [
      "Olena",
      "f",
-     "Так. Мій по́верх — тре́тій.",
-     "Oui. Mon étage est le troisième (le deuxième en France)."
+     "Так. Тре́тій по́верх.",
+     "Oui. Troisième niveau (le deuxième étage en France)."
     ],
     [
      "Luc",
@@ -311,6 +311,6 @@
    "e": "Deux mots au féminin : -а, -а."
   }
  ],
- "date": "2026-03-21",
- "version": 1
+ "date": "2026-03-23",
+ "version": 2
 }

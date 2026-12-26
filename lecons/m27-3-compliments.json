@@ -74,6 +74,10 @@
      "Tu as très bon goût."
     ],
     [
+     "У те́бе золоті́ ру́ки!",
+     "Tu as des doigts de fée !"
+    ],
+    [
      "Я пиша́юся тобо́ю.",
      "Je suis fier de toi."
     ],
@@ -166,7 +170,9 @@
    "q": "Dis à Ivan : « Tu es si gentil ! »",
    "rep": [
     "Ти такий добрий",
-    "Ти такий милий"
+    "Ти такий милий",
+    "Ти такий хороший",
+    "Який ти добрий"
    ],
    "e": "Un homme : таки́й et до́брий."
   },
@@ -176,7 +182,8 @@
    "rep": [
     "Ти чудова подруга",
     "Ти така чудова подруга",
-    "Ти прекрасна подруга"
+    "Ти прекрасна подруга",
+    "Ти класна подруга"
    ],
    "e": "Чудо́ва s’accorde avec по́друга."
   },
@@ -259,6 +266,17 @@
    "e": "Пиша́тися demande l’instrumental : тобо́ю."
   },
   {
+   "t": "choix",
+   "q": "Olena te dit : У те́бе золоті́ ру́ки!",
+   "r": [
+    "Tu es habile de tes mains.",
+    "Tu es riche.",
+    "Tu as froid aux mains.",
+    "Tu portes de beaux bijoux."
+   ],
+   "e": "Mot à mot : « tu as des mains en or »."
+  },
+  {
    "t": "dictee",
    "q": "Écoute et écris ce que tu entends.",
    "son": "Ти чудо́вий друг!",
@@ -280,6 +298,6 @@
    "e": "Ти : une seule personne proche. Така́ : une femme. Щи́рий : sincère."
   }
  ],
- "date": "2026-06-26",
- "version": 1
+ "date": "2026-06-30",
+ "version": 2
 }

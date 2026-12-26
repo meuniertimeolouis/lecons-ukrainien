@@ -161,7 +161,8 @@
    "rep": [
     "Мене звати Люк",
     "Мене звуть Люк",
-    "Я Люк"
+    "Я Люк",
+    "Моє ім’я Люк"
    ],
    "e": "Moi, on m’appelle : мене́."
   },
@@ -280,7 +281,9 @@
    "q": "Tu n’as pas compris la question. Écris « Répétez, s’il vous plaît. »",
    "rep": [
     "Повторіть будь ласка",
-    "Будь ласка повторіть"
+    "Будь ласка повторіть",
+    "Повторіть ще раз будь ласка",
+    "Повторіть прошу"
    ],
    "e": "-іть marque le vouvoiement."
   },
@@ -306,6 +309,6 @@
    "e": "Les cinq points sont indépendants : saute, puis reviens si le mot revient."
   }
  ],
- "date": "2026-04-04",
- "version": 1
+ "date": "2026-04-06",
+ "version": 2
 }

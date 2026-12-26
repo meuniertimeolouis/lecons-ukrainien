@@ -82,6 +82,10 @@
    ]
   },
   {
+   "t": "texte",
+   "x": "Deux autres verbes suivent la même règle : захо́плюватися, « se passionner pour », et керува́ти, « diriger »."
+  },
+  {
    "t": "mots",
    "l": [
     [
@@ -111,6 +115,14 @@
     [
      "Я ціка́влюся кіно́.",
      "Je m’intéresse au cinéma."
+    ],
+    [
+     "Я захо́плююся му́зикою.",
+     "La musique me passionne."
+    ],
+    [
+     "Вона́ керу́є фі́рмою.",
+     "Elle dirige une entreprise."
     ]
    ]
   },
@@ -245,7 +257,8 @@
    "rep": [
     "Чим ти займаєшся у вільний час",
     "Чим ти у вільний час займаєшся",
-    "У вільний час чим ти займаєшся"
+    "У вільний час чим ти займаєшся",
+    "Чим займаєшся ти у вільний час"
    ],
    "e": "Чим d’abord, parce que займа́тися appelle l’instrumental."
   },
@@ -299,8 +312,16 @@
    ],
    "fr": "je m’intéresse à l’art",
    "e": "Le л s’entend après в : ціка́влюся."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets au bon cas : Вона́ керу́є ___. (фі́рма)",
+   "rep": [
+    "фірмою"
+   ],
+   "e": "Керува́ти, « diriger », demande l’instrumental seul : -ою."
   }
  ],
- "date": "2026-05-09",
- "version": 1
+ "date": "2026-05-12",
+ "version": 2
 }

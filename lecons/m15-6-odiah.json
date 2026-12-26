@@ -22,7 +22,7 @@
    "l": [
     [
      "l’habitude",
-     "Я ношу́ чо́рні соро́чки.",
+     "Я ношу́ чо́рні сорочки́.",
      "Je porte des chemises noires."
     ],
     [
@@ -40,6 +40,10 @@
   {
    "t": "texte",
    "x": "Носи́ти : я ношу́, ти но́сиш, він но́сить. Le с devient ш avec я seulement."
+  },
+  {
+   "t": "texte",
+   "x": "Pour la couleur, la question est toute faite, au génitif : Яко́го ко́льору… ? « de quelle couleur ? ». Dans la réponse, l’adjectif s’accorde avec le vêtement."
   },
   {
    "t": "mots",
@@ -79,6 +83,30 @@
     [
      "Мо́жна примі́ряти?",
      "Je peux essayer ?"
+    ],
+    [
+     "ко́лір",
+     "couleur"
+    ],
+    [
+     "Яко́го ко́льору твоя́ ку́ртка?",
+     "De quelle couleur est ta veste ?"
+    ],
+    [
+     "череви́ки",
+     "chaussures de ville, bottines"
+    ],
+    [
+     "кросі́вки",
+     "baskets"
+    ],
+    [
+     "ша́пка",
+     "bonnet"
+    ],
+    [
+     "пальто́",
+     "manteau"
     ]
    ]
   },
@@ -157,7 +185,7 @@
   {
    "t": "manuscrit",
    "l": [
-    "Я ношу́ соро́чки",
+    "Я ношу́ сорочки́",
     "Яки́й у вас ро́змір?"
    ]
   }
@@ -176,7 +204,7 @@
   },
   {
    "t": "saisie",
-   "q": "Complète : Я ___ соро́чки. (носи́ти)",
+   "q": "Complète : Я ___ сорочки́. (носи́ти)",
    "rep": [
     "ношу"
    ],
@@ -250,7 +278,9 @@
     "одягаю",
     "вдягаю",
     "удягаю",
-    "надягаю"
+    "надягаю",
+    "вбираю",
+    "убираю"
    ],
    "e": "Le geste : одяга́ти, я одяга́ю."
   },
@@ -281,8 +311,19 @@
     "Скі́льки ко́штує?"
    ],
    "e": "Примі́ряти : essayer un vêtement."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « De quelle couleur est ton sac ? » à un ami. (су́мка)",
+   "rep": [
+    "Якого кольору твоя сумка",
+    "Твоя сумка якого кольору",
+    "Якого кольору в тебе сумка",
+    "Якого кольору у тебе сумка"
+   ],
+   "e": "Ко́лір passe au génitif : яко́го ко́льору. Твоя́ су́мка est le sujet."
   }
  ],
- "date": "2026-04-19",
- "version": 1
+ "date": "2026-04-21",
+ "version": 2
 }

@@ -66,6 +66,18 @@
      "numéro de la phrase"
     ],
     [
+     "інстру́кція",
+     "mode d’emploi, notice"
+    ],
+    [
+     "рекла́ма",
+     "publicité"
+    ],
+    [
+     "до́відка",
+     "attestation"
+    ],
+    [
      "лист",
      "lettre, e-mail"
     ],
@@ -258,6 +270,17 @@
    "e": "Ті́льки se place devant ce qu’il limite : з батька́ми."
   },
   {
+   "t": "choix",
+   "q": "Quel type de texte lis-tu ? « По одні́й табле́тці три́чі на день, пі́сля їди́. Не дава́йте ді́тям. »",
+   "r": [
+    "інстру́кція",
+    "рекла́ма",
+    "до́відка",
+    "запро́шення"
+   ],
+   "e": "Combien, quand, ce qui est interdit : c’est une notice de médicament."
+  },
+  {
    "t": "saisie",
    "q": "Écris le mot de la consigne : « la réponse ».",
    "rep": [
@@ -273,6 +296,6 @@
    "e": "З a la forme d’un 3, д descend sous la ligne. Deux н de suite."
   }
  ],
- "date": "2026-07-03",
- "version": 2
+ "date": "2026-07-07",
+ "version": 3
 }

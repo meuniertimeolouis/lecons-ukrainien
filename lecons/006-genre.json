@@ -177,8 +177,18 @@
      "ця кни́га",
      "це мі́сто",
      "ці лю́ди"
+    ],
+    [
+     "той день",
+     "та кни́га",
+     "те мі́сто",
+     "ті лю́ди"
     ]
    ]
+  },
+  {
+   "t": "texte",
+   "x": "Première ligne : tout près. Seconde ligne : plus loin."
   },
   {
    "t": "titre",
@@ -227,6 +237,59 @@
   {
    "t": "texte",
    "x": "L’adjectif se place devant le nom, comme le possessif : моя́ нова́ кни́га. Les trois mots portent la marque du féminin."
+  },
+  {
+   "t": "titre",
+   "x": "Mettre un nom au pluriel"
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "телефо́н",
+     "телефо́н**и**",
+     "consonne : -и"
+    ],
+    [
+     "кни́г**а**",
+     "кни́г**и**",
+     "-а : -и"
+    ],
+    [
+     "пі́сн**я**",
+     "пісн**і́**",
+     "-я : -і"
+    ],
+    [
+     "ключ",
+     "ключ**і́**",
+     "ж, ч, ш, щ : -і"
+    ],
+    [
+     "мі́ст**о**",
+     "міст**а́**",
+     "-о : -а"
+    ],
+    [
+     "мо́р**е**",
+     "мор**я́**",
+     "-е : -я"
+    ],
+    [
+     "ст**і**л",
+     "ст**о**ли́",
+     "і devient о"
+    ],
+    [
+     "друг",
+     "дру́зі",
+     "à part"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "À part aussi : люди́на, лю́ди ; дити́на, ді́ти."
   },
   {
    "t": "titre",
@@ -539,13 +602,41 @@
    "e": "Trois marques du féminin : я, а, а."
   },
   {
+   "t": "choix",
+   "q": "Tu montres un sac au fond de la pièce : « ce sac-là ».",
+   "r": [
+    "та су́мка",
+    "ця су́мка",
+    "той су́мка",
+    "це су́мка"
+   ],
+   "e": "Loin et féminin : та. Це су́мка voudrait dire « c’est un sac »."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets au pluriel : стіл.",
+   "rep": [
+    "столи"
+   ],
+   "e": "І devient о, puis -и."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « mes nouveaux livres ».",
+   "rep": [
+    "мої нові книги",
+    "мої нові книжки"
+   ],
+   "e": "Au pluriel, les mots devant le nom finissent par -ї ou -і. Le nom, lui, prend -и."
+  },
+  {
    "t": "manuscrit",
    "q": "Recopie ce mot manuscrit en caractères imprimés.",
    "mot": "подруга",
    "fr": "amie",
-   "e": "п a la forme d’un n, д celle d’un g, г celle d’un petit trait courbe."
+   "e": "п a la forme d’un n, д celle d’un g, г celle d’une petite vague."
   }
  ],
  "module": "7. Le genre et l’accord",
- "version": 6
+ "version": 7
 }

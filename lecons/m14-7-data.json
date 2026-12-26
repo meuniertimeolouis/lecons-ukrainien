@@ -100,6 +100,14 @@
     [
      "мину́лого ти́жня",
      "la semaine dernière"
+    ],
+    [
+     "насту́пної середи́",
+     "mercredi prochain"
+    ],
+    [
+     "мину́лої субо́ти",
+     "samedi dernier"
     ]
    ]
   },
@@ -270,6 +278,14 @@
    "e": "Le génitif seul dit quand : цього́ ро́ку."
   },
   {
+   "t": "saisie",
+   "q": "Mets au bon cas : ___ субо́ти я був у теа́трі. (мину́ла)",
+   "rep": [
+    "минулої"
+   ],
+   "e": "Субо́та est féminin : мину́лої субо́ти, comme мину́лого ти́жня."
+  },
+  {
    "t": "ecoute",
    "q": "Écoute, puis choisis le sens.",
    "son": "мину́лого ти́жня",
@@ -292,6 +308,6 @@
    "e": "Два́дцять reste fixe, четве́ртого change."
   }
  ],
- "date": "2026-04-12",
- "version": 1
+ "date": "2026-04-14",
+ "version": 2
 }

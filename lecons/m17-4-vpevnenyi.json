@@ -67,6 +67,10 @@
    "x": "Мабу́ть et можли́во commentent la phrase. À l’écrit, une virgule les sépare du reste : Мабу́ть, він удо́ма. Він, мабу́ть, удо́ма."
   },
   {
+   "t": "texte",
+   "x": "Avec це, pas de virgule : Це можли́во, c’est possible ; Це неможли́во, c’est impossible ; Це очеви́дно, c’est évident."
+  },
+  {
    "t": "mots",
    "l": [
     [
@@ -100,6 +104,14 @@
     [
      "Звича́йно!",
      "Bien sûr !"
+    ],
+    [
+     "Це очеви́дно.",
+     "C’est évident."
+    ],
+    [
+     "Це неможли́во.",
+     "C’est impossible."
     ]
    ]
   },
@@ -306,14 +318,14 @@
   },
   {
    "t": "choix",
-   "q": "Quel ordre va du plus sûr au moins sûr ?",
+   "q": "On te donne rendez-vous dans cinq minutes, tu es à une heure de là. Tu réponds…",
    "r": [
-    "Я впе́внена. Мабу́ть. Я сумніва́юся.",
-    "Мабу́ть. Я впе́внена. Я сумніва́юся.",
-    "Я сумніва́юся. Мабу́ть. Я впе́внена.",
-    "Я впе́внена. Я сумніва́юся. Мабу́ть."
+    "Це неможли́во.",
+    "Це очеви́дно.",
+    "Звича́йно!",
+    "Мабу́ть, так."
    ],
-   "e": "Certaine, probable, puis le doute."
+   "e": "Неможли́во : impossible, le contraire de можли́во."
   },
   {
    "t": "dictee",
@@ -333,6 +345,6 @@
    "e": "Б monte, у descend, ь ferme le mot."
   }
  ],
- "date": "2026-05-02",
- "version": 1
+ "date": "2026-05-04",
+ "version": 2
 }

@@ -87,7 +87,7 @@
   },
   {
    "t": "attention",
-   "x": "Симпати́чний ressemble à « sympathique », mais se dit surtout du physique : mignon, agréable à regarder. Pour quelqu’un d’aimable, dis приві́тний. Вона́ симпати́чна peut donc passer pour un compliment sur son visage."
+   "x": "Симпати́чний ressemble à « sympathique », mais son sens est plus large : qui plaît, charmant, parfois simplement mignon. Вона́ симпати́чна peut donc passer pour un compliment sur son visage. Pour dire sans ambiguïté qu’une personne est aimable, prends приві́тний."
   },
   {
    "t": "culture",
@@ -255,7 +255,9 @@
    "rep": [
     "Який твій брат",
     "Який у тебе брат",
-    "Який в тебе брат"
+    "Який в тебе брат",
+    "Який він твій брат",
+    "Твій брат який"
    ],
    "e": "Яки́й demande comment il est. Як твій брат? demanderait s’il va bien."
   },
@@ -270,6 +272,6 @@
    "e": "Deux adjectifs féminins en -а."
   }
  ],
- "date": "2026-05-25",
- "version": 1
+ "date": "2026-05-29",
+ "version": 2
 }

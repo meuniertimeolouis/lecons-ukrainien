@@ -77,11 +77,54 @@
    "x": "L’idée : tu prends un rôle. L’instrumental dit « en qualité de »."
   },
   {
+   "t": "tableau",
+   "tete": [
+    "Un homme",
+    "Une femme",
+    "Sens"
+   ],
+   "l": [
+    [
+     "виклада́ч",
+     "виклада́ч**ка**",
+     "enseignant à l’université"
+    ],
+    [
+     "програмі́ст",
+     "програмі́ст**ка**",
+     "programmeur"
+    ],
+    [
+     "воді́й",
+     "воді́й**ка**",
+     "conducteur, chauffeur"
+    ],
+    [
+     "офіціа́нт",
+     "офіціа́нт**ка**",
+     "serveur"
+    ],
+    [
+     "секрета́р",
+     "секрета́р**ка**",
+     "secrétaire"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Вчи́тель enseigne à l’école, виклада́ч à l’université. Dans воді́й et виклада́ч, l’accent passe sur la fin : водіє́м, викладаче́м."
+  },
+  {
    "t": "mots",
    "l": [
     [
      "Ким ти працю́єш?",
      "Que fais-tu dans la vie ?"
+    ],
+    [
+     "ме́неджер",
+     "manager, responsable"
     ],
     [
      "Ким ти хо́чеш ста́ти?",
@@ -128,20 +171,20 @@
     [
      "Roman",
      "m",
-     "Ким працю́є твоя́ сестра́?",
-     "Que fait ta sœur dans la vie ?"
+     "Ким працю́є твій брат?",
+     "Que fait ton frère dans la vie ?"
     ],
     [
      "Oksana",
      "f",
-     "Вона́ вчи́телька. А твоя́?",
-     "Elle est enseignante. Et la tienne ?"
+     "Він ме́неджер. А твоя́ сестра́?",
+     "Il est manager. Et ta sœur ?"
     ],
     [
      "Roman",
      "m",
-     "Ще студе́нтка. Вона́ хо́че ста́ти лі́каркою.",
-     "Encore étudiante. Elle veut devenir médecin."
+     "Вона́ ще студе́нтка. Хо́че ста́ти лі́каркою.",
+     "Elle est encore étudiante. Elle veut devenir médecin."
     ],
     [
      "Oksana",
@@ -287,9 +330,17 @@
    ],
    "fr": "je veux devenir juriste",
    "e": "Le métier finit par -ом."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets au bon cas : Він працю́є ___. (воді́й)",
+   "rep": [
+    "водієм"
+   ],
+   "e": "-й devient -єм, comme dans Андрі́єм : водіє́м."
   }
  ],
- "date": "2026-05-07",
+ "date": "2026-05-10",
  "videos": [
   {
    "id": "6WCgEXrezyo",
@@ -305,5 +356,5 @@
    ]
   }
  ],
- "version": 2
+ "version": 3
 }

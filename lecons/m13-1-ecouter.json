@@ -13,6 +13,10 @@
    "x": "Au contrôle, tu ne traduis pas : tu cherches une réponse. Lis d’abord la question. Elle te dit quel type de mot guetter, un lieu, une heure ou un prix. Ensuite seulement, écoute."
   },
   {
+   "t": "texte",
+   "x": "Ce contrôle porte sur les modules 1 à 13. L’impératif, le futur perfectif, les achats, la santé et la météo, qui sont aussi au programme A1, viennent dans les modules suivants."
+  },
+  {
    "t": "tableau",
    "tete": [
     "La question",
@@ -202,7 +206,9 @@
    "q": "Tu notes l’heure d’un film. Écris « à sept heures ».",
    "rep": [
     "о сьомій",
-    "о сьомій годині"
+    "о сьомій годині",
+    "о 7",
+    "о 7 годині"
    ],
    "e": "О, puis le rang au locatif : сьо́ма, о сьо́мій."
   },
@@ -265,7 +271,8 @@
    "q": "On t’a parlé trop vite. Écris « Encore une fois, s’il vous plaît. »",
    "rep": [
     "Ще раз будь ласка",
-    "Будь ласка ще раз"
+    "Будь ласка ще раз",
+    "Ще раз прошу"
    ],
    "e": "Ще раз : encore une fois. Будь ла́ска en deux mots."
   },
@@ -305,6 +312,6 @@
    "e": "Шо́ста, о шо́стій."
   }
  ],
- "date": "2026-04-01",
- "version": 1
+ "date": "2026-04-03",
+ "version": 2
 }

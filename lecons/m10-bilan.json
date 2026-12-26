@@ -222,7 +222,7 @@
   },
   {
    "t": "saisie",
-   "q": "Mets les deux mots à la bonne forme : Він живе́ у ___. (вели́кий буди́нок)",
+   "q": "Mets les deux mots à la bonne forme : Він живе́ в ___. (вели́кий буди́нок)",
    "rep": [
     "великому будинку"
    ],
@@ -255,7 +255,8 @@
     "Я їду потягом в Київ",
     "Потягом я їду в Київ",
     "Я в Київ їду потягом",
-    "В Київ я їду потягом"
+    "В Київ я їду потягом",
+    "Я потягом їду в Київ"
    ],
    "e": "Ї́ду : un véhicule. В Ки́їв : on y va."
   },
@@ -319,6 +320,14 @@
    "e": "Де : position, donc -і."
   },
   {
+   "t": "saisie",
+   "q": "Complète avec стої́ть, лежи́ть ou ви́сить : Ла́мпа ___ на столі́.",
+   "rep": [
+    "стоїть"
+   ],
+   "e": "Une lampe tient debout sur son pied : стої́ть."
+  },
+  {
    "t": "ecoute",
    "q": "Écoute, puis choisis le mot manuscrit.",
    "son": "на пло́щі",
@@ -367,6 +376,6 @@
    "e": "Б monte, у et д descendent."
   }
  ],
- "date": "2026-03-15",
- "version": 1
+ "date": "2026-03-17",
+ "version": 2
 }

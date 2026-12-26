@@ -89,7 +89,7 @@
   },
   {
    "t": "attention",
-   "x": "Бажа́ю тебе́ est une faute. Le français dit « je te », sans montrer le « à ». L’ukrainien le montre : тобі́."
+   "x": "Ne dis pas бажа́ю тебе́ : cela veut dire « je te désire ». Le français dit « je te souhaite », sans montrer le « à ». L’ukrainien le montre : тобі́."
   },
   {
    "t": "culture",
@@ -144,7 +144,7 @@
     "бажа́ю ти",
     "бажа́ю твій"
    ],
-   "e": "« À toi » : тобі́."
+   "e": "« À toi » : тобі́. Бажа́ю тебе́ voudrait dire « je te désire »."
   },
   {
    "t": "choix",
@@ -234,5 +234,5 @@
   }
  ],
  "date": "2026-01-18",
- "version": 1
+ "version": 2
 }

@@ -121,7 +121,7 @@
   },
   {
    "t": "attention",
-   "x": "Я працюва́ю est la faute de tous les débutants : dis Я працю́ю. Une exception courante : забува́ти garde son -ва-, comme чита́ти garde son -а-. On dit Я забува́ю."
+   "x": "Я працюва́ю est la faute de tous les débutants : dis Я працю́ю. Quelques verbes gardent pourtant leur -ва-, comme забува́ти, le plus courant. On dit Я забува́ю."
   },
   {
    "t": "culture",
@@ -251,7 +251,9 @@
     "Кожен день ми працюємо",
     "Кожного дня ми працюємо",
     "Ми кожен день працюємо",
-    "Ми кожного дня працюємо"
+    "Ми кожного дня працюємо",
+    "Працюємо кожен день",
+    "Працюємо кожного дня"
    ],
    "e": "Щодня́ se place devant ou derrière le verbe."
   },
@@ -296,7 +298,7 @@
     "забуваю",
     "я забуваю"
    ],
-   "e": "L’exception : -ва- reste."
+   "e": "Une exception : -ва- reste."
   },
   {
    "t": "manuscrit",
@@ -317,5 +319,5 @@
   }
  ],
  "date": "2026-02-18",
- "version": 1
+ "version": 2
 }

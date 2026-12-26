@@ -43,7 +43,7 @@
     [
      "стари́й",
      "ста́р**ший**",
-     "-ший, pour l’âge"
+     "-ший, pour l’âge ; старі́ший surtout pour une chose"
     ],
     [
      "дороги́й",
@@ -82,6 +82,10 @@
    ]
   },
   {
+   "t": "texte",
+   "x": "« Moins » : менш + l’adjectif normal, менш важли́вий. « Le moins » : найме́нш важли́вий."
+  },
+  {
    "t": "mots",
    "l": [
     [
@@ -111,6 +115,14 @@
     [
      "більш важли́вий",
      "plus important"
+    ],
+    [
+     "менш важли́вий",
+     "moins important"
+    ],
+    [
+     "соло́дкий, соло́дший",
+     "sucré, plus sucré"
     ],
     [
      "найнові́ший фільм",
@@ -288,12 +300,11 @@
   },
   {
    "t": "saisie",
-   "q": "Corrige : більш деше́вша су́кня.",
+   "q": "Complète par « moins » : Цей фільм ___ ціка́вий.",
    "rep": [
-    "дешевша сукня",
-    "більш дешева сукня"
+    "менш"
    ],
-   "e": "Une seule marque de « plus »."
+   "e": "Менш, puis l’adjectif normal, comme après більш."
   },
   {
    "t": "dictee",
@@ -306,7 +317,7 @@
    "e": "Най- et нові́ший s’écrivent en un seul mot."
   }
  ],
- "date": "2026-05-26",
+ "date": "2026-05-30",
  "videos": [
   {
    "id": "ky03UJiVAwY",
@@ -322,5 +333,5 @@
    ]
   }
  ],
- "version": 2
+ "version": 3
 }

@@ -1,0 +1,307 @@
+{
+ "id": "m09-9-pro",
+ "module": "9. Ma famille, ce que j’ai, ce que j’aime",
+ "titre": "Parler de, penser à, rêver de : про",
+ "but": "Dire à quoi tu penses, de quoi tu parles et de quoi tu rêves.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Le français change de petit mot : penser à, parler de, rêver de. L’ukrainien n’en a qu’un, про, suivi de l’accusatif que tu connais."
+  },
+  {
+   "t": "decoupe",
+   "fr": "Je pense au voyage.",
+   "l": [
+    [
+     "Я ду́маю",
+     "je pense"
+    ],
+    [
+     "про",
+     "au sujet de"
+    ],
+    [
+     "по́дорож",
+     "le voyage",
+     "accusatif"
+    ]
+   ],
+   "son": "Я ду́маю про по́дорож."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Verbe",
+    "Exemple",
+    "Sens"
+   ],
+   "l": [
+    [
+     "ду́мати",
+     "Я ду́маю про Украї́ну.",
+     "Je pense à l’Ukraine."
+    ],
+    [
+     "мрі́яти",
+     "Він мрі́є про мо́ре.",
+     "Il rêve de la mer."
+    ],
+    [
+     "говори́ти",
+     "Ми гово́римо про му́зику.",
+     "Nous parlons de musique."
+    ],
+    [
+     "розповіда́ти",
+     "Вона́ розповіда́є про бра́та.",
+     "Elle parle de son frère, elle raconte."
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Мрі́яти se conjugue comme чита́ти. C’est rêver éveillé, espérer. Avec un pronom, l’accent recule et « lui, elle, eux » prennent un н, comme après у : про ме́не, про те́бе, про ньо́го, про не́ї, про нас, про вас, про них."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Про що ти ду́маєш?",
+     "À quoi penses-tu ?"
+    ],
+    [
+     "Про ко́го ти гово́риш?",
+     "De qui parles-tu ?"
+    ],
+    [
+     "Про що цей фільм?",
+     "De quoi parle ce film ?"
+    ],
+    [
+     "Я ду́маю про те́бе.",
+     "Je pense à toi."
+    ],
+    [
+     "Що ти ду́маєш про ньо́го?",
+     "Que penses-tu de lui ?"
+    ],
+    [
+     "Я мрі́ю про по́дорож.",
+     "Je rêve d’un voyage."
+    ],
+    [
+     "відпу́стка",
+     "congés, vacances d’un salarié"
+    ],
+    [
+     "Розкажи́ про свою́ сім’ю́.",
+     "Parle-moi de ta famille."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Я ду́маю тебе́ est une faute : dis Я ду́маю про те́бе. « Lui » se dit про ньо́го. Mais його́ reste tel quel s’il veut dire « son » : про його́ бра́та, « de son frère ». Et про donne le sujet, pas la personne à qui tu parles."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Après ду́маю, говорю́, мрі́ю, laisse tomber « à » et « de » : dis про, puis mets l’accusatif."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Оле́но, про що ти ду́маєш?",
+     "Olena, à quoi penses-tu ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Про мо́ре. Я мрі́ю про по́дорож! А ти?",
+     "À la mer. Je rêve d’un voyage ! Et toi ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "А я ду́маю про сестру́. Вона́ за́вжди гово́рить про свого́ соба́ку!",
+     "Moi, je pense à ma sœur. Elle parle toujours de son chien !"
+    ],
+    [
+     "Olena",
+     "f",
+     "А про ме́не вона́ зна́є?",
+     "Et moi, elle sait que j’existe ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так! Я ча́сто розповіда́ю про те́бе.",
+     "Oui ! Je parle souvent de toi."
+    ],
+    [
+     "Olena",
+     "f",
+     "До́бре! А тепе́р розкажи́ про Фра́нцію.",
+     "Bien ! Et maintenant, parle-moi de la France."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Про що ти ду́маєш?",
+    "Я мрі́ю про мо́ре"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Écris « Je pense à toi. » (à une amie)",
+   "rep": [
+    "Я думаю про тебе",
+    "Думаю про тебе",
+    "Я про тебе думаю",
+    "Про тебе думаю",
+    "Про тебе я думаю"
+   ],
+   "e": "« Penser à » : ду́мати про. L’accent de те́бе recule après про."
+  },
+  {
+   "t": "choix",
+   "q": "« De qui parles-tu ? »",
+   "r": [
+    "Про ко́го ти гово́риш?",
+    "Про що ти гово́риш?",
+    "Кого́ ти гово́риш?",
+    "Кому́ ти гово́риш?"
+   ],
+   "e": "Une personne : про ко́го. Une chose : про що. Кому́ demanderait à qui tu parles."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets le mot à la bonne forme : Він мрі́є про ___. (відпу́стка)",
+   "rep": [
+    "відпустку"
+   ],
+   "e": "Après про, l’accusatif : -а devient -у."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Про що цей фільм?",
+   "r": [
+    "De quoi parle ce film ?",
+    "À qui est ce film ?",
+    "Quel est ce film ?",
+    "Où est ce film ?"
+   ],
+   "e": "Про що : à propos de quoi. La question n’a pas de verbe."
+  },
+  {
+   "t": "choix",
+   "q": "« Je pense à lui. »",
+   "r": [
+    "Я ду́маю про ньо́го.",
+    "Я ду́маю про його́.",
+    "Я ду́маю його́.",
+    "Я ду́маю про не́ї."
+   ],
+   "e": "Après про, його́ prend un н : ньо́го. Не́ї serait « elle »."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « À quoi penses-tu ? » (à un ami)",
+   "rep": [
+    "Про що ти думаєш",
+    "Про що думаєш",
+    "Ти про що думаєш",
+    "Про що ти зараз думаєш",
+    "Про що ти думаєш зараз"
+   ],
+   "e": "Про se place devant що et ouvre la question."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Il parle souvent de musique. »",
+   "rep": [
+    "Він часто говорить про музику",
+    "Він говорить про музику часто",
+    "Він часто про музику говорить",
+    "Часто він говорить про музику",
+    "Про музику він часто говорить",
+    "Він говорить часто про музику"
+   ],
+   "e": "Про reste collé à му́зику."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Я ча́сто ду́маю про ___. (вони́)",
+   "rep": [
+    "них"
+   ],
+   "e": "Їх prend un н après про : них."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : Іва́н розповіда́є ___.",
+   "r": [
+    "про свого́ бра́та",
+    "про свій брат",
+    "свого́ бра́та",
+    "про своє́му бра́ту"
+   ],
+   "e": "Про, puis l’accusatif d’un masculin vivant : свого́ бра́та."
+  },
+  {
+   "t": "saisie",
+   "q": "Conjugue мрі́яти avec вони́.",
+   "rep": [
+    "мріють",
+    "вони мріють"
+   ],
+   "e": "Comme чита́ти : -ють."
+  },
+  {
+   "t": "choix",
+   "q": "On te répond « Про мо́ре. » Quelle était la question ?",
+   "r": [
+    "Про що ти мрі́єш?",
+    "Про ко́го ти мрі́єш?",
+    "Що ти мрі́єш?",
+    "Де ти мрі́єш?"
+   ],
+   "e": "La mer est une chose, et la question garde про : про що."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "думаю",
+   "fr": "je pense",
+   "e": "Д et у descendent, м a deux pointes."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Я мрі́ю про по́дорож.",
+   "rep": [
+    "Я мрію про подорож"
+   ],
+   "fr": "je rêve d’un voyage",
+   "e": "По́дорож est féminin mais finit par une consonne : rien ne change."
+  }
+ ],
+ "date": "2026-03-06",
+ "version": 1
+}

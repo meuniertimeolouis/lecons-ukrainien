@@ -106,6 +106,26 @@
     [
      "З котро́ї до котро́ї?",
      "De quelle heure à quelle heure ?"
+    ],
+    [
+     "робо́чий день",
+     "journée de travail"
+    ],
+    [
+     "обі́дня пере́рва",
+     "pause déjeuner"
+    ],
+    [
+     "Робо́чий день почина́ється о дев’я́тій і закі́нчується о шо́стій.",
+     "La journée de travail commence à neuf heures et finit à six heures."
+    ],
+    [
+     "фі́рма, у фі́рмі",
+     "entreprise, dans une entreprise"
+    ],
+    [
+     "заво́д, на заво́ді",
+     "usine, à l’usine"
     ]
    ]
   },
@@ -305,8 +325,16 @@
     "З понеді́лка."
    ],
    "e": "La question demande le début et la fin : з… до…"
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec « pause » : Обі́дня ___ з пе́ршої до дру́гої.",
+   "rep": [
+    "перерва"
+   ],
+   "e": "Пере́рва est féminin : обі́дня s’accorde avec lui."
   }
  ],
- "date": "2026-05-13",
- "version": 1
+ "date": "2026-05-16",
+ "version": 2
 }

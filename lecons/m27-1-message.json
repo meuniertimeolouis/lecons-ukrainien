@@ -34,7 +34,31 @@
   },
   {
    "t": "texte",
-   "x": "Dans une carte ou un long message, tu peux ouvrir par Дорога́ Оле́но, « chère Olena »."
+   "x": "Dans une carte, ouvre par Дорога́ Оле́но, « chère Olena ». Tu connais le patronyme du professeur ? Mets les deux mots au vocatif : Шано́вна Оле́но Петрі́вно! Шано́вний Іва́не Петро́вичу!"
+  },
+  {
+   "t": "texte",
+   "x": "Un mot laissé sur la table, запи́ска, n’a ni salut ni я. Une invitation, запро́шення, dit quoi, quand, où."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "",
+    "Le texte",
+    "Sens"
+   ],
+   "l": [
+    [
+     "запи́ска",
+     "Пішо́в до бібліоте́ки. Купи́ молоко́. Люк",
+     "Parti à la bibliothèque. Achète du lait. Luc"
+    ],
+    [
+     "запро́шення",
+     "Запро́шую тебе́ на день наро́дження! Субо́та, о шо́стій, кафе́ «Львів».",
+     "Je t’invite à mon anniversaire ! Samedi, à six heures, café « Lviv »."
+    ]
+   ]
   },
   {
    "t": "mots",
@@ -75,7 +99,7 @@
   },
   {
    "t": "attention",
-   "x": "Ne traduis pas « bisous » par Цілу́ю. Ce mot parle d’un vrai baiser et s’écrit surtout en couple ou en famille : d’un homme à une amie, il prête à confusion. Обійма́ю est chaleureux et clair. À l’inverse, З пова́гою est glacial entre amis."
+   "x": "Ne traduis pas « bisous » par Цілу́ю. Ce mot parle d’un vrai baiser et s’écrit surtout en couple, en famille ou entre femmes : d’un homme à une amie, il prête à confusion. Обійма́ю est chaleureux et clair. À l’inverse, З пова́гою est glacial entre amis."
   },
   {
    "t": "culture",
@@ -154,7 +178,15 @@
    "rep": [
     "Як ти",
     "Як справи",
-    "Як твої справи"
+    "Як твої справи",
+    "Як у тебе справи",
+    "Як в тебе справи",
+    "Ну як ти",
+    "Як ти там",
+    "Як ся маєш",
+    "Як ти ся маєш",
+    "Як поживаєш",
+    "Як ти поживаєш"
    ],
    "e": "Як ти? porte sur la personne. Як спра́ви? convient aussi."
   },
@@ -174,7 +206,9 @@
    "q": "Remets dans l’ordre : « Ça fait longtemps qu’on ne s’est pas parlé ! Comment vas-tu ? »",
    "rep": [
     "Давно не чулися як ти",
-    "Не чулися давно як ти"
+    "Не чулися давно як ти",
+    "Як ти давно не чулися",
+    "Як ти не чулися давно"
    ],
    "e": "Чу́тися : s’entendre, se parler. Avec не : « on ne s’est pas entendus »."
   },
@@ -214,13 +248,11 @@
    "e": "La question contient ти : la relance reprend ти."
   },
   {
-   "t": "choix",
-   "q": "Tu finis l’e-mail à ta professeure.",
-   "r": [
-    "З пова́гою",
-    "Обійма́ю!",
-    "Бува́й!",
-    "Цілу́ю!"
+   "t": "saisie",
+   "q": "Tu finis l’e-mail à ta professeure. Écris la formule de respect, en deux mots.",
+   "rep": [
+    "З повагою",
+    "Із повагою"
    ],
    "e": "Пова́га : le respect. Ouverture formelle, fin formelle."
   },
@@ -232,9 +264,10 @@
     "Гарного тобі дня",
     "Гарного дня тобі",
     "Хорошого дня",
-    "Доброго дня"
+    "Чудового дня",
+    "Приємного дня"
    ],
-   "e": "Га́рного дня : au génitif, car « je te souhaite » est sous-entendu."
+   "e": "Га́рного дня : au génitif, car « je te souhaite » est sous-entendu. До́брого дня! sert à dire bonjour."
   },
   {
    "t": "ecoute",
@@ -248,6 +281,28 @@
    ],
    "cursif": true,
    "e": "Зв’язо́к : le lien, le contact. Repère l’apostrophe."
+  },
+  {
+   "t": "choix",
+   "q": "Tu écris à Olena Petrivna, ta professeure.",
+   "r": [
+    "Шано́вна Оле́но Петрі́вно!",
+    "Шано́вна Оле́на Петрі́вна!",
+    "Шано́вна Оле́но Петрі́вна!",
+    "Приві́т, Петрі́вно!"
+   ],
+   "e": "Le prénom et le patronyme passent tous les deux au vocatif : -о."
+  },
+  {
+   "t": "choix",
+   "q": "Tu trouves ce mot sur la table : « Пішла́ в магази́н. Бу́ду о п’я́тій. Оле́на »",
+   "r": [
+    "Elle rentre à cinq heures.",
+    "Elle part à cinq heures.",
+    "Tu dois aller au magasin.",
+    "Le magasin ferme à cinq heures."
+   ],
+   "e": "Пішла́ : elle est déjà partie. Бу́ду : je serai là."
   },
   {
    "t": "dictee",
@@ -267,6 +322,6 @@
    "e": "Le в monte, le п a deux arrondis, le д descend."
   }
  ],
- "date": "2026-06-24",
- "version": 1
+ "date": "2026-06-28",
+ "version": 2
 }

@@ -10,7 +10,7 @@
   },
   {
    "t": "texte",
-   "x": "Après une quantité, le nom passe au génitif. « De » ne se traduit pas : la fin du mot le dit."
+   "x": "Après une quantité, le nom passe au génitif. « De » ne se traduit pas : la fin du mot le dit. Quelques légumes restent au singulier : c’est la leçon suivante."
   },
   {
    "t": "arbre",
@@ -252,7 +252,9 @@
    "q": "Au serveur : « Une bouteille d’eau, s’il vous plaît. » Commence par « Мені́ ».",
    "rep": [
     "Мені будь ласка пляшку води",
-    "Мені пляшку води будь ласка"
+    "Мені пляшку води будь ласка",
+    "Мені будь ласка одну пляшку води",
+    "Мені одну пляшку води будь ласка"
    ],
    "e": "Пля́шку est ce que tu commandes. Води́ dit de quoi."
   },
@@ -306,6 +308,6 @@
    "e": "Молока́ : l’accent est sur la fin, les deux о restent des о."
   }
  ],
- "date": "2026-04-15",
- "version": 1
+ "date": "2026-04-17",
+ "version": 2
 }

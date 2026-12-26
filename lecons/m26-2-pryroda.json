@@ -96,8 +96,8 @@
      "cheval"
     ],
     [
-     "ку́рка",
-     "poule ; poulet"
+     "ку́рка, ку́ри",
+     "poule, poules (ку́рка : aussi le poulet)"
     ],
     [
      "птах, птахи́",
@@ -278,7 +278,8 @@
    "rep": [
     "Це моя кішка",
     "Це моя киця",
-    "Це моя кицька"
+    "Це моя кицька",
+    "Це моя кішечка"
    ],
    "e": "Кі́шка est féminin : моя́. Un mâle serait мій кіт."
   },
@@ -293,7 +294,7 @@
     "море"
    ],
    "cursif": true,
-   "e": "Le д descend, puis в monte au milieu."
+   "e": "Le д et le р descendent, le в monte au milieu."
   },
   {
    "t": "saisie",
@@ -312,6 +313,6 @@
    "e": "К, в, і, т, к, а. Le в monte, le т a trois arrondis."
   }
  ],
- "date": "2026-06-20",
- "version": 1
+ "date": "2026-06-24",
+ "version": 2
 }

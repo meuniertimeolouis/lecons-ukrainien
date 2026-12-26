@@ -125,7 +125,7 @@
      "Olena",
      "f",
      "А я вра́нці не сні́даю.",
-     "Moi, le matin, je ne mange pas."
+     "Moi, le matin, je ne prends pas de petit déjeuner."
     ],
     [
      "Luc",
@@ -281,7 +281,7 @@
    "e": "Споча́тку s’écrit en un seul mot."
   }
  ],
- "date": "2026-03-28",
+ "date": "2026-03-30",
  "videos": [
   {
    "id": "LxapPRK3q-s",
@@ -297,5 +297,5 @@
    ]
   }
  ],
- "version": 2
+ "version": 3
 }

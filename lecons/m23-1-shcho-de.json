@@ -39,6 +39,11 @@
      "Що він ро́бить?",
      "Я не зна́ю, **що** він ро́бить.",
      "ce que"
+    ],
+    [
+     "Він там?",
+     "Я не зна́ю, **чи** він там.",
+     "si, oui ou non"
     ]
    ]
   },
@@ -77,7 +82,7 @@
   },
   {
    "t": "attention",
-   "x": "Le français ne met pas de virgule devant « que ». L’ukrainien en met une : Я зна́ю, що він тут. Sans elle, la phrase est mal écrite."
+   "x": "Le français ne met pas de virgule devant « que ». L’ukrainien en met une : Я зна́ю, що він тут. Sans elle, la phrase est mal écrite. À l’oral, що saute parfois après « je pense » ou « il me semble » : Мені́ здає́ться, він тут. La virgule reste."
   },
   {
    "t": "culture",
@@ -228,7 +233,11 @@
     "Мені здається що вона удома",
     "Здається що вона вдома",
     "Здається що вона удома",
-    "Мені здається що вона дома"
+    "Мені здається що вона дома",
+    "Мені здається вона вдома",
+    "Мені здається вона удома",
+    "Здається вона вдома",
+    "Здається вона удома"
    ],
    "e": "Мені́ здає́ться, що + la phrase."
   },
@@ -242,6 +251,14 @@
     "Я не зна́ю, де він ро́бить."
    ],
    "e": "« Ce que » se dit aussi що."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète par « si » : Я не зна́ю, ___ він там.",
+   "rep": [
+    "чи"
+   ],
+   "e": "La question a pour réponse oui ou non : чи."
   },
   {
    "t": "saisie",
@@ -259,7 +276,7 @@
    "e": "L’apostrophe sépare м et я."
   }
  ],
- "date": "2026-06-03",
+ "date": "2026-06-07",
  "videos": [
   {
    "id": "govC_AlJ5fA",
@@ -275,5 +292,5 @@
    ]
   }
  ],
- "version": 2
+ "version": 3
 }

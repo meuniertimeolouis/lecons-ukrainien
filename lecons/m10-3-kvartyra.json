@@ -90,8 +90,20 @@
      "chambre à coucher"
     ],
     [
+     "віта́льня, у віта́льні",
+     "salon"
+    ],
+    [
      "ва́нна, у ва́нній",
      "salle de bains"
+    ],
+    [
+     "туале́т",
+     "toilettes"
+    ],
+    [
+     "две́рі",
+     "porte (toujours au pluriel)"
     ],
     [
      "коридо́р",
@@ -210,11 +222,22 @@
   },
   {
    "t": "saisie",
-   "q": "Mets le mot à la bonne forme : Ма́ма на ___. (ку́хня)",
+   "q": "Mets le mot à la bonne forme : Кіт на ___. (балко́н)",
    "rep": [
-    "кухні"
+    "балконі"
    ],
-   "e": "-я devient -і."
+   "e": "Consonne : on ajoute -і."
+  },
+  {
+   "t": "choix",
+   "q": "Que veut dire Де тут две́рі?",
+   "r": [
+    "Où est la porte ?",
+    "Où est la chambre ?",
+    "Où sont les clés ?",
+    "Où est l’armoire ?"
+   ],
+   "e": "Две́рі est toujours au pluriel, même pour une seule porte."
   },
   {
    "t": "choix",
@@ -271,9 +294,9 @@
   },
   {
    "t": "saisie",
-   "q": "Mets le mot à la bonne forme : Ша́фа в ___. (спа́льня)",
+   "q": "Mets le mot à la bonne forme : Дива́н у ___. (віта́льня)",
    "rep": [
-    "спальні"
+    "вітальні"
    ],
    "e": "-я devient -і, le ь reste."
   },
@@ -295,6 +318,6 @@
    "e": "К, у, х, н, я : seul le у descend."
   }
  ],
- "date": "2026-03-10",
- "version": 1
+ "date": "2026-03-11",
+ "version": 2
 }

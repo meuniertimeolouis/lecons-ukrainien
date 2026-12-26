@@ -10,7 +10,7 @@
   },
   {
    "t": "texte",
-   "x": "Le français dit « aller » dans tous les cas. L’ukrainien regarde tes jambes : à pied, іти́ ; dans un véhicule, ї́хати. Une autre ville ou un autre pays demande donc ї́хати."
+   "x": "Le français dit « aller » dans tous les cas. L’ukrainien regarde tes jambes : à pied, іти́ ; dans un véhicule, ї́хати. Une autre ville ou un autre pays demande donc ї́хати. En avion, on vole : Я лечу́."
   },
   {
    "t": "arbre",
@@ -35,7 +35,7 @@
   },
   {
    "t": "texte",
-   "x": "Le nom du véhicule prend une fin qui dit « par » : -ом, -єм ou -ою. Ce cas viendra au module 18. Pour l’instant, retiens ces quatre mots."
+   "x": "Le nom du véhicule prend une fin qui dit « par » : -ом, -єм ou -ою. Ce cas viendra au module 18. Pour l’instant, retiens ces cinq mots."
   },
   {
    "t": "transfo",
@@ -49,6 +49,11 @@
      "по́тяг",
      "по́тяг**ом**",
      "en train"
+    ],
+    [
+     "троле́йбус",
+     "троле́йбус**ом**",
+     "en trolleybus"
     ],
     [
      "трамва́й",
@@ -224,7 +229,10 @@
     "Куди іде цей автобус",
     "Куди цей автобус їде",
     "Куди цей автобус йде",
-    "Куди цей автобус іде"
+    "Куди цей автобус іде",
+    "Цей автобус куди їде",
+    "Цей автобус куди йде",
+    "Цей автобус куди іде"
    ],
    "e": "Куди́, puis le verbe. L’autobus roule : ї́де."
   },
@@ -292,6 +300,6 @@
    "e": "Ї́ду : un véhicule. Aucune préposition."
   }
  ],
- "date": "2026-03-13",
- "version": 1
+ "date": "2026-03-15",
+ "version": 2
 }

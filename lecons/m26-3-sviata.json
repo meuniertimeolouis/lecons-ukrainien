@@ -98,7 +98,7 @@
   {
    "t": "culture",
    "titre": "La date de Pâques",
-   "x": "Depuis une loi de 2023, la date officielle de Noël est le 25 décembre. La date de Pâques, elle, suit encore l’ancien calcul. Elle tombe souvent après Pâques en France : le 2 mai en 2027, contre le 28 mars."
+   "x": "Depuis une loi de 2023, la date officielle de Noël est le 25 décembre. La date de Pâques, elle, suit encore l’ancien calcul. La fête tombe donc souvent plus tard qu’en France : le 2 mai en 2027, contre le 28 mars."
   },
   {
    "t": "culture",
@@ -229,7 +229,8 @@
    "t": "saisie",
    "q": "On te dit Христо́с воскре́с! Écris la réponse.",
    "rep": [
-    "Воістину воскрес"
+    "Воістину воскрес",
+    "Воістину воскресе"
    ],
    "e": "Deux mots fixes : « il est vraiment ressuscité »."
   },
@@ -304,7 +305,8 @@
    "rep": [
     "Ми готуємо кутю",
     "Готуємо кутю",
-    "Ми варимо кутю"
+    "Ми варимо кутю",
+    "Варимо кутю"
    ],
    "e": "Кутя́ devient кутю́ : complément direct."
   },
@@ -316,6 +318,6 @@
    "e": "Д descend. Я est un R retourné, avec sa boucle à gauche."
   }
  ],
- "date": "2026-06-21",
- "version": 2
+ "date": "2026-06-25",
+ "version": 3
 }

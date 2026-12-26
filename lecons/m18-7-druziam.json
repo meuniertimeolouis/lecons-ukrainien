@@ -1,0 +1,333 @@
+{
+ "id": "m18-7-druziam",
+ "module": "18. Avec et par : l’instrumental",
+ "titre": "À mes amis, dans les villes : -ам, -ами, -ах",
+ "but": "Employer trois cas au pluriel avec une seule famille de fins.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Au pluriel, le genre ne compte plus : trois cas, trois fins, les mêmes pour tous les noms. Après une consonne molle, а devient я."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "",
+    "À qui ?",
+    "Avec qui, avec quoi ?",
+    "Où ?"
+   ],
+   "l": [
+    [
+     "по́други",
+     "по́друг**ам**",
+     "з по́друг**ами**",
+     "на по́друг**ах**"
+    ],
+    [
+     "дру́зі",
+     "дру́з**ям**",
+     "з дру́з**ями**",
+     "на дру́з**ях**"
+    ],
+    [
+     "міста́",
+     "міст**а́м**",
+     "з міст**а́ми**",
+     "у міст**а́х**"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "L’adjectif et le possessif suivent : нови́м, нови́ми, нови́х ; мої́м, мої́ми, мої́х."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "нові́ дру́зі",
+     "нови́**м** дру́зям",
+     "à qui"
+    ],
+    [
+     "нові́ дру́зі",
+     "з нови́**ми** дру́зями",
+     "avec qui"
+    ],
+    [
+     "вели́кі міста́",
+     "у вели́ки**х** міста́х",
+     "où"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Trois mots courants ont un instrumental à part. Leurs deux autres fins sont régulières."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "",
+    "À qui ?",
+    "Avec, au moyen de"
+   ],
+   "l": [
+    [
+     "лю́ди",
+     "лю́дям",
+     "з людьми́"
+    ],
+    [
+     "ді́ти",
+     "ді́тям",
+     "з ді́тьми"
+    ],
+    [
+     "гро́ші",
+     "гро́шам",
+     "гроши́ма"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Я пишу́ дру́зям.",
+     "J’écris à des amis, à mes amis."
+    ],
+    [
+     "Я дзвоню́ батька́м.",
+     "J’appelle mes parents."
+    ],
+    [
+     "Ді́тям подо́бається цей фільм.",
+     "Ce film plaît aux enfants."
+    ],
+    [
+     "Він допомага́є лю́дям.",
+     "Il aide les gens."
+    ],
+    [
+     "Я люблю́ говори́ти з людьми́.",
+     "J’aime parler avec les gens."
+    ],
+    [
+     "у вели́ких міста́х",
+     "dans les grandes villes"
+    ],
+    [
+     "Дя́кую мої́м дру́зям!",
+     "Merci à mes amis !"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Ne garde pas le -і du singulier : Я пишу́ по́друзі parle d’une seule amie, Я пишу́ по́другам de plusieurs. Autre faute : Я пишу́ дру́зів. Дру́зів est le génitif, celui de бага́то дру́зів."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Entends le а ou le я, puis la fin : -м, à qui ; -ми, avec ; -х, où."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Лю́ку, кому́ ти пи́шеш?",
+     "Luc, à qui écris-tu ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Дру́зям у Фра́нції.",
+     "À mes amis en France."
+    ],
+    [
+     "Olena",
+     "f",
+     "І що ти їм пи́шеш?",
+     "Et qu’est-ce que tu leur écris ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Що мені́ подо́бається жи́ти в Украї́ні.",
+     "Que ça me plaît de vivre en Ukraine."
+    ],
+    [
+     "Olena",
+     "f",
+     "А батька́м ти дзво́ниш?",
+     "Et tes parents, tu les appelles ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так, щонеді́лі.",
+     "Oui, tous les dimanches."
+    ],
+    [
+     "Olena",
+     "f",
+     "А свої́м украї́нським дру́зям ти не пи́шеш!",
+     "Mais à tes amis ukrainiens, tu n’écris pas !"
+    ],
+    [
+     "Luc",
+     "m",
+     "Бо з украї́нськими дру́зями я розмовля́ю!",
+     "Parce qu’avec mes amis ukrainiens, je parle !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Я пишу́ дру́зям",
+    "у вели́ких міста́х",
+    "з мої́ми дру́зями"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Écris « J’écris à mes amis. »",
+   "rep": [
+    "Я пишу друзям",
+    "Я пишу моїм друзям",
+    "Я пишу своїм друзям",
+    "Я друзям пишу",
+    "Я моїм друзям пишу",
+    "Я своїм друзям пишу",
+    "Пишу друзям",
+    "Пишу моїм друзям",
+    "Пишу своїм друзям",
+    "Друзям пишу",
+    "Моїм друзям пишу",
+    "Своїм друзям пишу"
+   ],
+   "e": "À qui, au pluriel : дру́зям. Le possessif peut rester sous-entendu."
+  },
+  {
+   "t": "choix",
+   "q": "« Ce film plaît aux enfants. »",
+   "r": [
+    "Ді́тям подо́бається цей фільм.",
+    "Ді́ти подо́бається цей фільм.",
+    "Ді́тьми подо́бається цей фільм.",
+    "Діте́й подо́бається цей фільм."
+   ],
+   "e": "Plaire « à » quelqu’un : ді́тям."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets au bon cas, au pluriel : Я люблю́ гуля́ти у вели́ких ___. (мі́сто)",
+   "rep": [
+    "містах"
+   ],
+   "e": "Où, au pluriel : -ах. L’adjectif a déjà son -х."
+  },
+  {
+   "t": "choix",
+   "q": "Я пишу́ по́другам. À qui écris-tu ?",
+   "r": [
+    "À plusieurs amies",
+    "À une seule amie",
+    "À un seul ami",
+    "Aux amis d’une amie"
+   ],
+   "e": "-ам : pluriel. Une seule amie serait по́друзі."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets au bon cas : Він допомага́є ___. (лю́ди)",
+   "rep": [
+    "людям"
+   ],
+   "e": "On aide « à » quelqu’un : лю́дям."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets au bon cas : Вона́ працю́є з ___. (ді́ти)",
+   "rep": [
+    "дітьми"
+   ],
+   "e": "Avec les enfants : з ді́тьми, sans а."
+  },
+  {
+   "t": "choix",
+   "q": "« Je parle avec mes amis. »",
+   "r": [
+    "Я розмовля́ю з мої́ми дру́зями.",
+    "Я розмовля́ю з мої́м дру́зям.",
+    "Я розмовля́ю з мої́х дру́зів.",
+    "Я розмовля́ю з мої́ми дру́зям."
+   ],
+   "e": "Avec qui : -ми deux fois, sur le possessif et sur le nom."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Я дзвоню́ батька́м.",
+   "r": [
+    "J’appelle mes parents.",
+    "J’appelle mon père.",
+    "J’habite avec mes parents.",
+    "Mes parents m’appellent."
+   ],
+   "e": "Батька́м, à qui : les parents reçoivent l’appel."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Les grandes villes plaisent à mes amis. »",
+   "rep": [
+    "Моїм друзям подобаються великі міста",
+    "Великі міста подобаються моїм друзям",
+    "Моїм друзям великі міста подобаються",
+    "Подобаються моїм друзям великі міста"
+   ],
+   "e": "Les villes plaisent « à » mes amis : мої́м дру́зям."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets l’adjectif au bon cas : Я дзвоню́ ___ дру́зям. (нови́й)",
+   "rep": [
+    "новим"
+   ],
+   "e": "À qui, au pluriel : нови́м дру́зям, deux fois -м."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Я люблю́ говори́ти з людьми́.",
+   "rep": [
+    "Я люблю говорити з людьми"
+   ],
+   "fr": "j’aime parler avec les gens",
+   "e": "Лю́ди, з людьми́ : pas de а, et l’accent passe à la fin."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "друзям",
+   "fr": "aux amis",
+   "e": "Д et у descendent, з a la forme d’un 3, я garde son petit crochet."
+  }
+ ],
+ "date": "2026-05-08",
+ "version": 1
+}

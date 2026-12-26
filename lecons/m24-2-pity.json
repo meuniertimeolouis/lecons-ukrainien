@@ -115,7 +115,7 @@
   },
   {
    "t": "texte",
-   "x": "Пої́хати et приї́хати se conjuguent comme ї́хати : я пої́ду, ти приї́деш ; він пої́хав, вона́ приї́хала. Destination : до + génitif, в ou на + accusatif. Point de départ : з + génitif."
+   "x": "Пої́хати et приї́хати se conjuguent comme ї́хати : я пої́ду, ти приї́деш ; він пої́хав, вона́ приї́хала. Destination : до + génitif, в ou на + accusatif. Point de départ : з + génitif, ou від pour une personne : від ма́ми."
   },
   {
    "t": "mots",
@@ -297,7 +297,7 @@
     "Він пішов",
     "Пішов"
    ],
-   "e": "По- devient пі- devant шов : пішо́в."
+   "e": "По- devient пі- dans tout le verbe піти́ : пішо́в, пішла́, піду́."
   },
   {
    "t": "choix",
@@ -347,6 +347,6 @@
    "e": "И puis й : le petit arc fait la différence."
   }
  ],
- "date": "2026-06-09",
- "version": 1
+ "date": "2026-06-13",
+ "version": 2
 }

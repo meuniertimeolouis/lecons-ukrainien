@@ -10,7 +10,7 @@
   },
   {
    "t": "texte",
-   "x": "Même idée que pour une femme : la fin du nom décide. La plupart prennent -е. Deux groupes y échappent."
+   "x": "Même idée que pour une femme : la fin du nom décide. La plupart prennent -е. Deux groupes y échappent, et un prénom courant, І́гор, qui donne І́горю."
   },
   {
    "t": "arbre",
@@ -109,7 +109,7 @@
   {
    "t": "culture",
    "titre": "Le réflexe",
-   "x": "Demande-toi d’abord : -й ou -ь ? alors -ю. Papa, fils, grand-père, prénom en -к ? alors -у. Sinon, -е."
+   "x": "Demande-toi d’abord : -й ou -ь ? alors -ю. Papa, fils, grand-père, prénom en -к, nom en -ко ou -ик ? alors -у. Sinon, -е."
   },
   {
    "t": "titre",
@@ -252,7 +252,8 @@
    "t": "ordre",
    "q": "Remets dans l’ordre : « Bonjour, monsieur Ivan ! »",
    "rep": [
-    "Добрий день пане Іване"
+    "Добрий день пане Іване",
+    "Пане Іване добрий день"
    ],
    "e": "Les deux mots changent : пан, па́не ; Іва́н, Іва́не."
   },
@@ -305,5 +306,5 @@
    ]
   }
  ],
- "version": 2
+ "version": 3
 }

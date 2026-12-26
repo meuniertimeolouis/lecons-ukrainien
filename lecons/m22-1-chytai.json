@@ -47,6 +47,10 @@
   },
   {
    "t": "texte",
+   "x": "Deux exceptions gardent -и sans accent. Après deux consonnes : запо́внять, запо́вни. Après ви-, si le verbe simple finit en -и : бери́, ви́бери."
+  },
+  {
+   "t": "texte",
    "x": "À part : пи́ти, пий ; дава́ти, дава́й ; ї́сти, їж. Avec -ся, la fin se place avant : диви́ся, диві́ться."
   },
   {
@@ -59,6 +63,10 @@
     [
      "Сіда́й! Сіда́йте!",
      "Assieds-toi ! Asseyez-vous !"
+    ],
+    [
+     "Сиди́!",
+     "Reste assis !"
     ],
     [
      "Пиши́ мені́!",
@@ -200,12 +208,15 @@
    "e": "-и́ devient -і́ть, comme dans скажі́ть."
   },
   {
-   "t": "saisie",
-   "q": "Mets au vouvoiement : сіда́й.",
-   "rep": [
-    "сідайте"
+   "t": "choix",
+   "q": "Olena entre, une chaise est libre. Que lui dis-tu ?",
+   "r": [
+    "Сіда́й!",
+    "Сиди́!",
+    "Іди́!",
+    "Пиши́!"
    ],
-   "e": "Après -й, on ajoute -те."
+   "e": "Сіда́й : assieds-toi. Сиди́ : reste assis, à quelqu’un qui l’est déjà."
   },
   {
    "t": "choix",
@@ -291,6 +302,6 @@
    "e": "З a la forme d’un 3, ч ressemble à un 4 ouvert."
   }
  ],
- "date": "2026-05-29",
- "version": 1
+ "date": "2026-06-02",
+ "version": 2
 }

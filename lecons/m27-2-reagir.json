@@ -79,6 +79,18 @@
     [
      "А що було́ да́лі?",
      "Et après, qu’est-ce qui s’est passé ?"
+    ],
+    [
+     "Яка́ краса́!",
+     "Que c’est beau !"
+    ],
+    [
+     "Де-де?",
+     "Où ça, tu dis ?"
+    ],
+    [
+     "Ду́мав-ду́мав і купи́в.",
+     "J’ai réfléchi, réfléchi, et j’ai acheté."
     ]
    ]
   },
@@ -180,7 +192,9 @@
     "Справді",
     "Серйозно",
     "Правда",
-    "Невже"
+    "Невже",
+    "Дійсно",
+    "Точно"
    ],
    "e": "Спра́вді marque la surprise et fait parler l’autre."
   },
@@ -193,18 +207,22 @@
     "Я за тебе дуже радий",
     "Дуже за тебе радий",
     "Я дуже за тебе радий",
-    "За тебе дуже радий"
+    "За тебе дуже радий",
+    "Я дуже щасливий за тебе",
+    "Дуже щасливий за тебе"
    ],
    "e": "Ра́дий pour un homme. « Pour toi » : за те́бе."
   },
   {
-   "t": "choix",
-   "q": "Olena te dit qu’elle est contente pour toi.",
-   "r": [
-    "Я ра́да за те́бе!",
-    "Я ра́дий за те́бе!",
-    "Мені́ ра́да за те́бе!",
-    "Я ра́да за ти!"
+   "t": "saisie",
+   "q": "Olena est contente pour toi. Écris sa phrase : « Je suis contente pour toi ! »",
+   "rep": [
+    "Я рада за тебе",
+    "Рада за тебе",
+    "Я за тебе рада",
+    "За тебе рада",
+    "Я дуже рада за тебе",
+    "Дуже рада за тебе"
    ],
    "e": "Une femme parle : ра́да. Après за : те́бе."
   },
@@ -260,7 +278,10 @@
     "Як шкода",
     "Шкода",
     "Дуже шкода",
-    "Яка шкода"
+    "Яка шкода",
+    "Який жаль",
+    "Як жаль",
+    "Жаль"
    ],
    "e": "Як devant шкода́ renforce : « comme c’est dommage »."
   },
@@ -273,6 +294,17 @@
     "А що далі було"
    ],
    "e": "Да́лі : ensuite, plus loin. La relance après la réaction."
+  },
+  {
+   "t": "choix",
+   "q": "Tu dis à Olena où tu pars en vacances. Elle répond : Де-де?",
+   "r": [
+    "Elle te fait répéter le lieu.",
+    "Elle est d’accord avec toi.",
+    "Elle te dit où elle est.",
+    "Elle refuse de venir."
+   ],
+   "e": "Le mot doublé marque l’étonnement : « où ça, tu dis ? »"
   },
   {
    "t": "dictee",
@@ -292,6 +324,6 @@
    "e": "Le ш a trois creux, le т trois arrondis en haut."
   }
  ],
- "date": "2026-06-25",
- "version": 1
+ "date": "2026-06-29",
+ "version": 2
 }

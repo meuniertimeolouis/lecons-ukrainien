@@ -183,7 +183,7 @@
   },
   {
    "t": "texte",
-   "x": "Cette dose n’est qu’un exemple de langue. Pour un vrai médicament, suis la notice et ton médecin. Tu entendras aussi пі́сля ї́жі, plus familier."
+   "x": "Cette dose n’est qu’un exemple de langue. Pour un vrai médicament, suis la notice et ton médecin. Tu entendras aussi пі́сля ї́жі, très courant. Mais ї́жа est la nourriture, et їда́ l’action de manger : пі́сля їди́ est plus soigné."
   },
   {
    "t": "manuscrit",
@@ -317,6 +317,6 @@
    "e": "Mot à mot : aide rapide."
   }
  ],
- "date": "2026-05-20",
- "version": 1
+ "date": "2026-05-24",
+ "version": 2
 }

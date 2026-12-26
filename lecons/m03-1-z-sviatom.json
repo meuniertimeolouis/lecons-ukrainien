@@ -10,7 +10,7 @@
   },
   {
    "t": "texte",
-   "x": "Devant le nom de la fête, mets з, « avec ». Le verbe « je te félicite » est sous-entendu. Après ce з, la fête change de fin : -ом au masculin et au neutre, -ою au féminin."
+   "x": "Devant le nom de la fête, mets з, « avec ». Le verbe « je te félicite » est sous-entendu. Après ce з, la fête change de fin : -ом au masculin et au neutre, -ою au féminin. Un masculin en -ь, comme день ou Вели́кдень (Pâques), prend -ем."
   },
   {
    "t": "transfo",
@@ -29,6 +29,11 @@
      "свя́т**о**",
      "Зі свя́т**ом**!",
      "Bonne fête !"
+    ],
+    [
+     "Вели́кд**ень**",
+     "З Вели́кодн**ем**!",
+     "Joyeuses Pâques !"
     ],
     [
      "перемо́г**а**",
@@ -88,7 +93,7 @@
   {
    "t": "culture",
    "titre": "Le réflexe",
-   "x": "З…ом. Pense les deux morceaux ensemble : з devant, -ом derrière."
+   "x": "З…ом. Pense les deux morceaux ensemble : з devant, -ом derrière. Au féminin, з…ою."
   },
   {
    "t": "titre",
@@ -127,7 +132,13 @@
     "З Різдвом",
     "З Різдвом Христовим",
     "Щасливого Різдва",
-    "Веселого Різдва"
+    "Веселого Різдва",
+    "З Різдвом тебе",
+    "З Різдвом вас",
+    "Вітаю з Різдвом",
+    "Вітаю тебе з Різдвом",
+    "Вітаю вас з Різдвом",
+    "Вітаю вас із Різдвом"
    ],
    "e": "Різдво́ devient Різдво́м."
   },
@@ -137,7 +148,12 @@
    "rep": [
     "З Новим роком",
     "Щасливого Нового року",
-    "З Новим роком тебе"
+    "З Новим роком тебе",
+    "З Новим роком вас",
+    "Вітаю з Новим роком",
+    "Вітаю тебе з Новим роком",
+    "Вітаю вас з Новим роком",
+    "Вітаю вас із Новим роком"
    ],
    "e": "Les deux mots changent."
   },
@@ -220,6 +236,17 @@
    "e": "Перемо́га est féminin : -ою."
   },
   {
+   "t": "choix",
+   "q": "« Joyeuses Pâques ! »",
+   "r": [
+    "З Вели́коднем!",
+    "З Вели́кдень!",
+    "З Вели́кодня!",
+    "З Вели́кодом!"
+   ],
+   "e": "Вели́кдень finit comme день : днем, Вели́коднем."
+  },
+  {
    "t": "dictee",
    "q": "Écoute et écris ce que tu entends.",
    "son": "З Нови́м ро́ком!",
@@ -231,7 +258,6 @@
   }
  ],
  "date": "2026-01-17",
- "version": 1,
  "videos": [
   {
    "id": "f6CrkmMPDxc",
@@ -246,5 +272,6 @@
     "De quel instrument joue le petit berger dans la коля́дка d’Оста́п ?"
    ]
   }
- ]
+ ],
+ "version": 2
 }
