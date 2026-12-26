@@ -62,6 +62,28 @@ Object.defineProperty(lecteur, "src", {
 // Une nouvelle version s’affiche aussitôt si l’on est sur l’accueil, sinon à la prochaine ouverture.
 if (navigator.serviceWorker?.controller) navigator.serviceWorker.addEventListener("controllerchange", () => { if (location.hash.length <= 2) location.reload(); }, { once: true });
 navigator.serviceWorker?.register("sw.js").catch((e) => console.warn("hors connexion", e));
+// Au tout premier lancement, les premières voix arrivent avant que sw.js soit actif : on lui fait garder celles qui manquent.
+const voixEtat = document.getElementById("voix-etat");
+async function garderVoix() {
+  if (!navigator.serviceWorker || !window.PAQUETS?.length) return;
+  await navigator.serviceWorker.ready;
+  if (!navigator.serviceWorker.controller) await new Promise((ok) => navigator.serviceWorker.addEventListener("controllerchange", ok, { once: true }));
+  const c = await caches.open("voix-ukrainien");
+  const manquent = async () => { const la = (await c.keys()).map((k) => k.url); return PAQUETS.filter((m) => !la.some((u) => u.includes(`/paquets/${m}.js?`))); };
+  let reste = await manquent();
+  if (!reste.length) return;
+  const suivi = setInterval(async () => { reste = await manquent(); afficher(); }, 1000);
+  const afficher = () => {
+    voixEtat.hidden = !reste.length || onglet() !== "lecons" || location.hash.length > 2;
+    voixEtat.textContent = `Voix gardées pour écouter sans internet : ${PAQUETS.length - reste.length} sur ${PAQUETS.length} paquets. Laisse l’appli ouverte.`;
+  };
+  afficher();
+  await paquetsPrets;
+  for (const m of await manquent()) await fetch(`paquets/${m}.js`).then((r) => r.arrayBuffer()).catch(() => {});
+  clearInterval(suivi); reste = await manquent(); afficher();
+  if (reste.length) voixEtat.textContent = "Des voix manquent encore. Rouvre l’appli avec internet pour finir.";
+}
+garderVoix().catch((e) => console.warn("voix", e));
 navigator.storage?.persist?.().catch(() => {});
 // Sur iPhone l’appli reste ouverte en arrière-plan pendant des jours : on cherche aussi au retour.
 let vuLe = Date.now();

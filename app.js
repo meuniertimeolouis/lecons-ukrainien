@@ -51,7 +51,8 @@ async function chercher() {
       try {
         const l = await prendre(`lecons/${id}.json`);
         if (!valide(l) || l.id !== id) throw new Error("format");
-        const sons = await prendre(`sons/${id}.json`).catch(() => null);
+        // Une leçon sans voix ne serait jamais complétée : si le fichier existe mais ne vient pas, on réessaiera la leçon.
+        const sons = await prendre(`sons/${id}.json`).catch((e) => { if (e.message === "HTTP 404") return null; throw e; });
         if (sons && Object.values(sons).every((x) => typeof x === "string")) await garderSons(id, sons);
         recues[id] = l; n++; ecrire("recues", recues); // tout de suite : fermer l’appli en route ne perd rien
       } catch { ratees++; }
@@ -85,7 +86,14 @@ async function garderSons(id, sons) {
   if (b) await new Promise((ok) => { const t = b.transaction("paquets", "readwrite"); t.objectStore("paquets").put(sons, id); t.oncomplete = t.onerror = t.onabort = ok; });
 }
 // Une leçon livrée avec l’appli dans la même version, ou une plus récente, garde ses propres sons.
-const sonsPrets = base.then((b) => b && new Promise((ok) => {
+const paquetsPrets = (async () => {
+  for (const m of window.PAQUETS ?? []) await new Promise((ok) => {
+    const s = document.createElement("script");
+    s.src = `paquets/${m}.js`; s.onload = s.onerror = ok;
+    document.head.append(s);
+  });
+})();
+const sonsPrets = Promise.all([base, paquetsPrets]).then(([b]) => b && new Promise((ok) => {
   const q = b.transaction("paquets").objectStore("paquets").openCursor();
   q.onsuccess = () => {
     const c = q.result;
