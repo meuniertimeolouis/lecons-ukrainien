@@ -289,5 +289,20 @@
   }
  ],
  "date": "2026-04-26",
- "version": 1
+ "videos": [
+  {
+   "id": "YnWlncQJg8o",
+   "titre": "Perfective and Imperfective: Verb Aspects in Ukrainian",
+   "chaine": "Let's Learn Ukrainian",
+   "duree": "16:21",
+   "langue": "anglais",
+   "regarder": "Va directement de 3:29 à 6:10 (les deux aspects), puis de 9:05 à 14:50 (former un perfectif, et les temps). Le début compare avec l’anglais : tu peux le passer.",
+   "compte_rendu": [
+    "Quels mots clés donne-t-elle pour reconnaître chaque aspect ?",
+    "Quelles sont les trois façons de passer de l’imperfectif au perfectif, et que conseille-t-elle de faire en cas de doute ?",
+    "Quel temps n’existe pas au perfectif, et comment l’explique-t-elle ?"
+   ]
+  }
+ ],
+ "version": 2
 }

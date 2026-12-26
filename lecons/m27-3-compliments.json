@@ -299,5 +299,20 @@
   }
  ],
  "date": "2026-06-30",
- "version": 2
+ "videos": [
+  {
+   "id": "sDy7Tp6oXbk",
+   "titre": "How to compliment in Ukrainian language",
+   "chaine": "Speak Ukrainian",
+   "duree": "07:13",
+   "langue": "anglais",
+   "regarder": "De 1:20 à 6:15, des compliments en ukrainien, traduits en anglais. Elle vouvoie partout : redis chaque phrase avec ти, comme elle le propose à la fin.",
+   "compte_rendu": [
+    "Vers 2:02, un adjectif est fait de deux mots : lesquels, et que dit-il de la personne ?",
+    "Pourquoi un traducteur automatique a-t-il parlé de savon à la place d’un compliment ?",
+    "Choisis deux compliments de la vidéo et écris-les pour ton amie, avec ти."
+   ]
+  }
+ ],
+ "version": 3
 }

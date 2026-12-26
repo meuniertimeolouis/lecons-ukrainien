@@ -313,5 +313,20 @@
   }
  ],
  "date": "2026-04-03",
- "version": 2
+ "videos": [
+  {
+   "id": "Kd_ba7csukc",
+   "titre": "Ukrainian A1 Listening Practice | Podcast Episode 9 — My trip to Kyiv",
+   "chaine": "InnerUkr: Learn Ukrainian",
+   "duree": "03:39",
+   "langue": "ukrainien",
+   "regarder": "Un récit lent, au présent, du niveau de ce contrôle. Écoute une fois sans sous-titres pour suivre le trajet, une seconde pour les détails, puis vérifie avec les sous-titres ukrainiens.",
+   "compte_rendu": [
+    "D’où vient Да́ша, à quel moment de la journée arrive-t-elle, et quel transport prend-elle ensuite ?",
+    "Que fait-elle rue Хреща́тик, et que dit-elle de cet endroit ?",
+    "Où va-t-elle le soir, et qu’y voit-elle de ses propres yeux ?"
+   ]
+  }
+ ],
+ "version": 3
 }
