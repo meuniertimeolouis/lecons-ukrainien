@@ -1,0 +1,281 @@
+{
+ "id": "m14-5-moho-brata",
+ "module": "14. Le génitif",
+ "titre": "Mon frère, ma sœur : мого́ бра́та, моє́ї сестри́",
+ "but": "Mettre au génitif tout le groupe, pas seulement le nom.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "decoupe",
+   "fr": "le téléphone de mon frère",
+   "l": [
+    [
+     "телефо́н",
+     "le téléphone"
+    ],
+    [
+     "мого́",
+     "de mon"
+    ],
+    [
+     "бра́та",
+     "frère"
+    ]
+   ],
+   "son": "Телефо́н мого́ бра́та."
+  },
+  {
+   "t": "texte",
+   "x": "Le possessif et l’adjectif passent au génitif avec le nom. Masculin et neutre finissent en -ого, féminin en -ої (-єї pour моя́, твоя́, ця et та)."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Masculin, neutre",
+    "Féminin"
+   ],
+   "l": [
+    [
+     "мого́, твого́",
+     "моє́ї, твоє́ї"
+    ],
+    [
+     "на́шого, ва́шого",
+     "на́шої, ва́шої"
+    ],
+    [
+     "ї́хнього",
+     "ї́хньої"
+    ],
+    [
+     "цього́, того́",
+     "ціє́ї, тіє́ї"
+    ],
+    [
+     "ново́го, старо́го",
+     "ново́ї, старо́ї"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Його́ et її́, « son, sa », ne changent pas : телефо́н її́ бра́та."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "день наро́дження мого́ бра́та",
+     "l’anniversaire de mon frère"
+    ],
+    [
+     "кімна́та моє́ї сестри́",
+     "la chambre de ma sœur"
+    ],
+    [
+     "для моє́ї по́други",
+     "pour mon amie"
+    ],
+    [
+     "бі́ля на́шого буди́нку",
+     "près de notre immeuble"
+    ],
+    [
+     "ключ на́шого сусі́да",
+     "la clé de notre voisin"
+    ],
+    [
+     "Нема́є гаря́чої води́.",
+     "Il n’y a pas d’eau chaude."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Для моя́ по́други change le nom et oublie моя́. Tous les mots du groupe prennent le génitif : для моє́ї по́други. Г dans -ого se dit h soufflé : мого́, « mo-HO »."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Dis le groupe comme une rime : -ого avec -а ou -у, -ої avec -и ou -і. Мого́ бра́та, моє́ї сестри́."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Хто це на фо́то?",
+     "Qui est-ce sur la photo ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Це син моє́ї сестри́.",
+     "C’est le fils de ma sœur."
+    ],
+    [
+     "Luc",
+     "m",
+     "А чий це соба́ка?",
+     "Et à qui est ce chien ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Це соба́ка на́шого сусі́да.",
+     "C’est le chien de notre voisin."
+    ],
+    [
+     "Luc",
+     "m",
+     "А де ви тут?",
+     "Et où êtes-vous, là ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Бі́ля старо́го па́рку, навпро́ти ново́ї бібліоте́ки.",
+     "Près du vieux parc, en face de la nouvelle bibliothèque."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "для моє́ї по́други",
+    "мого́ бра́та"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Écris « l’anniversaire de mon frère ».",
+   "rep": [
+    "день народження мого брата"
+   ],
+   "e": "Мій devient мого́, брат devient бра́та."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Це кімна́та ___ сестри́ (моя́).",
+   "rep": [
+    "моєї"
+   ],
+   "e": "Féminin : моє́ї."
+  },
+  {
+   "t": "choix",
+   "q": "« un cadeau pour mon amie »",
+   "r": [
+    "подару́нок для моє́ї по́други",
+    "подару́нок для моя́ по́други",
+    "подару́нок для мого́ по́други",
+    "подару́нок для моє́ї по́друга"
+   ],
+   "e": "Les deux mots passent au génitif féminin."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets au génitif : нова́ кни́га.",
+   "rep": [
+    "нової книги"
+   ],
+   "e": "-а devient -ої pour l’adjectif, -и pour le nom."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets au génitif : стари́й парк.",
+   "rep": [
+    "старого парку"
+   ],
+   "e": "-ий devient -ого. Парк est un lieu : -у."
+  },
+  {
+   "t": "choix",
+   "q": "« le téléphone de son frère » (le frère d’Olena)",
+   "r": [
+    "телефо́н її́ бра́та",
+    "телефо́н її́ брат",
+    "телефо́н не́ї бра́та",
+    "телефо́н його́ бра́та"
+   ],
+   "e": "Її́ : à elle, invariable. Не́ї ne sert qu’après une préposition, comme pronom."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Il n’y a pas d’eau chaude. »",
+   "rep": [
+    "Немає гарячої води",
+    "Гарячої води немає",
+    "Води гарячої немає",
+    "Немає води гарячої"
+   ],
+   "e": "Гаря́ча devient гаря́чої."
+  },
+  {
+   "t": "choix",
+   "q": "Quelle série est juste ?",
+   "r": [
+    "без мого́ дру́га, без твоє́ї кни́ги",
+    "без мого́ друг, без твоє́ї кни́ги",
+    "без моє́ї дру́га, без твого́ кни́ги",
+    "без мого́ дру́га, без твоя́ кни́ги"
+   ],
+   "e": "Друг, masculin : -ого. Кни́га, féminin : -єї."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Це ключ на́шого сусі́да.",
+   "r": [
+    "C’est la clé de notre voisin.",
+    "C’est la clé de votre voisin.",
+    "C’est la clé de notre voisine.",
+    "Notre voisin a une clé."
+   ],
+   "e": "На́шого сусі́да : un homme. Pour une femme : на́шої сусі́дки."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « pour ma sœur ».",
+   "rep": [
+    "для моєї сестри"
+   ],
+   "e": "Для + моє́ї сестри́."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "бі́ля на́шого буди́нку",
+   "r": [
+    "біля нашого будинку",
+    "біля вашого будинку",
+    "біля нового будинку",
+    "біля нашого парку"
+   ],
+   "cursif": true,
+   "e": "На́шого : un ш, trois creux sans queue."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Це син моє́ї сестри́.",
+   "rep": [
+    "Це син моєї сестри"
+   ],
+   "fr": "c’est le fils de ma sœur",
+   "e": "Моє́ї : є, puis ї."
+  }
+ ],
+ "date": "2026-04-10",
+ "version": 1
+}

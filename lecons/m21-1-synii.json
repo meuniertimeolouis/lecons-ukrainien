@@ -1,0 +1,309 @@
+{
+ "id": "m21-1-synii",
+ "module": "21. Décrire et comparer",
+ "titre": "Си́ній, си́ня, си́нє : les adjectifs mous",
+ "but": "Accorder les quelques adjectifs en -ій.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "La plupart des adjectifs finissent en -ий. Une petite famille finit en -ій, parce que sa dernière consonne est mouillée. Elle le reste à toutes les formes : -я, -є, -і."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "",
+    "Dur",
+    "Mou"
+   ],
+   "l": [
+    [
+     "masculin",
+     "нови́й",
+     "си́н**ій**"
+    ],
+    [
+     "féminin",
+     "нова́",
+     "си́н**я**"
+    ],
+    [
+     "neutre",
+     "нове́",
+     "си́н**є**"
+    ],
+    [
+     "pluriel",
+     "нові́",
+     "си́н**і**"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Aux autres cas, reprends les fins que tu connais et garde la consonne mouillée : ю à la place de у, ь devant о."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Cas",
+    "Dur",
+    "Mou"
+   ],
+   "l": [
+    [
+     "accusatif féminin",
+     "нову́ су́кню",
+     "си́н**ю** су́кню"
+    ],
+    [
+     "génitif masculin",
+     "без ново́го све́тра",
+     "без си́н**ього** све́тра"
+    ],
+    [
+     "locatif masculin",
+     "у ново́му све́трі",
+     "у си́н**ьому** све́трі"
+    ],
+    [
+     "locatif féminin",
+     "у нові́й су́кні",
+     "у си́н**ій** су́кні"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "си́ній светр",
+     "pull bleu foncé"
+    ],
+    [
+     "си́ня су́кня",
+     "robe bleu foncé"
+    ],
+    [
+     "си́ні джи́нси",
+     "jean bleu"
+    ],
+    [
+     "дома́шнє завда́ння",
+     "devoir (à la maison)"
+    ],
+    [
+     "оста́нній день",
+     "dernier jour"
+    ],
+    [
+     "вечі́рня су́кня",
+     "robe de soirée"
+    ],
+    [
+     "осі́ння ку́ртка",
+     "veste d’automne"
+    ],
+    [
+     "лі́тній ве́чір",
+     "soir d’été"
+    ],
+    [
+     "зимо́ва ша́пка",
+     "bonnet d’hiver"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Си́ний, си́на, си́не n’existent pas. L’erreur inverse guette avec les saisons : лі́тній et осі́нній sont mous, mais зимо́вий (d’hiver) et весня́ний (de printemps) sont durs."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Masculin en -ій ? Pense à моя́, моє́, puis dis си́ня, си́нє. Masculin en -ий ? Pense à нова́, нове́."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Я вчо́ра купи́ла си́ню су́кню.",
+     "J’ai acheté une robe bleue hier."
+    ],
+    [
+     "Oksana",
+     "f",
+     "Га́рна! А це твоя́ осі́ння ку́ртка?",
+     "Elle est belle ! Et ça, c’est ta veste d’automne ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Ні, це ку́ртка сестри́. Моя́ ку́ртка теж си́ня.",
+     "Non, c’est la veste de ma sœur. La mienne aussi est bleue."
+    ],
+    [
+     "Oksana",
+     "f",
+     "А джи́нси теж си́ні?",
+     "Et le jean, il est bleu aussi ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Ні, чо́рні. Вони́ були́ оста́нні в магази́ні!",
+     "Non, noir. C’était le dernier du magasin !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "си́ня су́кня",
+    "дома́шнє завда́ння",
+    "оста́нній день"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Complète : ___ су́кня.",
+   "r": [
+    "Си́ня",
+    "Си́на",
+    "Си́нє",
+    "Си́ній"
+   ],
+   "e": "Су́кня est féminin et си́ній est mou : -я."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « un pull bleu foncé ».",
+   "rep": [
+    "синій светр",
+    "синій светер"
+   ],
+   "e": "Светр est masculin : си́ній, avec -ій."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets си́ній au neutre singulier.",
+   "rep": [
+    "синє"
+   ],
+   "e": "Mou au neutre : -є. Dur, ce serait -е, comme нове́."
+  },
+  {
+   "t": "choix",
+   "q": "« Le dernier jour »",
+   "r": [
+    "оста́нній день",
+    "оста́нний день",
+    "оста́ння день",
+    "оста́ннє день"
+   ],
+   "e": "День est masculin, оста́нній finit en -ій."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec дома́шній, au singulier : ___ завда́ння.",
+   "rep": [
+    "домашнє"
+   ],
+   "e": "Завда́ння est neutre : -є."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : Я купи́ла ___ су́кню.",
+   "r": [
+    "си́ню",
+    "си́ну",
+    "си́ня",
+    "си́нюю"
+   ],
+   "e": "Accusatif féminin : нову́, mais си́ню."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « C’est ma robe bleue. »",
+   "rep": [
+    "Це моя синя сукня"
+   ],
+   "e": "Моя́, puis l’adjectif, puis le nom."
+  },
+  {
+   "t": "choix",
+   "q": "« Un bonnet d’hiver »",
+   "r": [
+    "зимо́ва ша́пка",
+    "зимо́вя ша́пка",
+    "зимо́вє ша́пка",
+    "зимо́вій ша́пка"
+   ],
+   "e": "Зимо́вий est dur : -а au féminin."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec си́ній : Він у ___ све́трі.",
+   "rep": [
+    "синьому",
+    "синім"
+   ],
+   "e": "Locatif masculin : ново́му, си́ньому. Le ь garde le н mouillé."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "оста́нній по́тяг",
+   "r": [
+    "le dernier train",
+    "le premier train",
+    "le train du soir",
+    "le train d’été"
+   ],
+   "e": "Оста́нній : dernier."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "си́ня су́кня",
+   "r": [
+    "синя сукня",
+    "синій светр",
+    "сині джинси",
+    "нова сукня"
+   ],
+   "cursif": true,
+   "e": "Я finit chaque mot : une boucle à gauche."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "осіння",
+   "fr": "d’automne (féminin)",
+   "e": "Deux н de suite, puis я."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Це дома́шнє завда́ння.",
+   "rep": [
+    "Це домашнє завдання"
+   ],
+   "fr": "c’est un devoir à la maison",
+   "e": "Дома́шнє finit par є : le н est mouillé."
+  }
+ ],
+ "date": "2026-05-22",
+ "version": 1
+}

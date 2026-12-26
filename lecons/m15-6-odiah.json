@@ -1,0 +1,288 @@
+{
+ "id": "m15-6-odiah",
+ "module": "15. Manger, boire, acheter",
+ "titre": "Vêtements, tailles, couleurs",
+ "but": "Acheter un vêtement et dire ce qu’on porte.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Le français dit « porter » ou « mettre ». L’ukrainien sépare trois idées."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Idée",
+    "Ukrainien",
+    "Français"
+   ],
+   "l": [
+    [
+     "l’habitude",
+     "Я ношу́ чо́рні соро́чки.",
+     "Je porte des chemises noires."
+    ],
+    [
+     "le geste d’enfiler",
+     "Я одяга́ю ку́ртку і йду на робо́ту.",
+     "Je mets ma veste et je vais au travail."
+    ],
+    [
+     "la tenue du moment",
+     "Вона́ в черво́ній су́кні.",
+     "Elle est en robe rouge."
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Носи́ти : я ношу́, ти но́сиш, він но́сить. Le с devient ш avec я seulement."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "светр",
+     "pull"
+    ],
+    [
+     "соро́чка",
+     "chemise"
+    ],
+    [
+     "су́кня",
+     "robe"
+    ],
+    [
+     "ку́ртка",
+     "veste, blouson"
+    ],
+    [
+     "нові́ штани́",
+     "un pantalon neuf"
+    ],
+    [
+     "нове́ взуття́",
+     "des chaussures neuves"
+    ],
+    [
+     "ро́змір",
+     "taille, pointure"
+    ],
+    [
+     "Яки́й у вас ро́змір?",
+     "Quelle est votre taille ?"
+    ],
+    [
+     "Мо́жна примі́ряти?",
+     "Je peux essayer ?"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Deux mots prennent le nombre inverse du français. Штани́ est toujours au pluriel : нові́ штани́, « un pantalon neuf ». Взуття́ est toujours au singulier neutre : нове́ взуття́, « des chaussures neuves »."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Le geste dure cinq secondes : одяга́ти. L’habitude dure des mois : носи́ти."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "La vendeuse",
+     "f",
+     "До́брий день! Що ви шука́єте?",
+     "Bonjour ! Que cherchez-vous ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "До́брий день! Я шука́ю ку́ртку.",
+     "Bonjour ! Je cherche une veste."
+    ],
+    [
+     "La vendeuse",
+     "f",
+     "Яки́й у вас ро́змір?",
+     "Quelle est votre taille ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "П’ятдеся́тий.",
+     "Cinquante."
+    ],
+    [
+     "La vendeuse",
+     "f",
+     "Є чо́рна й зеле́на.",
+     "Il y en a une noire et une verte."
+    ],
+    [
+     "Luc",
+     "m",
+     "Мені́ подо́бається зеле́на. Мо́жна примі́ряти?",
+     "La verte me plaît. Je peux essayer ?"
+    ],
+    [
+     "La vendeuse",
+     "f",
+     "Так, будь ла́ска.",
+     "Oui, je vous en prie."
+    ],
+    [
+     "Luc",
+     "m",
+     "А скі́льки вона́ ко́штує?",
+     "Et combien coûte-t-elle ?"
+    ],
+    [
+     "La vendeuse",
+     "f",
+     "Дві ти́сячі гри́вень.",
+     "Deux mille hryvnias."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Я ношу́ соро́чки",
+    "Яки́й у вас ро́змір?"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Que veut dire Він но́сить чо́рні штани́ ?",
+   "r": [
+    "Il porte des pantalons noirs.",
+    "Il enfile un pantalon noir.",
+    "Il cherche un pantalon noir.",
+    "Il achète un pantalon noir."
+   ],
+   "e": "Но́сить : l’habitude. Enfiler serait одяга́є."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Я ___ соро́чки. (носи́ти)",
+   "rep": [
+    "ношу"
+   ],
+   "e": "С devient ш avec я."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets au bon cas : Я шука́ю ___ (ку́ртка).",
+   "rep": [
+    "куртку"
+   ],
+   "e": "Complément féminin : -у."
+  },
+  {
+   "t": "choix",
+   "q": "« Un pantalon neuf »",
+   "r": [
+    "нові́ штани́",
+    "нови́й штани́",
+    "нова́ штани́",
+    "нове́ штани́"
+   ],
+   "e": "Штани́ n’existe qu’au pluriel."
+  },
+  {
+   "t": "saisie",
+   "q": "Accorde : ___ взуття́ (нови́й).",
+   "rep": [
+    "нове"
+   ],
+   "e": "Взуття́ est un neutre singulier : -е."
+  },
+  {
+   "t": "choix",
+   "q": "Tu décris la fille en robe rouge, là, devant toi. Complète : Вона́ ___.",
+   "r": [
+    "в черво́ній су́кні",
+    "в черво́на су́кня",
+    "в черво́ну су́кню",
+    "з черво́ної су́кні"
+   ],
+   "e": "La tenue du moment : в + locatif."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Яки́й у вас ро́змір?",
+   "r": [
+    "Quelle est votre taille ?",
+    "Quel est votre prix ?",
+    "Quelle couleur voulez-vous ?",
+    "Quel âge avez-vous ?"
+   ],
+   "e": "Ро́змір : la taille d’un vêtement ou la pointure."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Cette robe me plaît. »",
+   "rep": [
+    "Мені подобається ця сукня",
+    "Ця сукня мені подобається",
+    "Мені ця сукня подобається",
+    "Подобається мені ця сукня"
+   ],
+   "e": "La robe est le sujet : подо́бається, ця су́кня."
+  },
+  {
+   "t": "saisie",
+   "q": "Tu sors, il fait froid. Complète avec « j’enfile » : Я ___ светр і йду на робо́ту.",
+   "rep": [
+    "одягаю",
+    "вдягаю",
+    "удягаю",
+    "надягаю"
+   ],
+   "e": "Le geste : одяга́ти, я одяга́ю."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "светр",
+   "fr": "un pull",
+   "e": "С, в, е, т, р : le т a trois jambages, le р descend."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Я шука́ю бі́лу соро́чку.",
+   "rep": [
+    "Я шукаю білу сорочку"
+   ],
+   "fr": "je cherche une chemise blanche",
+   "e": "Deux fins en -у : l’adjectif et le nom."
+  },
+  {
+   "t": "choix",
+   "q": "Dans la boutique, tu veux enfiler la veste avant d’acheter. Que dis-tu ?",
+   "r": [
+    "Мо́жна примі́ряти?",
+    "Мо́жна раху́нок?",
+    "Яки́й у вас ро́змір?",
+    "Скі́льки ко́штує?"
+   ],
+   "e": "Примі́ряти : essayer un vêtement."
+  }
+ ],
+ "date": "2026-04-19",
+ "version": 1
+}

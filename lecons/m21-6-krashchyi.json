@@ -1,0 +1,326 @@
+{
+ "id": "m21-6-krashchyi",
+ "module": "21. Décrire et comparer",
+ "titre": "Meilleur, pire ; plus grand que",
+ "but": "Comparer deux personnes ou deux choses.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "Quatre irréguliers"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Adjectif",
+    "Plus",
+    "Le plus",
+    "Adverbe"
+   ],
+   "l": [
+    [
+     "до́брий",
+     "кра́щий (meilleur)",
+     "найкра́щий",
+     "кра́ще (mieux)"
+    ],
+    [
+     "пога́ний",
+     "гі́рший (pire)",
+     "найгі́рший",
+     "гі́рше (moins bien)"
+    ],
+    [
+     "вели́кий",
+     "бі́льший (plus grand)",
+     "найбі́льший",
+     "бі́льше (plus)"
+    ],
+    [
+     "мали́й",
+     "ме́нший (plus petit)",
+     "найме́нший",
+     "ме́нше (moins)"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "« Que » : ніж ou за"
+  },
+  {
+   "t": "decoupe",
+   "fr": "Il est plus grand que moi.",
+   "l": [
+    [
+     "Він",
+     "il"
+    ],
+    [
+     "ви́щий,",
+     "plus grand"
+    ],
+    [
+     "ніж",
+     "que"
+    ],
+    [
+     "я",
+     "je"
+    ]
+   ],
+   "son": "Він ви́щий, ніж я."
+  },
+  {
+   "t": "decoupe",
+   "fr": "Il est plus grand que moi.",
+   "l": [
+    [
+     "Він",
+     "il"
+    ],
+    [
+     "ви́щий",
+     "plus grand"
+    ],
+    [
+     "за",
+     "que"
+    ],
+    [
+     "ме́не",
+     "moi"
+    ]
+   ],
+   "son": "Він ви́щий за ме́не."
+  },
+  {
+   "t": "texte",
+   "x": "Après ніж, le mot garde le cas de celui auquel tu le compares. Après за, il passe à l’accusatif. Ви́щий, ніж брат. Ви́щий за бра́та."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "моя́ найкра́ща по́друга",
+     "ma meilleure amie"
+    ],
+    [
+     "Це кра́ще.",
+     "C’est mieux."
+    ],
+    [
+     "Мені́ вже кра́ще.",
+     "Je vais déjà mieux."
+    ],
+    [
+     "Вона́ ста́рша за ме́не.",
+     "Elle est plus âgée que moi."
+    ],
+    [
+     "на рік моло́дший",
+     "plus jeune d’un an"
+    ],
+    [
+     "набага́то бі́льший",
+     "beaucoup plus grand"
+    ],
+    [
+     "Люблю́ чай бі́льше, ніж ка́ву.",
+     "J’aime plus le thé que le café."
+    ],
+    [
+     "Він чита́є шви́дше.",
+     "Il lit plus vite."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Добрі́ший existe, mais veut dire « plus gentil ». « Meilleur » se dit кра́щий. Autre faute : за я. Après за, dis ме́не, те́бе, ньо́го, не́ї."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Ніж : virgule devant, même cas derrière (я). За : pas de virgule, accusatif derrière (ме́не)."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Твій брат ста́рший за те́бе?",
+     "Ton frère est plus âgé que toi ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Так, на три ро́ки. І ви́щий за ме́не.",
+     "Oui, de trois ans. Et plus grand que moi."
+    ],
+    [
+     "Luc",
+     "m",
+     "А сестра́?",
+     "Et ta sœur ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Сестра́ моло́дша, ніж я.",
+     "Ma sœur est plus jeune que moi."
+    ],
+    [
+     "Luc",
+     "m",
+     "А хто кра́ще готу́є?",
+     "Et qui cuisine mieux ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Сестра́! Я готу́ю гі́рше, ніж вона́.",
+     "Ma sœur ! Je cuisine moins bien qu’elle."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "моя́ найкра́ща по́друга",
+    "Він ви́щий за ме́не"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Ce restaurant est meilleur. » Цей рестора́н ___.",
+   "r": [
+    "кра́щий",
+    "добрі́ший",
+    "більш кра́щий",
+    "найкра́щий"
+   ],
+   "e": "До́брий, кра́щий. Добрі́ший : plus gentil. Найкра́щий : le meilleur."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « ma meilleure amie ».",
+   "rep": [
+    "моя найкраща подруга",
+    "моя найліпша подруга"
+   ],
+   "e": "« Ma meilleure » : la meilleure de toutes, donc най-."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Він ви́щий за ___ (я).",
+   "rep": [
+    "мене"
+   ],
+   "e": "За demande l’accusatif : ме́не."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Вона́ ста́рша, ніж ___ (я).",
+   "rep": [
+    "я"
+   ],
+   "e": "Après ніж, « je » garde sa forme de sujet, comme вона́."
+  },
+  {
+   "t": "choix",
+   "q": "« Elle est plus jeune que son frère. »",
+   "r": [
+    "Вона́ моло́дша за бра́та.",
+    "Вона́ моло́дша за брат.",
+    "Вона́ моло́дша, ніж бра́та.",
+    "Вона́ моло́дша за бра́ті."
+   ],
+   "e": "За + accusatif : бра́та. Avec ніж, ce serait ніж брат."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris le comparatif de вели́кий en un mot.",
+   "rep": [
+    "більший"
+   ],
+   "e": "Irrégulier : вели́кий, бі́льший."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris le comparatif de пога́ний en un mot.",
+   "rep": [
+    "гірший"
+   ],
+   "e": "Irrégulier : пога́ний, гі́рший."
+  },
+  {
+   "t": "choix",
+   "q": "Tu étais malade. « Je vais mieux. »",
+   "r": [
+    "Мені́ кра́ще.",
+    "Я кра́щий.",
+    "Мені́ кра́щий.",
+    "Я кра́ще."
+   ],
+   "e": "L’état ressenti : мені́ + adverbe. Я кра́щий voudrait dire « je suis meilleur »."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Mon frère est plus grand que moi. »",
+   "rep": [
+    "Мій брат вищий за мене",
+    "Мій брат за мене вищий"
+   ],
+   "e": "Le comparatif, puis за + accusatif."
+  },
+  {
+   "t": "choix",
+   "q": "« J’aime plus le thé que le café. »",
+   "r": [
+    "Я люблю́ чай бі́льше, ніж ка́ву.",
+    "Я люблю́ чай бі́льше, ніж ка́ва.",
+    "Я люблю́ чай бі́льше за ка́ва.",
+    "Я люблю́ чай бі́льший, ніж ка́ву."
+   ],
+   "e": "On compare deux compléments : чай et ка́ву, tous deux à l’accusatif."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Сього́дні гі́рше, ніж учо́ра.",
+   "r": [
+    "Aujourd’hui, c’est pire qu’hier.",
+    "Aujourd’hui, c’est mieux qu’hier.",
+    "Hier, c’était pire qu’aujourd’hui.",
+    "Aujourd’hui, c’est comme hier."
+   ],
+   "e": "Гі́рше : pire, moins bien."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "менший",
+   "fr": "plus petit",
+   "e": "М a deux pointes, ш trois creux, й son petit arc."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Вона́ чита́є шви́дше.",
+   "rep": [
+    "Вона читає швидше"
+   ],
+   "fr": "elle lit plus vite",
+   "e": "Шви́дко donne шви́дше."
+  }
+ ],
+ "date": "2026-05-27",
+ "version": 1
+}

@@ -1,0 +1,350 @@
+{
+ "id": "m14-1-nemaie",
+ "module": "14. Le génitif",
+ "titre": "Нема́є : il n’y a pas de",
+ "but": "Dire ce qui manque, avec la bonne fin.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "decoupe",
+   "fr": "Je n’ai pas le temps.",
+   "l": [
+    [
+     "У ме́не",
+     "chez moi"
+    ],
+    [
+     "нема́є",
+     "il n’y a pas"
+    ],
+    [
+     "ча́су",
+     "de temps"
+    ]
+   ],
+   "son": "У ме́не нема́є ча́су."
+  },
+  {
+   "t": "texte",
+   "x": "Нема́є est le contraire de є et ne change jamais. Ce qui manque se met au génitif, le cas qui dit « de ». Tu entendras aussi нема́, plus court, avec le même sens."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "вод**а́**",
+     "вод**и́**",
+     "-а : -и"
+    ],
+    [
+     "ку́хн**я**",
+     "ку́хн**і**",
+     "-я : -і"
+    ],
+    [
+     "сіль",
+     "со́л**і**",
+     "féminin en consonne : -і ; le і de сіль devient о"
+    ],
+    [
+     "молок**о́**",
+     "молок**а́**",
+     "-о : -а"
+    ],
+    [
+     "мі́сц**е**",
+     "мі́сц**я**",
+     "-е : le plus souvent -я"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Le masculin a deux fins"
+  },
+  {
+   "t": "texte",
+   "x": "-а (-я) ou -у (-ю) : le sens du mot te guide."
+  },
+  {
+   "t": "arbre",
+   "q": "Que désigne le mot masculin ?",
+   "l": [
+    [
+     "Une personne, un animal",
+     "бра́та, го́стя, кота́",
+     "-а, -я : toujours"
+    ],
+    [
+     "Un objet qu’on tient ou qu’on compte",
+     "квитка́, зо́шита, ключа́",
+     "-а, -я : le plus souvent"
+    ],
+    [
+     "Une matière, un aliment, une idée",
+     "цу́кру, ча́ю, ча́су",
+     "-у, -ю : le plus souvent"
+    ],
+    [
+     "Un bâtiment, un lieu de la ville",
+     "теа́тру, вокза́лу, па́рку",
+     "-у, -ю : le plus souvent"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "У ме́не нема́є ча́су.",
+     "Je n’ai pas le temps."
+    ],
+    [
+     "Нема́є гро́шей.",
+     "Il n’y a pas d’argent."
+    ],
+    [
+     "У ме́не нема́є квитка́.",
+     "Je n’ai pas de billet."
+    ],
+    [
+     "Тут нема́є со́лі.",
+     "Il n’y a pas de sel ici."
+    ],
+    [
+     "Удо́ма нема́є води́.",
+     "Il n’y a pas d’eau à la maison."
+    ],
+    [
+     "Оле́ни нема́є вдо́ма.",
+     "Olena n’est pas chez elle."
+    ],
+    [
+     "Її́ нема́є.",
+     "Elle n’est pas là."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Нема́є ка́ва est une faute : il faut ка́ви. Нема́є цу́кра aussi : le sucre est une matière, donc цу́кру. Deux mots à apprendre à part : хліб donne хлі́ба, et гро́ші, toujours au pluriel, donne гро́шей."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Après нема́є, regarde la dernière lettre. -а ? Dis -и. Consonne masculine ? Demande-toi si tu peux tenir la chose dans la main et la compter : oui, -а ; non, -у."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Бу́деш ка́ву?",
+     "Tu veux du café ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так, дя́кую. А цу́кор є?",
+     "Oui, merci. Il y a du sucre ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Ні, цу́кру нема́є. І молока́ теж нема́є.",
+     "Non, il n’y a pas de sucre. Et pas de lait non plus."
+    ],
+    [
+     "Luc",
+     "m",
+     "Тоді́ я йду в магази́н.",
+     "Alors je vais au magasin."
+    ],
+    [
+     "Olena",
+     "f",
+     "До́бре! Хлі́ба теж нема́є.",
+     "D’accord ! Il n’y a pas de pain non plus."
+    ],
+    [
+     "Luc",
+     "m",
+     "А гро́ші є?",
+     "Et de l’argent, il y en a ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Гро́шей теж нема́є! Жарту́ю! Ось сто гри́вень.",
+     "Pas d’argent non plus ! Je plaisante ! Voilà cent hryvnias."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "нема́є ча́су",
+    "нема́є цу́кру"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Il n’y a pas de sucre. »",
+   "r": [
+    "Нема́є цу́кру.",
+    "Нема́є цу́кор.",
+    "Нема́є цу́кра.",
+    "Не є цу́кру."
+   ],
+   "e": "Le sucre est une matière : -у."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets au génitif : вода́.",
+   "rep": [
+    "води"
+   ],
+   "e": "-а devient -и."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Je n’ai pas le temps. »",
+   "rep": [
+    "У мене немає часу",
+    "В мене немає часу",
+    "У мене часу немає",
+    "В мене часу немає",
+    "Часу у мене немає",
+    "Часу в мене немає",
+    "Немає у мене часу",
+    "Немає в мене часу",
+    "Немає часу",
+    "Часу немає",
+    "У мене нема часу",
+    "В мене нема часу",
+    "У мене часу нема",
+    "В мене часу нема",
+    "Часу у мене нема",
+    "Часу в мене нема",
+    "Нема у мене часу",
+    "Нема в мене часу",
+    "Нема часу",
+    "Часу нема",
+    "Я не маю часу",
+    "Не маю часу"
+   ],
+   "e": "Час est une idée : ча́су."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : У ме́не нема́є ___ (зо́шит).",
+   "r": [
+    "зо́шита",
+    "зо́шиту",
+    "зо́шит",
+    "зо́шити"
+   ],
+   "e": "Un cahier se tient et se compte : -а."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Гро́шей нема́є.",
+   "r": [
+    "Il n’y a pas d’argent.",
+    "Il y a de l’argent.",
+    "Il n’y a pas de temps.",
+    "Il n’y a pas d’invités."
+   ],
+   "e": "Гро́ші, au génitif : гро́шей."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets au génitif : сіль.",
+   "rep": [
+    "солі"
+   ],
+   "e": "Féminin en consonne : -і. Le і du milieu devient о."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Je n’ai pas de billet. »",
+   "rep": [
+    "У мене немає квитка",
+    "У мене квитка немає",
+    "Квитка у мене немає",
+    "Немає у мене квитка"
+   ],
+   "e": "Квито́к perd son о : квитка́."
+  },
+  {
+   "t": "choix",
+   "q": "Quelle série est juste au génitif ?",
+   "r": [
+    "ча́ю, квитка́, бра́та",
+    "ча́я, квитка́, бра́та",
+    "ча́ю, квитку́, бра́та",
+    "ча́ю, квитка́, брат"
+   ],
+   "e": "Matière : -ю. Objet : -а. Personne : -а."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Удо́ма нема́є ___ (молоко́).",
+   "rep": [
+    "молока"
+   ],
+   "e": "Neutre en -о : -а."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Olena n’est pas là. »",
+   "rep": [
+    "Олени немає",
+    "Олени тут немає",
+    "Олени немає тут",
+    "Немає Олени",
+    "Олени нема",
+    "Олени тут нема",
+    "Олени нема тут",
+    "Нема Олени"
+   ],
+   "e": "La personne absente passe au génitif : Оле́ни."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "нема́є цу́кру",
+   "r": [
+    "немає цукру",
+    "немає часу",
+    "немає солі",
+    "немає води"
+   ],
+   "cursif": true,
+   "e": "Ц : deux creux et une queue."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "У ме́не нема́є квитка́.",
+   "rep": [
+    "У мене немає квитка"
+   ],
+   "fr": "je n’ai pas de billet",
+   "e": "À la fin, on entend а : квитка́."
+  }
+ ],
+ "date": "2026-04-06",
+ "version": 1
+}

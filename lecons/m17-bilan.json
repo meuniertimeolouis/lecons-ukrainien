@@ -1,0 +1,394 @@
+{
+ "id": "m17-bilan",
+ "module": "17. À qui : le datif",
+ "titre": "Bilan du module",
+ "but": "Choisir un cadeau, l’offrir, dire ce qu’on ressent.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "Le datif en une fiche"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "",
+    "À qui ?",
+    "Exemple"
+   ],
+   "l": [
+    [
+     "moi, toi",
+     "мені́, тобі́",
+     "Напиши́ мені́!"
+    ],
+    [
+     "lui, elle",
+     "йому́, їй",
+     "Я їй дзвоню́."
+    ],
+    [
+     "nous, vous, eux",
+     "нам, вам, їм",
+     "Він нам допомага́є."
+    ],
+    [
+     "une femme",
+     "мої́й сестрі́, Оле́ні",
+     "Подару́й кві́ти Оле́ні."
+    ],
+    [
+     "un homme",
+     "моє́му бра́тові, Іва́нові",
+     "Подзвони́ Іва́нові."
+    ]
+   ]
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Idée",
+    "Phrase"
+   ],
+   "l": [
+    [
+     "plaire",
+     "Їй подо́баються кві́ти."
+    ],
+    [
+     "âge",
+     "Бра́тові два́дцять ро́ків."
+    ],
+    [
+     "sensation",
+     "Мені́ хо́лодно."
+    ],
+    [
+     "besoin",
+     "Мені́ тре́ба купи́ти подару́нок."
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "кві́ти",
+     "fleurs"
+    ],
+    [
+     "листі́вка",
+     "carte de vœux"
+    ],
+    [
+     "прикра́са",
+     "bijou"
+    ],
+    [
+     "шокола́д",
+     "chocolat"
+    ],
+    [
+     "Що їй подарува́ти?",
+     "Que lui offrir ?"
+    ],
+    [
+     "Подару́й їй кві́ти.",
+     "Offre-lui des fleurs."
+    ],
+    [
+     "Це тобі́!",
+     "C’est pour toi !"
+    ],
+    [
+     "Вона́ бу́де ра́да.",
+     "Elle sera contente."
+    ]
+   ]
+  },
+  {
+   "t": "culture",
+   "titre": "Combien de fleurs ?",
+   "x": "En Ukraine, un bouquet de fête compte le plus souvent un nombre impair de fleurs : trois, cinq, sept. Beaucoup de gens gardent le nombre pair pour les enterrements."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Окса́но, допоможи́ мені́, будь ла́ска! Що подарува́ти Оле́ні?",
+     "Oksana, aide-moi, s’il te plaît ! Que faut-il offrir à Olena ?"
+    ],
+    [
+     "Oksana",
+     "f",
+     "А що їй подо́бається?",
+     "Qu’est-ce qui lui plaît ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Кві́ти. І вона́ лю́бить шокола́д.",
+     "Les fleurs. Et elle aime le chocolat."
+    ],
+    [
+     "Oksana",
+     "f",
+     "Тоді́ подару́й їй кві́ти й шокола́д.",
+     "Alors offre-lui des fleurs et du chocolat."
+    ],
+    [
+     "Luc",
+     "m",
+     "А прикра́су?",
+     "Et un bijou ?"
+    ],
+    [
+     "Oksana",
+     "f",
+     "Мабу́ть, не тре́ба. А листі́вку ти вже написа́в?",
+     "Ce n’est sans doute pas la peine. Et la carte, tu l’as déjà écrite ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так, украї́нською! Мені́ було́ ва́жко, але́ ціка́во.",
+     "Oui, en ukrainien ! C’était difficile, mais intéressant."
+    ],
+    [
+     "Oksana",
+     "f",
+     "Чудо́во! Я впе́внена, що вона́ бу́де ра́да.",
+     "Super ! Je suis sûre qu’elle sera contente."
+    ],
+    [
+     "Luc",
+     "m",
+     "Дя́кую тобі́!",
+     "Merci à toi !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Це тобі́!",
+    "Їй подо́баються кві́ти",
+    "Що подарува́ти Оле́ні?"
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À voix haute"
+  },
+  {
+   "t": "texte",
+   "x": "L’appli ne t’entend pas : fais cette partie seul à voix haute, puis avec ton amie."
+  },
+  {
+   "t": "texte",
+   "x": "Tu prépares trois cadeaux. Dis à qui tu offres chacun, ce qui plaît à cette personne et pourquoi tu en es sûr."
+  },
+  {
+   "t": "texte",
+   "x": "Demande à ton amie si elle a froid, si elle s’ennuie, ce qu’elle doit faire demain. Puis réponds aux mêmes questions."
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Mets le prénom à la bonne forme : Що подарува́ти ___? (Оле́на)",
+   "rep": [
+    "Олені"
+   ],
+   "e": "La personne qui reçoit : -і."
+  },
+  {
+   "t": "choix",
+   "q": "« Ces fleurs plaisent à ma sœur. »",
+   "r": [
+    "Мої́й сестрі́ подо́баються ці кві́ти.",
+    "Моя́ сестра́ подо́баються ці кві́ти.",
+    "Моє́ї сестри́ подо́баються ці кві́ти.",
+    "Мою́ сестру́ подо́баються ці кві́ти."
+   ],
+   "e": "Plaire « à » quelqu’un : мої́й сестрі́."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Я ___ подару́ю кві́ти. (вона́)",
+   "rep": [
+    "їй"
+   ],
+   "e": "À elle : їй. Її́ serait « la »."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « J’ai froid. »",
+   "rep": [
+    "Мені холодно",
+    "Я змерз",
+    "Я змерзла",
+    "Я мерзну"
+   ],
+   "e": "Le froid vient « à moi »."
+  },
+  {
+   "t": "choix",
+   "q": "« Je dois acheter un cadeau. »",
+   "r": [
+    "Мені́ тре́ба купи́ти подару́нок.",
+    "Я тре́ба купи́ти подару́нок.",
+    "Мене́ тре́ба купи́ти подару́нок.",
+    "Мені́ тре́ба куплю́ подару́нок."
+   ],
+   "e": "Datif, тре́ба, infinitif."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Їй ну́дно.",
+   "r": [
+    "Elle s’ennuie.",
+    "Il s’ennuie.",
+    "Elle est triste.",
+    "Elle a peur."
+   ],
+   "e": "Їй : à elle. Ну́дно : l’ennui."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Aide-moi, s’il te plaît. »",
+   "rep": [
+    "Допоможи мені будь ласка",
+    "Будь ласка допоможи мені",
+    "Допоможи будь ласка мені"
+   ],
+   "e": "Aider « à » moi : мені́."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets les deux mots à la bonne forme : Вона́ пи́ше ___. (мій брат)",
+   "rep": [
+    "моєму братові",
+    "моєму брату"
+   ],
+   "e": "Le possessif et le nom changent ensemble."
+  },
+  {
+   "t": "choix",
+   "q": "Olena n’est pas certaine. Elle dit…",
+   "r": [
+    "Я не впе́внена.",
+    "Я не впе́внений.",
+    "Я ні впе́внена.",
+    "Я впе́внена."
+   ],
+   "e": "Une femme : -а. On nie avec не."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec un mot de probabilité : ___, він удо́ма, але́ я не впе́внений.",
+   "rep": [
+    "Мабуть",
+    "Можливо",
+    "Може",
+    "Може бути",
+    "Напевно",
+    "Певно",
+    "Ймовірно",
+    "Імовірно",
+    "Напевне",
+    "Певне"
+   ],
+   "e": "Мабу́ть ou можли́во, suivis d’une virgule."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : ___ два́дцять ро́ків.",
+   "r": [
+    "Андрі́єві",
+    "Андрі́й",
+    "Андрі́я",
+    "Андрі́єм"
+   ],
+   "e": "L’âge est « à » lui : datif."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets le prénom à la bonne forme : Я за́втра подзвоню́ ___. (Іва́н)",
+   "rep": [
+    "Іванові",
+    "Івану"
+   ],
+   "e": "On téléphone « à » quelqu’un."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Не тре́ба дзвони́ти.",
+   "r": [
+    "Ce n’est pas la peine d’appeler.",
+    "Il faut appeler.",
+    "Je ne peux pas appeler.",
+    "Il n’a pas appelé."
+   ],
+   "e": "Не тре́ба : pas besoin."
+  },
+  {
+   "t": "choix",
+   "q": "C’est l’anniversaire d’une amie ukrainienne. Combien de roses choisis-tu ?",
+   "r": [
+    "Cinq",
+    "Quatre",
+    "Six",
+    "Dix"
+   ],
+   "e": "Un nombre impair pour une fête."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "Їй два́дцять ро́ків.",
+   "r": [
+    "Їй двадцять років.",
+    "Йому двадцять років.",
+    "Їм двадцять років.",
+    "Їй тринадцять років."
+   ],
+   "cursif": true,
+   "e": "Їй : ї avec deux points, puis й."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Я подарува́в їй кві́ти.",
+   "rep": [
+    "Я подарував їй квіти"
+   ],
+   "fr": "je lui ai offert des fleurs",
+   "e": "Їй est un mot à part : à elle."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « C’est pour toi ! », en deux mots, en tendant un cadeau.",
+   "rep": [
+    "Це тобі"
+   ],
+   "e": "Тобі́ : à toi."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "листівка",
+   "fr": "carte de vœux",
+   "e": "Л part d’un petit crochet, т a trois arrondis, в monte."
+  }
+ ],
+ "date": "2026-05-03",
+ "version": 1
+}

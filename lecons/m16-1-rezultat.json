@@ -1,0 +1,292 @@
+{
+ "id": "m16-1-rezultat",
+ "module": "16. L’aspect",
+ "titre": "Action en cours ou résultat",
+ "but": "Comprendre pourquoi un verbe français a deux équivalents ukrainiens.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Presque chaque verbe ukrainien a un partenaire. L’**imperfectif** montre l’action pendant qu’elle se déroule, ou son habitude. Le **perfectif** montre l’action arrivée au bout, avec un résultat. Ce choix s’appelle l’aspect."
+  },
+  {
+   "t": "frise",
+   "l": [
+    [
+     "20 h, page 50",
+     "Іва́н чита́є кни́гу.",
+     "Ivan lit : l’action est en cours."
+    ],
+    [
+     "23 h, dernière page",
+     "Іва́н прочита́в кни́гу.",
+     "Ivan a lu le livre : il est fini."
+    ]
+   ]
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "",
+    "Imperfectif",
+    "Perfectif"
+   ],
+   "l": [
+    [
+     "Ce qu’on regarde",
+     "l’activité",
+     "la fin atteinte"
+    ],
+    [
+     "lire",
+     "чита́ти",
+     "прочита́ти"
+    ],
+    [
+     "écrire",
+     "писа́ти",
+     "написа́ти"
+    ],
+    [
+     "faire",
+     "роби́ти",
+     "зроби́ти"
+    ],
+    [
+     "regarder",
+     "диви́тися",
+     "подиви́тися"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "« J’ai lu un livre » ne dit pas si tu l’as fini. L’ukrainien te demande de choisir."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "чита́ти, прочита́ти",
+     "lire ; lire en entier"
+    ],
+    [
+     "писа́ти, написа́ти",
+     "écrire ; avoir écrit, terminer un texte"
+    ],
+    [
+     "роби́ти, зроби́ти",
+     "faire ; avoir fait, terminer"
+    ],
+    [
+     "диви́тися, подиви́тися",
+     "regarder ; regarder en entier (un film)"
+    ],
+    [
+     "Що ти ро́биш?",
+     "Qu’est-ce que tu fais ?"
+    ],
+    [
+     "Я все зроби́в.",
+     "J’ai tout fait. (un homme parle)"
+    ],
+    [
+     "Я ще пишу́ лист.",
+     "Je suis encore en train d’écrire la lettre."
+    ],
+    [
+     "Лист гото́вий.",
+     "La lettre est prête."
+    ],
+    [
+     "впра́ва",
+     "exercice"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "La différence ne tient ni à la politesse ni au style. Я чита́в кни́гу dit à quoi tu étais occupé, sans dire si tu as fini. Я прочита́в кни́гу dit que la dernière page est tournée."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Regarde ce qui reste après l’action. Un livre fini, une lettre prête, un exercice fait : perfectif. Seulement du temps passé : imperfectif."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Лю́ку, що ти ро́биш?",
+     "Luc, qu’est-ce que tu fais ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Дивлю́ся фільм.",
+     "Je regarde un film."
+    ],
+    [
+     "Olena",
+     "f",
+     "А впра́ву ти зроби́в?",
+     "Et l’exercice, tu l’as fait ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так, я все зроби́в.",
+     "Oui, j’ai tout fait."
+    ],
+    [
+     "Olena",
+     "f",
+     "А лист?",
+     "Et la lettre ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Лист ще пишу́.",
+     "La lettre, je suis encore en train de l’écrire."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Я все зроби́в",
+    "Він прочита́в кни́гу"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Quelle phrase dit que le livre est fini ?",
+   "r": [
+    "Він прочита́в кни́гу.",
+    "Він чита́в кни́гу.",
+    "Він чита́є кни́гу.",
+    "Він чита́в кни́гу весь ве́чір."
+   ],
+   "e": "Прочита́ти : aller jusqu’à la dernière page. Чита́ти montre l’activité."
+  },
+  {
+   "t": "saisie",
+   "q": "L’exercice est terminé, tu le rends. Un homme parle. Complète avec роби́ти ou зроби́ти au passé : Ось, я все ___!",
+   "rep": [
+    "зробив"
+   ],
+   "e": "Le résultat est là : зроби́ти, donc зроби́в."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Він написа́в лист.",
+   "r": [
+    "Il a écrit la lettre, elle est prête.",
+    "Il est en train d’écrire la lettre.",
+    "Il écrit souvent des lettres.",
+    "Il a lu la lettre."
+   ],
+   "e": "На-писа́ти : le texte est écrit."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris le partenaire perfectif de писа́ти.",
+   "rep": [
+    "написати"
+   ],
+   "e": "Писа́ти, написа́ти."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris le partenaire imperfectif de подиви́тися.",
+   "rep": [
+    "дивитися",
+    "дивитись"
+   ],
+   "e": "Диви́тися, подиви́тися."
+  },
+  {
+   "t": "choix",
+   "q": "Tu es au milieu d’un film. On te demande Що ти ро́биш?",
+   "r": [
+    "Дивлю́ся фільм.",
+    "Подиви́вся фільм.",
+    "Диви́вся фільм.",
+    "Подивлю́ся фільм."
+   ],
+   "e": "L’action est en cours : présent, donc imperfectif."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « J’ai tout fait. » (un homme parle)",
+   "rep": [
+    "Я все зробив",
+    "Я зробив все",
+    "Все я зробив"
+   ],
+   "e": "Зроби́в : tout est terminé."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Я написа́в лист.",
+   "rep": [
+    "Я написав лист"
+   ],
+   "fr": "j’ai écrit la lettre",
+   "e": "На- au début : la lettre est prête."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "прочитати",
+   "fr": "lire en entier",
+   "e": "Про- + чита́ти."
+  },
+  {
+   "t": "choix",
+   "q": "Quelle paire est fausse ?",
+   "r": [
+    "писа́ти, прочита́ти",
+    "писа́ти, написа́ти",
+    "роби́ти, зроби́ти",
+    "диви́тися, подиви́тися"
+   ],
+   "e": "Прочита́ти va avec чита́ти : une paire garde le même sens de base."
+  },
+  {
+   "t": "choix",
+   "q": "Вона́ роби́ла впра́ву. Que sais-tu ?",
+   "r": [
+    "Elle y a passé du temps, la phrase ne dit pas si elle a fini.",
+    "L’exercice est terminé, elle peut le rendre à son professeur.",
+    "Elle fera l’exercice plus tard.",
+    "Elle n’a pas commencé l’exercice."
+   ],
+   "e": "Роби́ла montre l’activité, sans parler de la fin."
+  },
+  {
+   "t": "saisie",
+   "q": "Tu tends l’enveloppe fermée. Un homme parle. Complète avec писа́ти ou написа́ти au passé : Лист гото́вий, я вже все ___.",
+   "rep": [
+    "написав"
+   ],
+   "e": "La lettre est prête : résultat, donc написа́в."
+  }
+ ],
+ "date": "2026-04-22",
+ "version": 1
+}

@@ -1,0 +1,278 @@
+{
+ "id": "m14-6-ne-bachyv",
+ "module": "14. Le génitif",
+ "titre": "Je n’ai pas vu le film : не ба́чив фі́льму",
+ "but": "Choisir le cas du complément après не.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Quand не nie le verbe, son complément direct passe le plus souvent de l’accusatif au génitif."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "Я ба́чив **фільм**.",
+     "Я не ба́чив **фі́льму**.",
+     "je n’ai pas vu le film"
+    ],
+    [
+     "Я п’ю **ка́ву**.",
+     "Я не п’ю **ка́ви**.",
+     "je ne bois pas de café"
+    ],
+    [
+     "Я ма́ю **час**.",
+     "Я не ма́ю **ча́су**.",
+     "je n’ai pas le temps"
+    ],
+    [
+     "Я зна́ю **Марі́ю**.",
+     "Я не зна́ю **Марі́ї**.",
+     "je ne connais pas Maria"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "À l’oral, tu entendras aussi l’accusatif : Я не ба́чив цей фільм. Il est admis quand on parle d’une chose précise. Le génitif reste le choix sûr, surtout à l’écrit et à l’examen."
+  },
+  {
+   "t": "texte",
+   "x": "Un nom d’homme ou d’animal masculin ne change pas : son accusatif est déjà un génitif. Я ба́чу бра́та, я не ба́чу бра́та."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Я не ма́ю ча́су.",
+     "Je n’ai pas le temps."
+    ],
+    [
+     "Я не п’ю молока́.",
+     "Je ne bois pas de lait."
+    ],
+    [
+     "Я не розумі́ю цього́ сло́ва.",
+     "Je ne comprends pas ce mot."
+    ],
+    [
+     "Я ще не чита́ла ціє́ї кни́ги.",
+     "Je n’ai pas encore lu ce livre. (une femme)"
+    ],
+    [
+     "Ми не зна́ємо адре́си.",
+     "Nous ne connaissons pas l’adresse."
+    ],
+    [
+     "Вона́ нічо́го не зна́є.",
+     "Elle ne sait rien."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Seul le complément direct change. Après une préposition, le cas reste le même : Він не живе́ в Ки́єві. Et не devant un nom, sans verbe, ne change rien : Я не студе́нт."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Не + verbe : demande « je ne… pas quoi ? ». La réponse passe au génitif."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Ти ба́чив цей фільм?",
+     "Tu as vu ce film ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ні, я ще не ба́чив цього́ фі́льму.",
+     "Non, je n’ai pas encore vu ce film."
+    ],
+    [
+     "Olena",
+     "f",
+     "А кни́гу чита́в?",
+     "Et le livre, tu l’as lu ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Кни́ги теж не чита́в. Я не ма́ю ча́су.",
+     "Le livre non plus. Je n’ai pas le temps."
+    ],
+    [
+     "Olena",
+     "f",
+     "Тобі́ потрі́бен відпочи́нок!",
+     "Tu as besoin de repos !"
+    ],
+    [
+     "Luc",
+     "m",
+     "Я не розумі́ю цього́ сло́ва.",
+     "Je ne comprends pas ce mot."
+    ],
+    [
+     "Olena",
+     "f",
+     "Яко́го сло́ва?",
+     "Quel mot ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "«Відпочи́нок»!",
+     "« Repos » !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Я не ма́ю ча́су",
+    "Я не п’ю ка́ви"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Mets à la forme négative, avec le génitif : Я ма́ю час.",
+   "rep": [
+    "Я не маю часу",
+    "Не маю часу"
+   ],
+   "e": "Час devient ча́су."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets à la forme négative, avec le génitif : Я п’ю ка́ву.",
+   "rep": [
+    "Я не п’ю кави",
+    "Не п’ю кави"
+   ],
+   "e": "Ка́ву devient ка́ви."
+  },
+  {
+   "t": "choix",
+   "q": "Complète avec le génitif : Я не ба́чила ___.",
+   "r": [
+    "фі́льму",
+    "фі́льма",
+    "фі́льми",
+    "фі́льмом"
+   ],
+   "e": "Un film n’est pas un objet qu’on tient : -у."
+  },
+  {
+   "t": "choix",
+   "q": "« Il n’habite pas à Kyiv. »",
+   "r": [
+    "Він не живе́ в Ки́єві.",
+    "Він не живе́ в Ки́єва.",
+    "Він не живе́ Ки́єва.",
+    "Він не живе́ в Ки́їв."
+   ],
+   "e": "В + locatif : не n’y change rien."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Je ne comprends pas ce mot. »",
+   "rep": [
+    "Я не розумію цього слова",
+    "Цього слова я не розумію",
+    "Я цього слова не розумію"
+   ],
+   "e": "Це сло́во devient цього́ сло́ва."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Вона́ нічо́го не зна́є.",
+   "r": [
+    "Elle ne sait rien.",
+    "Elle ne connaît personne.",
+    "Elle sait déjà tout.",
+    "Elle ne le connaît pas."
+   ],
+   "e": "Нічо́го : rien. Le verbe garde son не."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets à la forme négative, avec le génitif : Я зна́ю Марі́ю.",
+   "rep": [
+    "Я не знаю Марії",
+    "Не знаю Марії"
+   ],
+   "e": "Марі́ю devient Марі́ї."
+  },
+  {
+   "t": "choix",
+   "q": "« Je ne suis pas étudiant. »",
+   "r": [
+    "Я не студе́нт.",
+    "Я не студе́нта.",
+    "Я нема́є студе́нт.",
+    "Я не студе́нту."
+   ],
+   "e": "Pas de verbe, donc pas de complément : студе́нт ne bouge pas."
+  },
+  {
+   "t": "choix",
+   "q": "Tu ajoutes не devant le verbe. Dans quelle phrase le nom garde-t-il sa forme ?",
+   "r": [
+    "Я ба́чу бра́та.",
+    "Я п’ю во́ду.",
+    "Я ма́ю час.",
+    "Я зна́ю Оле́ну."
+   ],
+   "e": "Бра́та sert déjà d’accusatif et de génitif."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Je ne bois pas de lait. », avec le génitif.",
+   "rep": [
+    "Я не п’ю молока",
+    "Не п’ю молока"
+   ],
+   "e": "Молоко́ devient молока́ : « pas de lait »."
+  },
+  {
+   "t": "choix",
+   "q": "— Ти ба́чив цей фільм? Tu réponds non.",
+   "r": [
+    "Ні, я не ба́чив цього́ фі́льму.",
+    "Ні, я не ба́чив цього́ фільм.",
+    "Ні, я ні ба́чив цього́ фі́льму.",
+    "Не, я не ба́чив цього́ фі́льму."
+   ],
+   "e": "Ні répond, не nie, et tout le groupe passe au génitif."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Ми не зна́ємо адре́си.",
+   "rep": [
+    "Ми не знаємо адреси"
+   ],
+   "fr": "nous ne connaissons pas l’adresse",
+   "e": "Адре́са devient адре́си."
+  }
+ ],
+ "date": "2026-04-11",
+ "version": 1
+}

@@ -1,0 +1,347 @@
+{
+ "id": "m16-bilan",
+ "module": "16. L’aspect",
+ "titre": "Bilan du module",
+ "but": "Raconter un film en choisissant chaque verbe.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La fiche"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "",
+    "Imperfectif",
+    "Perfectif"
+   ],
+   "l": [
+    [
+     "Question",
+     "Que se passait-il ? Combien de temps ?",
+     "Qu’est-ce qui est fait ?"
+    ],
+    [
+     "Hier",
+     "чита́в",
+     "прочита́в"
+    ],
+    [
+     "Maintenant",
+     "чита́ю",
+     "aucune forme"
+    ],
+    [
+     "Demain",
+     "бу́ду чита́ти",
+     "прочита́ю"
+    ],
+    [
+     "Avec не",
+     "не чита́в : pas du tout",
+     "не прочита́в : pas fini"
+    ],
+    [
+     "Mots amis",
+     "щодня́, до́вго, поча́в…",
+     "ра́птом, наре́шті, за годи́ну"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Dans un récit, l’imperfectif plante le décor : чолові́к жив, писа́в. Le perfectif fait avancer l’histoire : забу́в, взяла́, прочита́ла."
+  },
+  {
+   "t": "titre",
+   "x": "Pour raconter un film"
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "кіно́",
+     "cinéma, film (ne change jamais)"
+    ],
+    [
+     "акто́р",
+     "acteur"
+    ],
+    [
+     "кіне́ць",
+     "fin"
+    ],
+    [
+     "одного́ дня",
+     "un jour"
+    ],
+    [
+     "Про що цей фільм?",
+     "De quoi parle ce film ?"
+    ],
+    [
+     "Що було́ по́тім?",
+     "Que s’est-il passé ensuite ?"
+    ],
+    [
+     "А що в кінці́?",
+     "Et à la fin ?"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Що ти роби́ла вчо́ра?",
+     "Qu’est-ce que tu as fait hier ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Подиви́лася га́рний фільм.",
+     "J’ai vu un beau film."
+    ],
+    [
+     "Luc",
+     "m",
+     "Про що він?",
+     "De quoi parle-t-il ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Чолові́к жив у Ки́єві й щодня́ писа́в листи́. Одного́ дня він забу́в лист у кафе́.",
+     "Un homme vivait à Kyiv et écrivait des lettres chaque jour. Un jour, il a oublié une lettre dans un café."
+    ],
+    [
+     "Luc",
+     "m",
+     "І що було́ по́тім?",
+     "Et que s’est-il passé ensuite ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Ді́вчина взяла́ лист, прочита́ла і написа́ла ві́дповідь.",
+     "Une jeune femme a pris la lettre, l’a lue et a écrit une réponse."
+    ],
+    [
+     "Luc",
+     "m",
+     "А що в кінці́?",
+     "Et à la fin ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Не скажу́! Ти ще не диви́вся.",
+     "Je ne le dirai pas ! Tu ne l’as pas encore vu."
+    ],
+    [
+     "Luc",
+     "m",
+     "До́бре, подивлю́ся за́втра.",
+     "D’accord, je le regarderai demain."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Він забу́в лист у кафе́",
+    "Не скажу́!",
+    "Подивлю́ся за́втра"
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À voix haute"
+  },
+  {
+   "t": "texte",
+   "x": "L’appli ne t’entend pas : fais cette partie seul à voix haute, puis avec ton amie."
+  },
+  {
+   "t": "texte",
+   "x": "Raconte un film que tu connais en six phrases. Trois à l’imperfectif pour le décor (où il vivait, ce qu’il faisait chaque jour), trois au perfectif pour l’histoire."
+  },
+  {
+   "t": "texte",
+   "x": "Dis ce que tu as fini hier, ce que tu n’as pas fini, puis promets deux choses pour demain."
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Une habitude passée. Complète avec писа́ти ou написа́ти : Чолові́к щодня́ ___ листи́.",
+   "rep": [
+    "писав"
+   ],
+   "e": "Щодня́ : répétition."
+  },
+  {
+   "t": "choix",
+   "q": "Одного́ дня він ___ лист у кафе́ і пішо́в додо́му.",
+   "r": [
+    "забу́в",
+    "забува́в",
+    "забува́є",
+    "забу́де"
+   ],
+   "e": "Одного́ дня : un fait unique, au passé."
+  },
+  {
+   "t": "saisie",
+   "q": "Fait unique et terminé. Complète avec бра́ти ou взя́ти au passé : Ді́вчина ___ лист і прочита́ла його́.",
+   "rep": [
+    "взяла",
+    "узяла"
+   ],
+   "e": "Elle le prend, puis elle le lit : deux perfectifs."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Вона́ до́вго писа́ла ві́дповідь.",
+   "r": [
+    "Elle a passé longtemps à écrire la réponse.",
+    "Elle a enfin écrit la réponse.",
+    "Elle écrira une longue réponse.",
+    "Elle n’a pas écrit de réponse."
+   ],
+   "e": "До́вго + imperfectif."
+  },
+  {
+   "t": "choix",
+   "q": "Imperfectif, perfectif, puis « je » au futur du perfectif : quelle suite est juste ?",
+   "r": [
+    "бра́ти, взя́ти, візьму́",
+    "бра́ти, взя́ти, беру́",
+    "взя́ти, бра́ти, бу́ду взя́ти",
+    "бра́ти, сказа́ти, скажу́"
+   ],
+   "e": "Imperfectif, perfectif, puis le futur du perfectif. Беру́ est le présent de бра́ти."
+  },
+  {
+   "t": "saisie",
+   "q": "Tu promets. Avec я, complète avec роби́ти ou зроби́ти au futur : Я ___ це за годи́ну, і все бу́де гото́во.",
+   "rep": [
+    "зроблю"
+   ],
+   "e": "Résultat promis : un seul mot."
+  },
+  {
+   "t": "saisie",
+   "q": "Tu décris ta soirée de demain, avec я. Complète avec диви́тися ou подиви́тися, en deux mots : Я весь ве́чір ___ серіа́л.",
+   "rep": [
+    "буду дивитися",
+    "буду дивитись",
+    "дивитимуся",
+    "дивитимусь"
+   ],
+   "e": "Весь ве́чір : бу́ду + imperfectif."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Soudain, elle a tout oublié. »",
+   "rep": [
+    "Раптом вона все забула",
+    "Вона раптом все забула",
+    "Раптом вона забула все",
+    "Вона раптом забула все",
+    "Раптом все вона забула"
+   ],
+   "e": "Ра́птом appelle le perfectif : забу́ла."
+  },
+  {
+   "t": "choix",
+   "q": "Tu es au milieu du film. Olena te demande si tu l’as vu en entier. (un homme parle)",
+   "r": [
+    "Я ще не подиви́вся.",
+    "Я зо́всім не диви́вся.",
+    "Я не бу́ду диви́тися.",
+    "Я вже подиви́вся."
+   ],
+   "e": "Tu as commencé, la fin manque."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Він нічо́го не сказа́в.",
+   "rep": [
+    "Він нічого не сказав"
+   ],
+   "fr": "il n’a rien dit",
+   "e": "Нічо́го, puis не."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris le perfectif de допомага́ти.",
+   "rep": [
+    "допомогти"
+   ],
+   "e": "Допомага́ти, допомогти́, допоможу́."
+  },
+  {
+   "t": "choix",
+   "q": "Вона́ почала́ ___ слова́.",
+   "r": [
+    "вчи́ти",
+    "ви́вчити",
+    "вчить",
+    "вчи́ла"
+   ],
+   "e": "Après поча́ти : infinitif imperfectif."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Не скажу́!",
+   "r": [
+    "Je ne le dirai pas !",
+    "Je n’ai rien dit !",
+    "Ne dis rien !",
+    "Je ne parle pas !"
+   ],
+   "e": "Сказа́ти, скажу́ : un futur."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Demain, je t’aiderai. »",
+   "rep": [
+    "Завтра я тобі допоможу",
+    "Я завтра тобі допоможу",
+    "Я тобі завтра допоможу",
+    "Я тобі допоможу завтра",
+    "Я допоможу тобі завтра",
+    "Завтра я допоможу тобі",
+    "Я завтра допоможу тобі"
+   ],
+   "e": "Допоможу́ : un futur sans бу́ду."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "актор",
+   "fr": "acteur",
+   "e": "Presque comme en français."
+  },
+  {
+   "t": "saisie",
+   "q": "Un homme parle, le livre est fini. Complète avec чита́ти ou прочита́ти au passé : Я до́вго чита́в і наре́шті ___!",
+   "rep": [
+    "прочитав"
+   ],
+   "e": "Чита́в pour la durée, прочита́в pour la fin."
+  }
+ ],
+ "date": "2026-04-28",
+ "version": 1
+}

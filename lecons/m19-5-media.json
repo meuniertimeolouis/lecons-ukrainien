@@ -1,0 +1,294 @@
+{
+ "id": "m19-5-media",
+ "module": "19. Études, travail, loisirs",
+ "titre": "Séries, musique, réseaux",
+ "but": "Parler de ce que tu regardes, écoutes et lis.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Regarder un film, écouter de la musique, lire un message : le complément suit directement le verbe, à l’accusatif. Comme en français, sans préposition."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Verbe",
+    "Complément",
+    "Sens"
+   ],
+   "l": [
+    [
+     "дивлю́ся",
+     "серіа́л, нови́ни",
+     "une série, les informations"
+    ],
+    [
+     "слу́хаю",
+     "му́зику, ра́діо",
+     "de la musique, la radio"
+    ],
+    [
+     "чита́ю",
+     "газе́ту, повідо́млення",
+     "le journal, un message"
+    ],
+    [
+     "пишу́",
+     "повідо́млення",
+     "un message"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Нови́ни est un pluriel : нови́ни ціка́ві. Ра́діо ne change jamais, comme кіно́."
+  },
+  {
+   "t": "texte",
+   "x": "L’endroit où tu trouves tout ça prend в ou у : в інтерне́ті, sur Internet ; у соцмере́жах, sur les réseaux."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "серіа́л",
+     "série"
+    ],
+    [
+     "нови́ни",
+     "informations, nouvelles"
+    ],
+    [
+     "соцмере́жі",
+     "réseaux sociaux"
+    ],
+    [
+     "повідо́млення",
+     "message"
+    ],
+    [
+     "інтерне́т",
+     "Internet"
+    ],
+    [
+     "ра́діо",
+     "radio"
+    ],
+    [
+     "газе́та",
+     "journal"
+    ],
+    [
+     "Що ти ди́вишся?",
+     "Qu’est-ce que tu regardes ?"
+    ],
+    [
+     "Я дивлю́ся нови́ни в інтерне́ті.",
+     "Je regarde les infos sur Internet."
+    ],
+    [
+     "Я напишу́ тобі́ повідо́млення.",
+     "Je t’écrirai un message."
+    ],
+    [
+     "Він сиди́ть у соцмере́жах.",
+     "Il traîne sur les réseaux."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Дивлю́ся на фільм est une faute pour « je regarde un film ». Диви́тися на existe, mais veut dire « poser les yeux sur » : Я дивлю́ся на те́бе, je te regarde."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Ce qui se suit du début à la fin, un film, une série, les infos : rien après диви́тися. Ce que tu fixes, une personne, un objet : на."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Що ти ро́биш?",
+     "Qu’est-ce que tu fais ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Дивлю́ся серіа́л. А ти?",
+     "Je regarde une série. Et toi ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Слу́хаю му́зику і чита́ю нови́ни.",
+     "J’écoute de la musique et je lis les nouvelles."
+    ],
+    [
+     "Luc",
+     "m",
+     "У газе́ті?",
+     "Dans le journal ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Ні, в інтерне́ті! Газе́ту чита́є мій діду́сь.",
+     "Non, sur Internet ! Le journal, c’est mon grand-père qui le lit."
+    ],
+    [
+     "Luc",
+     "m",
+     "І слу́хає ра́діо?",
+     "Et il écoute la radio ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Щодня́! А ще пи́ше мені́ повідо́млення.",
+     "Tous les jours ! Et en plus il m’écrit des messages."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Я дивлю́ся серіа́л",
+    "в інтерне́ті",
+    "Я слу́хаю му́зику"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Je regarde un film. »",
+   "r": [
+    "Я дивлю́ся фільм.",
+    "Я дивлю́ся на фільм.",
+    "Я дивлю́ся на фі́льмі.",
+    "Я дивлю́ся фі́льму."
+   ],
+   "e": "Un film se suit : complément direct, sans на."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Вона́ слу́хає ___. (му́зика)",
+   "rep": [
+    "музику"
+   ],
+   "e": "Accusatif : -а devient -у."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Діду́сь чита́є ___. (газе́та)",
+   "rep": [
+    "газету"
+   ],
+   "e": "Accusatif : -а devient -у."
+  },
+  {
+   "t": "choix",
+   "q": "« Je te regarde. »",
+   "r": [
+    "Я дивлю́ся на те́бе.",
+    "Я дивлю́ся тебе́.",
+    "Я дивлю́ся тобі́.",
+    "Я дивлю́ся на ти."
+   ],
+   "e": "Tu poses les yeux sur quelqu’un : на + accusatif."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Вона́ ди́виться нови́ни.",
+   "r": [
+    "Elle regarde les informations.",
+    "Elle lit les informations.",
+    "Elle écoute les informations.",
+    "Elle regarde une nouvelle série."
+   ],
+   "e": "Нови́ни : les informations. Ди́виться : elle regarde."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Mon grand-père écoute la radio chaque jour. »",
+   "rep": [
+    "Мій дідусь щодня слухає радіо",
+    "Щодня мій дідусь слухає радіо",
+    "Мій дідусь слухає радіо щодня",
+    "Мій дідусь слухає щодня радіо",
+    "Мій дідусь щодня радіо слухає"
+   ],
+   "e": "Ра́діо ne change jamais."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « J’écris un message. »",
+   "rep": [
+    "Я пишу повідомлення",
+    "Пишу повідомлення"
+   ],
+   "e": "Повідо́млення est neutre : même forme à l’accusatif."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Qu’est-ce que tu regardes ? » en tutoyant.",
+   "rep": [
+    "Що ти дивишся",
+    "Що дивишся"
+   ],
+   "e": "Дивлю́ся, ди́вишся. La question est що, sans на."
+  },
+  {
+   "t": "choix",
+   "q": "« sur Internet »",
+   "r": [
+    "в інтерне́ті",
+    "на інтерне́ті",
+    "в інтерне́т",
+    "інтерне́том"
+   ],
+   "e": "Le lieu où tu cherches : в + locatif."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Я чита́ю нови́ни в інтерне́ті.",
+   "rep": [
+    "Я читаю новини в інтернеті"
+   ],
+   "fr": "je lis les nouvelles sur Internet",
+   "e": "Нови́ни est le complément, в інтерне́ті le lieu."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "соцмережі",
+   "fr": "réseaux sociaux",
+   "e": "Ц a une petite queue, ж deux courbes adossées à un trait central."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : Сього́дні нови́ни ___.",
+   "r": [
+    "ціка́ві",
+    "ціка́ва",
+    "ціка́ве",
+    "ціка́вий"
+   ],
+   "e": "Нови́ни est un pluriel : -і."
+  }
+ ],
+ "date": "2026-05-15",
+ "version": 1
+}

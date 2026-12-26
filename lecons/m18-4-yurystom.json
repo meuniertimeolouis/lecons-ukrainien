@@ -1,0 +1,294 @@
+{
+ "id": "m18-4-yurystom",
+ "module": "18. Avec et par : l’instrumental",
+ "titre": "Travailler comme juriste, devenir avocat",
+ "but": "Dire un métier après travailler, être et devenir.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Après « travailler comme » et « devenir », le métier passe à l’instrumental. Après « être » au futur ou au passé aussi, le plus souvent. Au présent, sans verbe, il reste au nominatif."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Phrase",
+    "Métier",
+    "Sens"
+   ],
+   "l": [
+    [
+     "Я юри́ст.",
+     "nominatif",
+     "Je suis juriste."
+    ],
+    [
+     "Я працю́ю юри́стом.",
+     "instrumental",
+     "Je travaille comme juriste."
+    ],
+    [
+     "Я бу́ду юри́стом.",
+     "instrumental",
+     "Je serai juriste."
+    ],
+    [
+     "Я хо́чу ста́ти юри́стом.",
+     "instrumental",
+     "Je veux devenir juriste."
+    ]
+   ]
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "адвока́т",
+     "адвока́т**ом**",
+     "consonne dure : -ом"
+    ],
+    [
+     "лі́кар",
+     "лі́кар**ем**",
+     "métier en -ар : le plus souvent -ем"
+    ],
+    [
+     "ку́хар",
+     "ку́хар**ем**",
+     "comme лі́кар"
+    ],
+    [
+     "продаве́ць",
+     "продавц**е́м**",
+     "-ець : -цем"
+    ],
+    [
+     "вчи́телька",
+     "вчи́тельк**ою**",
+     "-а : -ою"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "L’idée : tu prends un rôle. L’instrumental dit « en qualité de »."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Ким ти працю́єш?",
+     "Que fais-tu dans la vie ?"
+    ],
+    [
+     "Ким ти хо́чеш ста́ти?",
+     "Que veux-tu devenir ?"
+    ],
+    [
+     "Я хо́чу ста́ти адвока́том.",
+     "Je veux devenir avocat."
+    ],
+    [
+     "Моя́ ма́ма працю́є вчи́телькою.",
+     "Ma mère est enseignante."
+    ],
+    [
+     "Мій брат працю́є ку́харем.",
+     "Mon frère est cuisinier."
+    ],
+    [
+     "Він був студе́нтом.",
+     "Il était étudiant."
+    ],
+    [
+     "Вона́ була́ студе́нткою.",
+     "Elle était étudiante."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Я працю́ю юри́ст est une faute, et rien ne traduit « comme » : la fin -ом s’en charge. Attention au з : Я працю́ю з юри́стом veut dire que tu travailles avec un juriste."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Travailler, devenir, sera, était : mets -ом ou -ою. Pas de verbe : ne change rien."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Ivan",
+     "m",
+     "Ким працю́є твоя́ сестра́?",
+     "Que fait ta sœur dans la vie ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Вона́ вчи́телька. А твоя́?",
+     "Elle est enseignante. Et la tienne ?"
+    ],
+    [
+     "Ivan",
+     "m",
+     "Ще студе́нтка. Вона́ хо́че ста́ти лі́каркою.",
+     "Encore étudiante. Elle veut devenir médecin."
+    ],
+    [
+     "Olena",
+     "f",
+     "А ти? Ким ти хо́чеш ста́ти?",
+     "Et toi ? Que veux-tu devenir ?"
+    ],
+    [
+     "Ivan",
+     "m",
+     "Я бу́ду юри́стом. Мій та́то теж юри́ст.",
+     "Je serai juriste. Mon père aussi est juriste."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Ким ти працю́єш?",
+    "Я хо́чу ста́ти юри́стом"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Je travaille comme juriste. »",
+   "r": [
+    "Я працю́ю юри́стом.",
+    "Я працю́ю юри́ст.",
+    "Я працю́ю з юри́стом.",
+    "Я працю́ю юри́сту."
+   ],
+   "e": "Le rôle est à l’instrumental, sans préposition. Avec з, tu travailles avec un juriste."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Він хо́че ста́ти ___ (лі́кар).",
+   "rep": [
+    "лікарем"
+   ],
+   "e": "Ста́ти demande l’instrumental. En -ар : -ем."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Вона́ працю́є ___ (вчи́телька).",
+   "rep": [
+    "вчителькою"
+   ],
+   "e": "-а devient -ою."
+  },
+  {
+   "t": "choix",
+   "q": "« Je suis étudiant. »",
+   "r": [
+    "Я студе́нт.",
+    "Я студе́нтом.",
+    "Я студе́нта.",
+    "Я студе́нту."
+   ],
+   "e": "Au présent, pas de verbe : le nom reste au nominatif."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Ким ти працю́єш?",
+   "r": [
+    "Que fais-tu dans la vie ?",
+    "Avec qui travailles-tu ?",
+    "Où travailles-tu ?",
+    "Quand travailles-tu ?"
+   ],
+   "e": "Ким sans з : en qualité de quoi. З ким : avec qui."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Que veux-tu devenir ? »",
+   "rep": [
+    "Ким ти хочеш стати",
+    "Ти ким хочеш стати",
+    "Ким хочеш ти стати",
+    "Ким ти стати хочеш"
+   ],
+   "e": "Ким ouvre la question, ста́ти reste à l’infinitif."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Je serai avocat. »",
+   "rep": [
+    "Я буду адвокатом",
+    "Я стану адвокатом",
+    "Буду адвокатом",
+    "Стану адвокатом"
+   ],
+   "e": "Бу́ду, puis -ом."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : Він був ___.",
+   "r": [
+    "студе́нтом",
+    "студе́нта",
+    "студе́нту",
+    "студе́нті"
+   ],
+   "e": "Бу́ти au passé : instrumental."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "юри́стом",
+   "r": [
+    "юристом",
+    "юристка",
+    "юрист",
+    "студентом"
+   ],
+   "cursif": true,
+   "e": "Le ю ouvre le mot, un trait relié à un rond, et le м le ferme."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Мій дя́дько працю́є ___ (продаве́ць).",
+   "rep": [
+    "продавцем"
+   ],
+   "e": "-ець devient -цем, comme dans олівце́м."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Elle était étudiante. » Mets le nom à l’instrumental.",
+   "rep": [
+    "Вона була студенткою"
+   ],
+   "e": "Була́, puis студе́нткою."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Я хо́чу ста́ти юри́стом.",
+   "rep": [
+    "Я хочу стати юристом"
+   ],
+   "fr": "je veux devenir juriste",
+   "e": "Le métier finit par -ом."
+  }
+ ],
+ "date": "2026-05-07",
+ "version": 1
+}

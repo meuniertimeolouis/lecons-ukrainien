@@ -1,0 +1,312 @@
+{
+ "id": "m19-3-robota",
+ "module": "19. Études, travail, loisirs",
+ "titre": "Le travail : lieu, horaires, salaire",
+ "but": "Parler de son emploi et de ses horaires.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Un emploi se dit робо́та. На робо́ті : au travail. На робо́ту : vers le travail. Le bureau est un о́фіс : в о́фісі."
+  },
+  {
+   "t": "texte",
+   "x": "« De telle heure à telle heure » se dit з… до…, deux fois avec le génitif. L’heure est un rang, au féminin : -а devient -ої."
+  },
+  {
+   "t": "decoupe",
+   "fr": "Je travaille de neuf heures à six heures.",
+   "l": [
+    [
+     "Я працю́ю",
+     "je travaille"
+    ],
+    [
+     "з дев’я́тої",
+     "de neuf heures"
+    ],
+    [
+     "до шо́стої",
+     "à six heures"
+    ]
+   ],
+   "son": "Я працю́ю з дев’я́тої до шо́стої."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "деся́та",
+     "з деся́т**ої**",
+     "l’heure : -ої"
+    ],
+    [
+     "четве́рта",
+     "до четве́рт**ої**",
+     "l’heure : -ої"
+    ],
+    [
+     "понеді́лок",
+     "з понеді́лк**а**",
+     "le jour, au génitif"
+    ],
+    [
+     "п’я́тниця",
+     "до п’я́тниц**і**",
+     "le jour, au génitif"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "робо́та",
+     "travail, emploi"
+    ],
+    [
+     "о́фіс",
+     "bureau (le lieu)"
+    ],
+    [
+     "нача́льник, нача́льниця",
+     "chef, un homme ; une femme"
+    ],
+    [
+     "коле́га",
+     "collègue, homme ou femme"
+    ],
+    [
+     "зарпла́та",
+     "salaire"
+    ],
+    [
+     "вихідни́й",
+     "jour de repos"
+    ],
+    [
+     "у вихідні́",
+     "le week-end"
+    ],
+    [
+     "відпу́стка",
+     "congé, vacances d’un salarié"
+    ],
+    [
+     "Я у відпу́стці.",
+     "Je suis en congé."
+    ],
+    [
+     "Я шука́ю робо́ту.",
+     "Je cherche un emploi."
+    ],
+    [
+     "З котро́ї до котро́ї?",
+     "De quelle heure à quelle heure ?"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "En français, un seul mot : « travail ». Пра́ця parle le plus souvent de l’effort ou du travail en général : День пра́ці, la fête du Travail. Pour ton emploi, dis робо́та. Autre piège : коле́га finit en -а, mais un homme reste мій коле́га."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Pour un horaire, chante la même fin deux fois : з дев’я́тої до шо́стої. Pour ton emploi, pense au lieu où tu vas le matin : на робо́ту."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Окса́но, де ти працю́єш?",
+     "Oksana, où travailles-tu ?"
+    ],
+    [
+     "Oksana",
+     "f",
+     "В о́фісі, у це́нтрі.",
+     "Dans un bureau, au centre-ville."
+    ],
+    [
+     "Luc",
+     "m",
+     "А з котро́ї до котро́ї?",
+     "Et de quelle heure à quelle heure ?"
+    ],
+    [
+     "Oksana",
+     "f",
+     "З дев’я́тої до шо́стої.",
+     "De neuf heures à six heures."
+    ],
+    [
+     "Luc",
+     "m",
+     "Тобі́ подо́бається?",
+     "Ça te plaît ?"
+    ],
+    [
+     "Oksana",
+     "f",
+     "Так, у ме́не хоро́ші коле́ги.",
+     "Oui, j’ai de bons collègues."
+    ],
+    [
+     "Luc",
+     "m",
+     "А коли́ в те́бе відпу́стка?",
+     "Et tes vacances, c’est quand ?"
+    ],
+    [
+     "Oksana",
+     "f",
+     "У се́рпні. Наре́шті!",
+     "En août. Enfin !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "з дев’я́тої до шо́стої",
+    "Я шука́ю робо́ту",
+    "Я у відпу́стці"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Je cherche un emploi. »",
+   "r": [
+    "Я шука́ю робо́ту.",
+    "Я шука́ю робо́та.",
+    "Я шука́ю пра́ця.",
+    "Я шука́ю на робо́ту."
+   ],
+   "e": "Complément direct : робо́ту, à l’accusatif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Я працю́ю з ___ до п’я́тої. (дев’я́та)",
+   "rep": [
+    "дев’ятої"
+   ],
+   "e": "З + génitif : -ої."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Магази́н працю́є з понеді́лка до ___. (п’я́тниця)",
+   "rep": [
+    "п’ятниці"
+   ],
+   "e": "До + génitif : le -я devient -і."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Вона́ у відпу́стці.",
+   "r": [
+    "Elle est en congé.",
+    "Elle est au bureau.",
+    "Elle cherche un emploi.",
+    "Elle a un bon salaire."
+   ],
+   "e": "Відпу́стка : les vacances d’un salarié."
+  },
+  {
+   "t": "choix",
+   "q": "« Luc est au travail. » Люк ___.",
+   "r": [
+    "на робо́ті",
+    "на робо́ту",
+    "з робо́ти",
+    "на пра́цю"
+   ],
+   "e": "Il y est déjà : на + locatif. На робо́ту dirait qu’il y va, з робо́ти qu’il en revient."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Je travaille de dix heures à quatre heures. »",
+   "rep": [
+    "Я працюю з десятої до четвертої",
+    "З десятої до четвертої я працюю",
+    "Я з десятої до четвертої працюю"
+   ],
+   "e": "З pour le début, до pour la fin, deux fois -ої."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « le salaire ».",
+   "rep": [
+    "зарплата",
+    "заробітна плата",
+    "зарплатня",
+    "платня"
+   ],
+   "e": "Зарпла́та, en un seul mot."
+  },
+  {
+   "t": "choix",
+   "q": "Ton collègue s’appelle Ivan. ___ коле́га Іва́н працю́є в о́фісі.",
+   "r": [
+    "Мій",
+    "Моя́",
+    "Моє́",
+    "Мої́"
+   ],
+   "e": "Malgré le -а, коле́га est masculin quand c’est un homme."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Je travaille dans un bureau. »",
+   "rep": [
+    "Я працюю в офісі",
+    "Я працюю у офісі",
+    "Працюю в офісі",
+    "Працюю у офісі"
+   ],
+   "e": "О́фіс, puis -і : в о́фісі."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "У ме́не за́втра вихідни́й.",
+   "rep": [
+    "У мене завтра вихідний"
+   ],
+   "fr": "demain, j’ai un jour de repos",
+   "e": "Вихідни́й finit par -ий, comme un adjectif."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "начальник",
+   "fr": "chef",
+   "e": "Ч ressemble à un 4 ouvert, ь reste bas."
+  },
+  {
+   "t": "choix",
+   "q": "З котро́ї до котро́ї ти працю́єш?",
+   "r": [
+    "З во́сьмої до четве́ртої.",
+    "О во́сьмій.",
+    "Три дні на ти́ждень.",
+    "З понеді́лка."
+   ],
+   "e": "La question demande le début et la fin : з… до…"
+  }
+ ],
+ "date": "2026-05-13",
+ "version": 1
+}

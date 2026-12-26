@@ -1,0 +1,297 @@
+{
+ "id": "m15-4-stravy",
+ "module": "15. Manger, boire, acheter",
+ "titre": "À table : plats, couverts, cuisson",
+ "but": "Dire comment un plat est cuit et demander ce qui manque.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Cuit à l’eau, frit, cuit au four : ces mots sont des adjectifs. Ils se placent devant le plat et prennent son genre."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "",
+    "Féminin",
+    "Neutre",
+    "Pluriel"
+   ],
+   "l": [
+    [
+     "à l’eau",
+     "варе́н**а** карто́пля",
+     "варе́н**е** м’я́со",
+     "варе́н**і** я́йця"
+    ],
+    [
+     "à la poêle",
+     "сма́жен**а** ри́ба",
+     "сма́жен**е** м’я́со",
+     "сма́жен**і** я́йця"
+    ],
+    [
+     "au four",
+     "пече́н**а** карто́пля",
+     "пече́н**е** я́блуко",
+     "пече́н**і** я́блука"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Au masculin, -ий : сма́жений сир. Une tasse, un verre, une assiette sont des quantités, donc suivies du génitif : ча́шка ча́ю, тарі́лка борщу́."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "тарі́лка",
+     "assiette"
+    ],
+    [
+     "ча́шка",
+     "tasse"
+    ],
+    [
+     "скля́нка",
+     "verre"
+    ],
+    [
+     "ло́жка",
+     "cuillère"
+    ],
+    [
+     "виде́лка",
+     "fourchette"
+    ],
+    [
+     "ніж",
+     "couteau"
+    ],
+    [
+     "суп",
+     "soupe"
+    ],
+    [
+     "сала́т",
+     "salade"
+    ],
+    [
+     "Я їм пече́ну ри́бу.",
+     "Je mange du poisson au four."
+    ],
+    [
+     "Ду́же сма́чно!",
+     "C’est très bon !"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Le dictionnaire donne сма́жений. Ne le pose pas tel quel devant un féminin : сма́жений карто́пля est une faute, il faut сма́жена карто́пля."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Pense d’abord au plat, ensuite à la cuisson. Карто́пля finit en -а ou -я : сма́жена, avec -а."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Ти лю́биш борщ?",
+     "Tu aimes le borchtch ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так! А що ще є?",
+     "Oui ! Et qu’est-ce qu’il y a d’autre ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Є сма́жена карто́пля, пече́на ри́ба й сала́т.",
+     "Il y a des pommes de terre sautées, du poisson au four et une salade."
+    ],
+    [
+     "Luc",
+     "m",
+     "Мені́, будь ла́ска, тарі́лку борщу́.",
+     "Une assiette de borchtch, s’il te plaît."
+    ],
+    [
+     "Olena",
+     "f",
+     "Ось тарі́лка, ло́жка й хліб.",
+     "Voici une assiette, une cuillère et du pain."
+    ],
+    [
+     "Luc",
+     "m",
+     "Дя́кую! А де виде́лка й ніж?",
+     "Merci ! Et où sont la fourchette et le couteau ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "На столі́. Смачно́го!",
+     "Sur la table. Bon appétit !"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ду́же сма́чно!",
+     "C’est très bon !"
+    ]
+   ]
+  },
+  {
+   "t": "culture",
+   "titre": "Le borchtch à l’UNESCO",
+   "x": "Le 1er juillet 2022, l’UNESCO a inscrit la culture de la préparation du borchtch ukrainien sur la liste du patrimoine immatériel qui demande une sauvegarde urgente."
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Сма́жена карто́пля",
+    "Тарі́лка борщу́"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Des pommes de terre sautées »",
+   "r": [
+    "сма́жена карто́пля",
+    "сма́жений карто́пля",
+    "сма́жене карто́пля",
+    "сма́жені карто́пля"
+   ],
+   "e": "Карто́пля est un féminin singulier : -а."
+  },
+  {
+   "t": "saisie",
+   "q": "Accorde : ___ м’я́со (сма́жений).",
+   "rep": [
+    "смажене"
+   ],
+   "e": "М’я́со est neutre : -е."
+  },
+  {
+   "t": "saisie",
+   "q": "Accorde : ___ я́блука (пече́ний).",
+   "rep": [
+    "печені"
+   ],
+   "e": "Я́блука est au pluriel : -і."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "скля́нка води́",
+   "r": [
+    "un verre d’eau",
+    "une bouteille d’eau",
+    "une assiette de soupe",
+    "une tasse de thé"
+   ],
+   "e": "Скля́нка : un verre, sans pied, pour l’eau ou le jus."
+  },
+  {
+   "t": "choix",
+   "q": "On t’apporte une soupe. De quoi as-tu besoin ?",
+   "r": [
+    "ло́жка",
+    "виде́лка",
+    "ніж",
+    "скля́нка"
+   ],
+   "e": "Ло́жка : la cuillère."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « une tasse de thé ».",
+   "rep": [
+    "чашка чаю"
+   ],
+   "e": "Ча́шка est une quantité : чай passe au génitif."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : тарі́лка ___.",
+   "r": [
+    "су́пу",
+    "суп",
+    "су́па",
+    "су́пі"
+   ],
+   "e": "Суп est une matière : génitif en -у."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « J’aime le poisson au four. »",
+   "rep": [
+    "Я люблю печену рибу",
+    "Печену рибу я люблю",
+    "Я печену рибу люблю",
+    "Люблю я печену рибу"
+   ],
+   "e": "Complément féminin : пече́ну ри́бу, deux -у."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : Мені́, будь ла́ска, ___ борщу́.",
+   "r": [
+    "тарі́лку",
+    "тарі́лка",
+    "тарі́лкою",
+    "тарі́лці"
+   ],
+   "e": "Tu commandes l’assiette : accusatif."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "ніж",
+   "r": [
+    "ніж",
+    "ніс",
+    "ніч",
+    "ліс"
+   ],
+   "cursif": true,
+   "e": "Ж : deux courbes adossées à un trait central. Ніс est le nez, ніч la nuit."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "виделка",
+   "fr": "une fourchette",
+   "e": "Д descend, л a une pointe et un crochet de départ."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Ду́же сма́чно!",
+   "rep": [
+    "Дуже смачно"
+   ],
+   "fr": "c’est très bon",
+   "e": "Сма́чно est l’adverbe : il ne s’accorde pas."
+  }
+ ],
+ "date": "2026-04-17",
+ "version": 1
+}

@@ -1,0 +1,296 @@
+{
+ "id": "m16-4-pary",
+ "module": "16. L’aspect",
+ "titre": "Les paires à savoir par cœur",
+ "but": "Connaître huit nouvelles paires et leurs formes.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Le perfectif se fabrique le plus souvent de trois façons. Rien n’annonce laquelle : la paire s’apprend avec le verbe."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "писа́ти",
+     "**на**писа́ти",
+     "un préfixe s’ajoute"
+    ],
+    [
+     "куп**ува́**ти",
+     "куп**и́**ти",
+     "la fin raccourcit"
+    ],
+    [
+     "**говори́**ти",
+     "**сказа́**ти",
+     "le mot change"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "купува́ти, купи́ти",
+     "acheter"
+    ],
+    [
+     "дава́ти, да́ти",
+     "donner"
+    ],
+    [
+     "допомага́ти, допомогти́",
+     "aider"
+    ],
+    [
+     "почина́ти, поча́ти",
+     "commencer"
+    ],
+    [
+     "забува́ти, забу́ти",
+     "oublier"
+    ],
+    [
+     "говори́ти, сказа́ти",
+     "parler, dire ; dire"
+    ],
+    [
+     "бра́ти, взя́ти",
+     "prendre"
+    ],
+    [
+     "вчи́ти, ви́вчити",
+     "apprendre (par cœur)"
+    ]
+   ]
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Perfectif",
+    "Futur : я, ти",
+    "Passé : він, вона́"
+   ],
+   "l": [
+    [
+     "купи́ти",
+     "куплю́, ку́пиш",
+     "купи́в, купи́ла"
+    ],
+    [
+     "да́ти",
+     "дам, даси́",
+     "дав, дала́"
+    ],
+    [
+     "допомогти́",
+     "допоможу́, допомо́жеш",
+     "допомі́г, допомогла́"
+    ],
+    [
+     "поча́ти",
+     "почну́, почне́ш",
+     "поча́в, почала́"
+    ],
+    [
+     "забу́ти",
+     "забу́ду, забу́деш",
+     "забу́в, забу́ла"
+    ],
+    [
+     "сказа́ти",
+     "скажу́, ска́жеш",
+     "сказа́в, сказа́ла"
+    ],
+    [
+     "взя́ти",
+     "візьму́, ві́зьмеш",
+     "взяв, взяла́"
+    ],
+    [
+     "ви́вчити",
+     "ви́вчу, ви́вчиш",
+     "ви́вчив, ви́вчила"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Le préfixe ne se devine pas : **на**писа́ти, **про**чита́ти, **з**роби́ти, **по**диви́тися, **ви́**вчити. Un autre préfixe peut changer le sens : переписа́ти veut dire « réécrire ». Tu entendras aussi каза́ти, « dire », l’autre imperfectif de сказа́ти."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Récite chaque verbe en trois temps : l’imperfectif, le perfectif, puis я. Бра́ти, взя́ти, візьму́. Купува́ти, купи́ти, куплю́."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Ти купи́в хліб?",
+     "Tu as acheté du pain ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Забу́в! Я за́вжди купу́ю, але́ сього́дні забу́в.",
+     "J’ai oublié ! J’en achète toujours, mais aujourd’hui j’ai oublié."
+    ],
+    [
+     "Olena",
+     "f",
+     "Нічо́го, я куплю́.",
+     "Ce n’est rien, j’en achèterai."
+    ],
+    [
+     "Luc",
+     "m",
+     "Я допоможу́. Що взя́ти?",
+     "Je vais t’aider. Qu’est-ce que je prends ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Су́мку. І гро́ші!",
+     "Le sac. Et l’argent !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Я куплю́ хліб",
+    "Я все забу́ла"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Écris le perfectif de купува́ти.",
+   "rep": [
+    "купити"
+   ],
+   "e": "La fin raccourcit : -ува- disparaît."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris le perfectif de говори́ти quand il veut dire « dire ».",
+   "rep": [
+    "сказати"
+   ],
+   "e": "Le mot change entièrement : говори́ти, сказа́ти."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris l’imperfectif de взя́ти.",
+   "rep": [
+    "брати"
+   ],
+   "e": "Бра́ти, взя́ти, візьму́."
+  },
+  {
+   "t": "choix",
+   "q": "Dans quelle liste les trois verbes sont-ils perfectifs ?",
+   "r": [
+    "купи́ти, взя́ти, забу́ти",
+    "купува́ти, взя́ти, забу́ти",
+    "купи́ти, бра́ти, забу́ти",
+    "купи́ти, взя́ти, забува́ти"
+   ],
+   "e": "Купува́ти, бра́ти et забува́ти sont imperfectifs."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Je prendrai » avec взя́ти.",
+   "rep": [
+    "візьму",
+    "я візьму"
+   ],
+   "e": "Le в de взя́ти devient ві- : візьму́."
+  },
+  {
+   "t": "saisie",
+   "q": "Il a aidé, et tout est prêt. Complète avec допомогти́ au passé : Іва́н ___, і все гото́во.",
+   "rep": [
+    "допоміг"
+   ],
+   "e": "Comme міг : pas de -в au masculin."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Я все забу́ла.",
+   "r": [
+    "J’ai tout oublié.",
+    "J’oublie toujours tout.",
+    "Je vais tout oublier.",
+    "J’ai tout appris."
+   ],
+   "e": "Забу́ла : une femme parle, l’oubli est là."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Demain, j’achèterai du pain. »",
+   "rep": [
+    "Завтра я куплю хліб",
+    "Я завтра куплю хліб",
+    "Я куплю хліб завтра",
+    "Я куплю завтра хліб",
+    "Хліб я куплю завтра",
+    "Завтра хліб куплю я"
+   ],
+   "e": "Куплю́ : un futur en un mot."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Я тобі́ допоможу́.",
+   "rep": [
+    "Я тобі допоможу"
+   ],
+   "fr": "je t’aiderai",
+   "e": "Допомогти́, допоможу́ : г devient ж."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "вивчити",
+   "fr": "apprendre (par cœur)",
+   "e": "Ви- + вчи́ти. L’accent passe sur le préfixe."
+  },
+  {
+   "t": "choix",
+   "q": "« Elle parle ukrainien. »",
+   "r": [
+    "Вона́ гово́рить украї́нською.",
+    "Вона́ ска́же украї́нською.",
+    "Вона́ сказа́ла украї́нською.",
+    "Вона́ сказа́ти украї́нською."
+   ],
+   "e": "Parler une langue : говори́ти, jamais сказа́ти, qui veut dire « dire »."
+  },
+  {
+   "t": "saisie",
+   "q": "Conjugue поча́ти avec ти.",
+   "rep": [
+    "почнеш",
+    "ти почнеш"
+   ],
+   "e": "Почну́, почне́ш : le а disparaît."
+  }
+ ],
+ "date": "2026-04-25",
+ "version": 1
+}

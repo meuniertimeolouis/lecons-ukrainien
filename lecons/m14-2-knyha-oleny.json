@@ -1,0 +1,289 @@
+{
+ "id": "m14-2-knyha-oleny",
+ "module": "14. Le génitif",
+ "titre": "Le livre d’Olena : кни́га Оле́ни",
+ "but": "Relier deux noms sans préposition.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "decoupe",
+   "fr": "le livre d’Olena",
+   "l": [
+    [
+     "кни́га",
+     "le livre"
+    ],
+    [
+     "Оле́ни",
+     "d’Olena"
+    ]
+   ],
+   "son": "Кни́га Оле́ни."
+  },
+  {
+   "t": "texte",
+   "x": "Entre deux noms, « de », « du », « de la » ne se traduisent pas. L’ordre est le même qu’en français, et le second nom passe au génitif : sa fin dit « de » à elle seule."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "Оле́н**а**",
+     "кни́га Оле́н**и**",
+     "-а : -и"
+    ],
+    [
+     "О́л**я**",
+     "кни́га О́л**і**",
+     "consonne + я : -і"
+    ],
+    [
+     "Марі́**я**",
+     "кни́га Марі́**ї**",
+     "-ія : -ії"
+    ],
+    [
+     "Іва́н",
+     "кни́га Іва́н**а**",
+     "consonne : -а"
+    ],
+    [
+     "Андрі́**й**",
+     "кни́га Андрі́**я**",
+     "-й : -я"
+    ],
+    [
+     "гість",
+     "кни́га го́ст**я**",
+     "-ь : -я ; і devient о"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "день наро́дження Оле́ни",
+     "l’anniversaire d’Olena"
+    ],
+    [
+     "подару́нок Іва́на",
+     "le cadeau d’Ivan"
+    ],
+    [
+     "гість Андрі́я",
+     "l’invité d’Andriy"
+    ],
+    [
+     "телефо́н бра́та",
+     "le téléphone de mon frère"
+    ],
+    [
+     "центр мі́ста",
+     "le centre-ville"
+    ],
+    [
+     "ка́рта Украї́ни",
+     "la carte de l’Ukraine"
+    ],
+    [
+     "столи́ця Фра́нції",
+     "la capitale de la France"
+    ],
+    [
+     "Чия́ це кни́га?",
+     "À qui est ce livre ?"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Le francophone cherche un mot pour « de » et ajoute від ou з. Кни́га від Оле́ни existe, mais avec un autre sens : un livre qu’Olena t’a offert ou envoyé. Pour dire à qui il est : кни́га Оле́ни."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Tu entends « de » entre deux noms dans ta tête ? Efface-le et change la fin du second."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Чия́ це кни́га?",
+     "À qui est ce livre ?"
+    ],
+    [
+     "Andriy",
+     "m",
+     "Це кни́га Оле́ни.",
+     "C’est le livre d’Olena."
+    ],
+    [
+     "Luc",
+     "m",
+     "А це подару́нок?",
+     "Et ça, c’est un cadeau ?"
+    ],
+    [
+     "Andriy",
+     "m",
+     "Так. За́втра день наро́дження Іва́на.",
+     "Oui. Demain, c’est l’anniversaire d’Ivan."
+    ],
+    [
+     "Luc",
+     "m",
+     "А де бу́де свя́то?",
+     "Et où sera la fête ?"
+    ],
+    [
+     "Andriy",
+     "m",
+     "У це́нтрі мі́ста. Ось адре́са кафе́.",
+     "Au centre-ville. Voilà l’adresse du café."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "кни́га Оле́ни",
+    "центр мі́ста"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Écris « le livre d’Olena ».",
+   "rep": [
+    "книга Олени",
+    "книжка Олени"
+   ],
+   "e": "Оле́на devient Оле́ни, sans préposition."
+  },
+  {
+   "t": "choix",
+   "q": "« l’anniversaire d’Ivan »",
+   "r": [
+    "день наро́дження Іва́на",
+    "день наро́дження від Іва́на",
+    "день наро́дження Іва́н",
+    "день наро́дження з Іва́на"
+   ],
+   "e": "Rien entre les deux noms, et -а à la fin d’Іва́на."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets au génitif : Марі́я.",
+   "rep": [
+    "Марії"
+   ],
+   "e": "-ія devient -ії."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets au génitif : Андрі́й.",
+   "rep": [
+    "Андрія"
+   ],
+   "e": "-й devient -я."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « C’est l’anniversaire d’Olena. »",
+   "rep": [
+    "Це день народження Олени"
+   ],
+   "e": "День наро́дження reste groupé, la personne vient à la fin."
+  },
+  {
+   "t": "choix",
+   "q": "Подару́нок від Іва́на. Que sais-tu du cadeau ?",
+   "r": [
+    "C’est Ivan qui l’offre.",
+    "C’est pour Ivan.",
+    "Ivan l’a acheté pour lui-même.",
+    "Il parle d’Ivan."
+   ],
+   "e": "Від montre de qui vient la chose."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "центр мі́ста",
+   "r": [
+    "le centre-ville",
+    "la carte de la ville",
+    "la ville du centre",
+    "la fête de la ville"
+   ],
+   "e": "Мі́сто, la ville ; мі́ста, de la ville."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « la carte de l’Ukraine ».",
+   "rep": [
+    "карта України",
+    "мапа України"
+   ],
+   "e": "Украї́на devient Украї́ни."
+  },
+  {
+   "t": "choix",
+   "q": "« C’est le téléphone de mon frère. »",
+   "r": [
+    "Це телефо́н бра́та.",
+    "Це телефо́н брат.",
+    "Це телефо́н з бра́та.",
+    "Це телефо́н бра́том."
+   ],
+   "e": "Pas de préposition, et бра́та au génitif."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : Ки́їв — столи́ця ___.",
+   "r": [
+    "Украї́ни",
+    "Украї́на",
+    "Украї́ні",
+    "з Украї́ни"
+   ],
+   "e": "La capitale de l’Ukraine : le génitif seul."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « À qui est ce livre ? »",
+   "rep": [
+    "Чия це книга",
+    "Чия це книжка",
+    "Чия ця книга",
+    "Чия ця книжка",
+    "Це чия книга",
+    "Це чия книжка"
+   ],
+   "e": "Чия́ s’accorde avec кни́га, féminin."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Це день наро́дження Іва́на.",
+   "rep": [
+    "Це день народження Івана"
+   ],
+   "fr": "c’est l’anniversaire d’Ivan",
+   "e": "Deux н à la fin de наро́дження, avant я."
+  }
+ ],
+ "date": "2026-04-07",
+ "version": 1
+}

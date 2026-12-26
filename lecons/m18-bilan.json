@@ -1,0 +1,409 @@
+{
+ "id": "m18-bilan",
+ "module": "18. Avec et par : l’instrumental",
+ "titre": "Bilan du module",
+ "but": "Dire avec qui, avec quoi, comme quoi, et ce qui t’intéresse.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La fiche"
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "брат",
+     "бра́т**ом**",
+     "consonne dure ou -о : -ом"
+    ],
+    [
+     "оліве́ць",
+     "олівц**е́м**",
+     "-ь, -ар, -ж : -ем"
+    ],
+    [
+     "Андрі́й",
+     "Андрі́**єм**",
+     "-й : -єм"
+    ],
+    [
+     "по́друга",
+     "по́друг**ою**",
+     "-а : -ою"
+    ],
+    [
+     "О́ля",
+     "О́л**ею**",
+     "-я : -ею"
+    ],
+    [
+     "істо́рія",
+     "істо́рі**єю**",
+     "-ія : -ією"
+    ],
+    [
+     "дру́зі",
+     "дру́з**ями**",
+     "pluriel : -ами, -ями"
+    ]
+   ]
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "",
+    "Mon",
+    "Nouveau"
+   ],
+   "l": [
+    [
+     "Masculin",
+     "мої́м",
+     "нови́м"
+    ],
+    [
+     "Féminin",
+     "моє́ю",
+     "ново́ю"
+    ],
+    [
+     "Pluriel",
+     "мої́ми",
+     "нови́ми"
+    ]
+   ]
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Quand ?",
+    "Avec quoi devant ?",
+    "Exemple"
+   ],
+   "l": [
+    [
+     "avec quelqu’un",
+     "з, зі, із",
+     "зі мно́ю, з мої́м дру́гом"
+    ],
+    [
+     "outil, langue",
+     "rien",
+     "ру́чкою, украї́нською"
+    ],
+    [
+     "rôle, métier",
+     "rien",
+     "працю́ю юри́стом"
+    ],
+    [
+     "position",
+     "над, під, пе́ред, за, між",
+     "під столо́м"
+    ],
+    [
+     "intérêt, activité",
+     "rien",
+     "ціка́влюся му́зикою"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "З + -ом, -ою : avec. З + -а, -и : de. Et pas de з pour l’outil, la langue, le métier et l’intérêt."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Ми з Оле́ною дру́зі.",
+     "Olena et moi, nous sommes amis."
+    ],
+    [
+     "Ході́мо з на́ми!",
+     "Viens avec nous !"
+    ],
+    [
+     "Чим ти займа́єшся?",
+     "Que fais-tu ?"
+    ],
+    [
+     "Ким ти хо́чеш ста́ти?",
+     "Que veux-tu devenir ?"
+    ],
+    [
+     "Я п’ю чай з лимо́ном.",
+     "Je bois un thé au citron."
+    ],
+    [
+     "Пе́ред теа́тром є кафе́.",
+     "Il y a un café devant le théâtre."
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "З ким ти був у субо́ту?",
+     "Avec qui étais-tu samedi ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "З Іва́ном. Ми гуля́ли в па́рку за теа́тром.",
+     "Avec Ivan. Nous nous sommes promenés dans le parc derrière le théâtre."
+    ],
+    [
+     "Olena",
+     "f",
+     "А чим ти займа́єшся вве́чері?",
+     "Et que fais-tu le soir ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Чита́ю. Я ціка́влюся істо́рією.",
+     "Je lis. Je m’intéresse à l’histoire."
+    ],
+    [
+     "Olena",
+     "f",
+     "Я теж! А ким ти хо́чеш ста́ти?",
+     "Moi aussi ! Et que veux-tu devenir ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Юри́стом. А ти?",
+     "Juriste. Et toi ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Вчи́телькою. Я люблю́ працюва́ти з ді́тьми.",
+     "Enseignante. J’aime travailler avec des enfants."
+    ],
+    [
+     "Luc",
+     "m",
+     "Ти вже до́бре розмовля́єш францу́зькою!",
+     "Tu parles déjà bien français !"
+    ],
+    [
+     "Olena",
+     "f",
+     "А ти украї́нською!",
+     "Et toi ukrainien !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Ми з Оле́ною дру́зі",
+    "Я хо́чу ста́ти юри́стом",
+    "Чим ти займа́єшся?"
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À voix haute"
+  },
+  {
+   "t": "texte",
+   "x": "L’appli ne t’entend pas : fais cette partie seul à voix haute, puis avec ton amie."
+  },
+  {
+   "t": "texte",
+   "x": "Parle une minute de tes loisirs : ce que tu pratiques, avec qui, ce qui t’intéresse, ce que tu veux devenir."
+  },
+  {
+   "t": "texte",
+   "x": "Décris ta chambre : cinq phrases avec над, під, пе́ред, за et між."
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Complète : Я живу́ із ___ (сестра́).",
+   "rep": [
+    "сестрою"
+   ],
+   "e": "Avec quelqu’un, au féminin : -ою."
+  },
+  {
+   "t": "choix",
+   "q": "« Viens avec nous ! »",
+   "r": [
+    "Ході́мо з на́ми!",
+    "Ході́мо з нас!",
+    "Ході́мо на́ми!",
+    "Ході́мо з нам!"
+   ],
+   "e": "Avec quelqu’un : з et l’instrumental на́ми, les deux."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Je parle français. »",
+   "rep": [
+    "Я розмовляю французькою",
+    "Я говорю французькою",
+    "Я розмовляю французькою мовою",
+    "Я говорю французькою мовою",
+    "Розмовляю французькою",
+    "Говорю французькою",
+    "Розмовляю французькою мовою",
+    "Говорю французькою мовою"
+   ],
+   "e": "La langue : instrumental seul."
+  },
+  {
+   "t": "choix",
+   "q": "« Elle est devant le théâtre. »",
+   "r": [
+    "Вона́ пе́ред теа́тром.",
+    "Вона́ пе́ред теа́трі.",
+    "Вона́ за теа́тром.",
+    "Вона́ пе́ред теа́тр."
+   ],
+   "e": "Пе́ред : devant, avec -ом. За : derrière."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Мій брат працю́є ___ (ку́хар).",
+   "rep": [
+    "кухарем"
+   ],
+   "e": "Le rôle, en -ар : -ем."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Olena s’intéresse à l’histoire ukrainienne. »",
+   "rep": [
+    "Олена цікавиться українською історією",
+    "Українською історією цікавиться Олена",
+    "Олена українською історією цікавиться"
+   ],
+   "e": "L’adjectif et le nom sont tous deux à l’instrumental."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Ми з Оле́ною дру́зі.",
+   "r": [
+    "Olena et moi, nous sommes amis.",
+    "Nous sommes les amis d’Olena.",
+    "Olena a beaucoup d’amis.",
+    "Nous sommes chez Olena."
+   ],
+   "e": "Ми з + quelqu’un : cette personne et moi."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Він пи́ше ___ (оліве́ць).",
+   "rep": [
+    "олівцем"
+   ],
+   "e": "L’outil : олівце́м, sans з."
+  },
+  {
+   "t": "choix",
+   "q": "Où manque-t-il un з ?",
+   "r": [
+    "чай ___ лимо́ном",
+    "пишу́ ___ ру́чкою",
+    "ціка́влюся ___ му́зикою",
+    "розмовля́ю ___ украї́нською"
+   ],
+   "e": "Le citron accompagne le thé. L’outil, l’intérêt et la langue se passent de з."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Він гово́рить з ___ (моя́ сестра́).",
+   "rep": [
+    "моєю сестрою"
+   ],
+   "e": "Les deux mots changent : моє́ю сестро́ю."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Я хо́чу ста́ти ___ (адвока́т).",
+   "rep": [
+    "адвокатом"
+   ],
+   "e": "Ста́ти + instrumental."
+  },
+  {
+   "t": "choix",
+   "q": "« sous le lit »",
+   "r": [
+    "під лі́жком",
+    "над лі́жком",
+    "під лі́жку",
+    "під лі́жка"
+   ],
+   "e": "Під : sous, avec -ом."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "ноже́м",
+   "r": [
+    "ножем",
+    "може",
+    "мужем",
+    "ножі"
+   ],
+   "cursif": true,
+   "e": "Н ouvre le mot, м le ferme : le couteau, comme outil."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Чим ти ___? (займа́тися)",
+   "rep": [
+    "займаєшся"
+   ],
+   "e": "Ти займа́єшся : -єш, puis -ся."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « avec mes amis ».",
+   "rep": [
+    "з моїми друзями",
+    "зі своїми друзями",
+    "із моїми друзями"
+   ],
+   "e": "Pluriel : мої́ми дру́зями."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « La lampe est entre le lit et l’armoire. »",
+   "rep": [
+    "Лампа між ліжком і шафою",
+    "Лампа між шафою і ліжком",
+    "Між ліжком і шафою лампа",
+    "Між шафою і ліжком лампа"
+   ],
+   "e": "Між porte sur les deux noms."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Я п’ю чай з лимо́ном.",
+   "rep": [
+    "Я п’ю чай з лимоном"
+   ],
+   "fr": "je bois un thé au citron",
+   "e": "Apostrophe dans п’ю, puis з et -ом."
+  }
+ ],
+ "date": "2026-05-10",
+ "version": 1
+}

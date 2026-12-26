@@ -1,0 +1,274 @@
+{
+ "id": "m14-4-do",
+ "module": "14. Le génitif",
+ "titre": "До : chez quelqu’un, jusqu’à",
+ "but": "Dire chez qui l’on va, et jusqu’où, jusqu’à quand.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "До demande le génitif. Devant une personne, il veut dire « chez », quand on y va. Devant une heure ou un moment, « jusqu’à »."
+  },
+  {
+   "t": "titre",
+   "x": "Chez quelqu’un : trois questions, un seul cas"
+  },
+  {
+   "t": "frise",
+   "l": [
+    [
+     "Куди́?",
+     "Я йду до лі́каря.",
+     "Je vais chez le médecin."
+    ],
+    [
+     "Де?",
+     "Я в лі́каря.",
+     "Je suis chez le médecin."
+    ],
+    [
+     "Зві́дки?",
+     "Я йду від лі́каря.",
+     "Je reviens de chez le médecin."
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Pour un lieu, до marque le point d’arrivée : до вокза́лу, « jusqu’à la gare ». Pour une ville, до Ки́єва et в Ки́їв se disent tous les deux."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Я йду до Оле́ни.",
+     "Je vais chez Olena."
+    ],
+    [
+     "Ти йдеш до ме́не?",
+     "Tu viens chez moi ?"
+    ],
+    [
+     "Я в Оле́ни.",
+     "Je suis chez Olena."
+    ],
+    [
+     "Я працю́ю до ве́чора.",
+     "Je travaille jusqu’au soir."
+    ],
+    [
+     "з понеді́лка до п’я́тниці",
+     "du lundi au vendredi"
+    ],
+    [
+     "Як дійти́ до вокза́лу?",
+     "Comment aller jusqu’à la gare ?"
+    ],
+    [
+     "Що ста́лося?",
+     "Que s’est-il passé ?"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Я йду в лі́каря est une faute : on n’entre pas « dans » une personne. В ou у + personne dit seulement où tu es, sans mouvement : Я в лі́каря."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Une personne ? Pose la question du mouvement. J’y vais : до. J’y suis : у, в. J’en viens : від."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Ти де?",
+     "Tu es où ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Я в лі́каря.",
+     "Je suis chez le médecin."
+    ],
+    [
+     "Olena",
+     "f",
+     "Ой! Що ста́лося?",
+     "Oh ! Que s’est-il passé ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Нічо́го страшно́го. Уве́чері я йду до Іва́на.",
+     "Rien de grave. Ce soir, je vais chez Ivan."
+    ],
+    [
+     "Olena",
+     "f",
+     "А до ме́не?",
+     "Et chez moi ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "До те́бе — за́втра!",
+     "Chez toi, demain !"
+    ],
+    [
+     "Olena",
+     "f",
+     "До́бре. До за́втра!",
+     "D’accord. À demain !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Я йду до Оле́ни",
+    "до ве́чора"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Je vais chez le médecin. »",
+   "r": [
+    "Я йду до лі́каря.",
+    "Я йду в лі́каря.",
+    "Я йду до лі́кар.",
+    "Я йду на лі́каря."
+   ],
+   "e": "Vers une personne : до + génitif."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Je vais chez Olena. » (à pied)",
+   "rep": [
+    "Я йду до Олени",
+    "Йду до Олени",
+    "Іду до Олени",
+    "Я іду до Олени"
+   ],
+   "e": "До, puis Оле́ни."
+  },
+  {
+   "t": "choix",
+   "q": "« Je suis chez Olena. »",
+   "r": [
+    "Я в Оле́ни.",
+    "Я до Оле́ни.",
+    "Я від Оле́ни.",
+    "Я в Оле́ні."
+   ],
+   "e": "Sans mouvement : у ou в + génitif, comme У ме́не є."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Ми йдемо́ до ___ (Андрі́й).",
+   "rep": [
+    "Андрія"
+   ],
+   "e": "-й devient -я."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Я йду від лі́каря.",
+   "r": [
+    "Je reviens de chez le médecin.",
+    "Je vais chez le médecin.",
+    "Je suis chez le médecin.",
+    "J’attends le médecin."
+   ],
+   "e": "Від + personne : on en vient."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Je travaille jusqu’au soir. »",
+   "rep": [
+    "Я працюю до вечора",
+    "До вечора я працюю"
+   ],
+   "e": "Ве́чір devient ве́чора."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « du lundi au vendredi ».",
+   "rep": [
+    "з понеділка до п’ятниці",
+    "від понеділка до п’ятниці",
+    "із понеділка до п’ятниці",
+    "з понеділка по п’ятницю"
+   ],
+   "e": "З pour le début, до pour la fin."
+  },
+  {
+   "t": "choix",
+   "q": "« Il va chez elle. »",
+   "r": [
+    "Він іде́ до не́ї.",
+    "Він іде́ до її́.",
+    "Він іде́ до вона́.",
+    "Він іде́ в не́ї."
+   ],
+   "e": "Mouvement vers une personne : до. Її́ prend un н : не́ї."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « jusqu’à la gare ».",
+   "rep": [
+    "до вокзалу"
+   ],
+   "e": "Вокза́л est un bâtiment : -у."
+  },
+  {
+   "t": "choix",
+   "q": "— Зві́дки ти йдеш? — ___",
+   "r": [
+    "Від бра́та.",
+    "До бра́та.",
+    "У бра́та.",
+    "З бра́та."
+   ],
+   "e": "Зві́дки demande d’où l’on vient. Une personne : від."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "до ве́чора",
+   "r": [
+    "до вечора",
+    "до завтра",
+    "до вівторка",
+    "до вокзалу"
+   ],
+   "cursif": true,
+   "e": "Le ч ressemble à un 4 ouvert."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Я йду до лі́каря.",
+   "rep": [
+    "Я йду до лікаря"
+   ],
+   "fr": "je vais chez le médecin",
+   "e": "Лі́кар devient лі́каря."
+  }
+ ],
+ "date": "2026-04-09",
+ "version": 1
+}

@@ -1,0 +1,301 @@
+{
+ "id": "m15-1-kafe",
+ "module": "15. Manger, boire, acheter",
+ "titre": "Au café : commander",
+ "but": "Commander poliment, avec la bonne fin de mot.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "decoupe",
+   "fr": "Un café, s’il vous plaît.",
+   "l": [
+    [
+     "Мені́,",
+     "à moi"
+    ],
+    [
+     "будь ла́ска,",
+     "s’il vous plaît"
+    ],
+    [
+     "ка́ву",
+     "un café"
+    ]
+   ],
+   "son": "Мені́, будь ла́ска, ка́ву."
+  },
+  {
+   "t": "texte",
+   "x": "Au café, tu ne dis pas « je veux ». Tu dis « à moi, s’il vous plaît », puis ce que tu commandes. Le verbe « donnez » est sous-entendu : le plat est donc son complément, à l’accusatif."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "ка́в**а**",
+     "ка́в**у**",
+     "féminin : -а devient -у"
+    ],
+    [
+     "ка́ш**а**",
+     "ка́ш**у**",
+     "féminin : -а devient -у"
+    ],
+    [
+     "вод**а́**",
+     "во́д**у**",
+     "l’accent recule"
+    ],
+    [
+     "борщ",
+     "борщ",
+     "masculin : rien ne change"
+    ],
+    [
+     "варе́ники",
+     "варе́ники",
+     "des choses au pluriel : rien ne change"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Мені́, будь ла́ска, ка́ву.",
+     "Un café, s’il vous plaît."
+    ],
+    [
+     "А мені́ чай.",
+     "Et pour moi, un thé."
+    ],
+    [
+     "сік",
+     "jus"
+    ],
+    [
+     "пи́во",
+     "bière"
+    ],
+    [
+     "вино́",
+     "vin"
+    ],
+    [
+     "ка́ша",
+     "bouillie, plat de céréales"
+    ],
+    [
+     "Що бу́дете замовля́ти?",
+     "Que voulez-vous commander ?"
+    ],
+    [
+     "Тут чи з собо́ю?",
+     "Sur place ou à emporter ?"
+    ],
+    [
+     "Це все.",
+     "C’est tout."
+    ],
+    [
+     "Раху́нок, будь ла́ска.",
+     "L’addition, s’il vous plaît."
+    ],
+    [
+     "Смачно́го!",
+     "Bon appétit !"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Я хо́чу ка́ву est correct, mais sec : à un serveur, on l’entend comme une exigence. Garde хо́чу pour tes amis. Et Мені́, будь ла́ска, ка́ва est une faute : il faut ка́ву."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Dis Мені́, будь ла́ска, puis regarde ton plat. Un féminin en -а ou -я ? Il prend -у ou -ю. Le reste ne change pas."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "La serveuse",
+     "f",
+     "До́брий день! Що бу́дете замовля́ти?",
+     "Bonjour ! Que voulez-vous commander ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Мені́, будь ла́ска, варе́ники й чай.",
+     "Des varenyky et un thé, s’il vous plaît."
+    ],
+    [
+     "Luc",
+     "m",
+     "А мені́ борщ і во́ду.",
+     "Et pour moi, un borchtch et de l’eau."
+    ],
+    [
+     "La serveuse",
+     "f",
+     "З га́зом чи без га́зу?",
+     "Gazeuse ou plate ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Без га́зу, будь ла́ска. Це все.",
+     "Plate, s’il vous plaît. C’est tout."
+    ],
+    [
+     "La serveuse",
+     "f",
+     "До́бре. Смачно́го!",
+     "Très bien. Bon appétit !"
+    ],
+    [
+     "Luc",
+     "m",
+     "Раху́нок, будь ла́ска.",
+     "L’addition, s’il vous plaît. (à la fin du repas)"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Мені́, будь ла́ска, ка́ву",
+    "Раху́нок, будь ла́ска"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Tu commandes un café à une serveuse. La phrase juste et polie ?",
+   "r": [
+    "Мені́, будь ла́ска, ка́ву.",
+    "Я хо́чу ка́ву!",
+    "Мені́, будь ла́ска, ка́ва.",
+    "Я, будь ла́ска, ка́ва."
+   ],
+   "e": "Мені́ au début, ка́ву à l’accusatif. Я хо́чу serait trop sec."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : Мені́, будь ла́ска, ___. (вода́)",
+   "r": [
+    "во́ду",
+    "вода́",
+    "воді́"
+   ],
+   "e": "-а devient -у, et l’accent recule sur о."
+  },
+  {
+   "t": "saisie",
+   "q": "Au serveur : « Un jus, s’il vous plaît. » Commence par « Мені́ ».",
+   "rep": [
+    "Мені будь ласка сік",
+    "Мені сік будь ласка"
+   ],
+   "e": "Сік est masculin : il ne change pas."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Тут чи з собо́ю?",
+   "r": [
+    "Sur place ou à emporter ?",
+    "Avec ou sans sucre ?",
+    "Ici ou là-bas ?",
+    "Seul ou avec un ami ?"
+   ],
+   "e": "Тут : ici. З собо́ю : avec soi, donc à emporter."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets à l’accusatif : Мені́, будь ла́ска, ___ (ка́ша).",
+   "rep": [
+    "кашу"
+   ],
+   "e": "Ка́ша devient ка́шу, comme ка́ва devient ка́ву."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Раху́нок, будь ла́ска.",
+   "r": [
+    "L’addition, s’il vous plaît.",
+    "Le menu, s’il vous plaît.",
+    "Un verre, s’il vous plaît.",
+    "C’est tout, merci."
+   ],
+   "e": "Раху́нок : la note du restaurant."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Et pour moi, un borchtch et un jus. »",
+   "rep": [
+    "А мені борщ і сік",
+    "А мені сік і борщ"
+   ],
+   "e": "А relie ta commande à celle d’avant."
+  },
+  {
+   "t": "choix",
+   "q": "Ton amie commande : « Мені́ чай. » Tu enchaînes : « Et pour moi, un café. »",
+   "r": [
+    "А мені́ ка́ву.",
+    "А я ка́ва.",
+    "А мені́ ка́ва.",
+    "А ме́не ка́ву."
+   ],
+   "e": "« À moi » : мені́. Ce que tu commandes : ка́ву."
+  },
+  {
+   "t": "saisie",
+   "q": "On apporte les plats. Écris « Bon appétit ! »",
+   "rep": [
+    "Смачного"
+   ],
+   "e": "On sous-entend « je te souhaite », d’où la fin -ого."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "рахунок",
+   "fr": "l’addition",
+   "e": "Р descend, х est une croix, к ferme le mot."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Ні, дя́кую, це все.",
+   "rep": [
+    "Ні дякую це все"
+   ],
+   "fr": "non merci, c’est tout",
+   "e": "Все : tout."
+  },
+  {
+   "t": "saisie",
+   "q": "Au serveur : « Un café, s’il vous plaît. » Commence par « Мені́ ».",
+   "rep": [
+    "Мені будь ласка каву",
+    "Мені каву будь ласка"
+   ],
+   "e": "Ка́ву, avec -у."
+  }
+ ],
+ "date": "2026-04-14",
+ "version": 1
+}

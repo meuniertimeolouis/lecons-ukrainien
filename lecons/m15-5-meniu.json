@@ -1,0 +1,279 @@
+{
+ "id": "m15-5-meniu",
+ "module": "15. Manger, boire, acheter",
+ "titre": "Lire un menu, suivre une recette",
+ "but": "Savoir ce qu’il y a dans le plat, et ce qu’il n’y a pas.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Repère deux petits mots : з, « avec », et без, « sans ». Chacun donne sa fin au nom qui suit. Retiens les paires toutes faites."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Avec",
+    "Sans"
+   ],
+   "l": [
+    [
+     "ка́ва з молок**о́м**",
+     "ка́ва без молок**а́**"
+    ],
+    [
+     "чай із лимо́н**ом**",
+     "чай без цу́кр**у**"
+    ],
+    [
+     "варе́ники з карто́пл**ею**",
+     "варе́ники без цибу́л**і**"
+    ],
+    [
+     "сала́т із ку́рк**ою**",
+     "сала́т без ку́рк**и**"
+    ],
+    [
+     "борщ зі смета́н**ою**",
+     "борщ без смета́н**и**"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "З, із, зі : c’est le même mot, choisi pour que la suite se prononce bien."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "меню́",
+     "menu"
+    ],
+    [
+     "пе́рші стра́ви",
+     "soupes (« premiers plats »)"
+    ],
+    [
+     "дру́гі стра́ви",
+     "plats chauds (« seconds plats »)"
+    ],
+    [
+     "напо́ї",
+     "boissons"
+    ],
+    [
+     "смета́на",
+     "crème aigre"
+    ],
+    [
+     "гриби́",
+     "champignons"
+    ],
+    [
+     "варе́ники з гриба́ми",
+     "varenyky aux champignons"
+    ],
+    [
+     "Я варю́ карто́плю.",
+     "Je fais cuire les pommes de terre à l’eau."
+    ],
+    [
+     "Я додаю́ сіль.",
+     "J’ajoute du sel."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "З n’a pas toujours le sens « avec ». Suivi du génitif, il dit de quoi c’est fait : сік з я́блук, « jus de pommes ». Regarde donc la fin du mot : -ом, -ем, -ою, -ею, -ами veulent dire « avec »."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Sur un menu, repère з et без avant de lire le reste. Sans viande ? Cherche без м’я́са, et méfie-toi de з м’я́сом."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Що ти готу́єш?",
+     "Qu’est-ce que tu prépares ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Варе́ники з карто́плею.",
+     "Des varenyky aux pommes de terre."
+    ],
+    [
+     "Luc",
+     "m",
+     "Як ти їх готу́єш?",
+     "Comment tu les prépares ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Споча́тку я варю́ карто́плю. По́тім додаю́ сіль і цибу́лю.",
+     "D’abord, je fais cuire les pommes de terre. Puis j’ajoute du sel et des oignons."
+    ],
+    [
+     "Luc",
+     "m",
+     "Без м’я́са?",
+     "Sans viande ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Без м’я́са, але́ зі смета́ною.",
+     "Sans viande, mais avec de la crème aigre."
+    ],
+    [
+     "Luc",
+     "m",
+     "Чудо́во! А мені́ чай без цу́кру.",
+     "Super ! Et pour moi, un thé sans sucre."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Ка́ва з молоко́м",
+    "Борщ зі смета́ною"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Ton amie ne mange pas de viande. Quelle ligne du menu lui convient ?",
+   "r": [
+    "варе́ники з гриба́ми",
+    "борщ із м’я́сом",
+    "суп із ку́ркою",
+    "варе́ники з м’я́сом"
+   ],
+   "e": "Гриби́ : des champignons. Ку́рка est du poulet."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "ка́ва без цу́кру",
+   "r": [
+    "un café sans sucre",
+    "un café avec du sucre",
+    "un café sans lait",
+    "un thé sans sucre"
+   ],
+   "e": "Без : sans."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « un café sans lait ».",
+   "rep": [
+    "кава без молока"
+   ],
+   "e": "Без demande le génitif : молока́."
+  },
+  {
+   "t": "choix",
+   "q": "« Un thé au citron »",
+   "r": [
+    "чай із лимо́ном",
+    "чай без лимо́на",
+    "чай із лимо́на",
+    "чай лимо́н"
+   ],
+   "e": "Avec : -ом. Із лимо́на voudrait dire « fait de citron »."
+  },
+  {
+   "t": "choix",
+   "q": "Que veut dire сік з я́блук ?",
+   "r": [
+    "un jus de pommes",
+    "un jus sans pommes",
+    "un jus et des pommes",
+    "un gâteau aux pommes"
+   ],
+   "e": "З + génitif : la matière dont c’est fait."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets au bon cas : чай без ___ (цу́кор).",
+   "rep": [
+    "цукру"
+   ],
+   "e": "Matière au masculin : génitif en -у."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Un café au lait, s’il vous plaît. » Commence par « мені́ ».",
+   "rep": [
+    "Мені будь ласка каву з молоком",
+    "Мені каву з молоком будь ласка"
+   ],
+   "e": "Ка́ву est commandé, з молоко́м le précise."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « un café au lait ».",
+   "rep": [
+    "кава з молоком"
+   ],
+   "e": "Avec du lait : з молоко́м."
+  },
+  {
+   "t": "choix",
+   "q": "Tu veux une soupe. Quelle partie du menu lis-tu ?",
+   "r": [
+    "Пе́рші стра́ви",
+    "Напо́ї",
+    "Дру́гі стра́ви",
+    "Сала́ти"
+   ],
+   "e": "Le repas commence par la soupe : c’est le « premier plat »."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Я додаю́ сіль.",
+   "r": [
+    "J’ajoute du sel.",
+    "Je mange du sel.",
+    "Je n’ai pas de sel.",
+    "J’achète du sel."
+   ],
+   "e": "Додаю́ : j’ajoute, dans une recette."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "напої",
+   "fr": "les boissons",
+   "e": "Ї porte deux points. П a deux jambages."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "борщ без смета́ни",
+   "rep": [
+    "борщ без сметани"
+   ],
+   "fr": "un borchtch sans crème aigre",
+   "e": "Sans : смета́ни. Avec : смета́ною."
+  }
+ ],
+ "date": "2026-04-18",
+ "version": 1
+}

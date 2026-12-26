@@ -1,0 +1,273 @@
+{
+ "id": "m16-2-mynule",
+ "module": "16. L’aspect",
+ "titre": "Au passé : чита́в ou прочита́в",
+ "but": "Choisir le bon verbe pour raconter hier.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Les deux verbes forment leur passé de la même façon : -в, -ла, -ло, -ли. Tu choisis seulement lequel des deux."
+  },
+  {
+   "t": "arbre",
+   "q": "Que racontes-tu ?",
+   "l": [
+    [
+     "Une durée",
+     "Я чита́в дві годи́ни.",
+     "imperfectif"
+    ],
+    [
+     "Une habitude",
+     "Я щодня́ чита́в.",
+     "imperfectif"
+    ],
+    [
+     "Une action menée au bout",
+     "Я прочита́в кни́гу.",
+     "perfectif"
+    ],
+    [
+     "Des actions finies, l’une après l’autre",
+     "Я прочита́в лист, а по́тім написа́в ві́дповідь.",
+     "perfectif pour chacune"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "дві годи́ни",
+     "(pendant) deux heures"
+    ],
+    [
+     "весь ве́чір",
+     "toute la soirée"
+    ],
+    [
+     "щодня́",
+     "chaque jour"
+    ],
+    [
+     "до кінця́",
+     "jusqu’à la fin (кіне́ць : la fin)"
+    ],
+    [
+     "серіа́л",
+     "série"
+    ],
+    [
+     "ві́дповідь",
+     "réponse (féminin)"
+    ],
+    [
+     "Я весь ве́чір диви́вся серіа́л.",
+     "J’ai regardé une série toute la soirée. (un homme parle)"
+    ],
+    [
+     "Вона́ щодня́ писа́ла.",
+     "Elle écrivait chaque jour."
+    ],
+    [
+     "Вона́ подиви́лася фільм до кінця́.",
+     "Elle a regardé le film jusqu’à la fin."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "L’imparfait et le passé composé ne décident pas à ta place. « J’ai lu pendant deux heures » est au passé composé, mais c’est une durée : Я чита́в дві годи́ни."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Ajoute « jusqu’au bout » à ta phrase française. Le sens reste le même ? Perfectif. Ta phrase contient « pendant » ou « chaque » ? Imperfectif."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Що ти роби́в учо́ра?",
+     "Qu’est-ce que tu as fait hier ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Весь ве́чір диви́вся серіа́л.",
+     "J’ai regardé une série toute la soirée."
+    ],
+    [
+     "Olena",
+     "f",
+     "Подиви́вся до кінця́?",
+     "Tu l’as regardée jusqu’à la fin ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так, подиви́вся. А ти що роби́ла?",
+     "Oui, je l’ai finie. Et toi, qu’est-ce que tu as fait ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "А я прочита́ла кни́гу. Чита́ла її́ два ти́жні!",
+     "Moi, j’ai fini un livre. J’ai mis deux semaines à le lire !"
+    ],
+    [
+     "Luc",
+     "m",
+     "Га́рна кни́га?",
+     "Il est bien, ce livre ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Ду́же!",
+     "Très bien !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Я чита́в дві годи́ни",
+    "Вона́ прочита́ла кни́гу"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Un homme parle. Complète avec чита́ти ou прочита́ти au passé : Я ___ дві годи́ни.",
+   "rep": [
+    "читав"
+   ],
+   "e": "Дві годи́ни est une durée : imperfectif."
+  },
+  {
+   "t": "saisie",
+   "q": "Une habitude. Complète avec писа́ти ou написа́ти au passé : Оле́на ча́сто ___ листи́.",
+   "rep": [
+    "писала"
+   ],
+   "e": "Ча́сто : l’action se répète, donc писа́ла."
+  },
+  {
+   "t": "choix",
+   "q": "« J’ai regardé une série toute la soirée. » (un homme parle)",
+   "r": [
+    "Я весь ве́чір диви́вся серіа́л.",
+    "Я весь ве́чір подиви́вся серіа́л.",
+    "Я весь ве́чір дивлю́ся серіа́л.",
+    "Я весь ве́чір диви́тися серіа́л."
+   ],
+   "e": "Весь ве́чір est une durée, même si le français dit « j’ai regardé »."
+  },
+  {
+   "t": "choix",
+   "q": "Olena a vu le film en entier. Quelle phrase le dit ?",
+   "r": [
+    "Вона́ подиви́лася фільм.",
+    "Вона́ диви́лася фільм.",
+    "Вона́ ди́виться фільм.",
+    "Вона́ диви́лася фільм дві годи́ни."
+   ],
+   "e": "Подиви́тися : jusqu’au bout."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Чита́ла її́ два ти́жні.",
+   "r": [
+    "J’ai passé deux semaines à le lire.",
+    "Je l’ai lu il y a deux semaines.",
+    "Je le lirai dans deux semaines.",
+    "Je lis deux livres par semaine."
+   ],
+   "e": "Два ти́жні sans autre mot : une durée."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « J’ai lu le livre jusqu’à la fin. » (une femme parle)",
+   "rep": [
+    "Я прочитала книгу до кінця",
+    "Я до кінця прочитала книгу",
+    "Я книгу прочитала до кінця",
+    "Книгу я прочитала до кінця",
+    "Я книгу до кінця прочитала"
+   ],
+   "e": "До кінця́ : la fin est atteinte, donc прочита́ла."
+  },
+  {
+   "t": "choix",
+   "q": "Ivan a fini de lire la lettre, puis il a rédigé toute la réponse. Іва́н ___ лист, а по́тім ___ ві́дповідь.",
+   "r": [
+    "прочита́в, написа́в",
+    "чита́в, писа́в",
+    "прочита́в, писа́в",
+    "чита́в, написа́в"
+   ],
+   "e": "Deux actions finies qui se suivent : deux perfectifs."
+  },
+  {
+   "t": "saisie",
+   "q": "La série est finie. Un homme parle. Complète avec диви́тися ou подиви́тися au passé : Наре́шті я ___ серіа́л до кінця́!",
+   "rep": [
+    "подивився",
+    "подививсь"
+   ],
+   "e": "До кінця́ : la fin est atteinte."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Я щодня́ писа́в.",
+   "rep": [
+    "Я щодня писав"
+   ],
+   "fr": "j’écrivais chaque jour",
+   "e": "Une habitude passée : писа́в, sans на-."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "серіал",
+   "fr": "série",
+   "e": "Le mot ressemble au français « série »."
+  },
+  {
+   "t": "saisie",
+   "q": "Une habitude. Complète avec диви́тися ou подиви́тися au passé : Іва́н ча́сто ___ фі́льми.",
+   "rep": [
+    "дивився",
+    "дививсь"
+   ],
+   "e": "Ча́сто : l’action se répète."
+  },
+  {
+   "t": "choix",
+   "q": "« Hier, elle a écrit pendant deux heures. »",
+   "r": [
+    "Учо́ра вона́ писа́ла дві годи́ни.",
+    "Учо́ра вона́ написа́ла дві годи́ни.",
+    "Учо́ра вона́ пи́ше дві годи́ни.",
+    "Учо́ра вона́ писа́в дві годи́ни."
+   ],
+   "e": "« Pendant » annonce une durée : писа́ла."
+  }
+ ],
+ "date": "2026-04-23",
+ "version": 1
+}

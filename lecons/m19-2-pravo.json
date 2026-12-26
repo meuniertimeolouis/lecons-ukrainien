@@ -1,0 +1,327 @@
+{
+ "id": "m19-2-pravo",
+ "module": "19. Études, travail, loisirs",
+ "titre": "Les matières et la faculté",
+ "but": "Dire ce que tu étudies, où, et en quelle année.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "La matière est un complément direct, à l’accusatif. La faculté et l’année prennent на + locatif : -ому pour l’adjectif, -і pour le nom."
+  },
+  {
+   "t": "decoupe",
+   "fr": "Je suis en fac de droit.",
+   "l": [
+    [
+     "Я навча́юся",
+     "j’étudie"
+    ],
+    [
+     "на юриди́чному",
+     "juridique"
+    ],
+    [
+     "факульте́ті",
+     "à la faculté"
+    ]
+   ],
+   "son": "Я навча́юся на юриди́чному факульте́ті."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Quoi ? вивча́ю…",
+    "Où ?",
+    "Sens"
+   ],
+   "l": [
+    [
+     "пра́во",
+     "на юриди́чному факульте́ті",
+     "le droit"
+    ],
+    [
+     "істо́рію",
+     "на істори́чному факульте́ті",
+     "l’histoire"
+    ],
+    [
+     "еконо́міку",
+     "на економі́чному факульте́ті",
+     "l’économie"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "« Université » garde в : в університе́ті. L’année prend на : на пе́ршому ку́рсі, en première année."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Examen",
+    "Sens"
+   ],
+   "l": [
+    [
+     "Він склада́є і́спит.",
+     "Il passe un examen : c’est en cours."
+    ],
+    [
+     "Він склав і́спит.",
+     "Il a réussi : c’est fait."
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "пра́во",
+     "le droit"
+    ],
+    [
+     "факульте́т",
+     "faculté"
+    ],
+    [
+     "предме́т",
+     "matière"
+    ],
+    [
+     "ле́кція",
+     "cours (à l’université)"
+    ],
+    [
+     "і́спит",
+     "examen"
+    ],
+    [
+     "оці́нка",
+     "note"
+    ],
+    [
+     "стипе́ндія",
+     "bourse"
+    ],
+    [
+     "підру́чник",
+     "manuel"
+    ],
+    [
+     "зо́шит",
+     "cahier"
+    ],
+    [
+     "Я на дру́гому ку́рсі.",
+     "Je suis en deuxième année."
+    ],
+    [
+     "За́втра в ме́не і́спит.",
+     "J’ai un examen demain."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Пра́во, le droit, ressemble à право́руч, à droite. La matière a deux syllabes et l’accent au début. Pour un examen, dis склада́ти і́спит, et скла́сти quand il est réussi. Здава́ти і́спит s’entend aussi, mais beaucoup y voient un calque du russe."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Matière : question « quoi ? », accusatif. Faculté ou année : question « où ? », на et -ому, -і."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Що ти вивча́єш в університе́ті?",
+     "Qu’est-ce que tu étudies à l’université ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Пра́во. Я на юриди́чному факульте́ті.",
+     "Le droit. Je suis en fac de droit."
+    ],
+    [
+     "Olena",
+     "f",
+     "А на яко́му ти ку́рсі?",
+     "Et tu es en quelle année ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "На дру́гому. За́втра в ме́не і́спит.",
+     "En deuxième. J’ai un examen demain."
+    ],
+    [
+     "Olena",
+     "f",
+     "Ти гото́вий?",
+     "Tu es prêt ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ще ні. Підру́чник вели́кий, а ніч коро́тка!",
+     "Pas encore. Le manuel est gros, et la nuit est courte !"
+    ],
+    [
+     "Olena",
+     "f",
+     "У́спіхів!",
+     "Bonne chance !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Я вивча́ю пра́во",
+    "За́втра в ме́не і́спит"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« J’étudie le droit. »",
+   "r": [
+    "Я вивча́ю пра́во.",
+    "Я вивча́ю право́руч.",
+    "Я навча́юся пра́во.",
+    "Я вивча́ю на пра́ві."
+   ],
+   "e": "Вивча́ти + accusatif. Право́руч veut dire « à droite »."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec юриди́чний : Я навча́юся на ___ факульте́ті.",
+   "rep": [
+    "юридичному",
+    "юридичнім"
+   ],
+   "e": "На + locatif : -ому, comme у ново́му."
+  },
+  {
+   "t": "choix",
+   "q": "« Olena est en deuxième année. » Оле́на ___.",
+   "r": [
+    "на дру́гому ку́рсі",
+    "в дру́гому ку́рсі",
+    "на дру́гий курс",
+    "на дру́гого ку́рсу"
+   ],
+   "e": "L’année d’études : на + locatif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Вона́ вивча́є ___ (істо́рія).",
+   "rep": [
+    "історію"
+   ],
+   "e": "Accusatif : -ія devient -ію."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Вона́ скла́ла і́спит.",
+   "r": [
+    "Elle a réussi l’examen.",
+    "Elle passe l’examen en ce moment.",
+    "Elle a oublié l’examen.",
+    "Elle passera l’examen demain."
+   ],
+   "e": "Скла́сти est perfectif : l’examen est réussi."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « le manuel », le livre de cours.",
+   "rep": [
+    "підручник"
+   ],
+   "e": "Підру́чник : le livre qu’on garde sous la main."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « J’ai un examen demain. »",
+   "rep": [
+    "Завтра в мене іспит",
+    "В мене завтра іспит",
+    "В мене іспит завтра",
+    "Іспит в мене завтра",
+    "Завтра іспит в мене"
+   ],
+   "e": "В ме́не, sans verbe : і́спит est le sujet."
+  },
+  {
+   "t": "choix",
+   "q": "На яко́му ти ку́рсі?",
+   "r": [
+    "На пе́ршому.",
+    "О пе́ршій.",
+    "Пе́ршого.",
+    "З пе́ршої."
+   ],
+   "e": "La réponse reprend на + -ому. О пе́ршій serait « à une heure »."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « la note », celle que donne un professeur.",
+   "rep": [
+    "оцінка"
+   ],
+   "e": "Оці́нка, avec і après ц."
+  },
+  {
+   "t": "saisie",
+   "q": "L’examen est en cours. Complète avec склада́ти, au présent : За́раз Іва́н ___ і́спит.",
+   "rep": [
+    "складає"
+   ],
+   "e": "Склада́ти est imperfectif : l’action se déroule."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Я на юриди́чному факульте́ті.",
+   "rep": [
+    "Я на юридичному факультеті"
+   ],
+   "fr": "je suis en fac de droit",
+   "e": "-ому, puis -і."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "стипендія",
+   "fr": "bourse",
+   "e": "Compte les jambages : т en a trois, п en a deux."
+  },
+  {
+   "t": "choix",
+   "q": "Que veut dire пра́во dans Я люблю́ пра́во ?",
+   "r": [
+    "le droit, la matière",
+    "le côté droit",
+    "la main droite",
+    "la ligne droite"
+   ],
+   "e": "À droite se dit право́руч, tout droit пря́мо."
+  }
+ ],
+ "date": "2026-05-12",
+ "version": 1
+}

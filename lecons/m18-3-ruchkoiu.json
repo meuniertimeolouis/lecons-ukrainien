@@ -1,0 +1,293 @@
+{
+ "id": "m18-3-ruchkoiu",
+ "module": "18. Avec et par : l’instrumental",
+ "titre": "Avec un stylo, en ukrainien : sans з",
+ "but": "Dire avec quel outil et dans quelle langue.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "L’outil et la langue se mettent à l’instrumental, sans préposition. La fin du mot suffit à dire « avec », « au » ou « en »."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "ру́чка",
+     "пишу́ ру́чк**ою**",
+     "j’écris au stylo"
+    ],
+    [
+     "оліве́ць",
+     "малю́ю олівц**е́м**",
+     "je dessine au crayon"
+    ],
+    [
+     "ло́жка",
+     "їм ло́жк**ою**",
+     "je mange à la cuillère"
+    ],
+    [
+     "ніж",
+     "рі́жу нож**е́м**",
+     "je coupe au couteau"
+    ],
+    [
+     "украї́нська",
+     "розмовля́ю украї́нськ**ою**",
+     "je parle ukrainien"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Ніж perd son і : ноже́м. Au masculin, après ж, ч, ш, ц, la fin est -ем. Pour une langue, l’adjectif suffit : le mot мо́вою, « langue », est sous-entendu."
+  },
+  {
+   "t": "arbre",
+   "q": "« Avec » quoi ?",
+   "l": [
+    [
+     "Une personne",
+     "з по́другою",
+     "з + instrumental"
+    ],
+    [
+     "Ce qu’on ajoute à un plat",
+     "чай з лимо́ном",
+     "з + instrumental"
+    ],
+    [
+     "Un outil, une langue",
+     "ру́чкою",
+     "instrumental seul"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Я пишу́ ру́чкою.",
+     "J’écris au stylo."
+    ],
+    [
+     "Він рі́же хліб ноже́м.",
+     "Il coupe le pain au couteau."
+    ],
+    [
+     "Я їм виде́лкою.",
+     "Je mange à la fourchette."
+    ],
+    [
+     "Чим ти пи́шеш?",
+     "Avec quoi écris-tu ?"
+    ],
+    [
+     "Я розмовля́ю украї́нською.",
+     "Je parle ukrainien."
+    ],
+    [
+     "Як це бу́де францу́зькою?",
+     "Comment dit-on ça en français ?"
+    ],
+    [
+     "Мо́жна ка́рткою?",
+     "Je peux payer par carte ?"
+    ],
+    [
+     "ка́ва з молоко́м",
+     "du café au lait"
+    ],
+    [
+     "чай з лимо́ном",
+     "un thé au citron"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Пишу́ з ру́чкою est une faute. З fait du stylo un compagnon, pas un outil. À l’inverse, le citron dans le thé demande з : чай з лимо́ном."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Tu tiens la chose pour agir ? Pas de з. Elle accompagne ? Mets з."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Ти їси́ варе́ники ло́жкою?",
+     "Tu manges les varenyky à la cuillère ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "А чим тре́ба?",
+     "Il faut les manger avec quoi ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Виде́лкою. І зі смета́ною!",
+     "À la fourchette. Et avec de la crème aigre !"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ду́же сма́чно! А як це бу́де украї́нською?",
+     "C’est très bon ! Et ça, comment dit-on en ukrainien ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Це смета́на. Ти вже до́бре розмовля́єш украї́нською!",
+     "C’est de la crème aigre. Tu parles déjà bien ukrainien !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Я пишу́ ру́чкою",
+    "Чим ти пи́шеш?",
+    "чай з лимо́ном"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Écris « J’écris au stylo. »",
+   "rep": [
+    "Я пишу ручкою",
+    "Пишу ручкою"
+   ],
+   "e": "Le stylo est l’outil : -ою, sans з."
+  },
+  {
+   "t": "choix",
+   "q": "« Je parle ukrainien. »",
+   "r": [
+    "Я розмовля́ю украї́нською.",
+    "Я розмовля́ю з украї́нською.",
+    "Я розмовля́ю украї́нська.",
+    "Я розмовля́ю украї́нську."
+   ],
+   "e": "La langue est à l’instrumental, sans préposition."
+  },
+  {
+   "t": "choix",
+   "q": "« un thé au citron »",
+   "r": [
+    "чай з лимо́ном",
+    "чай лимо́ном",
+    "чай з лимо́на",
+    "чай з лимо́н"
+   ],
+   "e": "Le citron accompagne le thé : з + -ом."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Я їм ___ (ло́жка).",
+   "rep": [
+    "ложкою"
+   ],
+   "e": "L’outil, au féminin : -ою."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Він рі́же хліб ___ (ніж).",
+   "rep": [
+    "ножем"
+   ],
+   "e": "І devient о, et ж demande -ем."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Чим ти пи́шеш?",
+   "r": [
+    "Avec quoi écris-tu ?",
+    "Qu’est-ce que tu écris ?",
+    "Avec qui écris-tu ?",
+    "À qui écris-tu ?"
+   ],
+   "e": "Чим est l’instrumental de що : avec quoi. Avec qui se dirait з ким."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Comment dit-on ça en français ? »",
+   "rep": [
+    "Як це буде французькою",
+    "Як буде це французькою",
+    "Це як буде французькою"
+   ],
+   "e": "La phrase est toute faite, seule la langue change."
+  },
+  {
+   "t": "choix",
+   "q": "« Je dessine au crayon. »",
+   "r": [
+    "Я малю́ю олівце́м.",
+    "Я малю́ю з олівце́м.",
+    "Я малю́ю оліве́ць.",
+    "Я малю́ю олівцю́."
+   ],
+   "e": "Le crayon est l’outil. Я малю́ю оліве́ць veut dire que tu dessines un crayon."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "олівце́м",
+   "r": [
+    "олівцем",
+    "олівець",
+    "ножем",
+    "ложкою"
+   ],
+   "cursif": true,
+   "e": "Le ц a une petite queue, le mot finit par м."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Je peux payer par carte ? » en deux mots. (ка́ртка)",
+   "rep": [
+    "Можна карткою",
+    "Чи можна карткою"
+   ],
+   "e": "La carte est le moyen : ка́рткою, sans з."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « du café au lait ». (молоко́)",
+   "rep": [
+    "кава з молоком",
+    "кава із молоком"
+   ],
+   "e": "Le lait accompagne le café : з + -ом."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Я розмовля́ю украї́нською.",
+   "rep": [
+    "Я розмовляю українською"
+   ],
+   "fr": "je parle ukrainien",
+   "e": "La fin est -ою, sans з."
+  }
+ ],
+ "date": "2026-05-06",
+ "version": 1
+}

@@ -1,0 +1,312 @@
+{
+ "id": "m20-1-tilo",
+ "module": "20. Le corps et la santé",
+ "titre": "Les parties du corps",
+ "but": "Nommer le corps, au singulier et au pluriel.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Retiens ces mots par paire : un seul, plusieurs. L’accent recule souvent au pluriel, et о́ко change presque tout entier."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Un seul",
+    "Plusieurs",
+    "Sens"
+   ],
+   "l": [
+    [
+     "о́ко",
+     "о́чі",
+     "œil, yeux"
+    ],
+    [
+     "ву́хо",
+     "ву́ха",
+     "oreille, oreilles"
+    ],
+    [
+     "рука́",
+     "ру́ки",
+     "main, mains"
+    ],
+    [
+     "нога́",
+     "но́ги",
+     "pied, pieds"
+    ],
+    [
+     "зуб",
+     "зу́би",
+     "dent, dents"
+    ],
+    [
+     "па́лець",
+     "па́льці",
+     "doigt, doigts"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Un mot ukrainien en vaut parfois deux. Рука́ désigne la main et le bras, нога́ le pied et la jambe, па́лець un doigt ou un orteil."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "голова́",
+     "tête"
+    ],
+    [
+     "ніс",
+     "nez"
+    ],
+    [
+     "рот",
+     "bouche"
+    ],
+    [
+     "го́рло",
+     "gorge"
+    ],
+    [
+     "спи́на",
+     "dos"
+    ],
+    [
+     "живі́т",
+     "ventre"
+    ],
+    [
+     "се́рце",
+     "cœur"
+    ],
+    [
+     "рушни́к",
+     "serviette (de toilette)"
+    ],
+    [
+     "зубна́ щі́тка",
+     "brosse à dents"
+    ],
+    [
+     "душ",
+     "douche"
+    ],
+    [
+     "Я ми́ю ру́ки.",
+     "Je me lave les mains."
+    ],
+    [
+     "Я чи́щу зу́би.",
+     "Je me brosse les dents."
+    ],
+    [
+     "Я йду в душ.",
+     "Je vais prendre ma douche."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Au pluriel, dis о́чі. О́ка veut dire « de l’œil ». Autre réflexe français à perdre : « je **me** lave les mains ». L’ukrainien ne traduit pas « me » devant une partie du corps : Я ми́ю ру́ки, sans -ся."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Touche la partie et dis la paire : рука́, ру́ки ; нога́, но́ги ; о́ко, о́чі. Au pluriel, ces mots ont tous l’accent sur la première syllabe."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Iryna",
+     "f",
+     "Тара́се, ти вже почи́стив зу́би?",
+     "Taras, tu t’es déjà brossé les dents ?"
+    ],
+    [
+     "Taras",
+     "m",
+     "Ще ні. Де моя́ зубна́ щі́тка?",
+     "Pas encore. Où est ma brosse à dents ?"
+    ],
+    [
+     "Iryna",
+     "f",
+     "Бі́ля ми́ла. А ру́ки поми́в?",
+     "À côté du savon. Et les mains, tu les as lavées ?"
+    ],
+    [
+     "Taras",
+     "m",
+     "Поми́в. А де рушни́к?",
+     "Oui. Et où est la serviette ?"
+    ],
+    [
+     "Iryna",
+     "f",
+     "Ось він. А ву́ха?",
+     "La voilà. Et les oreilles ?"
+    ],
+    [
+     "Taras",
+     "m",
+     "Ма́мо! Ву́ха теж чи́сті!",
+     "Maman ! Les oreilles aussi sont propres !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "о́чі, ву́ха, ніс",
+    "Я чи́щу зу́би",
+    "ру́ки й но́ги"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Écris le pluriel de о́ко.",
+   "rep": [
+    "очі"
+   ],
+   "e": "К laisse la place à ч : о́ко, о́чі."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris le pluriel de рука́.",
+   "rep": [
+    "руки"
+   ],
+   "e": "Ру́ки, avec l’accent sur у."
+  },
+  {
+   "t": "choix",
+   "q": "« les oreilles »",
+   "r": [
+    "ву́ха",
+    "ву́хи",
+    "ву́хо",
+    "о́чі"
+   ],
+   "e": "Ву́хо est neutre : -о devient -а, comme вікно́, ві́кна."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "спи́на",
+   "r": [
+    "le dos",
+    "le ventre",
+    "la gorge",
+    "le cœur"
+   ],
+   "e": "Спи́на : le dos, comme dans « spinal »."
+  },
+  {
+   "t": "choix",
+   "q": "Que peut désigner рука́ ?",
+   "r": [
+    "la main ou le bras",
+    "la main ou le pied",
+    "le bras ou la jambe",
+    "le doigt ou l’orteil"
+   ],
+   "e": "Un seul mot, de l’épaule au bout des doigts."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « la tête ».",
+   "rep": [
+    "голова"
+   ],
+   "e": "Г soufflé, trois syllabes, accent à la fin."
+  },
+  {
+   "t": "choix",
+   "q": "« Je me lave les mains. »",
+   "r": [
+    "Я ми́ю ру́ки.",
+    "Я ми́юся ру́ки.",
+    "Я ми́ю рука́.",
+    "Я ми́ю мене́ ру́ки."
+   ],
+   "e": "Pas de « me » : le verbe, puis ру́ки."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Je me brosse les dents chaque jour. »",
+   "rep": [
+    "Я щодня чищу зуби",
+    "Щодня я чищу зуби",
+    "Я чищу зуби щодня",
+    "Я чищу щодня зуби"
+   ],
+   "e": "Чи́щу зу́би, sans -ся."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « le ventre ».",
+   "rep": [
+    "живіт"
+   ],
+   "e": "И puis і : живі́т."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Де мій рушни́к?",
+   "rep": [
+    "Де мій рушник"
+   ],
+   "fr": "où est ma serviette ?",
+   "e": "Рушни́к est de la famille de рука́, la main."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "серце",
+   "fr": "cœur",
+   "e": "Le ц a une petite queue. Р descend sous la ligne."
+  },
+  {
+   "t": "choix",
+   "q": "« les jambes »",
+   "r": [
+    "но́ги",
+    "но́гі",
+    "нога́",
+    "но́жі"
+   ],
+   "e": "Après г, le pluriel prend -и, et l’accent recule."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "зу́би",
+   "r": [
+    "зуби",
+    "губи",
+    "зуб",
+    "руки"
+   ],
+   "cursif": true,
+   "e": "З a la forme d’un 3, б monte."
+  }
+ ],
+ "date": "2026-05-17",
+ "version": 1
+}

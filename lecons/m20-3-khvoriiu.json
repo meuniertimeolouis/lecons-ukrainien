@@ -1,0 +1,325 @@
+{
+ "id": "m20-3-khvoriiu",
+ "module": "20. Le corps et la santé",
+ "titre": "Être malade, chez le médecin",
+ "but": "Dire que tu es malade et nommer tes symptômes.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Deux façons de dire « je suis malade » : le verbe хворі́ти, ou l’adjectif хво́рий, qui s’accorde. Les symptômes se disent avec у ме́не, sans є."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "",
+    "Un homme",
+    "Une femme"
+   ],
+   "l": [
+    [
+     "je suis malade",
+     "Я хворі́ю. Я хво́рий.",
+     "Я хворі́ю. Я хво́ра."
+    ],
+    [
+     "je suis tombé malade",
+     "Я захворі́в.",
+     "Я захворі́ла."
+    ],
+    [
+     "j’ai pris froid",
+     "Я застуди́вся.",
+     "Я застуди́лася."
+    ]
+   ]
+  },
+  {
+   "t": "decoupe",
+   "fr": "J’ai de la fièvre et je tousse.",
+   "l": [
+    [
+     "У ме́не",
+     "chez moi"
+    ],
+    [
+     "температу́ра",
+     "température"
+    ],
+    [
+     "і ка́шель",
+     "et toux"
+    ]
+   ],
+   "son": "У ме́не температу́ра і ка́шель."
+  },
+  {
+   "t": "texte",
+   "x": "Pour nommer la maladie : хворі́ти на + accusatif. Він хворі́є на грип. Ка́шель et не́жить sont masculins : си́льний ка́шель."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "температу́ра",
+     "température, fièvre"
+    ],
+    [
+     "ка́шель",
+     "toux"
+    ],
+    [
+     "не́жить",
+     "rhume, nez qui coule"
+    ],
+    [
+     "засту́да",
+     "refroidissement"
+    ],
+    [
+     "грип",
+     "grippe"
+    ],
+    [
+     "алергі́я",
+     "allergie"
+    ],
+    [
+     "Що вас турбу́є?",
+     "Qu’est-ce qui vous amène ? (le médecin)"
+    ],
+    [
+     "Мені́ пога́но.",
+     "Je me sens mal."
+    ],
+    [
+     "Як ти почу́ваєшся?",
+     "Comment te sens-tu ?"
+    ],
+    [
+     "Оду́жуй!",
+     "Remets-toi vite !"
+    ],
+    [
+     "Я йду до лі́каря.",
+     "Je vais chez le médecin."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Я є хво́рий est une faute : au présent, « suis » ne se dit pas. Et « j’ai de la fièvre » n’a pas besoin de є : У ме́не температу́ра."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Toi en entier : я хворі́ю. Ce qui t’arrive : у ме́не + le symptôme."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "La médecin",
+     "f",
+     "До́брий день! Що вас турбу́є?",
+     "Bonjour ! Qu’est-ce qui vous amène ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "До́брий день! У ме́не ка́шель і температу́ра.",
+     "Bonjour ! Je tousse et j’ai de la fièvre."
+    ],
+    [
+     "La médecin",
+     "f",
+     "Яка́ температу́ра?",
+     "Combien ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Три́дцять ві́сім.",
+     "Trente-huit."
+    ],
+    [
+     "La médecin",
+     "f",
+     "А го́рло боли́ть?",
+     "Et vous avez mal à la gorge ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так, ду́же. І ще в ме́не не́жить.",
+     "Oui, très. Et en plus, j’ai le nez qui coule."
+    ],
+    [
+     "La médecin",
+     "f",
+     "Коли́ ви захворі́ли?",
+     "Quand êtes-vous tombé malade ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Позавчо́ра.",
+     "Avant-hier."
+    ],
+    [
+     "La médecin",
+     "f",
+     "Це засту́да. Вам тре́ба відпочива́ти.",
+     "C’est un refroidissement. Il faut vous reposer."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Я хворі́ю",
+    "У ме́не температу́ра",
+    "Що вас турбу́є?"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Je suis malade. » (un homme parle)",
+   "r": [
+    "Я хворі́ю.",
+    "Я є хво́рий.",
+    "Я хво́ра.",
+    "Я ма́ю хво́рий."
+   ],
+   "e": "Le verbe suffit. Avec l’adjectif : Я хво́рий, sans є."
+  },
+  {
+   "t": "saisie",
+   "q": "Olena parle. Complète avec хво́рий : Сього́дні я ___.",
+   "rep": [
+    "хвора"
+   ],
+   "e": "Une femme : -а."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « J’ai de la fièvre. »",
+   "rep": [
+    "У мене температура",
+    "У мене висока температура",
+    "У мене є температура",
+    "У мене гарячка",
+    "У мене жар",
+    "Мене температурить",
+    "Маю температуру",
+    "Я маю температуру",
+    "В мене температура",
+    "В мене висока температура",
+    "В мене є температура",
+    "В мене гарячка",
+    "В мене жар"
+   ],
+   "e": "У ме́не, puis le symptôme. Є n’est pas nécessaire."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "У не́ї ка́шель.",
+   "r": [
+    "Elle tousse.",
+    "Elle a la grippe.",
+    "Elle a de la fièvre.",
+    "Elle a le nez qui coule."
+   ],
+   "e": "Ка́шель : la toux."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : У ме́не ___ ка́шель.",
+   "r": [
+    "си́льний",
+    "си́льна",
+    "си́льне",
+    "си́льні"
+   ],
+   "e": "Ка́шель finit par ь, mais il est masculin."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec захворі́ти, au passé : Учо́ра Іва́н ___.",
+   "rep": [
+    "захворів"
+   ],
+   "e": "Un homme : -в."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Elle a de la fièvre et le nez qui coule. »",
+   "rep": [
+    "У неї температура і нежить",
+    "У неї нежить і температура",
+    "Температура і нежить у неї",
+    "Нежить і температура у неї"
+   ],
+   "e": "У не́ї, puis les deux symptômes au nominatif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec хворі́ти, au présent : Він ___ на грип.",
+   "rep": [
+    "хворіє"
+   ],
+   "e": "Comme розумі́ти : він хворі́є."
+  },
+  {
+   "t": "choix",
+   "q": "Olena est au lit depuis deux jours. Tu prends de ses nouvelles.",
+   "r": [
+    "Як ти почу́ваєшся?",
+    "Як ти хворі́єш?",
+    "Що ти хво́ра?",
+    "Яка́ ти?"
+   ],
+   "e": "Почу́ваєшся : tu te sens. Яка́ ти? demanderait quel genre de personne elle est."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Я йду до лі́каря.",
+   "rep": [
+    "Я йду до лікаря"
+   ],
+   "fr": "je vais chez le médecin",
+   "e": "Une personne : до + génitif."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "застуда",
+   "fr": "refroidissement",
+   "e": "З a la forme d’un 3, д et у descendent sous la ligne."
+  },
+  {
+   "t": "choix",
+   "q": "« J’ai la grippe. »",
+   "r": [
+    "У ме́не грип.",
+    "У ме́не гриб.",
+    "У ме́не гри́пу.",
+    "Я грип."
+   ],
+   "e": "Avec б, tu annonces un champignon."
+  }
+ ],
+ "date": "2026-05-19",
+ "version": 1
+}

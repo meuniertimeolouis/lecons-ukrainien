@@ -1,0 +1,364 @@
+{
+ "id": "m20-bilan",
+ "module": "20. Le corps et la santé",
+ "titre": "Bilan du module",
+ "but": "Appeler un médecin et expliquer ce qui ne va pas.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La fiche"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Tu veux dire",
+    "Outil",
+    "Exemple"
+   ],
+   "l": [
+    [
+     "les paires",
+     "au pluriel",
+     "о́чі, ву́ха, ру́ки, но́ги"
+    ],
+    [
+     "j’ai mal à",
+     "у ме́не боли́ть, боля́ть",
+     "у ме́не боля́ть зу́би"
+    ],
+    [
+     "j’avais mal à",
+     "болі́в, болі́ла, болі́ло, болі́ли",
+     "у ме́не болі́ла спи́на"
+    ],
+    [
+     "je suis malade",
+     "хворі́ю",
+     "Я хворі́ю."
+    ],
+    [
+     "j’ai (un symptôme)",
+     "у ме́не, sans є",
+     "у ме́не ка́шель"
+    ],
+    [
+     "contre",
+     "від + génitif",
+     "лі́ки від не́житю"
+    ],
+    [
+     "il faut",
+     "тобі́ тре́ба + infinitif",
+     "тобі́ тре́ба відпочива́ти"
+    ]
+   ]
+  },
+  {
+   "t": "culture",
+   "titre": "Les numéros",
+   "x": "En Ukraine, le 103 appelle une ambulance. Le 112, numéro d’urgence unique, l’envoie aussi, dans toutes les régions."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Ви́кличте швидку́, будь ла́ска!",
+     "Appelez une ambulance, s’il vous plaît !"
+    ],
+    [
+     "Мої́й по́друзі пога́но.",
+     "Mon amie se sent mal."
+    ],
+    [
+     "У не́ї висо́ка температу́ра.",
+     "Elle a beaucoup de fièvre."
+    ],
+    [
+     "Яка́ у вас адре́са?",
+     "Quelle est votre adresse ?"
+    ],
+    [
+     "Швидка́ вже ї́де.",
+     "L’ambulance est en route."
+    ],
+    [
+     "Дві́чі на день.",
+     "Deux fois par jour."
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "La standardiste",
+     "f",
+     "Швидка́ допомо́га, слу́хаю.",
+     "Urgences médicales, j’écoute."
+    ],
+    [
+     "Luc",
+     "m",
+     "До́брий день! Мої́й по́друзі пога́но.",
+     "Bonjour ! Mon amie se sent mal."
+    ],
+    [
+     "La standardiste",
+     "f",
+     "Що в не́ї боли́ть?",
+     "Où a-t-elle mal ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Живі́т, ду́же боли́ть. І висо́ка температу́ра.",
+     "Au ventre, elle a très mal. Et beaucoup de fièvre."
+    ],
+    [
+     "La standardiste",
+     "f",
+     "Коли́ вона́ захворі́ла?",
+     "Quand est-elle tombée malade ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Сього́дні вра́нці.",
+     "Ce matin."
+    ],
+    [
+     "La standardiste",
+     "f",
+     "Яка́ у вас адре́са?",
+     "Quelle est votre adresse ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ву́лиця Шевче́нка, буди́нок п’ять, кварти́ра де́сять.",
+     "Rue Chevtchenko, numéro cinq, appartement dix."
+    ],
+    [
+     "La standardiste",
+     "f",
+     "До́бре. Швидка́ вже ї́де.",
+     "Bien. L’ambulance est en route."
+    ],
+    [
+     "Luc",
+     "m",
+     "Дя́кую вам!",
+     "Merci à vous !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Мої́й по́друзі пога́но",
+    "Що в не́ї боли́ть?",
+    "Швидка́ вже ї́де"
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À voix haute"
+  },
+  {
+   "t": "texte",
+   "x": "L’appli ne t’entend pas : fais cette partie seul à voix haute, puis avec ton amie."
+  },
+  {
+   "t": "texte",
+   "x": "Joue l’appel : ton ami a mal au ventre et de la fièvre. Dis qui est malade, où il a mal, depuis quand, et donne une adresse."
+  },
+  {
+   "t": "texte",
+   "x": "Avec ton amie : elle joue le médecin et te demande Що вас турбу́є? Décris trois symptômes, puis inversez les rôles."
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Écris « J’ai mal à la gorge. »",
+   "rep": [
+    "У мене болить горло",
+    "У мене горло болить",
+    "Болить горло",
+    "Горло болить",
+    "Мені болить горло",
+    "Мене болить горло",
+    "Горло у мене болить",
+    "Горло в мене болить",
+    "В мене болить горло",
+    "В мене горло болить"
+   ],
+   "e": "Го́рло est le sujet : боли́ть."
+  },
+  {
+   "t": "choix",
+   "q": "« Elle a mal aux yeux. »",
+   "r": [
+    "У не́ї боля́ть о́чі.",
+    "У не́ї боли́ть о́чі.",
+    "У не́ї боля́ть о́ка.",
+    "Вона́ боли́ть о́чі."
+   ],
+   "e": "О́чі est un pluriel : боля́ть."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris le pluriel de ву́хо.",
+   "rep": [
+    "вуха"
+   ],
+   "e": "Neutre : -о devient -а."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Йому́ пога́но.",
+   "r": [
+    "Il se sent mal.",
+    "Il est méchant.",
+    "Il travaille mal.",
+    "Il a froid."
+   ],
+   "e": "Йому́ + пога́но : ce qu’il ressent, au datif."
+  },
+  {
+   "t": "choix",
+   "q": "Tu téléphones pour Olena : « Elle se sent mal. » ___ пога́но.",
+   "r": [
+    "Їй",
+    "Вона́",
+    "Її́",
+    "Не́ю"
+   ],
+   "e": "Un état ressenti : datif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : лі́ки від ___. (ка́шель)",
+   "rep": [
+    "кашлю"
+   ],
+   "e": "Від + génitif : ка́шель perd son е."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Mon amie a de la fièvre. »",
+   "rep": [
+    "У моєї подруги температура",
+    "Температура у моєї подруги"
+   ],
+   "e": "У + génitif, sans є."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec болі́ти, au passé : Учо́ра в ме́не ___ голова́.",
+   "rep": [
+    "боліла"
+   ],
+   "e": "Голова́ est féminin : болі́ла."
+  },
+  {
+   "t": "choix",
+   "q": "« Je vais chez le médecin. »",
+   "r": [
+    "Я йду до лі́каря.",
+    "Я йду в лі́каря.",
+    "Я йду до ліка́рні.",
+    "Я йду до лі́кар."
+   ],
+   "e": "Une personne : до + génitif. До ліка́рні : à l’hôpital."
+  },
+  {
+   "t": "saisie",
+   "q": "Olena parle. Complète avec захворі́ти, au passé : Я ___.",
+   "rep": [
+    "захворіла"
+   ],
+   "e": "Une femme : -ла."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "У ньо́го ка́шель і не́жить.",
+   "rep": [
+    "У нього кашель і нежить"
+   ],
+   "fr": "il tousse et il a le nez qui coule",
+   "e": "Les deux mots finissent par ь."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Дві́чі на день.",
+   "r": [
+    "Deux fois par jour.",
+    "Trois fois par jour.",
+    "Tous les deux jours.",
+    "Deux jours."
+   ],
+   "e": "Дві́чі : deux fois. Три́чі : trois fois."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Vous devez boire beaucoup d’eau. » avec вам тре́ба.",
+   "rep": [
+    "Вам треба пити багато води",
+    "Вам треба багато води пити",
+    "Вам треба багато пити води",
+    "Багато води вам треба пити"
+   ],
+   "e": "Тре́ба + infinitif, бага́то + génitif."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "лікарня",
+   "fr": "hôpital",
+   "e": "Л commence par un crochet, я aussi. Р descend."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "го́рло",
+   "r": [
+    "горло",
+    "голова",
+    "голос",
+    "город"
+   ],
+   "cursif": true,
+   "e": "Après го vient р, qui descend, puis л."
+  },
+  {
+   "t": "choix",
+   "q": "« Je me brosse les dents. »",
+   "r": [
+    "Я чи́щу зу́би.",
+    "Я чи́щуся зу́би.",
+    "Я чи́щу зуб.",
+    "Я ми́ю зубну́ щі́тку."
+   ],
+   "e": "Pas de -ся, et toutes les dents : зу́би."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Où as-tu mal ? »",
+   "rep": [
+    "Що в тебе болить",
+    "Що болить в тебе"
+   ],
+   "e": "Qu’est-ce qui te fait mal ? Що est le sujet."
+  }
+ ],
+ "date": "2026-05-21",
+ "version": 1
+}

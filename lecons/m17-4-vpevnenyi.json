@@ -1,0 +1,338 @@
+{
+ "id": "m17-4-vpevnenyi",
+ "module": "17. À qui : le datif",
+ "titre": "Sûr ou pas sûr : впе́внений, мабу́ть",
+ "but": "Dire à quel point tu es certain.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Du plus sûr au moins sûr :"
+  },
+  {
+   "t": "frise",
+   "l": [
+    [
+     "Certain",
+     "Я впе́внений. Я впе́внена.",
+     "je suis sûr, je suis sûre"
+    ],
+    [
+     "Probable",
+     "Мабу́ть, він удо́ма.",
+     "il est sans doute à la maison"
+    ],
+    [
+     "Possible",
+     "Можли́во. Мо́же бу́ти.",
+     "peut-être"
+    ],
+    [
+     "Tu doutes",
+     "Я не впе́внений. Я сумніва́юся.",
+     "je ne suis pas sûr, j’en doute"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Впе́внений est un adjectif : il s’accorde avec la personne qui est sûre. Мабу́ть, можли́во et мо́же бу́ти ne changent jamais."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Qui est sûr",
+    "Forme"
+   ],
+   "l": [
+    [
+     "un homme",
+     "Я впе́внен**ий**."
+    ],
+    [
+     "une femme",
+     "Я впе́внен**а**."
+    ],
+    [
+     "plusieurs, ou ви",
+     "Ми впе́внен**і**. Ви впе́внен**і**?"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Мабу́ть et можли́во commentent la phrase. À l’écrit, une virgule les sépare du reste : Мабу́ть, він удо́ма. Він, мабу́ть, удо́ма."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Я впе́внений.",
+     "J’en suis sûr. (un homme)"
+    ],
+    [
+     "Я не впе́внена.",
+     "Je ne suis pas sûre. (une femme)"
+    ],
+    [
+     "Ти впе́внена?",
+     "Tu es sûre ? (à une amie)"
+    ],
+    [
+     "Я впе́внена, що він удо́ма.",
+     "Je suis sûre qu’il est à la maison."
+    ],
+    [
+     "Мабу́ть, так.",
+     "Sans doute que oui."
+    ],
+    [
+     "Можли́во, за́втра.",
+     "Peut-être demain."
+    ],
+    [
+     "Мо́же бу́ти.",
+     "C’est possible. (seul, en réponse)"
+    ],
+    [
+     "Звича́йно!",
+     "Bien sûr !"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Une femme qui dit Я впе́внений parle d’elle au masculin. Et « sans doute », en français, veut dire « probablement » : c’est мабу́ть. Si tu n’as vraiment aucun doute, dis Я впе́внений."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Avant впе́внений, regarde qui est sûr : -ий, -а ou -і. Avant мабу́ть, ne regarde rien, pose la virgule."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Де Іва́н?",
+     "Où est Ivan ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Мабу́ть, удо́ма.",
+     "À la maison, sans doute."
+    ],
+    [
+     "Luc",
+     "m",
+     "Ти впе́внена?",
+     "Tu es sûre ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Ні, не впе́внена. Можли́во, він на робо́ті.",
+     "Non, pas sûre. Il est peut-être au travail."
+    ],
+    [
+     "Luc",
+     "m",
+     "У субо́ту?",
+     "Un samedi ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Мо́же бу́ти. Йому́ тре́ба бага́то працюва́ти.",
+     "C’est possible. Il doit beaucoup travailler."
+    ],
+    [
+     "Luc",
+     "m",
+     "А за́втра він бу́де вдо́ма?",
+     "Et demain, il sera à la maison ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Так, я впе́внена: за́втра в ньо́го день наро́дження!",
+     "Oui, j’en suis sûre : demain, c’est son anniversaire !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Я впе́внена",
+    "Мабу́ть, він удо́ма",
+    "Мо́же бу́ти"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Luc parle. Écris « Je suis sûr. »",
+   "rep": [
+    "Я впевнений",
+    "Я упевнений",
+    "Я певен",
+    "Я певний",
+    "впевнений",
+    "упевнений",
+    "певен",
+    "певний"
+   ],
+   "e": "Un homme : -ий."
+  },
+  {
+   "t": "saisie",
+   "q": "Olena parle. Écris « Je suis sûre. »",
+   "rep": [
+    "Я впевнена",
+    "Я упевнена",
+    "Я певна",
+    "впевнена",
+    "упевнена",
+    "певна"
+   ],
+   "e": "Une femme : -а."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : Ми ___, що він удо́ма.",
+   "r": [
+    "впе́внені",
+    "впе́внена",
+    "впе́внений",
+    "впе́внено"
+   ],
+   "e": "Plusieurs personnes : -і."
+  },
+  {
+   "t": "choix",
+   "q": "Мабу́ть, вона́ на робо́ті. Que sais-tu ?",
+   "r": [
+    "Elle est probablement au travail.",
+    "Elle est au travail, c’est certain.",
+    "Elle n’est pas au travail.",
+    "Elle doit aller au travail."
+   ],
+   "e": "Мабу́ть : probable, pas certain."
+  },
+  {
+   "t": "choix",
+   "q": "Tu vouvoies une dame. « Vous êtes sûre ? »",
+   "r": [
+    "Ви впе́внені?",
+    "Ви впе́внена?",
+    "Ви впе́внений?",
+    "Ти впе́внена?"
+   ],
+   "e": "Avec ви, toujours le pluriel : -і."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Il est sans doute à la maison. »",
+   "rep": [
+    "Мабуть він удома",
+    "Він мабуть удома",
+    "Він удома мабуть",
+    "Удома він мабуть",
+    "Мабуть удома він"
+   ],
+   "e": "Мабу́ть se place librement, séparé du reste par une virgule."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Мо́же бу́ти.",
+   "r": [
+    "C’est possible.",
+    "C’est certain.",
+    "Il faut y être.",
+    "Je ne peux pas."
+   ],
+   "e": "Mot à mot : « ça peut être »."
+  },
+  {
+   "t": "saisie",
+   "q": "Luc parle. Écris « Je ne suis pas sûr. »",
+   "rep": [
+    "Я не впевнений",
+    "Я не упевнений",
+    "Я не певен",
+    "Я не певний",
+    "не впевнений",
+    "не упевнений",
+    "не певен",
+    "не певний"
+   ],
+   "e": "Не, séparé, puis le masculin."
+  },
+  {
+   "t": "choix",
+   "q": "Où les virgules sont-elles bien placées ?",
+   "r": [
+    "Він, мабу́ть, на робо́ті.",
+    "Він мабу́ть на робо́ті.",
+    "Він мабу́ть, на робо́ті.",
+    "Він, мабу́ть на робо́ті."
+   ],
+   "e": "Au milieu de la phrase : une virgule de chaque côté."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec « probablement » : ___, їй хо́лодно.",
+   "rep": [
+    "Мабуть",
+    "Напевно",
+    "Певно",
+    "Імовірно",
+    "Ймовірно",
+    "Напевне",
+    "Певне"
+   ],
+   "e": "Мабу́ть, puis une virgule."
+  },
+  {
+   "t": "choix",
+   "q": "Quel ordre va du plus sûr au moins sûr ?",
+   "r": [
+    "Я впе́внена. Мабу́ть. Я сумніва́юся.",
+    "Мабу́ть. Я впе́внена. Я сумніва́юся.",
+    "Я сумніва́юся. Мабу́ть. Я впе́внена.",
+    "Я впе́внена. Я сумніва́юся. Мабу́ть."
+   ],
+   "e": "Certaine, probable, puis le doute."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Ти впе́внена?",
+   "rep": [
+    "Ти впевнена"
+   ],
+   "fr": "tu es sûre ?",
+   "e": "Le в du début se dit « ou » bref."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "мабуть",
+   "fr": "sans doute",
+   "e": "Б monte, у descend, ь ferme le mot."
+  }
+ ],
+ "date": "2026-05-02",
+ "version": 1
+}

@@ -1,0 +1,311 @@
+{
+ "id": "m15-2-kilohram",
+ "module": "15. Manger, boire, acheter",
+ "titre": "Un kilo de, une bouteille de, beaucoup de",
+ "but": "Donner une quantité au bon cas.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Après une quantité, le nom passe au génitif. « De » ne se traduit pas : la fin du mot le dit."
+  },
+  {
+   "t": "arbre",
+   "q": "Que mesures-tu ?",
+   "l": [
+    [
+     "Un liquide, une matière",
+     "пля́шка води́",
+     "génitif singulier"
+    ],
+    [
+     "Des choses qu’on compte",
+     "кілогра́м я́блук",
+     "génitif pluriel"
+    ]
+   ]
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "вод**а́**",
+     "пля́шка вод**и́**",
+     "une bouteille d’eau"
+    ],
+    [
+     "молок**о́**",
+     "літр молок**а́**",
+     "un litre de lait"
+    ],
+    [
+     "цу́кор",
+     "кілогра́м цу́кр**у**",
+     "un kilo de sucre"
+    ],
+    [
+     "ча**й**",
+     "па́чка ча́**ю**",
+     "un paquet de thé"
+    ],
+    [
+     "я́блук**а**",
+     "кілогра́м я́блук",
+     "un kilo de pommes"
+    ],
+    [
+     "помідо́р**и**",
+     "кілогра́м помідо́р**ів**",
+     "un kilo de tomates"
+    ],
+    [
+     "я́йц**я**",
+     "деся́ток яє́ць",
+     "dix œufs"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Dans une commande, seule la quantité passe à l’accusatif : Мені́, будь ла́ска, пля́шку води́."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "кілогра́м",
+     "kilo"
+    ],
+    [
+     "дві́сті гра́мів",
+     "deux cents grammes"
+    ],
+    [
+     "літр",
+     "litre"
+    ],
+    [
+     "пля́шка",
+     "bouteille"
+    ],
+    [
+     "па́чка",
+     "paquet"
+    ],
+    [
+     "деся́ток",
+     "dizaine"
+    ],
+    [
+     "пів кілогра́ма",
+     "un demi-kilo"
+    ],
+    [
+     "бана́н",
+     "banane"
+    ],
+    [
+     "бага́то дру́зів",
+     "beaucoup d’amis"
+    ],
+    [
+     "ма́ло ча́су",
+     "peu de temps"
+    ],
+    [
+     "тро́хи со́ку",
+     "un peu de jus"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Le français garde le même mot après « de ». L’ukrainien le change : пля́шка вода́ est une faute, comme кілогра́м я́блуко."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Une quantité appelle un génitif. Demande-toi seulement si ça se compte. Oui : pluriel, я́блук. Non : singulier, води́."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "До́брий день! Скі́льки ко́штують я́блука?",
+     "Bonjour ! Combien coûtent les pommes ?"
+    ],
+    [
+     "La vendeuse",
+     "f",
+     "Со́рок гри́вень за кілогра́м.",
+     "Quarante hryvnias le kilo."
+    ],
+    [
+     "Olena",
+     "f",
+     "Мені́, будь ла́ска, кілогра́м я́блук і пів кілогра́ма помідо́рів.",
+     "Un kilo de pommes et un demi-kilo de tomates, s’il vous plaît."
+    ],
+    [
+     "La vendeuse",
+     "f",
+     "Ще щось?",
+     "Autre chose ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Так, літр молока́ й деся́ток яє́ць.",
+     "Oui, un litre de lait et dix œufs."
+    ],
+    [
+     "La vendeuse",
+     "f",
+     "Ра́зом сто дев’яно́сто гри́вень.",
+     "En tout, cent quatre-vingt-dix hryvnias."
+    ],
+    [
+     "Olena",
+     "f",
+     "Ось, будь ла́ска.",
+     "Voilà."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Пля́шка води́",
+    "Кілогра́м я́блук"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Un kilo de pommes »",
+   "r": [
+    "кілогра́м я́блук",
+    "кілогра́м я́блуко",
+    "кілогра́м я́блуків"
+   ],
+   "e": "Des pommes se comptent : génitif pluriel. Я́блуко est neutre, on retire la fin."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « une bouteille d’eau ».",
+   "rep": [
+    "пляшка води"
+   ],
+   "e": "Вода́ devient води́."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets au bon cas : літр ___ (молоко́).",
+   "rep": [
+    "молока"
+   ],
+   "e": "Neutre en -о : -а au génitif."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets au bon cas : кілогра́м ___ (помідо́ри).",
+   "rep": [
+    "помідорів"
+   ],
+   "e": "Masculin qui se compte : le plus souvent -ів."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : па́чка ___.",
+   "r": [
+    "ча́ю",
+    "чай",
+    "ча́я",
+    "ча́єм"
+   ],
+   "e": "Чай est une matière : son génitif est ча́ю."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "деся́ток яє́ць",
+   "r": [
+    "dix œufs",
+    "deux œufs",
+    "un kilo d’œufs",
+    "beaucoup d’œufs"
+   ],
+   "e": "Деся́ток vient de де́сять, dix."
+  },
+  {
+   "t": "saisie",
+   "q": "Au serveur : « Une bouteille d’eau, s’il vous plaît. » Commence par « Мені́ ».",
+   "rep": [
+    "Мені будь ласка пляшку води",
+    "Мені пляшку води будь ласка"
+   ],
+   "e": "Пля́шку est ce que tu commandes. Води́ dit de quoi."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : У ме́не бага́то ___.",
+   "r": [
+    "дру́зів",
+    "дру́зі",
+    "дру́га",
+    "дру́гів"
+   ],
+   "e": "Des amis se comptent : génitif pluriel, bâti sur дру́зі."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Combien coûte un kilo de pommes ? »",
+   "rep": [
+    "Скільки коштує кілограм яблук",
+    "Кілограм яблук скільки коштує",
+    "Скільки кілограм яблук коштує"
+   ],
+   "e": "Le verbe s’accorde avec кілогра́м : singulier."
+  },
+  {
+   "t": "choix",
+   "q": "Quelle série est juste ?",
+   "r": [
+    "літр со́ку, кілогра́м бана́нів, бага́то води́",
+    "літр сік, кілогра́м бана́нів, бага́то води́",
+    "літр со́ку, кілогра́м бана́ни, бага́то води́",
+    "літр со́ку, кілогра́м бана́нів, бага́то вода́"
+   ],
+   "e": "Trois quantités, trois génitifs."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "пляшка",
+   "fr": "une bouteille",
+   "e": "П a deux jambages reliés par le haut, ш trois reliés par le bas."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Літр молока́, будь ла́ска.",
+   "rep": [
+    "Літр молока будь ласка"
+   ],
+   "fr": "un litre de lait, s’il vous plaît",
+   "e": "Молока́ : l’accent est sur la fin, les deux о restent des о."
+  }
+ ],
+ "date": "2026-04-15",
+ "version": 1
+}

@@ -1,0 +1,367 @@
+{
+ "id": "m19-bilan",
+ "module": "19. Études, travail, loisirs",
+ "titre": "Bilan du module",
+ "but": "Raconter tes études, ton travail et tes week-ends.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La fiche"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Tu veux dire",
+    "Outil",
+    "Exemple"
+   ],
+   "l": [
+    [
+     "étudier une matière",
+     "вивча́ти + accusatif",
+     "вивча́ю пра́во"
+    ],
+    [
+     "retenir",
+     "вчи́ти + accusatif",
+     "вчу слова́"
+    ],
+    [
+     "être élève, étudiant",
+     "вчи́тися + lieu",
+     "вчу́ся в університе́ті"
+    ],
+    [
+     "faculté, année",
+     "на + locatif",
+     "на пе́ршому ку́рсі"
+    ],
+    [
+     "de… à…",
+     "з, до + génitif",
+     "з дев’я́тої до шо́стої"
+    ],
+    [
+     "un sport, un jeu",
+     "гра́ти в + accusatif",
+     "гра́ю в те́ніс"
+    ],
+    [
+     "un instrument",
+     "гра́ти на + locatif",
+     "гра́ю на гіта́рі"
+    ],
+    [
+     "film, série",
+     "диви́тися + accusatif",
+     "дивлю́ся серіа́л"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Як вихідні́?",
+     "C’était bien, ce week-end ?"
+    ],
+    [
+     "ві́льний час",
+     "temps libre"
+    ],
+    [
+     "щосубо́ти",
+     "chaque samedi"
+    ],
+    [
+     "Я скла́ла і́спит!",
+     "J’ai réussi l’examen ! (une femme parle)"
+    ],
+    [
+     "Я йду на робо́ту.",
+     "Je vais au travail."
+    ],
+    [
+     "У вихідні́ я відпочива́ю.",
+     "Le week-end, je me repose."
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Tu entendras aussi на вихідни́х pour « le week-end »."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Приві́т, Лю́ку! Як вихідні́?",
+     "Salut, Luc ! C’était bien, ce week-end ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "До́бре! У субо́ту я грав у футбо́л з Андрі́єм.",
+     "Oui, bien ! Samedi, j’ai joué au foot avec Andriy."
+    ],
+    [
+     "Olena",
+     "f",
+     "А в неді́лю?",
+     "Et dimanche ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "У неді́лю вчи́вся. За́втра в ме́не і́спит.",
+     "Dimanche, j’ai révisé. J’ai un examen demain."
+    ],
+    [
+     "Olena",
+     "f",
+     "З яко́го предме́та?",
+     "Dans quelle matière ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "З істо́рії пра́ва. А ти що роби́ла?",
+     "En histoire du droit. Et toi, qu’est-ce que tu as fait ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "У субо́ту працюва́ла з деся́тої до шо́стої.",
+     "Samedi, j’ai travaillé de dix heures à six heures."
+    ],
+    [
+     "Luc",
+     "m",
+     "А в неді́лю?",
+     "Et dimanche ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Диви́лася серіа́л і гра́ла на гіта́рі.",
+     "J’ai regardé une série et joué de la guitare."
+    ],
+    [
+     "Luc",
+     "m",
+     "Га́рні вихідні́!",
+     "Beau week-end !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Як вихідні́?",
+    "У субо́ту я грав у футбо́л",
+    "За́втра в ме́не і́спит"
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À voix haute"
+  },
+  {
+   "t": "texte",
+   "x": "L’appli ne t’entend pas : fais cette partie seul à voix haute, puis avec ton amie."
+  },
+  {
+   "t": "texte",
+   "x": "Parle une minute de ta semaine : ce que tu étudies, où, tes horaires, ton week-end. Emploie вивча́ю, вчу́ся, з… до…, гра́ю."
+  },
+  {
+   "t": "texte",
+   "x": "Demande à ton amie ce qu’elle étudie ou fait comme travail, puis à quoi elle joue ou ce qu’elle regarde. Pose au moins quatre questions en ukrainien."
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Ma sœur est étudiante à l’université. » Моя́ сестра́ ___ в університе́ті.",
+   "r": [
+    "вчи́ться",
+    "вчить",
+    "вивча́є",
+    "вчи́тися"
+   ],
+   "e": "Un lieu : -ся. Вчить dirait qu’il y enseigne."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec гра́ти, au présent : Вони́ ___ у футбо́л.",
+   "rep": [
+    "грають"
+   ],
+   "e": "Comme чита́ють."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Оле́на гра́є на ___. (скри́пка)",
+   "rep": [
+    "скрипці"
+   ],
+   "e": "Locatif : к devient ц devant -і."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « J’étudie le droit. »",
+   "rep": [
+    "Я вивчаю право",
+    "Я вчу право",
+    "Вивчаю право",
+    "Вчу право"
+   ],
+   "e": "Вивча́ти + accusatif. Пра́во, neutre, ne change pas."
+  },
+  {
+   "t": "choix",
+   "q": "« de neuf heures à cinq heures »",
+   "r": [
+    "з дев’я́тої до п’я́тої",
+    "о дев’я́тій до п’я́тої",
+    "з дев’я́та до п’я́та",
+    "з де́в’ять до п’ять"
+   ],
+   "e": "З et до demandent le génitif, et l’heure est un rang."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "У ме́не за́втра вихідни́й.",
+   "r": [
+    "Demain, je ne travaille pas.",
+    "Demain, je pars en voyage.",
+    "Demain, j’ai un examen.",
+    "Demain, je suis au bureau."
+   ],
+   "e": "Вихідни́й : un jour de repos."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « J’ai joué aux échecs avec un ami. » (un homme parle)",
+   "rep": [
+    "Я грав у шахи з другом",
+    "Я грав з другом у шахи",
+    "З другом я грав у шахи",
+    "Я з другом грав у шахи",
+    "У шахи я грав з другом"
+   ],
+   "e": "Un jeu : у + accusatif. Une personne : з + instrumental."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Je regarde une série. »",
+   "rep": [
+    "Я дивлюся серіал",
+    "Я дивлюсь серіал",
+    "Дивлюся серіал",
+    "Дивлюсь серіал"
+   ],
+   "e": "Complément direct, sans на."
+  },
+  {
+   "t": "choix",
+   "q": "Quelle phrase dit qu’Olena a réussi l’examen ?",
+   "r": [
+    "Вона́ скла́ла і́спит.",
+    "Вона́ склада́є і́спит.",
+    "Вона́ склада́ла і́спит.",
+    "Вона́ бу́де склада́ти і́спит."
+   ],
+   "e": "Скла́сти, perfectif : le résultat est là."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec юриди́чний : Він на ___ факульте́ті.",
+   "rep": [
+    "юридичному",
+    "юридичнім"
+   ],
+   "e": "На + locatif : -ому."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Я вчу́ся на пе́ршому ку́рсі.",
+   "rep": [
+    "Я вчуся на першому курсі"
+   ],
+   "fr": "je suis en première année",
+   "e": "L’année d’études : на, -ому, -і."
+  },
+  {
+   "t": "choix",
+   "q": "Tu sors de chez toi pour aller au travail.",
+   "r": [
+    "Я йду на робо́ту.",
+    "Я йду на робо́ті.",
+    "Я йду на пра́ці.",
+    "Я йду з робо́ти."
+   ],
+   "e": "Tu y vas : на + accusatif. З робо́ти veut dire « du travail » : tu rentres."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec вивча́ти : Що ти ___ в університе́ті?",
+   "rep": [
+    "вивчаєш"
+   ],
+   "e": "Une matière : вивча́ти."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "газе́та",
+   "r": [
+    "газета",
+    "гітара",
+    "зарплата",
+    "робота"
+   ],
+   "cursif": true,
+   "e": "Г est une vague, з a la forme d’un 3."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Le week-end, nous jouons au tennis. »",
+   "rep": [
+    "У вихідні ми граємо в теніс",
+    "Ми у вихідні граємо в теніс",
+    "Ми граємо в теніс у вихідні",
+    "У вихідні граємо ми в теніс"
+   ],
+   "e": "У вихідні́ pour le moment, в те́ніс pour le sport."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "підручник",
+   "fr": "manuel",
+   "e": "П a deux jambages, д et у descendent, ч ressemble à un 4 ouvert."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : Я слу́хаю ___.",
+   "r": [
+    "му́зику",
+    "на му́зику",
+    "му́зика",
+    "в му́зиці"
+   ],
+   "e": "Слу́хати prend un complément direct."
+  }
+ ],
+ "date": "2026-05-16",
+ "version": 1
+}

@@ -1,0 +1,373 @@
+{
+ "id": "m14-bilan",
+ "module": "14. Le génitif",
+ "titre": "Bilan du module",
+ "but": "Parler de ton anniversaire et de celui des autres.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "Le génitif en une fiche"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "",
+    "Adjectif, possessif",
+    "Nom"
+   ],
+   "l": [
+    [
+     "Masculin",
+     "мого́ ново́го",
+     "бра́та, квитка́ ; ча́су, теа́тру"
+    ],
+    [
+     "Neutre",
+     "мого́ ново́го",
+     "молока́, мі́сця"
+    ],
+    [
+     "Féminin",
+     "моє́ї ново́ї",
+     "Оле́ни, ку́хні, со́лі"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Quand l’employer"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Idée",
+    "Exemple"
+   ],
+   "l": [
+    [
+     "il n’y a pas de",
+     "Нема́є ча́су."
+    ],
+    [
+     "de, entre deux noms",
+     "кни́га Оле́ни"
+    ],
+    [
+     "sans, pour, après",
+     "без цу́кру, для те́бе, пі́сля робо́ти"
+    ],
+    [
+     "près de, en face de",
+     "бі́ля па́рку, навпро́ти вокза́лу"
+    ],
+    [
+     "chez : j’y vais, j’y suis, j’en viens",
+     "до Іва́на, в Іва́на, від Іва́на"
+    ],
+    [
+     "ne pas + verbe + quelque chose",
+     "Я не ба́чив фі́льму."
+    ],
+    [
+     "à telle date",
+     "п’я́того бе́резня"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Коли́ в те́бе день наро́дження?",
+     "Quand est ton anniversaire ?"
+    ],
+    [
+     "подару́нок для мого́ бра́та",
+     "un cadeau pour mon frère"
+    ],
+    [
+     "недале́ко від вокза́лу",
+     "pas loin de la gare"
+    ],
+    [
+     "Я не зна́ю цього́ кафе́.",
+     "Je ne connais pas ce café."
+    ],
+    [
+     "пі́сля обі́ду",
+     "après le déjeuner, l’après-midi"
+    ],
+    [
+     "свя́то без госте́й",
+     "une fête sans invités"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Коли́ в те́бе день наро́дження?",
+     "Quand est ton anniversaire ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "П’ятна́дцятого бе́резня. А в те́бе?",
+     "Le 15 mars. Et le tien ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Двана́дцятого кві́тня. Але́ твій уже́ цього́ ти́жня!",
+     "Le 12 avril. Mais le tien, c’est déjà cette semaine !"
+    ],
+    [
+     "Olena",
+     "f",
+     "Так. Ти бу́деш на свя́ті?",
+     "Oui. Tu seras à la fête ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Звича́йно! А де це бу́де?",
+     "Bien sûr ! Et où est-ce que ce sera ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "У кафе́ мого́ бра́та, навпро́ти старо́го теа́тру.",
+     "Au café de mon frère, en face du vieux théâtre."
+    ],
+    [
+     "Luc",
+     "m",
+     "Я не зна́ю цього́ кафе́.",
+     "Je ne connais pas ce café."
+    ],
+    [
+     "Olena",
+     "f",
+     "Це недале́ко від вокза́лу.",
+     "Ce n’est pas loin de la gare."
+    ],
+    [
+     "Luc",
+     "m",
+     "До́бре. Подару́нок для те́бе вже є!",
+     "D’accord. Ton cadeau est déjà prêt !"
+    ],
+    [
+     "Olena",
+     "f",
+     "Дя́кую! Свя́то без подару́нка — теж свя́то.",
+     "Merci ! Une fête sans cadeau, c’est aussi une fête."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "З днем наро́дження!",
+    "подару́нок для мого́ дру́га",
+    "Я не ма́ю ча́су"
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À voix haute"
+  },
+  {
+   "t": "texte",
+   "x": "L’appli ne t’entend pas : fais cette partie seul à voix haute, puis avec ton amie."
+  },
+  {
+   "t": "texte",
+   "x": "Donne la date d’aujourd’hui, puis la date de ton anniversaire et celle de deux proches."
+  },
+  {
+   "t": "texte",
+   "x": "Raconte ton prochain anniversaire : où il a lieu (бі́ля, навпро́ти), chez qui, ce qu’il n’y a pas encore (нема́є), et pour qui tu prépares un cadeau."
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Écris « Il n’y a pas de pain. »",
+   "rep": [
+    "Немає хліба",
+    "Хліба немає",
+    "Тут немає хліба",
+    "Хліба тут немає",
+    "Нема хліба",
+    "Хліба нема",
+    "Тут нема хліба",
+    "Хліба тут нема"
+   ],
+   "e": "Хліб fait exception parmi les aliments : хлі́ба."
+  },
+  {
+   "t": "choix",
+   "q": "« Voici la chambre de ma sœur. »",
+   "r": [
+    "Ось кімна́та моє́ї сестри́.",
+    "Ось кімна́та моя́ сестри́.",
+    "Ось кімна́та від моє́ї сестри́.",
+    "Ось кімна́та моє́ї сестра́."
+   ],
+   "e": "Pas de préposition, et tout le groupe au génitif."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « un cadeau pour toi ».",
+   "rep": [
+    "подарунок для тебе",
+    "подарунок тобі"
+   ],
+   "e": "Для те́бе, accent sur le premier е."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Mon ami habite près du vieux théâtre. »",
+   "rep": [
+    "Мій друг живе біля старого театру",
+    "Біля старого театру живе мій друг",
+    "Мій друг біля старого театру живе"
+   ],
+   "e": "Бі́ля + старо́го теа́тру."
+  },
+  {
+   "t": "choix",
+   "q": "« Je vais chez ton frère. »",
+   "r": [
+    "Я йду до твого́ бра́та.",
+    "Я йду в твого́ бра́та.",
+    "Я йду до твій бра́та.",
+    "Я йду до твого́ брат."
+   ],
+   "e": "Vers une personne : до, et les deux mots au génitif."
+  },
+  {
+   "t": "saisie",
+   "q": "— Коли́? Réponds en toutes lettres : le 2 septembre.",
+   "rep": [
+    "другого вересня"
+   ],
+   "e": "À quelle date : -ого."
+  },
+  {
+   "t": "choix",
+   "q": "— Яке́ сього́дні число́? — ___",
+   "r": [
+    "Пе́рше сі́чня.",
+    "Пе́ршого сі́чень.",
+    "Пе́рше сі́чень.",
+    "Оди́н сі́чня."
+   ],
+   "e": "Le jour qu’on nomme : -е. Le mois : génitif."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets à la forme négative, avec le génitif : Я ба́чу парк.",
+   "rep": [
+    "Я не бачу парку",
+    "Не бачу парку"
+   ],
+   "e": "Le complément direct passe au génitif : па́рку."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Він іде́ від лі́каря.",
+   "r": [
+    "Il revient de chez le médecin.",
+    "Il va chez le médecin.",
+    "Il est chez le médecin.",
+    "Il est devenu médecin."
+   ],
+   "e": "Від + personne : on en vient."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets au génitif : наш гість.",
+   "rep": [
+    "нашого гостя"
+   ],
+   "e": "Наш donne на́шого, гість donne го́стя."
+  },
+  {
+   "t": "choix",
+   "q": "Quelle série est juste ?",
+   "r": [
+    "без со́лі, без цу́кру, без квитка́",
+    "без со́лі, без цу́кра, без квитка́",
+    "без сіль, без цу́кру, без квитка́",
+    "без со́лі, без цу́кру, без квито́к"
+   ],
+   "e": "Féminin en consonne : -і. Matière : -у. Objet : -а."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Її́ нема́є вдо́ма.",
+   "r": [
+    "Elle n’est pas chez elle.",
+    "Il n’est pas chez lui.",
+    "Elle n’a pas de maison.",
+    "Elle est à la maison."
+   ],
+   "e": "La personne absente est au génitif : її́."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « jusqu’au soir ».",
+   "rep": [
+    "до вечора"
+   ],
+   "e": "До + ве́чора."
+  },
+  {
+   "t": "choix",
+   "q": "« une lettre que mon ami a envoyée »",
+   "r": [
+    "лист від дру́га",
+    "лист для дру́га",
+    "лист до дру́га",
+    "лист без дру́га"
+   ],
+   "e": "Від : de la part de. Для дру́га et до дру́га iraient dans l’autre sens."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "пі́сля обі́ду",
+   "r": [
+    "після обіду",
+    "після роботи",
+    "після свята",
+    "до обіду"
+   ],
+   "cursif": true,
+   "e": "Обі́д : б a une queue vers le haut, д une boucle vers le bas."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Сього́дні нема́є конце́рту.",
+   "rep": [
+    "Сьогодні немає концерту"
+   ],
+   "fr": "il n’y a pas de concert aujourd’hui",
+   "e": "Конце́рт : -у au génitif."
+  }
+ ],
+ "date": "2026-04-13",
+ "version": 1
+}

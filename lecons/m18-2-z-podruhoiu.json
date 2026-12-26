@@ -1,0 +1,319 @@
+{
+ "id": "m18-2-z-podruhoiu",
+ "module": "18. Avec et par : l’instrumental",
+ "titre": "Avec mon ami, avec mon amie",
+ "but": "Mettre un nom et son possessif après з.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Après з, « avec », le nom prend -ом au masculin et au neutre, -ою au féminin. Si sa fin est molle (-й, -ь, -я), о devient е ou є. Au pluriel : -ами, -ями."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "брат",
+     "з бра́т**ом**",
+     "consonne dure : -ом"
+    ],
+    [
+     "хло́пець",
+     "з хло́пц**ем**",
+     "-ь : -ем"
+    ],
+    [
+     "Андрі́й",
+     "з Андрі́**єм**",
+     "-й : -єм"
+    ],
+    [
+     "по́друга",
+     "з по́друг**ою**",
+     "-а : -ою"
+    ],
+    [
+     "О́ля",
+     "з О́л**ею**",
+     "-я : -ею"
+    ],
+    [
+     "Марі́я",
+     "з Марі́**єю**",
+     "-ія : -ією"
+    ],
+    [
+     "батьки́",
+     "з батьк**а́ми**",
+     "pluriel : -ами"
+    ],
+    [
+     "дру́зі",
+     "з дру́з**ями**",
+     "pluriel mou : -ями"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Le possessif et l’adjectif suivent."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "",
+    "Mon",
+    "Nouveau"
+   ],
+   "l": [
+    [
+     "Masculin",
+     "з мої́м дру́гом",
+     "з нови́м дру́гом"
+    ],
+    [
+     "Féminin",
+     "з моє́ю по́другою",
+     "з ново́ю по́другою"
+    ],
+    [
+     "Pluriel",
+     "з мої́ми дру́зями",
+     "з нови́ми дру́зями"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Я живу́ з бра́том.",
+     "Je vis avec mon frère."
+    ],
+    [
+     "Вона́ живе́ із сестро́ю.",
+     "Elle vit avec sa sœur."
+    ],
+    [
+     "Я йду з по́другою.",
+     "J’y vais avec une amie."
+    ],
+    [
+     "Він гово́рить з мої́м дру́гом.",
+     "Il parle avec mon ami."
+    ],
+    [
+     "Ми з Оле́ною",
+     "Olena et moi"
+    ],
+    [
+     "З ким ти живе́ш?",
+     "Avec qui vis-tu ?"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "З veut dire « avec » ou « de », et seule la fin tranche. Вона́ з Оде́си : elle vient d’Odesa. Вона́ з Оле́ною : elle est avec Olena. З s’écrit aussi із ou зі pour se prononcer sans effort : із сестро́ю, зі студе́нтом. Le sens reste le même."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Lis la fin du nom avant de traduire з. En -ом, -ем, -ою, -ею, -ами : « avec ». En -а, -у, -и, -і, -ї : « de »."
+  },
+  {
+   "t": "texte",
+   "x": "Quand le possesseur est le sujet, l’ukrainien se passe souvent de « mon » : Я живу́ з бра́том."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Ivan",
+     "m",
+     "З ким ти живе́ш?",
+     "Avec qui vis-tu ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "З бра́том. А ти?",
+     "Avec mon frère. Et toi ?"
+    ],
+    [
+     "Ivan",
+     "m",
+     "З батька́ми. А Оле́на?",
+     "Avec mes parents. Et Olena ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Вона́ живе́ з по́другою.",
+     "Elle vit avec une amie."
+    ],
+    [
+     "Ivan",
+     "m",
+     "З Марі́єю?",
+     "Avec Maria ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так. Ми з Марі́єю теж дру́зі.",
+     "Oui. Maria et moi, nous sommes amis aussi."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "з мої́м дру́гом",
+    "з моє́ю по́другою",
+    "Я живу́ з бра́том"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Mets au bon cas : з + брат.",
+   "rep": [
+    "з братом",
+    "братом",
+    "із братом"
+   ],
+   "e": "Consonne dure : -ом."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets au bon cas : з + по́друга.",
+   "rep": [
+    "з подругою",
+    "подругою",
+    "із подругою"
+   ],
+   "e": "-а devient -ою."
+  },
+  {
+   "t": "choix",
+   "q": "« avec Andriy »",
+   "r": [
+    "з Андрі́єм",
+    "з Андрі́йом",
+    "з Андрі́я",
+    "з Андрі́ю"
+   ],
+   "e": "-й est mou : -єм. З Андрі́я serait un génitif."
+  },
+  {
+   "t": "choix",
+   "q": "« avec Olena »",
+   "r": [
+    "з Оле́ною",
+    "з Оле́ни",
+    "до Оле́ни",
+    "в Оле́ни"
+   ],
+   "e": "-ою dit « avec ». Les trois autres sont des génitifs."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Вона́ живе́ з бра́том.",
+   "r": [
+    "Elle vit avec son frère.",
+    "Elle vit avec sa sœur.",
+    "Elle a un frère.",
+    "Elle vit avec ses frères."
+   ],
+   "e": "Бра́том : un frère. Plusieurs frères : брата́ми."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « avec mon ami ».",
+   "rep": [
+    "з моїм другом",
+    "зі своїм другом",
+    "із своїм другом",
+    "із моїм другом"
+   ],
+   "e": "Мій devient мої́м, друг devient дру́гом."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « avec mon amie ».",
+   "rep": [
+    "з моєю подругою",
+    "зі своєю подругою",
+    "із моєю подругою"
+   ],
+   "e": "Моя́ devient моє́ю, avec є. По́друга devient по́другою."
+  },
+  {
+   "t": "choix",
+   "q": "« avec Maria »",
+   "r": [
+    "з Марі́єю",
+    "з Марі́ї",
+    "з Марі́йою",
+    "з Марі́ю"
+   ],
+   "e": "-ія devient -ією. З Марі́ї est un génitif, Марі́ю un accusatif."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Olena travaille avec mon frère. »",
+   "rep": [
+    "Олена працює з моїм братом",
+    "З моїм братом працює Олена",
+    "Олена з моїм братом працює",
+    "З моїм братом Олена працює"
+   ],
+   "e": "Мої́м et бра́том changent ensemble."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « avec mes amis ».",
+   "rep": [
+    "з моїми друзями",
+    "зі своїми друзями",
+    "із моїми друзями"
+   ],
+   "e": "Pluriel : мої́ми, puis дру́зями avec я."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "з дру́зями",
+   "r": [
+    "з друзями",
+    "з другом",
+    "з подругою",
+    "з батьками"
+   ],
+   "cursif": true,
+   "e": "Le mot finit par -ями : le crochet du я, puis м et и."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Я йду з по́другою.",
+   "rep": [
+    "Я йду з подругою"
+   ],
+   "fr": "j’y vais avec une amie",
+   "e": "По́друга, avec une amie : -ою."
+  }
+ ],
+ "date": "2026-05-05",
+ "version": 1
+}

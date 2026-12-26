@@ -1,0 +1,275 @@
+{
+ "id": "m16-6-ne-prochytav",
+ "module": "16. L’aspect",
+ "titre": "Не чита́в ou не прочита́в",
+ "but": "Dire ce qui n’a pas été fait, ou pas été fini.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Avec не, le choix continue. L’imperfectif nie l’activité : rien n’a eu lieu. Le perfectif nie le résultat : la fin n’est pas atteinte, même si l’action a commencé. Pour un fait bref, comme dire ou acheter, le perfectif nie simplement le fait : Він нічо́го не сказа́в."
+  },
+  {
+   "t": "arbre",
+   "q": "Où en est le livre ?",
+   "l": [
+    [
+     "Tu ne l’as même pas ouvert",
+     "Я не чита́в.",
+     "imperfectif : pas d’activité"
+    ],
+    [
+     "Tu as lu cinquante pages sur cent",
+     "Я ще не прочита́в.",
+     "perfectif : pas de fin"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Au futur, l’imperfectif annonce le plus souvent que tu ne comptes pas le faire. Le perfectif dit que le résultat ne viendra pas."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "",
+    "Imperfectif",
+    "Perfectif"
+   ],
+   "l": [
+    [
+     "Hier",
+     "не чита́в : pas lu du tout",
+     "не прочита́в : pas fini"
+    ],
+    [
+     "Demain",
+     "не бу́ду чита́ти : je n’en ai pas l’intention",
+     "не прочита́ю за день : je ne finirai pas en un jour"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "ще не",
+     "pas encore"
+    ],
+    [
+     "зо́всім не",
+     "pas du tout"
+    ],
+    [
+     "за день",
+     "en un jour"
+    ],
+    [
+     "Я ще не прочита́в.",
+     "Je n’ai pas encore fini de lire. (un homme parle)"
+    ],
+    [
+     "Я зо́всім не чита́ла.",
+     "Je n’ai pas lu du tout. (une femme parle)"
+    ],
+    [
+     "Вона́ ще не написа́ла.",
+     "Elle n’a pas encore fini d’écrire."
+    ],
+    [
+     "Він нічо́го не сказа́в.",
+     "Il n’a rien dit."
+    ],
+    [
+     "Я не бу́ду диви́тися цей фільм.",
+     "Je ne vais pas regarder ce film."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Si ton amie te demande Ти прочита́в кни́гу? et qu’il te reste dix pages, Ні, не чита́в est faux : tu dis que tu ne l’as pas lu. Réponds Ще не прочита́в."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Pose-toi une question : est-ce que j’ai commencé ? Non : не чита́в. Oui, mais il manque la fin : ще не прочита́в."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Ти вже прочита́в кни́гу?",
+     "Tu as déjà fini le livre ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ще не прочита́в. Я до́вго чита́ю.",
+     "Pas encore. Je mets longtemps à lire."
+    ],
+    [
+     "Olena",
+     "f",
+     "А Іва́н?",
+     "Et Ivan ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Він зо́всім не чита́в. Забу́в кни́гу в метро́.",
+     "Il ne l’a pas lu du tout. Il a oublié le livre dans le métro."
+    ],
+    [
+     "Olena",
+     "f",
+     "І що він сказа́в?",
+     "Et qu’est-ce qu’il a dit ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Нічо́го не сказа́в!",
+     "Il n’a rien dit !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Ще не прочита́в",
+    "Він нічо́го не сказа́в"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Tu n’as même pas ouvert le livre. Quelle phrase le dit ? (un homme parle)",
+   "r": [
+    "Я не чита́в.",
+    "Я ще не прочита́в.",
+    "Я не прочита́ю.",
+    "Я ні чита́в."
+   ],
+   "e": "Aucune activité : imperfectif. Et on nie avec не."
+  },
+  {
+   "t": "saisie",
+   "q": "Tu en es à la page 50. Un homme parle. Complète avec чита́ти ou прочита́ти au passé : Я ще не ___.",
+   "rep": [
+    "прочитав"
+   ],
+   "e": "Tu as commencé, la fin manque : perfectif."
+  },
+  {
+   "t": "saisie",
+   "q": "La lettre est restée fermée. Complète avec чита́ти ou прочита́ти au passé : Іва́н зо́всім не ___.",
+   "rep": [
+    "читав"
+   ],
+   "e": "Зо́всім не : il ne s’est rien passé."
+  },
+  {
+   "t": "choix",
+   "q": "Tu n’as pas envie de regarder ce film et tu l’annonces.",
+   "r": [
+    "Я не бу́ду диви́тися цей фільм.",
+    "Я не бу́ду подиви́тися цей фільм.",
+    "Я не диви́вся цей фільм.",
+    "Я ще не подиви́вся цей фільм."
+   ],
+   "e": "Refus pour l’avenir : не бу́ду + imperfectif."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Він нічо́го не сказа́в.",
+   "r": [
+    "Il n’a rien dit.",
+    "Il a tout dit.",
+    "Il ne dira rien.",
+    "Il n’a rien fait."
+   ],
+   "e": "Нічо́го appelle toujours не."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Je n’ai pas encore fini le livre. » (un homme parle)",
+   "rep": [
+    "Я ще не прочитав книгу",
+    "Я ще книгу не прочитав",
+    "Книгу я ще не прочитав",
+    "Ще я не прочитав книгу",
+    "Я книгу ще не прочитав"
+   ],
+   "e": "Ще не, puis прочита́в."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Я ще не зроби́в.",
+   "rep": [
+    "Я ще не зробив"
+   ],
+   "fr": "je n’ai pas encore fini",
+   "e": "Trois petits mots, puis зроби́в."
+  },
+  {
+   "t": "saisie",
+   "q": "Olena en est à la deuxième page de sa lettre. Complète avec писа́ти ou написа́ти au passé : Оле́на ще не ___ лист.",
+   "rep": [
+    "написала"
+   ],
+   "e": "Elle a commencé, la lettre n’est pas finie."
+  },
+  {
+   "t": "choix",
+   "q": "« Il n’a rien dit. »",
+   "r": [
+    "Він нічо́го не сказа́в.",
+    "Він нічо́го сказа́в.",
+    "Він нічо́го ні сказа́в.",
+    "Він нічо́го не ка́же."
+   ],
+   "e": "Нічо́го, puis не, puis le verbe au passé."
+  },
+  {
+   "t": "saisie",
+   "q": "Le livre a 600 pages, un jour ne suffira pas. Avec я, complète avec чита́ти ou прочита́ти au futur : Я не ___ цю кни́гу за день.",
+   "rep": [
+    "прочитаю"
+   ],
+   "e": "La fin ne sera pas atteinte : perfectif, sans бу́ду."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "зовсім",
+   "fr": "pas du tout, avec не",
+   "e": "Зо́всім не renforce la négation."
+  },
+  {
+   "t": "choix",
+   "q": "On te demande Ти подиви́вся серіа́л? Il te reste deux épisodes.",
+   "r": [
+    "Ще не подиви́вся.",
+    "Так, подиви́вся.",
+    "Зо́всім не диви́вся.",
+    "Ні, не бу́ду диви́тися."
+   ],
+   "e": "Tu as commencé, la fin manque."
+  }
+ ],
+ "date": "2026-04-27",
+ "version": 1
+}

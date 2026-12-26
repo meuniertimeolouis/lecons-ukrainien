@@ -1,0 +1,305 @@
+{
+ "id": "m14-3-bez-dlia",
+ "module": "14. Le génitif",
+ "titre": "Без, для, пі́сля, бі́ля, навпро́ти",
+ "but": "Employer les prépositions qui demandent le génitif.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Ces prépositions demandent le génitif. З aussi, quand il veut dire « de » ; au sens de « avec », il prend un autre cas (module 18)."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Exemple",
+    "Sens"
+   ],
+   "l": [
+    [
+     "ка́ва **без** цу́кру",
+     "un café sans sucre"
+    ],
+    [
+     "подару́нок **для** Оле́ни",
+     "un cadeau pour Olena"
+    ],
+    [
+     "**пі́сля** робо́ти",
+     "après le travail"
+    ],
+    [
+     "**бі́ля** па́рку",
+     "près du parc"
+    ],
+    [
+     "**навпро́ти** вокза́лу",
+     "en face de la gare"
+    ],
+    [
+     "лист **від** Іва́на",
+     "une lettre d’Ivan (il l’envoie)"
+    ],
+    [
+     "іду́ **з** робо́ти",
+     "je rentre du travail"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "« De » se dit від pour une personne, з pour un lieu d’où l’on sort."
+  },
+  {
+   "t": "titre",
+   "x": "Avec un pronom"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Seul",
+    "Après la préposition"
+   ],
+   "l": [
+    [
+     "мене́, тебе́",
+     "для ме́не, для те́бе"
+    ],
+    [
+     "його́, її́, їх",
+     "для ньо́го, для не́ї, для них"
+    ],
+    [
+     "нас, вас",
+     "для нас, для вас"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Це для те́бе.",
+     "C’est pour toi."
+    ],
+    [
+     "чай без молока́",
+     "un thé sans lait"
+    ],
+    [
+     "Я бі́ля теа́тру.",
+     "Je suis près du théâtre."
+    ],
+    [
+     "пі́сля конце́рту",
+     "après le concert"
+    ],
+    [
+     "подару́нок від дру́га",
+     "un cadeau d’un ami"
+    ],
+    [
+     "без ме́не",
+     "sans moi"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Для її́ est une faute. Après une préposition, його́, її́, їх prennent un н : для ньо́го, для не́ї, для них. Avec ме́не et те́бе, c’est l’accent qui recule."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Dès que tu dis без, для, пі́сля, бі́ля, навпро́ти, від ou з, prépare la fin du nom avant de le prononcer."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Iryna",
+     "f",
+     "Де ти?",
+     "Où es-tu ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Я бі́ля вокза́лу, навпро́ти теа́тру.",
+     "Je suis près de la gare, en face du théâtre."
+    ],
+    [
+     "Iryna",
+     "f",
+     "Що ти там ро́биш?",
+     "Qu’est-ce que tu fais là-bas ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Купу́ю подару́нок для Оле́ни.",
+     "J’achète un cadeau pour Olena."
+    ],
+    [
+     "Iryna",
+     "f",
+     "А для ме́не?",
+     "Et pour moi ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Для те́бе — ка́ва пі́сля робо́ти!",
+     "Pour toi, un café après le travail !"
+    ],
+    [
+     "Iryna",
+     "f",
+     "До́бре. Але́ без цу́кру!",
+     "D’accord. Mais sans sucre !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "для те́бе",
+    "без цу́кру",
+    "пі́сля робо́ти"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Écris « un café sans sucre ».",
+   "rep": [
+    "кава без цукру"
+   ],
+   "e": "Без + цу́кру."
+  },
+  {
+   "t": "choix",
+   "q": "« un cadeau pour elle »",
+   "r": [
+    "подару́нок для не́ї",
+    "подару́нок для її́",
+    "подару́нок для вона́",
+    "подару́нок для їй"
+   ],
+   "e": "Après une préposition, її́ devient не́ї."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Я бі́ля ___ (вокза́л).",
+   "rep": [
+    "вокзалу"
+   ],
+   "e": "Un bâtiment : -у."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « après le travail ».",
+   "rep": [
+    "після роботи",
+    "після праці"
+   ],
+   "e": "Робо́та devient робо́ти."
+  },
+  {
+   "t": "choix",
+   "q": "« une lettre qu’Olena t’a envoyée »",
+   "r": [
+    "лист від Оле́ни",
+    "лист з Оле́ни",
+    "лист від Оле́на",
+    "лист від Оле́ну"
+   ],
+   "e": "Une personne : від + génitif."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Ma maison est en face du parc. »",
+   "rep": [
+    "Мій будинок навпроти парку",
+    "Навпроти парку мій будинок"
+   ],
+   "e": "Навпро́ти + па́рку. Le verbe « est » ne se dit pas."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Це для вас.",
+   "r": [
+    "C’est pour vous.",
+    "C’est pour nous.",
+    "C’est à côté de vous.",
+    "C’est sans vous."
+   ],
+   "e": "Для : pour. Вас ne change pas."
+  },
+  {
+   "t": "choix",
+   "q": "« Il rentre du travail. »",
+   "r": [
+    "Він іде́ з робо́ти.",
+    "Він іде́ від робо́ти.",
+    "Він іде́ з робо́та.",
+    "Він іде́ на робо́ту."
+   ],
+   "e": "Un lieu d’où l’on sort : з. На робо́ту veut dire « au travail », vers lui."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « C’est pour toi. »",
+   "rep": [
+    "Це для тебе",
+    "Це тобі"
+   ],
+   "e": "Для те́бе, accent sur le premier е."
+  },
+  {
+   "t": "choix",
+   "q": "Quelle série est juste ?",
+   "r": [
+    "без ча́ю, пі́сля конце́рту, для бра́та",
+    "без чай, пі́сля конце́рту, для бра́та",
+    "без ча́ю, пі́сля конце́рт, для бра́та",
+    "без ча́ю, пі́сля конце́рту, для брат"
+   ],
+   "e": "Les trois noms passent au génitif."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "пі́сля робо́ти",
+   "r": [
+    "після роботи",
+    "після концерту",
+    "біля роботи",
+    "без роботи"
+   ],
+   "cursif": true,
+   "e": "П a deux arrondis en haut, б une queue vers le haut."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Я бі́ля теа́тру.",
+   "rep": [
+    "Я біля театру"
+   ],
+   "fr": "je suis près du théâtre",
+   "e": "Теа́тр, un bâtiment : -у."
+  }
+ ],
+ "date": "2026-04-08",
+ "version": 1
+}

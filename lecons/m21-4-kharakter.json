@@ -1,0 +1,275 @@
+{
+ "id": "m21-4-kharakter",
+ "module": "21. Décrire et comparer",
+ "titre": "Le caractère",
+ "but": "Dire comment est quelqu’un, sans se tromper de mot.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Яки́й він? ou Яка́ вона́? demande comment est une personne. Tu réponds par un adjectif accordé : -ий pour un homme, -а pour une femme."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Question",
+    "Sens",
+    "Réponse"
+   ],
+   "l": [
+    [
+     "Яка́ вона́?",
+     "Comment est-elle ?",
+     "Весе́ла."
+    ],
+    [
+     "Як вона́?",
+     "Comment va-t-elle ?",
+     "До́бре."
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Pour nuancer : ду́же (très), тро́хи (un peu), не ду́же (pas très)."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "до́брий",
+     "gentil, bon"
+    ],
+    [
+     "приві́тний",
+     "aimable, accueillant"
+    ],
+    [
+     "щи́рий",
+     "sincère"
+    ],
+    [
+     "че́сний",
+     "honnête"
+    ],
+    [
+     "розу́мний",
+     "intelligent"
+    ],
+    [
+     "весе́лий",
+     "gai, joyeux"
+    ],
+    [
+     "спокі́йний",
+     "calme"
+    ],
+    [
+     "вві́чливий",
+     "poli"
+    ],
+    [
+     "працьови́тий",
+     "travailleur"
+    ],
+    [
+     "ліни́вий",
+     "paresseux"
+    ],
+    [
+     "сором’язли́вий, сором’язли́ва",
+     "timide"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Симпати́чний ressemble à « sympathique », mais se dit surtout du physique : mignon, agréable à regarder. Pour quelqu’un d’aimable, dis приві́тний. Вона́ симпати́чна peut donc passer pour un compliment sur son visage."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Яки́й? appelle un adjectif, Як? appelle un adverbe. Entends le й ou le а à la fin de la question, et réponds avec la même terminaison : Яка́? Весе́ла."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Яка́ твоя́ сестра́?",
+     "Comment est ta sœur ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Вона́ весе́ла і ду́же щи́ра.",
+     "Elle est gaie et très sincère."
+    ],
+    [
+     "Luc",
+     "m",
+     "А брат?",
+     "Et ton frère ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Він спокі́йний, але́ тро́хи сором’язли́вий.",
+     "Il est calme, mais un peu timide."
+    ],
+    [
+     "Luc",
+     "m",
+     "А ти?",
+     "Et toi ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Я працьови́та, але́ вра́нці ліни́ва!",
+     "Je suis travailleuse, mais paresseuse le matin !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Вона́ ду́же щи́ра",
+    "Він тро́хи сором’язли́вий"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "On te demande Яка́ вона́? Que réponds-tu ?",
+   "r": [
+    "Весе́ла і щи́ра.",
+    "До́бре, дя́кую.",
+    "Весе́лий і щи́рий.",
+    "Ве́село."
+   ],
+   "e": "Яка́ demande une description au féminin. До́бре répondrait à Як вона́?"
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Il est intelligent. »",
+   "rep": [
+    "Він розумний"
+   ],
+   "e": "Un homme : -ий."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Elle est très gentille. » avec до́брий.",
+   "rep": [
+    "Вона дуже добра"
+   ],
+   "e": "Une femme : до́бра. Ду́же se place devant."
+  },
+  {
+   "t": "choix",
+   "q": "Oksana sourit à tous et accueille bien les gens. Elle est…",
+   "r": [
+    "приві́тна",
+    "сором’язли́ва",
+    "ліни́ва",
+    "працьови́та"
+   ],
+   "e": "Приві́тний : aimable, accueillant. Сором’язли́вий : timide."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris le contraire de ліни́вий.",
+   "rep": [
+    "працьовитий",
+    "працелюбний",
+    "роботящий",
+    "старанний"
+   ],
+   "e": "Paresseux, travailleur."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Mon frère est calme, mais un peu timide. »",
+   "rep": [
+    "Мій брат спокійний але трохи сором’язливий"
+   ],
+   "e": "Тро́хи se place devant l’adjectif qu’il nuance."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Він ду́же вві́чливий.",
+   "r": [
+    "Il est très poli.",
+    "Il est très honnête.",
+    "Il est très calme.",
+    "Il est très paresseux."
+   ],
+   "e": "Вві́чливий : poli."
+  },
+  {
+   "t": "choix",
+   "q": "Tu parles d’une femme.",
+   "r": [
+    "Вона́ че́сна й працьови́та.",
+    "Вона́ че́сний і працьови́тий.",
+    "Вона́ че́сна й працьови́тий.",
+    "Вона́ че́сно й працьови́то."
+   ],
+   "e": "Les deux adjectifs prennent -а."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets сором’язли́вий au féminin.",
+   "rep": [
+    "сором’язлива"
+   ],
+   "e": "-ий devient -а. L’apostrophe reste entre м et я."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "щи́ра",
+   "r": [
+    "щира",
+    "шина",
+    "щука",
+    "міра"
+   ],
+   "cursif": true,
+   "e": "Щ a trois creux et une queue, р une jambe."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Comment est ton frère ? » (son caractère)",
+   "rep": [
+    "Який твій брат",
+    "Який у тебе брат",
+    "Який в тебе брат"
+   ],
+   "e": "Яки́й demande comment il est. Як твій брат? demanderait s’il va bien."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Вона́ весе́ла і щи́ра.",
+   "rep": [
+    "Вона весела і щира"
+   ],
+   "fr": "elle est gaie et sincère",
+   "e": "Deux adjectifs féminins en -а."
+  }
+ ],
+ "date": "2026-05-25",
+ "version": 1
+}

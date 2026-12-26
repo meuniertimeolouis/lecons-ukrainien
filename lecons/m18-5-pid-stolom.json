@@ -1,0 +1,279 @@
+{
+ "id": "m18-5-pid-stolom",
+ "module": "18. Avec et par : l’instrumental",
+ "titre": "Sous la table, devant le théâtre",
+ "but": "Situer une chose avec над, під, пе́ред, за, між.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Pour dire où est une chose, cinq prépositions demandent l’instrumental, avec les mêmes fins que « avec »."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Préposition",
+    "Exemple",
+    "Sens"
+   ],
+   "l": [
+    [
+     "над",
+     "над столо́м",
+     "au-dessus de la table"
+    ],
+    [
+     "під",
+     "під столо́м",
+     "sous la table"
+    ],
+    [
+     "пе́ред",
+     "пе́ред буди́нком",
+     "devant l’immeuble"
+    ],
+    [
+     "за",
+     "за буди́нком",
+     "derrière l’immeuble"
+    ],
+    [
+     "між",
+     "між ша́фою і лі́жком",
+     "entre l’armoire et le lit"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Après між, les deux noms sont à l’instrumental. Стіл perd son і : столо́м."
+  },
+  {
+   "t": "texte",
+   "x": "Пе́ред sert aussi pour le temps : пе́ред обі́дом, avant le déjeuner. За столо́м veut dire le plus souvent « à table »."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Кіт під лі́жком.",
+     "Le chat est sous le lit."
+    ],
+    [
+     "Ла́мпа над столо́м.",
+     "La lampe est au-dessus de la table."
+    ],
+    [
+     "Я пе́ред теа́тром.",
+     "Je suis devant le théâtre."
+    ],
+    [
+     "По́шта за па́рком.",
+     "La poste est derrière le parc."
+    ],
+    [
+     "між ба́нком і па́рком",
+     "entre la banque et le parc"
+    ],
+    [
+     "Ми за столо́м.",
+     "Nous sommes à table."
+    ],
+    [
+     "пе́ред обі́дом",
+     "avant le déjeuner"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Під столі́ est une faute. Le locatif va avec в et на : на столі́, mais під столо́м. Et бі́ля, « près de », garde le génitif : бі́ля лі́жка."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Mets ton téléphone au-dessus, sous, devant et derrière une tasse, puis entre deux tasses. Dis la phrase à chaque fois : над ча́шкою, під ча́шкою…"
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Де кіт? Під столо́м?",
+     "Où est le chat ? Sous la table ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Ні. Мо́же, під лі́жком?",
+     "Non. Peut-être sous le lit ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Теж ні.",
+     "Non plus."
+    ],
+    [
+     "Olena",
+     "f",
+     "А за дива́ном?",
+     "Et derrière le canapé ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ось він! Спить між дива́ном і ша́фою.",
+     "Le voilà ! Il dort entre le canapé et l’armoire."
+    ],
+    [
+     "Olena",
+     "f",
+     "Пе́ред обі́дом він за́вжди спить.",
+     "Avant le déjeuner, il dort toujours."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Кіт під лі́жком",
+    "Я пе́ред теа́тром"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Le chat est sous la table. »",
+   "r": [
+    "Кіт під столо́м.",
+    "Кіт під столі́.",
+    "Кіт під стіл.",
+    "Кіт під стола́."
+   ],
+   "e": "Під, pour situer, demande l’instrumental. Столі́ irait avec на."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Ла́мпа над ___ (стіл).",
+   "rep": [
+    "столом"
+   ],
+   "e": "І devient о, puis -ом."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Я пе́ред ___ (теа́тр).",
+   "rep": [
+    "театром"
+   ],
+   "e": "Пе́ред, « devant » : -ом."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « derrière l’immeuble ». (буди́нок)",
+   "rep": [
+    "за будинком"
+   ],
+   "e": "За + instrumental. Буди́нок perd son о : буди́нком."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Ми за столо́м.",
+   "r": [
+    "Nous sommes à table.",
+    "Nous sommes sous la table.",
+    "Nous sommes devant la table.",
+    "C’est notre table."
+   ],
+   "e": "За столо́м : à table. Під столо́м serait « sous la table »."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « La poste est entre la banque et le parc. »",
+   "rep": [
+    "Пошта між банком і парком",
+    "Пошта між парком і банком",
+    "Між банком і парком пошта",
+    "Між парком і банком пошта"
+   ],
+   "e": "Між porte sur les deux noms : deux fois -ом."
+  },
+  {
+   "t": "choix",
+   "q": "« avant le déjeuner »",
+   "r": [
+    "пе́ред обі́дом",
+    "пе́ред обі́ду",
+    "пе́ред обі́д",
+    "пі́сля обі́ду"
+   ],
+   "e": "Пе́ред demande l’instrumental, même pour le temps. Пі́сля veut dire « après »."
+  },
+  {
+   "t": "choix",
+   "q": "« au-dessus du lit »",
+   "r": [
+    "над лі́жком",
+    "під лі́жком",
+    "над лі́жку",
+    "над лі́жка"
+   ],
+   "e": "Над : au-dessus. Під : dessous."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "під столо́м",
+   "r": [
+    "під столом",
+    "над столом",
+    "за столом",
+    "під стільцем"
+   ],
+   "cursif": true,
+   "e": "Під finit par un д à queue, столо́м par ом."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Кіт спить за ___ (ша́фа).",
+   "rep": [
+    "шафою"
+   ],
+   "e": "Féminin : -ою."
+  },
+  {
+   "t": "choix",
+   "q": "Laquelle demande le génitif ?",
+   "r": [
+    "бі́ля",
+    "над",
+    "пе́ред",
+    "між"
+   ],
+   "e": "Бі́ля лі́жка, mais над, пе́ред et між demandent l’instrumental."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Кіт під лі́жком.",
+   "rep": [
+    "Кіт під ліжком"
+   ],
+   "fr": "le chat est sous le lit",
+   "e": "Лі́жко, під лі́жком : -о devient -ом."
+  }
+ ],
+ "date": "2026-05-08",
+ "version": 1
+}

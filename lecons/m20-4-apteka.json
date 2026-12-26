@@ -1,0 +1,322 @@
+{
+ "id": "m20-4-apteka",
+ "module": "20. Le corps et la santé",
+ "titre": "À la pharmacie",
+ "but": "Demander un médicament et comprendre un conseil.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "« Un médicament contre » se dit лі́ки від + génitif. Лі́ки est toujours au pluriel, comme гро́ші."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "ка́шель",
+     "лі́ки від ка́шл**ю**",
+     "contre la toux"
+    ],
+    [
+     "не́жить",
+     "лі́ки від не́жит**ю**",
+     "contre le rhume"
+    ],
+    [
+     "засту́да",
+     "лі́ки від засту́д**и**",
+     "contre un refroidissement"
+    ],
+    [
+     "алергі́я",
+     "лі́ки від алергі́**ї**",
+     "contre l’allergie"
+    ],
+    [
+     "біль",
+     "лі́ки від бо́л**ю**",
+     "contre la douleur"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Tu liras aussi про́ти ка́шлю, avec le même génitif, dans une langue plus soignée. Pour conseiller, prends тобі́ тре́ба, вам тре́ба + infinitif."
+  },
+  {
+   "t": "frise",
+   "l": [
+    [
+     "Combien ?",
+     "одну́ табле́тку",
+     "un comprimé"
+    ],
+    [
+     "Combien de fois ?",
+     "три́чі на день",
+     "trois fois par jour"
+    ],
+    [
+     "Quand ?",
+     "пі́сля їди́",
+     "après le repas"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "апте́ка",
+     "pharmacie"
+    ],
+    [
+     "лі́ки",
+     "médicaments"
+    ],
+    [
+     "табле́тка",
+     "comprimé"
+    ],
+    [
+     "реце́пт",
+     "ordonnance"
+    ],
+    [
+     "без реце́пта",
+     "sans ordonnance"
+    ],
+    [
+     "ліка́рня",
+     "hôpital"
+    ],
+    [
+     "швидка́ допомо́га",
+     "ambulance, urgences médicales"
+    ],
+    [
+     "У вас є щось від ка́шлю?",
+     "Vous avez quelque chose contre la toux ?"
+    ],
+    [
+     "Я п’ю лі́ки.",
+     "Je prends des médicaments."
+    ],
+    [
+     "Тре́ба пи́ти бага́то води́.",
+     "Il faut boire beaucoup d’eau."
+    ],
+    [
+     "Тобі́ тре́ба відпочива́ти.",
+     "Il faut que tu te reposes."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Trois mots de la même famille : лі́кар, le médecin ; лі́ки, les médicaments ; ліка́рня, l’hôpital. Seul le dernier a l’accent sur а. Я в лі́каря : je suis chez le médecin. Я в ліка́рні : je suis à l’hôpital, et ton amie s’inquiète."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Ліка́рня finit comme ку́хня : deux lieux. Лі́ки, ça s’avale : п’ю лі́ки."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "До́брий день! У вас є щось від ка́шлю?",
+     "Bonjour ! Vous avez quelque chose contre la toux ?"
+    ],
+    [
+     "La pharmacienne",
+     "f",
+     "Так, ось табле́тки. А у вас температу́ра?",
+     "Oui, voici des comprimés. Vous avez de la fièvre ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ні, ті́льки ка́шель і не́жить.",
+     "Non, seulement de la toux et le nez qui coule."
+    ],
+    [
+     "La pharmacienne",
+     "f",
+     "Тоді́ ще ось це, від не́житю.",
+     "Alors prenez aussi ceci, contre le rhume."
+    ],
+    [
+     "Luc",
+     "m",
+     "А як пи́ти табле́тки?",
+     "Et comment prendre les comprimés ?"
+    ],
+    [
+     "La pharmacienne",
+     "f",
+     "Одну́ табле́тку три́чі на день, пі́сля їди́.",
+     "Un comprimé trois fois par jour, après le repas."
+    ],
+    [
+     "Luc",
+     "m",
+     "Дя́кую!",
+     "Merci !"
+    ],
+    [
+     "La pharmacienne",
+     "f",
+     "І тре́ба пи́ти бага́то води́.",
+     "Et il faut boire beaucoup d’eau."
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Cette dose n’est qu’un exemple de langue. Pour un vrai médicament, suis la notice et ton médecin. Tu entendras aussi пі́сля ї́жі, plus familier."
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "лі́ки від ка́шлю",
+    "три́чі на день",
+    "Я в апте́ці"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« un médicament contre la toux »",
+   "r": [
+    "лі́ки від ка́шлю",
+    "лі́ки від ка́шель",
+    "лі́ки для ка́шлю",
+    "лі́ки з ка́шлем"
+   ],
+   "e": "Від + génitif : ка́шлю. Для voudrait dire « pour aider la toux »."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : табле́тки від ___. (алергі́я)",
+   "rep": [
+    "алергії"
+   ],
+   "e": "Génitif : -ія devient -ії."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : У вас є щось від ___? (засту́да)",
+   "rep": [
+    "застуди"
+   ],
+   "e": "Génitif : -а devient -и."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Він у ліка́рні.",
+   "r": [
+    "Il est à l’hôpital.",
+    "Il est à la pharmacie.",
+    "Il est chez le médecin.",
+    "Il est en cuisine."
+   ],
+   "e": "Ліка́рня, accent sur а : l’hôpital. Chez le médecin : у лі́каря."
+  },
+  {
+   "t": "choix",
+   "q": "« Je suis à la pharmacie. »",
+   "r": [
+    "Я в апте́ці.",
+    "Я на апте́ці.",
+    "Я в апте́ку.",
+    "Я в ліка́рні."
+   ],
+   "e": "В + locatif, et к devient ц."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Il faut boire beaucoup d’eau. »",
+   "rep": [
+    "Треба пити багато води",
+    "Багато води треба пити",
+    "Треба багато води пити",
+    "Пити треба багато води"
+   ],
+   "e": "Тре́ба + infinitif, puis бага́то + génitif."
+  },
+  {
+   "t": "saisie",
+   "q": "Ton amie est épuisée. Écris « Il faut que tu te reposes. » avec тре́ба.",
+   "rep": [
+    "Тобі треба відпочивати",
+    "Тобі треба відпочити",
+    "Треба тобі відпочивати",
+    "Треба тобі відпочити"
+   ],
+   "e": "Тобі́ тре́ба + infinitif."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Одну́ табле́тку три́чі на день, пі́сля їди́.",
+   "r": [
+    "Un comprimé trois fois par jour, après le repas.",
+    "Un comprimé deux fois par jour, après le repas.",
+    "Trois comprimés une fois par jour, après le repas.",
+    "Un comprimé trois fois par jour, avant le repas."
+   ],
+   "e": "Три́чі : trois fois. Пі́сля : après."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « les médicaments ».",
+   "rep": [
+    "ліки",
+    "медикаменти"
+   ],
+   "e": "Лі́ки, toujours au pluriel."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Я п’ю лі́ки.",
+   "rep": [
+    "Я п’ю ліки"
+   ],
+   "fr": "je prends des médicaments",
+   "e": "On « boit » ses médicaments, même en comprimés."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "таблетка",
+   "fr": "comprimé",
+   "e": "Deux т à trois jambages, б qui monte entre а et л."
+  },
+  {
+   "t": "choix",
+   "q": "Comment s’appelle l’ambulance ?",
+   "r": [
+    "швидка́ допомо́га",
+    "швидка́ ліка́рня",
+    "швидки́й лі́кар",
+    "швидка́ апте́ка"
+   ],
+   "e": "Mot à mot : aide rapide."
+  }
+ ],
+ "date": "2026-05-20",
+ "version": 1
+}

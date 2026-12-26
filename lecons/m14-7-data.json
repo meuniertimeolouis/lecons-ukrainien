@@ -1,0 +1,297 @@
+{
+ "id": "m14-7-data",
+ "module": "14. Le génitif",
+ "titre": "La date : два́дцять п’я́того гру́дня",
+ "but": "Dire quel jour on est et à quelle date.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Deux questions, deux formes. Le mois, lui, est toujours au génitif : « le 5 de mars »."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Question",
+    "Réponse"
+   ],
+   "l": [
+    [
+     "Яке́ сього́дні число́?",
+     "П’я́т**е** бе́резня."
+    ],
+    [
+     "Коли́?",
+     "П’я́т**ого** бе́резня."
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "П’я́те s’accorde avec число́, « nombre », neutre. П’я́того veut dire « le 5 », à cette date, sans préposition. Dans un nombre composé, seul le dernier mot change : два́дцять п’я́те, два́дцять п’я́того. Тре́тє donne тре́тього."
+  },
+  {
+   "t": "titre",
+   "x": "Les mois au génitif"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Hiver",
+    "Printemps",
+    "Été",
+    "Automne"
+   ],
+   "l": [
+    [
+     "гру́дня",
+     "бе́резня",
+     "че́рвня",
+     "ве́ресня"
+    ],
+    [
+     "сі́чня",
+     "кві́тня",
+     "ли́пня",
+     "жо́втня"
+    ],
+    [
+     "лю́того",
+     "тра́вня",
+     "се́рпня",
+     "листопа́да"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Яке́ сього́дні число́?",
+     "Quel jour sommes-nous ? (la date)"
+    ],
+    [
+     "Сього́дні пе́рше тра́вня.",
+     "Nous sommes le 1er mai."
+    ],
+    [
+     "Коли́ твій день наро́дження?",
+     "Quand est ton anniversaire ?"
+    ],
+    [
+     "Два́дцять дру́гого кві́тня.",
+     "Le 22 avril."
+    ],
+    [
+     "Я народи́вся деся́того тра́вня.",
+     "Je suis né le 10 mai."
+    ],
+    [
+     "Я народи́лася тре́тього ли́пня.",
+     "Je suis née le 3 juillet."
+    ],
+    [
+     "цього́ ро́ку",
+     "cette année"
+    ],
+    [
+     "мину́лого ти́жня",
+     "la semaine dernière"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Le français dit « le 25 décembre » dans les deux cas. En ukrainien, Коли́ Різдво́? appelle -ого : два́дцять п’я́того гру́дня. Répondre два́дцять п’я́те, c’est donner la date du jour. Pas de в devant la date."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Tu nommes le jour : -е. Il se passe quelque chose ce jour-là : -ого. Le mois ne bouge jamais du génitif."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Яке́ сього́дні число́?",
+     "On est le combien ?"
+    ],
+    [
+     "Andriy",
+     "m",
+     "Двадця́те кві́тня.",
+     "Le 20 avril."
+    ],
+    [
+     "Olena",
+     "f",
+     "А коли́ твій день наро́дження?",
+     "Et quand est ton anniversaire ?"
+    ],
+    [
+     "Andriy",
+     "m",
+     "Два́дцять дру́гого кві́тня.",
+     "Le 22 avril."
+    ],
+    [
+     "Olena",
+     "f",
+     "Це ж післяза́втра!",
+     "Mais c’est après-demain !"
+    ],
+    [
+     "Andriy",
+     "m",
+     "Так. А твій?",
+     "Oui. Et le tien ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "П’ятна́дцятого бе́резня.",
+     "Le 15 mars."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "пе́рше тра́вня",
+    "п’я́того бе́резня"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "— Яке́ сього́дні число́? — ___",
+   "r": [
+    "Пе́рше тра́вня.",
+    "Пе́ршого тра́вень.",
+    "Пе́рше тра́вень.",
+    "Пе́рший тра́вня."
+   ],
+   "e": "On nomme le jour : пе́рше, avec число́. Le mois est au génitif."
+  },
+  {
+   "t": "choix",
+   "q": "— Коли́ ти народи́вся? — ___",
+   "r": [
+    "П’я́того бе́резня.",
+    "П’я́те бе́резня.",
+    "В п’я́те бе́резня.",
+    "П’ять бе́резня."
+   ],
+   "e": "À quelle date : -ого, sans préposition."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets au génitif : гру́день.",
+   "rep": [
+    "грудня"
+   ],
+   "e": "Le е tombe : гру́дня."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets au génitif : лю́тий.",
+   "rep": [
+    "лютого"
+   ],
+   "e": "Лю́тий se décline comme un adjectif."
+  },
+  {
+   "t": "saisie",
+   "q": "— Коли́? Réponds en toutes lettres : le 3 juillet.",
+   "rep": [
+    "третього липня"
+   ],
+   "e": "Тре́тє donne тре́тього."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Je suis né le 10 mai. »",
+   "rep": [
+    "Я народився десятого травня",
+    "Десятого травня я народився",
+    "Я десятого травня народився"
+   ],
+   "e": "La date dit quand : деся́того."
+  },
+  {
+   "t": "choix",
+   "q": "« La fête est le 25 août. »",
+   "r": [
+    "Свя́то два́дцять п’я́того се́рпня.",
+    "Свя́то двадця́того п’я́того се́рпня.",
+    "Свя́то два́дцять п’ять се́рпня.",
+    "Свя́то в два́дцять п’я́того се́рпня."
+   ],
+   "e": "Seul le dernier nombre change, et rien devant la date."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Сього́дні тре́тє че́рвня.",
+   "r": [
+    "Nous sommes le 3 juin.",
+    "Nous sommes le 3 juillet.",
+    "Nous sommes le 13 juin.",
+    "Je suis né le 3 juin."
+   ],
+   "e": "Че́рвень : juin. Ли́пень : juillet."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Quand est ton anniversaire ? » (à une amie)",
+   "rep": [
+    "Коли твій день народження",
+    "Коли у тебе день народження",
+    "Коли в тебе день народження"
+   ],
+   "e": "День est masculin : твій."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « cette année », au génitif.",
+   "rep": [
+    "цього року"
+   ],
+   "e": "Le génitif seul dit quand : цього́ ро́ку."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "мину́лого ти́жня",
+   "r": [
+    "la semaine dernière",
+    "la semaine prochaine",
+    "l’année dernière",
+    "cette semaine"
+   ],
+   "e": "Ти́ждень : la semaine. Мину́лий : passé."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Два́дцять четве́ртого се́рпня.",
+   "rep": [
+    "Двадцять четвертого серпня"
+   ],
+   "fr": "le 24 août",
+   "e": "Два́дцять reste fixe, четве́ртого change."
+  }
+ ],
+ "date": "2026-04-12",
+ "version": 1
+}

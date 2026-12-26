@@ -1,0 +1,296 @@
+{
+ "id": "m15-3-rynok",
+ "module": "15. Manger, boire, acheter",
+ "titre": "Au marché : légumes, viande, laitages",
+ "but": "Acheter des produits frais, au singulier quand il le faut.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "En ukrainien, certains légumes se disent au singulier même quand il y en a plusieurs, comme « du riz » en français. Le verbe suit : Карто́пля ко́штує, « les pommes de terre coûtent »."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "En français",
+    "En ukrainien",
+    "Un kilo"
+   ],
+   "l": [
+    [
+     "les pommes de terre",
+     "карто́пля",
+     "кілогра́м карто́плі"
+    ],
+    [
+     "les oignons",
+     "цибу́ля",
+     "кілогра́м цибу́лі"
+    ],
+    [
+     "les carottes",
+     "мо́рква",
+     "кілогра́м мо́ркви"
+    ],
+    [
+     "le chou",
+     "капу́ста",
+     "кілогра́м капу́сти"
+    ],
+    [
+     "les tomates",
+     "помідо́ри",
+     "кілогра́м помідо́рів"
+    ],
+    [
+     "les concombres",
+     "огірки́",
+     "кілогра́м огіркі́в"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "ї́жа",
+     "nourriture"
+    ],
+    [
+     "хліб",
+     "pain"
+    ],
+    [
+     "м’я́со",
+     "viande"
+    ],
+    [
+     "ку́рка",
+     "poulet"
+    ],
+    [
+     "ри́ба",
+     "poisson"
+    ],
+    [
+     "сир",
+     "fromage, fromage blanc"
+    ],
+    [
+     "ма́сло",
+     "beurre"
+    ],
+    [
+     "яйце́",
+     "œuf"
+    ],
+    [
+     "огіро́к",
+     "concombre"
+    ],
+    [
+     "лимо́н",
+     "citron"
+    ],
+    [
+     "Я не їм м’я́са.",
+     "Je ne mange pas de viande."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Карто́пля ко́штують mélange deux langues : tu penses au pluriel français. Autre piège, ма́сло est le beurre. L’huile se dit олі́я."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Карто́пля, цибу́ля, мо́рква, капу́ста : quatre légumes de la même soupe, quatre mots au singulier. Le vendeur en montre dix, tu en dis une."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "До́брий день! Скі́льки ко́штує карто́пля?",
+     "Bonjour ! Combien coûtent les pommes de terre ?"
+    ],
+    [
+     "Le vendeur",
+     "m",
+     "Два́дцять п’ять гри́вень за кілогра́м.",
+     "Vingt-cinq hryvnias le kilo."
+    ],
+    [
+     "Luc",
+     "m",
+     "Мені́, будь ла́ска, два кілогра́ми карто́плі й кілогра́м цибу́лі.",
+     "Deux kilos de pommes de terre et un kilo d’oignons, s’il vous plaît."
+    ],
+    [
+     "Le vendeur",
+     "m",
+     "Ще щось? Є га́рна мо́рква.",
+     "Autre chose ? Il y a de belles carottes."
+    ],
+    [
+     "Luc",
+     "m",
+     "Пів кілогра́ма. А ри́ба у вас є?",
+     "Un demi-kilo. Et du poisson, vous en avez ?"
+    ],
+    [
+     "Le vendeur",
+     "m",
+     "Ні, ри́би нема́є. Є м’я́со й ку́рка.",
+     "Non, il n’y a pas de poisson. Il y a de la viande et du poulet."
+    ],
+    [
+     "Luc",
+     "m",
+     "До́бре, тоді́ мені́ ку́рку.",
+     "D’accord, alors un poulet."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Кілогра́м карто́плі",
+    "Скі́льки ко́штує мо́рква?"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Un kilo de pommes de terre »",
+   "r": [
+    "кілогра́м карто́плі",
+    "кілогра́м карто́плів",
+    "кілогра́м карто́пля",
+    "кілогра́м карто́плю"
+   ],
+   "e": "Un seul mot au singulier, donc génitif singulier : -і."
+  },
+  {
+   "t": "choix",
+   "q": "« Les carottes coûtent trente hryvnias. »",
+   "r": [
+    "Мо́рква ко́штує три́дцять гри́вень.",
+    "Мо́рква ко́штують три́дцять гри́вень.",
+    "Мо́ркву ко́штує три́дцять гри́вень.",
+    "Мо́ркви ко́штує три́дцять гри́вень."
+   ],
+   "e": "Мо́рква est au singulier, le verbe aussi."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « un kilo d’oignons ».",
+   "rep": [
+    "кілограм цибулі"
+   ],
+   "e": "Цибу́ля devient цибу́лі."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets au bon cas : кілогра́м ___ (огірки́).",
+   "rep": [
+    "огірків"
+   ],
+   "e": "Les concombres se comptent : génitif pluriel en -ів."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "ма́сло",
+   "r": [
+    "du beurre",
+    "de l’huile",
+    "du lait",
+    "du fromage"
+   ],
+   "e": "L’huile, c’est олі́я."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : Ви́бачте, ___ нема́є.",
+   "r": [
+    "ри́би",
+    "ри́ба",
+    "ри́бу",
+    "ри́бою"
+   ],
+   "e": "Нема́є demande le génitif."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Combien coûtent les pommes de terre ? »",
+   "rep": [
+    "Скільки коштує картопля",
+    "Картопля скільки коштує",
+    "Скільки картопля коштує"
+   ],
+   "e": "Pluriel en français, singulier en ukrainien."
+  },
+  {
+   "t": "saisie",
+   "q": "Au vendeur : « Un poulet, s’il vous plaît. » Commence par « Мені́ ».",
+   "rep": [
+    "Мені будь ласка курку",
+    "Мені курку будь ласка"
+   ],
+   "e": "Ку́рка devient ку́рку."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "цибу́ля",
+   "r": [
+    "цибуля",
+    "капуста",
+    "картопля",
+    "морква"
+   ],
+   "cursif": true,
+   "e": "Ц a une petite queue, б une queue vers le haut."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "морква",
+   "fr": "les carottes",
+   "e": "М a deux pointes, в monte."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Я не їм м’я́са.",
+   "rep": [
+    "Я не їм м’яса"
+   ],
+   "fr": "je ne mange pas de viande",
+   "e": "М’я́са au génitif, après не. L’apostrophe sépare м et я."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Combien coûtent les oignons ? »",
+   "rep": [
+    "Скільки коштує цибуля",
+    "Цибуля скільки коштує",
+    "Скільки цибуля коштує"
+   ],
+   "e": "Цибу́ля est au singulier : ко́штує."
+  }
+ ],
+ "date": "2026-04-16",
+ "version": 1
+}

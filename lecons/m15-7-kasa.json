@@ -1,0 +1,306 @@
+{
+ "id": "m15-7-kasa",
+ "module": "15. Manger, boire, acheter",
+ "titre": "À la caisse : payer, rendre la monnaie",
+ "but": "Payer sans dire « je pleure ».",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Плати́ти veut dire « payer », пла́кати « pleurer ». Leurs formes en я s’écrivent pareil. Seul l’accent les sépare."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "",
+    "Payer",
+    "Pleurer"
+   ],
+   "l": [
+    [
+     "я",
+     "плачу́",
+     "пла́чу"
+    ],
+    [
+     "ти",
+     "пла́тиш",
+     "пла́чеш"
+    ],
+    [
+     "він, вона́",
+     "пла́тить",
+     "пла́че"
+    ],
+    [
+     "ви",
+     "пла́тите",
+     "пла́чете"
+    ],
+    [
+     "вони́",
+     "пла́тять",
+     "пла́чуть"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "On paie « pour » quelque chose : плати́ти за + accusatif. Плачу́ за хліб, « je paie le pain »."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "ка́са",
+     "caisse"
+    ],
+    [
+     "чек",
+     "ticket de caisse"
+    ],
+    [
+     "ре́шта",
+     "monnaie rendue"
+    ],
+    [
+     "зни́жка",
+     "remise"
+    ],
+    [
+     "ка́ртка",
+     "carte"
+    ],
+    [
+     "готі́вка",
+     "espèces"
+    ],
+    [
+     "Ка́рткою чи готі́вкою?",
+     "Par carte ou en espèces ?"
+    ],
+    [
+     "ми́ло",
+     "savon"
+    ],
+    [
+     "мій шампу́нь",
+     "mon shampoing (masculin)"
+    ],
+    [
+     "зубна́ па́ста",
+     "dentifrice"
+    ],
+    [
+     "Вам потрі́бен паке́т?",
+     "Avez-vous besoin d’un sac ?"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Avec l’accent sur а, Я пла́чу veut dire « je pleure ». Autre piège : le français dit « payer le pain », mais Я плачу́ хліб est une faute. Il manque за."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Quand tu paies, l’argent part au bout : l’accent aussi, плачу́. Dès que т revient, plus de doute : пла́тиш, пла́тить."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "La caissière",
+     "f",
+     "До́брий день! Вам потрі́бен паке́т?",
+     "Bonjour ! Avez-vous besoin d’un sac ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ні, дя́кую. На шампу́нь є зни́жка?",
+     "Non, merci. Il y a une remise sur le shampoing ?"
+    ],
+    [
+     "La caissière",
+     "f",
+     "Так, де́сять відсо́тків.",
+     "Oui, dix pour cent."
+    ],
+    [
+     "Luc",
+     "m",
+     "Чудо́во. Тоді́ мені́ ми́ло, шампу́нь і зубну́ па́сту.",
+     "Super. Alors un savon, un shampoing et un dentifrice."
+    ],
+    [
+     "La caissière",
+     "f",
+     "Сто вісімдеся́т гри́вень. Ка́рткою чи готі́вкою?",
+     "Cent quatre-vingts hryvnias. Par carte ou en espèces ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Готі́вкою. Ось дві́сті гри́вень.",
+     "En espèces. Voici deux cents hryvnias."
+    ],
+    [
+     "La caissière",
+     "f",
+     "Ось ва́ша ре́шта й чек.",
+     "Voici votre monnaie et le ticket."
+    ],
+    [
+     "Luc",
+     "m",
+     "Дя́кую, до поба́чення!",
+     "Merci, au revoir !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Я плачу́ за хліб",
+    "Ось ва́ша ре́шта"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Je paie. »",
+   "r": [
+    "Я плачу́.",
+    "Я пла́чу.",
+    "Я платю́.",
+    "Я плати́ю."
+   ],
+   "e": "Accent à la fin. Я пла́чу veut dire « je pleure »."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Чому́ вона́ пла́че?",
+   "r": [
+    "Pourquoi pleure-t-elle ?",
+    "Pourquoi paie-t-elle ?",
+    "Où paie-t-elle ?",
+    "Combien paie-t-elle ?"
+   ],
+   "e": "« Elle paie » se dit вона́ пла́тить."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Ти ___ за ка́ву? (плати́ти)",
+   "rep": [
+    "платиш"
+   ],
+   "e": "Seul я prend ч : плачу́. Ensuite т revient."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Je paie le pain. »",
+   "rep": [
+    "Я плачу за хліб",
+    "Плачу за хліб",
+    "За хліб плачу я",
+    "Я за хліб плачу"
+   ],
+   "e": "On paie « pour » : за."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : Я плачу́ ___ ка́ву.",
+   "r": [
+    "за",
+    "на",
+    "для",
+    "до"
+   ],
+   "e": "Плати́ти за + accusatif."
+  },
+  {
+   "t": "choix",
+   "q": "Tu donnes 200 hryvnias pour 180. La caissière te rend 20. C’est…",
+   "r": [
+    "ре́шта",
+    "чек",
+    "зни́жка",
+    "ка́са"
+   ],
+   "e": "Зни́жка serait une baisse du prix."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Ка́рткою чи готі́вкою?",
+   "r": [
+    "Par carte ou en espèces ?",
+    "Avec ou sans sac ?",
+    "Avec ou sans remise ?",
+    "Une carte ou deux ?"
+   ],
+   "e": "La question de chaque caisse. Готі́вка : l’argent liquide."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Y a-t-il une remise ? » avec les mots чи, є, зни́жка.",
+   "rep": [
+    "Чи є знижка",
+    "Є знижка",
+    "Знижка є",
+    "Чи знижка є"
+   ],
+   "e": "Зни́жка vient de l’idée de « baisser »."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : Де ___ шампу́нь?",
+   "r": [
+    "мій",
+    "моя́",
+    "моє́",
+    "мої́"
+   ],
+   "e": "Шампу́нь finit par ь, mais il est masculin."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Dites, s’il vous plaît, où est la caisse ? »",
+   "rep": [
+    "Скажіть будь ласка де каса",
+    "Будь ласка скажіть де каса",
+    "Скажіть де каса будь ласка"
+   ],
+   "e": "Скажі́ть, будь ла́ска ouvre toute demande polie."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "решта",
+   "fr": "la monnaie rendue",
+   "e": "Ш : trois creux en bas. Т : trois jambages reliés par le haut."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "зубна́ па́ста",
+   "rep": [
+    "зубна паста"
+   ],
+   "fr": "du dentifrice",
+   "e": "Зуб : la dent. Зубна́ s’accorde avec па́ста."
+  }
+ ],
+ "date": "2026-04-20",
+ "version": 1
+}

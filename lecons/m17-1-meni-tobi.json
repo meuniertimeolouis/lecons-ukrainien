@@ -1,0 +1,364 @@
+{
+ "id": "m17-1-meni-tobi",
+ "module": "17. À qui : le datif",
+ "titre": "À moi, à toi : мені́, тобі́",
+ "but": "Dire à qui tu écris, à qui tu donnes, qui tu aides.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "decoupe",
+   "fr": "Je lui écris (à elle).",
+   "l": [
+    [
+     "Я",
+     "je"
+    ],
+    [
+     "їй",
+     "à elle"
+    ],
+    [
+     "пишу́",
+     "écris"
+    ]
+   ],
+   "son": "Я їй пишу́."
+  },
+  {
+   "t": "texte",
+   "x": "La personne qui reçoit se met au datif, sans préposition. Tu connais déjà ces formes : Мені́ подо́бається, Йому́ два́дцять ро́ків."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Qui",
+    "Complément",
+    "À qui"
+   ],
+   "l": [
+    [
+     "я",
+     "мене́",
+     "мені́"
+    ],
+    [
+     "ти",
+     "тебе́",
+     "тобі́"
+    ],
+    [
+     "він",
+     "його́",
+     "йому́"
+    ],
+    [
+     "вона́",
+     "її́",
+     "їй"
+    ],
+    [
+     "ми",
+     "нас",
+     "нам"
+    ],
+    [
+     "ви",
+     "вас",
+     "вам"
+    ],
+    [
+     "вони́",
+     "їх",
+     "їм"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Le français te trompe sur deux verbes. On aide « quelqu’un », on appelle « quelqu’un ». En ukrainien, on aide « à » lui, on téléphone « à » lui."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Verbe",
+    "Exemple",
+    "Sens"
+   ],
+   "l": [
+    [
+     "допомага́ти",
+     "Я йому́ допомага́ю.",
+     "je l’aide"
+    ],
+    [
+     "дзвони́ти",
+     "Я йому́ дзвоню́.",
+     "je l’appelle"
+    ],
+    [
+     "телефонува́ти",
+     "Я йому́ телефону́ю.",
+     "je lui téléphone"
+    ],
+    [
+     "поя́снювати",
+     "Я йому́ поя́снюю сло́во.",
+     "je lui explique un mot"
+    ],
+    [
+     "дарува́ти",
+     "Я йому́ дару́ю кни́гу.",
+     "je lui offre un livre"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Напиши́ мені́!",
+     "Écris-moi !"
+    ],
+    [
+     "Допоможи́ мені́, будь ла́ска.",
+     "Aide-moi, s’il te plaît."
+    ],
+    [
+     "Я тобі́ подзвоню́.",
+     "Je t’appellerai. (подзвони́ти)"
+    ],
+    [
+     "Вона́ нам допомага́є.",
+     "Elle nous aide."
+    ],
+    [
+     "Він їй дару́є кві́ти.",
+     "Il lui offre des fleurs."
+    ],
+    [
+     "Я вам поясню́.",
+     "Je vous expliquerai."
+    ],
+    [
+     "Кому́ ти пи́шеш?",
+     "À qui écris-tu ?"
+    ],
+    [
+     "Скажи́ їм.",
+     "Dis-leur."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Я пишу́ її́ est une faute : її́ est « la », pas « à elle ». Dis Я їй пишу́. En français, « lui » sert aux deux sexes. En ukrainien, choisis : йому́ pour un homme, їй pour une femme."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Pose la question кому́ ? « À qui ? ». Si elle marche, prends la forme de Скі́льки їй ро́ків?"
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Лю́ку, де Іва́н?",
+     "Luc, où est Ivan ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Не зна́ю. Я йому́ вчо́ра дзвони́в.",
+     "Je ne sais pas. Je l’ai appelé hier."
+    ],
+    [
+     "Olena",
+     "f",
+     "І що він тобі́ сказа́в?",
+     "Et qu’est-ce qu’il t’a dit ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Нічо́го. А Окса́на тобі́ пи́ше?",
+     "Rien. Et Oksana, elle t’écrit ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Так, щодня́. Я їй допомага́ю.",
+     "Oui, tous les jours. Je l’aide."
+    ],
+    [
+     "Luc",
+     "m",
+     "А мені́ вона́ не пи́ше!",
+     "Moi, elle ne m’écrit pas !"
+    ],
+    [
+     "Olena",
+     "f",
+     "До́бре, я їй скажу́!",
+     "D’accord, je le lui dirai !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Напиши́ мені́!",
+    "Я тобі́ подзвоню́",
+    "Допоможи́ мені́"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Je lui écris. » (à Olena)",
+   "r": [
+    "Я їй пишу́.",
+    "Я її́ пишу́.",
+    "Я йому́ пишу́.",
+    "Я вона́ пишу́."
+   ],
+   "e": "À elle : їй. Її́ est « la », йому́ « à lui »."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Я ___ допомага́ю. (він)",
+   "rep": [
+    "йому"
+   ],
+   "e": "On aide « à » quelqu’un : йому́."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Écris-moi ! » (à une amie)",
+   "rep": [
+    "Напиши мені",
+    "Пиши мені"
+   ],
+   "e": "Я devient мені́."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : Я ___ ба́чу, але́ не дзвоню́ ___. (вона́)",
+   "r": [
+    "її́, їй",
+    "їй, її́",
+    "її́, її́",
+    "їй, їй"
+   ],
+   "e": "Voir quelqu’un : її́. Téléphoner à quelqu’un : їй."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Ми ___ поя́снюємо. (вони́)",
+   "rep": [
+    "їм"
+   ],
+   "e": "À eux : їм."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Він нам допомага́є.",
+   "r": [
+    "Il nous aide.",
+    "Il vous aide.",
+    "Il les aide.",
+    "Nous l’aidons."
+   ],
+   "e": "Нам : à nous. Він fait l’action."
+  },
+  {
+   "t": "choix",
+   "q": "« Aide-moi ! »",
+   "r": [
+    "Допоможи́ мені́!",
+    "Допоможи́ мене́!",
+    "Допоможи́ я!",
+    "Допоможи́ до ме́не!"
+   ],
+   "e": "Aider « à moi » : мені́, sans préposition."
+  },
+  {
+   "t": "saisie",
+   "q": "Tu vouvoies. Complète : Я ___ за́втра подзвоню́. (ви)",
+   "rep": [
+    "вам"
+   ],
+   "e": "Ви devient вам, comme dans дя́кую вам."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Elle m’écrit tous les jours. »",
+   "rep": [
+    "Вона пише мені щодня",
+    "Вона пише щодня мені",
+    "Вона мені пише щодня",
+    "Вона мені щодня пише",
+    "Вона щодня пише мені",
+    "Вона щодня мені пише",
+    "пише Вона мені щодня",
+    "пише Вона щодня мені",
+    "пише мені Вона щодня",
+    "пише мені щодня Вона",
+    "пише щодня Вона мені",
+    "пише щодня мені Вона",
+    "мені Вона пише щодня",
+    "мені Вона щодня пише",
+    "мені пише Вона щодня",
+    "мені пише щодня Вона",
+    "мені щодня Вона пише",
+    "мені щодня пише Вона",
+    "щодня Вона пише мені",
+    "щодня Вона мені пише",
+    "щодня пише Вона мені",
+    "щодня пише мені Вона",
+    "щодня мені Вона пише",
+    "щодня мені пише Вона"
+   ],
+   "e": "Мені́ se place le plus souvent près du verbe."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « À qui écris-tu ? » (à un ami)",
+   "rep": [
+    "Кому ти пишеш",
+    "Кому пишеш",
+    "Ти кому пишеш"
+   ],
+   "e": "Хто devient кому́."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Я тобі́ подзвоню́.",
+   "rep": [
+    "Я тобі подзвоню"
+   ],
+   "fr": "je t’appellerai",
+   "e": "Тобі́ : о, puis і."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "допоможи",
+   "fr": "aide",
+   "e": "Д descend, п a deux arrondis, ж deux courbes adossées à un trait central."
+  }
+ ],
+ "date": "2026-04-29",
+ "version": 1
+}

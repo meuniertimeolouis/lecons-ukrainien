@@ -1,0 +1,327 @@
+{
+ "id": "m19-1-vchyty",
+ "module": "19. Études, travail, loisirs",
+ "titre": "Вчи́ти, вивча́ти, вчи́тися",
+ "but": "Choisir entre trois verbes pour « étudier ».",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Trois verbes se partagent « étudier » et « apprendre ». Ce qui suit le verbe te donne le bon."
+  },
+  {
+   "t": "arbre",
+   "q": "Qu’est-ce qui suit ?",
+   "l": [
+    [
+     "Une matière que tu étudies",
+     "Я вивча́ю істо́рію.",
+     "вивча́ти + accusatif"
+    ],
+    [
+     "Des mots, un texte à retenir",
+     "Я вчу нові́ слова́.",
+     "вчи́ти + accusatif"
+    ],
+    [
+     "Le lieu où tu fais tes études",
+     "Я вчу́ся в університе́ті.",
+     "вчи́тися, avec -ся, puis le lieu"
+    ]
+   ]
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "",
+    "вчи́ти",
+    "вчи́тися"
+   ],
+   "l": [
+    [
+     "я",
+     "вчу",
+     "вчу́ся"
+    ],
+    [
+     "ти",
+     "вчиш",
+     "вчи́шся"
+    ],
+    [
+     "він, вона́",
+     "вчить",
+     "вчи́ться"
+    ],
+    [
+     "ми",
+     "вчимо́",
+     "вчимо́ся"
+    ],
+    [
+     "ви",
+     "вчите́",
+     "вчите́ся"
+    ],
+    [
+     "вони́",
+     "вчать",
+     "вча́ться"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Вивча́ти se conjugue comme чита́ти. Навча́тися remplace вчи́тися sur un ton un peu plus soigné : Я навча́юся в університе́ті."
+  },
+  {
+   "t": "texte",
+   "x": "Tu entendras aussi вчу украї́нську. C’est courant. Dans la langue soignée, вивча́ю est plus sûr pour une langue ou une matière."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Де ти вчи́шся?",
+     "Où fais-tu tes études ?"
+    ],
+    [
+     "Я вчу́ся в університе́ті.",
+     "Je fais mes études à l’université."
+    ],
+    [
+     "Вони́ ще вча́ться в шко́лі.",
+     "Ils sont encore à l’école."
+    ],
+    [
+     "Що ти вивча́єш?",
+     "Qu’est-ce que tu étudies ?"
+    ],
+    [
+     "Я вивча́ю украї́нську мо́ву.",
+     "J’étudie l’ukrainien."
+    ],
+    [
+     "Я вчу нові́ слова́.",
+     "J’apprends des mots nouveaux."
+    ],
+    [
+     "Вона́ вчить вірш.",
+     "Elle apprend un poème."
+    ],
+    [
+     "Мені́ тре́ба вчи́тися.",
+     "Il faut que je travaille mes cours."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Я вчу в університе́ті ne dit pas que tu es étudiant. Sans -ся, вчи́ти veut aussi dire « enseigner » : on comprendra que tu y donnes des cours. Et pour réviser, un étudiant dit вчу́ся. Працю́ю parle d’un emploi."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Pose la question. « J’étudie quoi ? » : вивча́ю, ou вчу si c’est à retenir. « J’étudie où ? » : вчу́ся. Le lieu réclame -ся."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Ivan",
+     "m",
+     "Де ти вчи́шся?",
+     "Où fais-tu tes études ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Я вчу́ся в університе́ті.",
+     "À l’université."
+    ],
+    [
+     "Ivan",
+     "m",
+     "І що ти вивча́єш?",
+     "Et qu’est-ce que tu étudies ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Пра́во. А ще украї́нську мо́ву.",
+     "Le droit. Et aussi l’ukrainien."
+    ],
+    [
+     "Ivan",
+     "m",
+     "Це ва́жко?",
+     "C’est difficile ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Тро́хи. Я щодня́ вчу нові́ слова́.",
+     "Un peu. J’apprends des mots nouveaux chaque jour."
+    ],
+    [
+     "Ivan",
+     "m",
+     "А твоя́ сестра́?",
+     "Et ta sœur ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Вона́ ще вчи́ться в шко́лі.",
+     "Elle est encore à l’école."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Я вчу́ся в університе́ті",
+    "Що ти вивча́єш?"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Je fais mes études à l’université. »",
+   "r": [
+    "Я вчу́ся в університе́ті.",
+    "Я вчу в університе́ті.",
+    "Я вивча́ю в університе́ті.",
+    "Я вчу́ся університе́т."
+   ],
+   "e": "Un lieu : вчи́тися, avec -ся. Я вчу в університе́ті voudrait dire que tu y enseignes."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec вчи́тися : Де ти ___?",
+   "rep": [
+    "вчишся",
+    "учишся"
+   ],
+   "e": "Ти вчиш, puis -ся."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec вивча́ти : Вона́ ___ істо́рію.",
+   "rep": [
+    "вивчає"
+   ],
+   "e": "Une matière : вивча́ти, conjugué comme чита́ти."
+  },
+  {
+   "t": "choix",
+   "q": "Olena doit réciter un poème demain. Вона́ ___ вірш.",
+   "r": [
+    "вчить",
+    "вчи́ться",
+    "навча́ється",
+    "вчать"
+   ],
+   "e": "Un texte à retenir : вчи́ти, sans -ся."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Вона́ вчить слова́.",
+   "r": [
+    "Elle apprend des mots.",
+    "Elle va à l’école.",
+    "Elle écrit des mots.",
+    "Elle connaît des mots."
+   ],
+   "e": "Слова́ suit le verbe directement : elle les apprend."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Mon frère est encore à l’école. »",
+   "rep": [
+    "Мій брат ще вчиться в школі",
+    "Мій брат вчиться ще в школі",
+    "Мій брат ще в школі вчиться"
+   ],
+   "e": "Un lieu, donc -ся : вчи́ться."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « J’étudie l’ukrainien. »",
+   "rep": [
+    "Я вивчаю українську мову",
+    "Я вивчаю українську",
+    "Я вчу українську мову",
+    "Я вчу українську",
+    "Я вчуся української мови",
+    "Я вчуся української",
+    "Вивчаю українську мову",
+    "Вивчаю українську",
+    "Вчу українську мову",
+    "Вчу українську",
+    "Вчуся української мови",
+    "Вчуся української"
+   ],
+   "e": "Une matière à l’accusatif : украї́нську мо́ву."
+  },
+  {
+   "t": "choix",
+   "q": "Ce sont des élèves. Вони́ ___ в шко́лі.",
+   "r": [
+    "вча́ться",
+    "вчать",
+    "вивча́ють",
+    "вчи́ться"
+   ],
+   "e": "Avec вони́ : вча́ться. Вони́ вчать у шко́лі parlerait des professeurs."
+  },
+  {
+   "t": "saisie",
+   "q": "Remplace вчу́ся par le verbe plus soigné : Я ___ в університе́ті.",
+   "rep": [
+    "навчаюся",
+    "навчаюсь"
+   ],
+   "e": "Навча́тися : même sens que вчи́тися."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Я вчу нові́ слова́.",
+   "rep": [
+    "Я вчу нові слова"
+   ],
+   "fr": "j’apprends des mots nouveaux",
+   "e": "Вчу, sans -ся : le complément suit."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "вивчає",
+   "fr": "il étudie, elle étudie",
+   "e": "В monte, и deux creux, ч ressemble à un 4 ouvert."
+  },
+  {
+   "t": "choix",
+   "q": "Tu veux connaître la matière qu’Ivan étudie. Que demandes-tu ?",
+   "r": [
+    "Що ти вивча́єш?",
+    "Де ти вчи́шся?",
+    "Що ти вчи́шся?",
+    "Як ти вчи́шся?"
+   ],
+   "e": "Une matière : що et вивча́ти. Де ти вчи́шся? demande le lieu, Як ти вчи́шся? demande si ça marche bien."
+  }
+ ],
+ "date": "2026-05-11",
+ "version": 1
+}

@@ -1,0 +1,293 @@
+{
+ "id": "m16-3-maibutnie",
+ "module": "16. L’aspect",
+ "titre": "Au futur : бу́ду чита́ти ou прочита́ю",
+ "but": "Annoncer une occupation ou promettre un résultat.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Un perfectif montre une action déjà au bout : elle ne peut pas être en cours. Ce verbe n’a donc pas de présent, et sa forme conjuguée parle du futur."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "",
+    "Imperfectif",
+    "Perfectif"
+   ],
+   "l": [
+    [
+     "Hier",
+     "чита́в",
+     "прочита́в"
+    ],
+    [
+     "Maintenant",
+     "чита́ю",
+     "aucune forme"
+    ],
+    [
+     "Demain",
+     "бу́ду чита́ти",
+     "прочита́ю"
+    ],
+    [
+     "Sens au futur",
+     "je serai occupé à lire",
+     "je lirai jusqu’au bout"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Formé avec un préfixe, le perfectif se conjugue comme son partenaire : пишу́, напишу́."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "",
+    "я",
+    "ти",
+    "вони́"
+   ],
+   "l": [
+    [
+     "прочита́ти",
+     "прочита́ю",
+     "прочита́єш",
+     "прочита́ють"
+    ],
+    [
+     "написа́ти",
+     "напишу́",
+     "напи́шеш",
+     "напи́шуть"
+    ],
+    [
+     "зроби́ти",
+     "зроблю́",
+     "зро́биш",
+     "зро́блять"
+    ],
+    [
+     "подиви́тися",
+     "подивлю́ся",
+     "поди́вишся",
+     "поди́вляться"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Що ти бу́деш роби́ти?",
+     "Qu’est-ce que tu vas faire ?"
+    ],
+    [
+     "Я бу́ду чита́ти весь ве́чір.",
+     "Je vais lire toute la soirée."
+    ],
+    [
+     "Я прочита́ю це за годи́ну.",
+     "Je lirai ça en une heure."
+    ],
+    [
+     "Я зроблю́ це за́втра.",
+     "Je le ferai demain."
+    ],
+    [
+     "Я напишу́ тобі́.",
+     "Je t’écrirai."
+    ],
+    [
+     "Ми поди́вимося фільм.",
+     "Nous regarderons un film."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Бу́ду прочита́ти n’existe pas. Бу́ду n’accepte qu’un imperfectif : бу́ду чита́ти. Le perfectif se passe de бу́ду : прочита́ю. Tu liras aussi чита́тиму, qui veut dire бу́ду чита́ти."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Tu promets un résultat : un seul mot, прочита́ю, напишу́, зроблю́. Tu annonces de quoi ton temps sera rempli : бу́ду + infinitif."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Що ти бу́деш роби́ти за́втра?",
+     "Qu’est-ce que tu vas faire demain ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Бу́ду писа́ти лист. А ти?",
+     "Je vais écrire une lettre. Et toi ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "А я бу́ду диви́тися серіа́л.",
+     "Moi, je vais regarder une série."
+    ],
+    [
+     "Luc",
+     "m",
+     "Я напишу́ лист за годи́ну.",
+     "J’écrirai la lettre en une heure."
+    ],
+    [
+     "Olena",
+     "f",
+     "Чудо́во! А по́тім ра́зом поди́вимося фільм.",
+     "Super ! Et après, on regardera un film ensemble."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Я напишу́ тобі́",
+    "Ми поди́вимося фільм"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Quelle forme n’existe pas ?",
+   "r": [
+    "бу́ду прочита́ти",
+    "бу́ду чита́ти",
+    "прочита́ю",
+    "бу́ду писа́ти"
+   ],
+   "e": "Après бу́ду, toujours un imperfectif."
+  },
+  {
+   "t": "saisie",
+   "q": "Conjugue написа́ти avec я.",
+   "rep": [
+    "напишу",
+    "я напишу"
+   ],
+   "e": "Comme пишу́, avec на- devant."
+  },
+  {
+   "t": "saisie",
+   "q": "Conjugue зроби́ти avec ти.",
+   "rep": [
+    "зробиш",
+    "ти зробиш"
+   ],
+   "e": "Зроблю́, зро́биш : l’accent recule."
+  },
+  {
+   "t": "choix",
+   "q": "Que veut dire Я прочита́ю цю кни́гу?",
+   "r": [
+    "Je lirai ce livre en entier.",
+    "Je suis en train de lire ce livre.",
+    "J’ai lu ce livre en entier.",
+    "Je lis ce livre tous les jours."
+   ],
+   "e": "Un perfectif conjugué parle du futur."
+  },
+  {
+   "t": "saisie",
+   "q": "Tu annonces comment tu passeras ta soirée. Complète avec чита́ти ou прочита́ти, en deux mots : За́втра я весь ве́чір ___.",
+   "rep": [
+    "буду читати",
+    "читатиму"
+   ],
+   "e": "Весь ве́чір : une durée, donc бу́ду + imperfectif."
+  },
+  {
+   "t": "saisie",
+   "q": "Tu promets que la lettre sera finie. Complète avec писа́ти ou написа́ти au futur : Я ___ лист за годи́ну, і він бу́де гото́вий.",
+   "rep": [
+    "напишу"
+   ],
+   "e": "La lettre sera prête : résultat, donc напишу́."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Demain, nous regarderons un film. »",
+   "rep": [
+    "Завтра ми подивимося фільм",
+    "Ми завтра подивимося фільм",
+    "Ми подивимося фільм завтра",
+    "Ми подивимося завтра фільм",
+    "Фільм ми подивимося завтра"
+   ],
+   "e": "Поди́вимося suffit : pas de бу́демо."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Я зроблю́ це за́втра.",
+   "r": [
+    "Je le ferai demain.",
+    "Je le fais tous les jours.",
+    "Je l’ai fait hier.",
+    "Je suis en train de le faire."
+   ],
+   "e": "Зроблю́ : futur, résultat promis."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Що ти бу́деш роби́ти?",
+   "rep": [
+    "Що ти будеш робити"
+   ],
+   "fr": "qu’est-ce que tu vas faire ?",
+   "e": "Бу́деш + роби́ти : l’occupation."
+  },
+  {
+   "t": "choix",
+   "q": "On te demande ce que tu fais en ce moment. « Je lis. »",
+   "r": [
+    "Чита́ю.",
+    "Прочита́ю.",
+    "Прочита́в.",
+    "Бу́ду чита́ти."
+   ],
+   "e": "Seul l’imperfectif a un présent."
+  },
+  {
+   "t": "choix",
+   "q": "Une nouvelle habitude : Тепе́р Іва́н ___ щодня́.",
+   "r": [
+    "бу́де чита́ти",
+    "прочита́є",
+    "бу́де прочита́ти",
+    "бу́де чита́є"
+   ],
+   "e": "Щодня́ : répétition, donc бу́де + imperfectif."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "подивлюся",
+   "fr": "je regarderai",
+   "e": "По- + дивлю́ся : c’est un futur."
+  }
+ ],
+ "date": "2026-04-24",
+ "version": 1
+}

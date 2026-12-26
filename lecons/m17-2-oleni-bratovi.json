@@ -1,0 +1,321 @@
+{
+ "id": "m17-2-oleni-bratovi",
+ "module": "17. À qui : le datif",
+ "titre": "À Olena, à mon frère : Оле́ні, бра́тові",
+ "but": "Mettre au datif un prénom, un nom et son possessif.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Un nom de femme en -а ou -я a la même forme qu’au locatif, en -і. К, г, х y deviennent ц, з, с."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "Оле́н**а**",
+     "Оле́н**і**",
+     "-а : -і"
+    ],
+    [
+     "бабу́с**я**",
+     "бабу́с**і**",
+     "-я : -і"
+    ],
+    [
+     "Марі́**я**",
+     "Марі́**ї**",
+     "-ія : -ії"
+    ],
+    [
+     "по́дру**г**а",
+     "по́дру**з**і",
+     "г : з"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Pour un homme, la fin est -ові après une consonne dure, -еві après une molle ou ж, ч, ш, -єві à la place de -й."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "брат",
+     "бра́т**ові**",
+     "consonne dure"
+    ],
+    [
+     "та́т**о**",
+     "та́т**ові**",
+     "-о tombe"
+    ],
+    [
+     "вчи́тел**ь**",
+     "вчи́тел**еві**",
+     "consonne molle"
+    ],
+    [
+     "Андрі́**й**",
+     "Андрі́**єві**",
+     "-й tombe"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Il existe une forme plus courte, aussi juste : бра́ту, Іва́ну, дру́гу, Андрі́ю. L’appli accepte les deux."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "À mon, à ma",
+    "À ton, à ta",
+    "À notre"
+   ],
+   "l": [
+    [
+     "моє́**му** бра́тові",
+     "твоє́**му** бра́тові",
+     "на́ш**ому** бра́тові"
+    ],
+    [
+     "мо**ї́й** сестрі́",
+     "тво**ї́й** сестрі́",
+     "на́ш**ій** сестрі́"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Si c’est le frère du sujet lui-même, dis своє́му, свої́й : Я дзвоню́ своє́му бра́тові."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Він пи́ше Оле́ні.",
+     "Il écrit à Olena."
+    ],
+    [
+     "Вона́ допомага́є ма́мі.",
+     "Elle aide sa mère."
+    ],
+    [
+     "Подзвони́ Іва́нові!",
+     "Appelle Ivan !"
+    ],
+    [
+     "Мої́й по́друзі подо́бається Львів.",
+     "Lviv plaît à mon amie."
+    ],
+    [
+     "Моє́му бра́тові два́дцять ро́ків.",
+     "Mon frère a vingt ans."
+    ],
+    [
+     "Я подарува́в кві́ти ма́мі.",
+     "J’ai offert des fleurs à maman. (un homme)"
+    ],
+    [
+     "листі́вка",
+     "carte de vœux, carte postale"
+    ],
+    [
+     "сусі́дові, сусі́дці",
+     "au voisin, à la voisine"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Deux fautes : ajouter un mot pour « à », comme dans Я пишу́ в Іва́нові, et oublier le possessif, comme dans моя́ по́друзі. Dis Іва́нові tout court, et мої́й по́друзі."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Femme : -і. Homme : -ові. Le possessif suit : мої́й, моє́му."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Oksana",
+     "f",
+     "Що ти ро́биш, Лю́ку?",
+     "Que fais-tu, Luc ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Пишу́ листі́вку.",
+     "J’écris une carte."
+    ],
+    [
+     "Oksana",
+     "f",
+     "Кому́? Оле́ні?",
+     "À qui ? À Olena ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ні, ма́мі. А Оле́ні я вже подзвони́в.",
+     "Non, à maman. Olena, je l’ai déjà appelée."
+    ],
+    [
+     "Oksana",
+     "f",
+     "І що ти пи́шеш ма́мі?",
+     "Et qu’est-ce que tu écris à ta mère ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Що мені́ ду́же подо́бається Ки́їв.",
+     "Que Kyiv me plaît beaucoup."
+    ],
+    [
+     "Oksana",
+     "f",
+     "А моє́му бра́тові подо́бається Львів!",
+     "Mon frère, c’est Lviv qui lui plaît !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "мої́й по́друзі",
+    "моє́му бра́тові",
+    "Я подзвони́в Оле́ні"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Mets le prénom à la bonne forme : Я пишу́ ___. (Оле́на)",
+   "rep": [
+    "Олені"
+   ],
+   "e": "Une femme : -і, sans préposition."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets le mot à la bonne forme : Вона́ дзво́нить ___. (брат)",
+   "rep": [
+    "братові",
+    "брату"
+   ],
+   "e": "Un homme : -ові. Бра́ту est juste aussi."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : Він дзво́нить ___.",
+   "r": [
+    "мої́й по́друзі",
+    "моя́ по́друзі",
+    "мої́й по́другі",
+    "мої́й по́друга"
+   ],
+   "e": "Les deux mots changent, et г devient з."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets le prénom à la bonne forme : Окса́на допомага́є ___. (Іва́н)",
+   "rep": [
+    "Іванові",
+    "Івану"
+   ],
+   "e": "Aider « à » Ivan : Іва́нові."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets le prénom à la bonne forme : Він подарува́в кві́ти ___. (Марі́я)",
+   "rep": [
+    "Марії"
+   ],
+   "e": "-ія devient -ії."
+  },
+  {
+   "t": "choix",
+   "q": "« J’écris à Ivan. »",
+   "r": [
+    "Я пишу́ Іва́нові.",
+    "Я пишу́ в Іва́нові.",
+    "Я пишу́ на Іва́нові.",
+    "Я пишу́ Іва́на."
+   ],
+   "e": "La fin -ові dit déjà « à »."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Mon frère a vingt ans. »",
+   "rep": [
+    "Моєму братові двадцять років",
+    "Двадцять років моєму братові"
+   ],
+   "e": "L’âge est « à » mon frère."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Оле́на дзво́нить ма́мі.",
+   "r": [
+    "Olena appelle sa mère.",
+    "Sa mère appelle Olena.",
+    "Olena aide sa mère.",
+    "Olena écrit à sa mère."
+   ],
+   "e": "Ма́мі reçoit l’appel."
+  },
+  {
+   "t": "choix",
+   "q": "Бра́тові написа́ла Окса́на. Qui a écrit ?",
+   "r": [
+    "Oksana",
+    "Le frère",
+    "Les deux",
+    "On ne sait pas"
+   ],
+   "e": "Бра́тові reçoit la lettre, même en tête de phrase. Oksana est le sujet."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets les deux mots à la bonne forme : Він пи́ше ___. (моя́ сестра́)",
+   "rep": [
+    "моїй сестрі"
+   ],
+   "e": "Моя́ devient мої́й, сестра́ devient сестрі́."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets le possessif à la bonne forme : Вона́ допомага́є ___ бра́тові. (мій)",
+   "rep": [
+    "моєму"
+   ],
+   "e": "Masculin : моє́му."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Подзвони́ Андрі́єві!",
+   "rep": [
+    "Подзвони Андрієві"
+   ],
+   "fr": "appelle Andriy !",
+   "e": "Le й tombe, puis -єві."
+  }
+ ],
+ "date": "2026-04-30",
+ "version": 1
+}

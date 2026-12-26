@@ -1,0 +1,286 @@
+{
+ "id": "m16-5-slova-chasu",
+ "module": "16. L’aspect",
+ "titre": "Les mots qui décident",
+ "but": "Repérer dans la phrase le mot qui impose le verbe.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Certains mots parlent de durée ou de répétition : ils vont avec l’imperfectif. D’autres annoncent un fait accompli ou soudain : ils vont le plus souvent avec le perfectif."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Imperfectif",
+    "Perfectif"
+   ],
+   "l": [
+    [
+     "щодня́, за́вжди, ча́сто",
+     "ра́птом (un fait soudain)"
+    ],
+    [
+     "до́вго, весь ве́чір",
+     "наре́шті (enfin fait)"
+    ],
+    [
+     "дві годи́ни",
+     "за годи́ну (fini en une heure)"
+    ],
+    [
+     "за́раз (en ce moment)",
+     "вже + passé, le plus souvent"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Après поча́ти et почина́ти, l’infinitif est toujours imperfectif : on commence une activité, on ne commence pas un résultat."
+  },
+  {
+   "t": "decoupe",
+   "fr": "Il a commencé à écrire.",
+   "l": [
+    [
+     "Він",
+     "il"
+    ],
+    [
+     "поча́в",
+     "a commencé"
+    ],
+    [
+     "писа́ти",
+     "à écrire"
+    ]
+   ],
+   "son": "Він поча́в писа́ти."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "до́вго",
+     "longtemps"
+    ],
+    [
+     "ра́птом",
+     "soudain"
+    ],
+    [
+     "наре́шті",
+     "enfin"
+    ],
+    [
+     "вже, уже́",
+     "déjà"
+    ],
+    [
+     "за годи́ну",
+     "en une heure"
+    ],
+    [
+     "Наре́шті я все зроби́ла!",
+     "Enfin, j’ai tout fait ! (une femme parle)"
+    ],
+    [
+     "Ра́птом акто́р сказа́в: «Ні!»",
+     "Soudain, l’acteur a dit : « Non ! »"
+    ],
+    [
+     "Вона́ до́вго вчи́ла слова́.",
+     "Elle a passé longtemps à apprendre les mots."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Щодня́ прочита́ю est une faute pour une habitude : dis щодня́ чита́ю. Et вже ne décide pas seul : Він уже́ чита́є veut dire « il lit déjà ». Avec un perfectif, за́раз veut dire « tout de suite » : Я за́раз зроблю́."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Avant de choisir le verbe, cherche le mot de temps. « Pendant combien de temps ? Combien de fois ? » : imperfectif. « Et soudain, et enfin » : perfectif."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Ти до́вго чита́ла цю кни́гу?",
+     "Tu as mis longtemps à lire ce livre ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Три ти́жні. Але́ наре́шті прочита́ла!",
+     "Trois semaines. Mais je l’ai enfin fini !"
+    ],
+    [
+     "Luc",
+     "m",
+     "А я вчо́ра поча́в її́ чита́ти.",
+     "Et moi, j’ai commencé à le lire hier."
+    ],
+    [
+     "Olena",
+     "f",
+     "Ти чита́єш щодня́?",
+     "Tu lis tous les jours ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так, у метро́.",
+     "Oui, dans le métro."
+    ],
+    [
+     "Olena",
+     "f",
+     "Тоді́ ти ско́ро її́ прочита́єш.",
+     "Dans ce cas, tu l’auras bientôt fini."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Наре́шті я все зроби́ла!",
+    "Він поча́в писа́ти"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Complète avec вчи́ти ou ви́вчити au passé : Вона́ до́вго ___ слова́.",
+   "rep": [
+    "вчила",
+    "учила"
+   ],
+   "e": "До́вго : une durée, donc imperfectif."
+  },
+  {
+   "t": "saisie",
+   "q": "Un homme parle, tout est terminé. Complète avec роби́ти ou зроби́ти au passé : Наре́шті я все ___!",
+   "rep": [
+    "зробив"
+   ],
+   "e": "Наре́шті annonce le résultat attendu."
+  },
+  {
+   "t": "choix",
+   "q": "Він поча́в ___.",
+   "r": [
+    "писа́ти",
+    "написа́ти",
+    "пи́ше",
+    "писа́в"
+   ],
+   "e": "Après поча́ти, un infinitif imperfectif."
+  },
+  {
+   "t": "choix",
+   "q": "Було́ ти́хо, і ра́птом акто́р ___: «Я все забу́в!»",
+   "r": [
+    "сказа́в",
+    "говори́в",
+    "сказа́ти",
+    "каза́ти"
+   ],
+   "e": "Ра́птом : un fait soudain, donc perfectif. Et il faut un passé, comme було́."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Він до́вго писа́в лист.",
+   "r": [
+    "Il a passé longtemps à écrire la lettre.",
+    "Il a écrit la lettre en une heure.",
+    "Il a enfin fini la lettre.",
+    "Il va écrire une longue lettre."
+   ],
+   "e": "До́вго + писа́в : la durée."
+  },
+  {
+   "t": "choix",
+   "q": "Quel mot convient ? ___ я прочита́в цю кни́гу!",
+   "r": [
+    "Наре́шті",
+    "Щодня́",
+    "Весь ве́чір",
+    "До́вго"
+   ],
+   "e": "Прочита́в est perfectif : les trois autres mots demandent чита́в."
+  },
+  {
+   "t": "choix",
+   "q": "Quel mot convient ? Він ___ купува́в тут хліб.",
+   "r": [
+    "за́вжди",
+    "ра́птом",
+    "за годи́ну",
+    "наре́шті"
+   ],
+   "e": "Купува́в est imperfectif : une habitude."
+  },
+  {
+   "t": "saisie",
+   "q": "Une habitude, au présent, avec я. Complète avec купува́ти ou купи́ти : Я щодня́ ___ хліб.",
+   "rep": [
+    "купую"
+   ],
+   "e": "Щодня́ : imperfectif. -Увати donne -ую."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Olena a commencé à lire un livre. »",
+   "rep": [
+    "Олена почала читати книгу",
+    "Олена почала книгу читати",
+    "Олена книгу почала читати",
+    "Книгу Олена почала читати",
+    "Почала Олена читати книгу",
+    "Книгу почала читати Олена",
+    "Читати книгу почала Олена"
+   ],
+   "e": "Почала́ + чита́ти, jamais прочита́ти."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Вона́ до́вго чита́ла.",
+   "rep": [
+    "Вона довго читала"
+   ],
+   "fr": "elle a lu longtemps",
+   "e": "До́вго et чита́ла vont ensemble."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "нарешті",
+   "fr": "enfin",
+   "e": "Le mot du résultat attendu."
+  },
+  {
+   "t": "saisie",
+   "q": "En une heure, tout était fini. Complète avec писа́ти ou написа́ти au passé : Іва́н ___ лист за годи́ну і пішо́в додо́му.",
+   "rep": [
+    "написав"
+   ],
+   "e": "За годи́ну : fini en une heure, donc perfectif."
+  }
+ ],
+ "date": "2026-04-26",
+ "version": 1
+}

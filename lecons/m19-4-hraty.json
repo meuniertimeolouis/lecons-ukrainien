@@ -1,0 +1,295 @@
+{
+ "id": "m19-4-hraty",
+ "module": "19. Études, travail, loisirs",
+ "titre": "Jouer au foot, jouer de la guitare",
+ "but": "Choisir entre у et на après гра́ти.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Le français dit « jouer au » pour un sport et « jouer du » pour un instrument. L’ukrainien sépare aussi les deux."
+  },
+  {
+   "t": "arbre",
+   "q": "À quoi joues-tu ?",
+   "l": [
+    [
+     "Un sport, un jeu",
+     "Я гра́ю у футбо́л.",
+     "у ou в + accusatif"
+    ],
+    [
+     "Un instrument",
+     "Я гра́ю на гіта́рі.",
+     "на + locatif"
+    ]
+   ]
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "ша́хи",
+     "гра́ти **в** ша́хи",
+     "les échecs"
+    ],
+    [
+     "ка́рти",
+     "гра́ти **в** ка́рти",
+     "les cartes"
+    ],
+    [
+     "скри́пка",
+     "гра́ти **на** скри́пці",
+     "le violon ; к devient ц"
+    ],
+    [
+     "піані́но",
+     "гра́ти **на** піані́но",
+     "le piano ; ne change jamais"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Гра́ти se conjugue comme чита́ти : гра́ю, гра́єш, гра́є, гра́ємо, гра́єте, гра́ють. Certains sports se passent de гра́ти : займа́юся пла́ванням, je fais de la natation. Pour dire que tu y vas souvent : ходжу́ в басе́йн."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "футбо́л",
+     "football"
+    ],
+    [
+     "баскетбо́л",
+     "basket"
+    ],
+    [
+     "те́ніс",
+     "tennis"
+    ],
+    [
+     "м’яч",
+     "ballon"
+    ],
+    [
+     "пла́вання",
+     "natation"
+    ],
+    [
+     "гіта́ра",
+     "guitare"
+    ],
+    [
+     "піані́но",
+     "piano"
+    ],
+    [
+     "Я ходжу́ в басе́йн.",
+     "Je vais à la piscine (régulièrement)."
+    ],
+    [
+     "Я ходжу́ в спортза́л.",
+     "Je vais à la salle de sport."
+    ],
+    [
+     "У що ти гра́єш?",
+     "À quoi joues-tu ?"
+    ],
+    [
+     "На яко́му інструме́нті ти гра́єш?",
+     "De quel instrument joues-tu ?"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Гра́ти футбо́л, sans préposition, est une faute. Et le piano ne se met pas après в : on joue на піані́но."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Un jeu a des règles : tu entres dedans, в et l’accusatif. Un instrument se tient sous tes doigts : на et le locatif."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Andriy",
+     "m",
+     "Лю́ку, ти гра́єш у футбо́л?",
+     "Luc, tu joues au foot ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так, щосубо́ти. А ти?",
+     "Oui, chaque samedi. Et toi ?"
+    ],
+    [
+     "Andriy",
+     "m",
+     "Я гра́ю в баскетбо́л і ходжу́ в басе́йн.",
+     "Je joue au basket et je vais à la piscine."
+    ],
+    [
+     "Luc",
+     "m",
+     "А на гіта́рі гра́єш?",
+     "Et tu joues de la guitare ?"
+    ],
+    [
+     "Andriy",
+     "m",
+     "Ні, на гіта́рі гра́є моя́ сестра́.",
+     "Non, c’est ma sœur qui joue de la guitare."
+    ],
+    [
+     "Luc",
+     "m",
+     "А я гра́ю на піані́но, але́ пога́но!",
+     "Et moi, je joue du piano, mais mal !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Я гра́ю у футбо́л",
+    "Вона́ гра́є на гіта́рі"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Je joue au football. »",
+   "r": [
+    "Я гра́ю у футбо́л.",
+    "Я гра́ю футбо́л.",
+    "Я гра́ю на футбо́лі.",
+    "Я гра́ю у футбо́лі."
+   ],
+   "e": "Un sport : у + accusatif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Вона́ гра́є на ___. (гіта́ра)",
+   "rep": [
+    "гітарі"
+   ],
+   "e": "Un instrument : на + locatif, -і."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec la préposition : Ми гра́ємо ___ ка́рти.",
+   "rep": [
+    "в",
+    "у"
+   ],
+   "e": "Les cartes sont un jeu : в + accusatif."
+  },
+  {
+   "t": "choix",
+   "q": "« Elle joue du piano. »",
+   "r": [
+    "Вона́ гра́є на піані́но.",
+    "Вона́ гра́є в піані́но.",
+    "Вона́ гра́є піані́но.",
+    "Вона́ гра́є на піані́ні."
+   ],
+   "e": "На pour l’instrument, et піані́но ne change jamais."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "На яко́му інструме́нті ти гра́єш?",
+   "r": [
+    "De quel instrument joues-tu ?",
+    "À quel sport joues-tu ?",
+    "Avec qui joues-tu ?",
+    "Où joues-tu ?"
+   ],
+   "e": "На annonce un instrument. Pour un sport : У що ти гра́єш?"
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Mon frère joue bien aux échecs. »",
+   "rep": [
+    "Мій брат добре грає в шахи",
+    "Мій брат грає в шахи добре",
+    "Мій брат грає добре в шахи",
+    "Мій брат добре в шахи грає"
+   ],
+   "e": "Ша́хи est un jeu : в + accusatif."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Nous jouons au basket. »",
+   "rep": [
+    "Ми граємо в баскетбол",
+    "Ми граємо у баскетбол",
+    "Граємо в баскетбол",
+    "Граємо у баскетбол"
+   ],
+   "e": "Гра́ємо, puis в + accusatif."
+  },
+  {
+   "t": "choix",
+   "q": "« Ils jouent du violon. »",
+   "r": [
+    "Вони́ гра́ють на скри́пці.",
+    "Вони́ гра́ють на скри́пку.",
+    "Вони́ гра́ють в скри́пку.",
+    "Вони́ гра́ють на скри́пка."
+   ],
+   "e": "Скри́пка devient скри́пці : к passe à ц devant -і."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « la piscine ».",
+   "rep": [
+    "басейн"
+   ],
+   "e": "Presque « bassin » : басе́йн."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Я ходжу́ в спортза́л.",
+   "rep": [
+    "Я ходжу в спортзал"
+   ],
+   "fr": "je vais à la salle de sport",
+   "e": "Спортза́л s’écrit en un seul mot."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "плавання",
+   "fr": "natation",
+   "e": "П a deux jambages, л un crochet au départ, в monte."
+  },
+  {
+   "t": "choix",
+   "q": "« Je fais de la natation. »",
+   "r": [
+    "Я займа́юся пла́ванням.",
+    "Я гра́ю в пла́вання.",
+    "Я гра́ю пла́вання.",
+    "Я займа́юся пла́вання."
+   ],
+   "e": "On ne « joue » pas à la natation : займа́тися + instrumental."
+  }
+ ],
+ "date": "2026-05-14",
+ "version": 1
+}

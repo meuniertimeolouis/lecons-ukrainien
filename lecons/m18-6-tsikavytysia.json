@@ -1,0 +1,306 @@
+{
+ "id": "m18-6-tsikavytysia",
+ "module": "18. Avec et par : l’instrumental",
+ "titre": "S’intéresser à, pratiquer",
+ "but": "Parler de ses centres d’intérêt sans préposition.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Ціка́витися, « s’intéresser à », et займа́тися, « pratiquer, s’occuper de », demandent l’instrumental seul."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Personne",
+    "S’intéresser",
+    "Pratiquer"
+   ],
+   "l": [
+    [
+     "я",
+     "ціка́в**лю**ся",
+     "займа́юся"
+    ],
+    [
+     "ти",
+     "ціка́вишся",
+     "займа́єшся"
+    ],
+    [
+     "він, вона́",
+     "ціка́виться",
+     "займа́ється"
+    ],
+    [
+     "ми",
+     "ціка́вимося",
+     "займа́ємося"
+    ],
+    [
+     "ви",
+     "ціка́витеся",
+     "займа́єтеся"
+    ],
+    [
+     "вони́",
+     "ціка́в**л**яться",
+     "займа́ються"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Un л apparaît après в avec я et вони́, comme dans люблю́ et лю́блять."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "спорт",
+     "займа́юся спо́рт**ом**",
+     "je fais du sport"
+    ],
+    [
+     "мисте́цтво",
+     "ціка́влюся мисте́цтв**ом**",
+     "je m’intéresse à l’art"
+    ],
+    [
+     "му́зика",
+     "ціка́влюся му́зик**ою**",
+     "je m’intéresse à la musique"
+    ],
+    [
+     "істо́рія",
+     "ціка́влюся істо́рі**єю**",
+     "je m’intéresse à l’histoire"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Чим ти ціка́вишся?",
+     "À quoi t’intéresses-tu ?"
+    ],
+    [
+     "Чим ти займа́єшся у ві́льний час?",
+     "Que fais-tu pendant ton temps libre ?"
+    ],
+    [
+     "Я займа́юся спо́ртом.",
+     "Je fais du sport."
+    ],
+    [
+     "Я ціка́влюся полі́тикою.",
+     "Je m’intéresse à la politique."
+    ],
+    [
+     "Вона́ ціка́виться мисте́цтвом.",
+     "Elle s’intéresse à l’art."
+    ],
+    [
+     "Він ціка́виться украї́нською істо́рією.",
+     "Il s’intéresse à l’histoire ukrainienne."
+    ],
+    [
+     "Я ціка́влюся кіно́.",
+     "Je m’intéresse au cinéma."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Le « à » de « s’intéresser à » ne se traduit pas : ni в, ni до. Et кіно́ ne change jamais de fin, comme кафе́ ou метро́ : Я ціка́влюся кіно́."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Pars de la question. Чим? appelle -ом ou -ою, et aucune préposition."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Чим ти займа́єшся у ві́льний час?",
+     "Que fais-tu pendant ton temps libre ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Я займа́юся спо́ртом. А ти?",
+     "Je fais du sport. Et toi ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Я ціка́влюся мисте́цтвом і кіно́.",
+     "Je m’intéresse à l’art et au cinéma."
+    ],
+    [
+     "Luc",
+     "m",
+     "А полі́тикою?",
+     "Et à la politique ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Тро́хи. А моя́ сестра́ ціка́виться істо́рією.",
+     "Un peu. Et ma sœur s’intéresse à l’histoire."
+    ],
+    [
+     "Luc",
+     "m",
+     "Я теж! Я хо́чу поговори́ти з не́ю.",
+     "Moi aussi ! Je veux parler avec elle."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Чим ти ціка́вишся?",
+    "Я займа́юся спо́ртом"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Complète : Я ___ му́зикою. (ціка́витися)",
+   "rep": [
+    "цікавлюся",
+    "цікавлюсь"
+   ],
+   "e": "Avec я, un л s’ajoute après в."
+  },
+  {
+   "t": "choix",
+   "q": "« Je m’intéresse à la politique. »",
+   "r": [
+    "Я ціка́влюся полі́тикою.",
+    "Я ціка́влюся до полі́тики.",
+    "Я ціка́влюся в полі́тиці.",
+    "Я ціка́влюся полі́тику."
+   ],
+   "e": "Instrumental seul : -ою, sans préposition."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Вона́ займа́ється ___ (спорт).",
+   "rep": [
+    "спортом"
+   ],
+   "e": "Займа́тися + instrumental : -ом."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Чим ти ціка́вишся?",
+   "r": [
+    "À quoi t’intéresses-tu ?",
+    "À qui écris-tu ?",
+    "Avec qui sors-tu ?",
+    "Que veux-tu devenir ?"
+   ],
+   "e": "Чим : à quoi, avec quoi. Ким parlerait d’une personne ou d’un métier."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Je fais du sport. »",
+   "rep": [
+    "Я займаюся спортом",
+    "Я займаюсь спортом",
+    "Займаюся спортом",
+    "Займаюсь спортом"
+   ],
+   "e": "Займа́юся спо́ртом : le sport est ce qui t’occupe."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : Ми ціка́вимося ___.",
+   "r": [
+    "істо́рією",
+    "істо́рію",
+    "істо́рії",
+    "істо́рія"
+   ],
+   "e": "-ія devient -ією."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Que fais-tu pendant ton temps libre ? »",
+   "rep": [
+    "Чим ти займаєшся у вільний час",
+    "Чим ти у вільний час займаєшся",
+    "У вільний час чим ти займаєшся"
+   ],
+   "e": "Чим d’abord, parce que займа́тися appelle l’instrumental."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Вони́ ___ мисте́цтвом. (ціка́витися)",
+   "rep": [
+    "цікавляться"
+   ],
+   "e": "Avec вони́, le л revient."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "мисте́цтвом",
+   "r": [
+    "мистецтвом",
+    "мистецтво",
+    "містом",
+    "спортом"
+   ],
+   "cursif": true,
+   "e": "Repère le ц et sa queue au milieu, puis le м final."
+  },
+  {
+   "t": "choix",
+   "q": "« Je m’intéresse au cinéma. »",
+   "r": [
+    "Я ціка́влюся кіно́.",
+    "Я ціка́влюся кіно́м.",
+    "Я ціка́влюся кіно́ю.",
+    "Я ціка́влюся з кіно́."
+   ],
+   "e": "Кіно́ ne change jamais de fin."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Elle s’intéresse à la musique. »",
+   "rep": [
+    "Вона цікавиться музикою",
+    "Цікавиться музикою"
+   ],
+   "e": "Ціка́виться, puis му́зикою sans préposition."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Я ціка́влюся мисте́цтвом.",
+   "rep": [
+    "Я цікавлюся мистецтвом"
+   ],
+   "fr": "je m’intéresse à l’art",
+   "e": "Le л s’entend après в : ціка́влюся."
+  }
+ ],
+ "date": "2026-05-09",
+ "version": 1
+}

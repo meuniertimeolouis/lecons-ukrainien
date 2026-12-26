@@ -1,0 +1,311 @@
+{
+ "id": "m21-5-novishyi",
+ "module": "21. Décrire et comparer",
+ "titre": "Plus et le plus : нові́ший, найнові́ший",
+ "but": "Former le comparatif et le superlatif.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "« Plus » s’écrit dans l’adjectif : tu glisses -іш- ou -ш- avant la fin. Le mot s’accorde ensuite comme nouveau, нови́й : нові́ший, нові́ша, нові́ше, нові́ші."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "нови́й",
+     "нов**і́ший**",
+     "-іший, le plus fréquent"
+    ],
+    [
+     "розу́мний",
+     "розумн**і́ший**",
+     "-іший"
+    ],
+    [
+     "га́рний",
+     "гарн**і́ший**",
+     "-іший"
+    ],
+    [
+     "деше́вий",
+     "деше́в**ший**",
+     "-ший"
+    ],
+    [
+     "молоди́й",
+     "моло́д**ший**",
+     "-ший"
+    ],
+    [
+     "стари́й",
+     "ста́р**ший**",
+     "-ший, pour l’âge"
+    ],
+    [
+     "дороги́й",
+     "доро́**жчий**",
+     "à part"
+    ],
+    [
+     "висо́кий",
+     "ви́**щий**",
+     "à part"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "« Le plus » : colle най- devant ce comparatif. Surtout avec un adjectif long, tu peux aussi dire більш (plus) ou найбі́льш (le plus) + l’adjectif normal."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "",
+    "En un mot",
+    "En deux mots"
+   ],
+   "l": [
+    [
+     "plus important",
+     "важливі́ший",
+     "більш важли́вий"
+    ],
+    [
+     "le plus important",
+     "найважливі́ший",
+     "найбі́льш важли́вий"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "нові́ший телефо́н",
+     "un téléphone plus récent"
+    ],
+    [
+     "ста́рша сестра́",
+     "grande sœur"
+    ],
+    [
+     "моло́дший брат",
+     "petit frère"
+    ],
+    [
+     "гарні́ша су́кня",
+     "une plus belle robe"
+    ],
+    [
+     "деше́вший квито́к",
+     "un billet moins cher"
+    ],
+    [
+     "доро́жча ку́ртка",
+     "une veste plus chère"
+    ],
+    [
+     "більш важли́вий",
+     "plus important"
+    ],
+    [
+     "найнові́ший фільм",
+     "le film le plus récent"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Більш нові́ший dit deux fois « plus ». Choisis : нові́ший ou більш нови́й. Et « le plus » ne se dit pas са́мий : са́мий нови́й est un calque du russe."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Une seule marque de « plus » : à la fin (-іший, -ший) ou devant (більш). Pour « le plus », най- au début, collé."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Скі́льки ко́штує ця ку́ртка?",
+     "Combien coûte cette veste ?"
+    ],
+    [
+     "Le vendeur",
+     "m",
+     "Дев’ятсо́т гри́вень.",
+     "Neuf cents hryvnias."
+    ],
+    [
+     "Olena",
+     "f",
+     "А є деше́вша?",
+     "Et il y en a une moins chère ?"
+    ],
+    [
+     "Le vendeur",
+     "m",
+     "Так, чо́рна деше́вша, але́ си́ня нові́ша.",
+     "Oui, la noire est moins chère, mais la bleue est plus récente."
+    ],
+    [
+     "Olena",
+     "f",
+     "А яка́ найдеше́вша?",
+     "Et laquelle est la moins chère ?"
+    ],
+    [
+     "Le vendeur",
+     "m",
+     "Зеле́на. І вона́ ду́же га́рна!",
+     "La verte. Et elle est très belle !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "ста́рша сестра́",
+    "найнові́ший фільм"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Écris le comparatif de нови́й en un mot.",
+   "rep": [
+    "новіший"
+   ],
+   "e": "-ий devient -іший : нови́й, нові́ший."
+  },
+  {
+   "t": "choix",
+   "q": "Quelle forme veut dire « plus beau » ?",
+   "r": [
+    "гарні́ший",
+    "більш гарні́ший",
+    "га́рнший",
+    "гарні́йший"
+   ],
+   "e": "-іший suffit. Більш гарні́ший dit deux fois « plus »."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris le comparatif de дороги́й en un mot.",
+   "rep": [
+    "дорожчий"
+   ],
+   "e": "À part : доро́жчий."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « ma grande sœur » (plus âgée que toi).",
+   "rep": [
+    "моя старша сестра",
+    "старша сестра"
+   ],
+   "e": "Стари́й donne ста́рший, accordé au féminin."
+  },
+  {
+   "t": "choix",
+   "q": "Le comparatif de висо́кий est…",
+   "r": [
+    "ви́щий",
+    "висо́кший",
+    "висо́чий",
+    "більш ви́щий"
+   ],
+   "e": "À part : висо́кий, ви́щий."
+  },
+  {
+   "t": "choix",
+   "q": "« Le plus récent »",
+   "r": [
+    "найнові́ший",
+    "най нові́ший",
+    "найбі́льш нові́ший",
+    "са́мий нови́й"
+   ],
+   "e": "Най- se colle au comparatif, et il suffit."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « plus important » (masculin), avec більш.",
+   "rep": [
+    "більш важливий"
+   ],
+   "e": "Après більш, l’adjectif garde sa forme normale."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « moins cher » (masculin), en un mot.",
+   "rep": [
+    "дешевший"
+   ],
+   "e": "Деше́вий : bon marché. Деше́вший : moins cher."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « C’est mon petit frère. »",
+   "rep": [
+    "Це мій молодший брат"
+   ],
+   "e": "Моло́дший : plus jeune. Il se place devant брат."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Вона́ розумні́ша.",
+   "r": [
+    "Elle est plus intelligente.",
+    "Elle est la plus intelligente.",
+    "Elle est très intelligente.",
+    "Elle est moins intelligente."
+   ],
+   "e": "-іша : plus. La plus : найрозумні́ша."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : Ця су́кня ___.",
+   "r": [
+    "найгарні́ша",
+    "найгарні́ший",
+    "найгарні́ше",
+    "найга́рна"
+   ],
+   "e": "Су́кня est féminin : -а. Най- se colle au comparatif."
+  },
+  {
+   "t": "saisie",
+   "q": "Corrige : більш деше́вша су́кня.",
+   "rep": [
+    "дешевша сукня",
+    "більш дешева сукня"
+   ],
+   "e": "Une seule marque de « plus »."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Це найнові́ший фільм.",
+   "rep": [
+    "Це найновіший фільм"
+   ],
+   "fr": "c’est le film le plus récent",
+   "e": "Най- et нові́ший s’écrivent en un seul mot."
+  }
+ ],
+ "date": "2026-05-26",
+ "version": 1
+}

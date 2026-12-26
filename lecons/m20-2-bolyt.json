@@ -1,0 +1,304 @@
+{
+ "id": "m20-2-bolyt",
+ "module": "20. Le corps et la santé",
+ "titre": "У ме́не боли́ть голова́",
+ "but": "Dire où tu as mal.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "En ukrainien, tu n’as pas mal à la tête : c’est la tête qui fait mal. Elle est le sujet, au nominatif. Toi, tu es le lieu où ça se passe : у ме́не."
+  },
+  {
+   "t": "decoupe",
+   "fr": "J’ai mal à la tête.",
+   "l": [
+    [
+     "У ме́не",
+     "chez moi"
+    ],
+    [
+     "боли́ть",
+     "fait mal"
+    ],
+    [
+     "голова́",
+     "la tête"
+    ]
+   ],
+   "son": "У ме́не боли́ть голова́."
+  },
+  {
+   "t": "texte",
+   "x": "Le verbe suit donc la partie du corps : боли́ть pour une seule, боля́ть pour plusieurs. Au passé, il prend son genre."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "",
+    "Aujourd’hui",
+    "Hier"
+   ],
+   "l": [
+    [
+     "masculin",
+     "боли́ть живі́т",
+     "болі́в живі́т"
+    ],
+    [
+     "féminin",
+     "боли́ть спи́на",
+     "болі́ла спи́на"
+    ],
+    [
+     "neutre",
+     "боли́ть го́рло",
+     "болі́ло го́рло"
+    ],
+    [
+     "pluriel",
+     "боля́ть но́ги",
+     "болі́ли но́ги"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Що в те́бе боли́ть?",
+     "Où as-tu mal ?"
+    ],
+    [
+     "Що у вас боли́ть?",
+     "Où avez-vous mal ?"
+    ],
+    [
+     "У ме́не боли́ть зуб.",
+     "J’ai mal à une dent."
+    ],
+    [
+     "У ме́не боля́ть о́чі.",
+     "J’ai mal aux yeux."
+    ],
+    [
+     "Ду́же боли́ть.",
+     "Ça fait très mal."
+    ],
+    [
+     "Тут боли́ть?",
+     "Ça fait mal ici ?"
+    ],
+    [
+     "Вже не боли́ть.",
+     "Ça ne fait plus mal."
+    ],
+    [
+     "Учо́ра в ме́не болі́ла голова́.",
+     "Hier, j’avais mal à la tête."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Я болю́ го́лову calque « j’ai mal à la tête ». Commence par у ме́не et laisse голова́ au nominatif. Tu entendras aussi Мені́ боли́ть голова́. У ме́не est plus courant."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Pose la main sur l’endroit. Une seule partie : боли́ть. Deux mains nécessaires, comme pour les oreilles ou les jambes : боля́ть."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Оле́но, що в те́бе боли́ть?",
+     "Olena, où as-tu mal ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Голова́. І го́рло.",
+     "À la tête. Et à la gorge."
+    ],
+    [
+     "Luc",
+     "m",
+     "Ду́же боли́ть?",
+     "Ça fait très mal ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Голова́ ду́же, а го́рло тро́хи.",
+     "La tête, très. La gorge, un peu."
+    ],
+    [
+     "Luc",
+     "m",
+     "А вчо́ра теж болі́ла?",
+     "Et hier aussi, tu avais mal à la tête ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Ні, вчо́ра болі́ли но́ги. Я бага́то ходи́ла.",
+     "Non, hier j’avais mal aux jambes. J’ai beaucoup marché."
+    ],
+    [
+     "Luc",
+     "m",
+     "Тобі́ тре́ба відпочива́ти.",
+     "Il faut que tu te reposes."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "У ме́не боли́ть голова́",
+    "Що в те́бе боли́ть?"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« J’ai mal à la tête. »",
+   "r": [
+    "У ме́не боли́ть голова́.",
+    "Я болю́ го́лову.",
+    "У ме́не боли́ть го́лову.",
+    "У ме́не боля́ть голова́."
+   ],
+   "e": "Голова́ est le sujet : nominatif, et verbe au singulier."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec болі́ти, au présent : У ме́не ___ зу́би.",
+   "rep": [
+    "болять"
+   ],
+   "e": "Plusieurs dents, зу́би, donc боля́ть."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec болі́ти, au présent : У не́ї ___ спи́на.",
+   "rep": [
+    "болить"
+   ],
+   "e": "Une seule partie : боли́ть."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Що в те́бе боли́ть?",
+   "r": [
+    "Où as-tu mal ?",
+    "Pourquoi as-tu mal ?",
+    "Qu’est-ce que tu as acheté ?",
+    "Tu as encore mal ?"
+   ],
+   "e": "Mot à mot : qu’est-ce qui te fait mal ?"
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « J’ai mal au ventre. »",
+   "rep": [
+    "У мене болить живіт",
+    "У мене живіт болить",
+    "Болить живіт",
+    "Живіт болить",
+    "Мені болить живіт",
+    "Мене болить живіт",
+    "Живіт у мене болить",
+    "Живіт болить у мене",
+    "Живіт в мене болить",
+    "Живіт болить в мене",
+    "В мене болить живіт",
+    "В мене живіт болить"
+   ],
+   "e": "Живі́т est le sujet, donc боли́ть."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Il a mal aux jambes. »",
+   "rep": [
+    "У нього болять ноги",
+    "У нього ноги болять",
+    "Ноги болять у нього",
+    "Ноги у нього болять"
+   ],
+   "e": "У ньо́го, puis le verbe au pluriel, comme но́ги."
+  },
+  {
+   "t": "choix",
+   "q": "« Hier, j’avais mal au dos. » Учо́ра в ме́не ___ спи́на.",
+   "r": [
+    "болі́ла",
+    "болі́в",
+    "болі́ло",
+    "боли́ть"
+   ],
+   "e": "Au passé, le verbe prend le genre de спи́на : féminin."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec болі́ти, au passé : Учо́ра в ньо́го ___ живі́т.",
+   "rep": [
+    "болів"
+   ],
+   "e": "Живі́т est masculin : болі́в, même si la personne était une femme."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : У ме́не боля́ть ___.",
+   "r": [
+    "ву́ха",
+    "го́рло",
+    "голова́",
+    "се́рце"
+   ],
+   "e": "Боля́ть demande un pluriel."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "У ме́не боли́ть го́рло.",
+   "rep": [
+    "У мене болить горло"
+   ],
+   "fr": "j’ai mal à la gorge",
+   "e": "Г, puis р avant л : го́рло."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "болить",
+   "fr": "ça fait mal",
+   "e": "Б monte, л commence par un crochet, т a trois jambages."
+  },
+  {
+   "t": "choix",
+   "q": "Ta voisine âgée se tient le bras. Que demandes-tu ?",
+   "r": [
+    "Що у вас боли́ть?",
+    "Що в те́бе боли́ть?",
+    "Що ви боли́те?",
+    "Що у вас боля́ть?"
+   ],
+   "e": "Avec ви : у вас. Le sujet est що, donc singulier."
+  }
+ ],
+ "date": "2026-05-18",
+ "version": 1
+}

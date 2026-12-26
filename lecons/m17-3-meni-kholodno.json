@@ -1,0 +1,306 @@
+{
+ "id": "m17-3-meni-kholodno",
+ "module": "17. À qui : le datif",
+ "titre": "J’ai froid, je dois : мені́ хо́лодно, мені́ тре́ба",
+ "but": "Dire ce que tu ressens et ce qu’il te faut.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "Ce que je ressens"
+  },
+  {
+   "t": "decoupe",
+   "fr": "J’ai froid.",
+   "l": [
+    [
+     "Мені́",
+     "à moi"
+    ],
+    [
+     "хо́лодно",
+     "il fait froid"
+    ]
+   ],
+   "son": "Мені́ хо́лодно."
+  },
+  {
+   "t": "texte",
+   "x": "La sensation vient à toi : tu n’es pas le sujet. Le second mot finit en -о et ne change jamais. Au passé, ajoute було́, au futur бу́де."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Мені́ хо́лодно, жа́рко, те́пло.",
+     "J’ai froid, trop chaud, bien chaud."
+    ],
+    [
+     "Мені́ су́мно.",
+     "Je suis triste."
+    ],
+    [
+     "Нам ве́село.",
+     "On s’amuse bien."
+    ],
+    [
+     "Їй ну́дно.",
+     "Elle s’ennuie."
+    ],
+    [
+     "Йому́ ціка́во.",
+     "Ça l’intéresse."
+    ],
+    [
+     "Тобі́ стра́шно?",
+     "Tu as peur ?"
+    ],
+    [
+     "Мені́ ва́жко говори́ти.",
+     "J’ai du mal à parler."
+    ],
+    [
+     "Мені́ ле́гко чита́ти.",
+     "Lire m’est facile."
+    ],
+    [
+     "Мені́ було́ хо́лодно.",
+     "J’avais froid."
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Ce qu’il me faut"
+  },
+  {
+   "t": "arbre",
+   "q": "De quoi as-tu besoin ?",
+   "l": [
+    [
+     "De faire quelque chose",
+     "Мені́ тре́ба працюва́ти.",
+     "тре́ба + infinitif, jamais conjugué"
+    ],
+    [
+     "De ne pas le faire",
+     "Не тре́ба дзвони́ти.",
+     "ce n’est pas la peine"
+    ],
+    [
+     "D’une chose",
+     "Мені́ потрі́бна допомо́га.",
+     "потрі́бен, -бна, -бне, -бні s’accorde"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Я холо́дний veut dire « je suis froid », comme un marbre ou comme un cœur dur. Pour la température que tu ressens : Мені́ хо́лодно. Et тре́ба n’a pas de sujet : Я тре́ба працюва́ти est une faute."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "« J’ai froid, je m’ennuie, je dois » : ne commence pas par я. Commence par мені́."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Лю́ку, тобі́ хо́лодно?",
+     "Luc, tu as froid ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так, ду́же. А тобі́?",
+     "Oui, très. Et toi ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Мені́ те́пло. Хо́чеш ча́ю?",
+     "Moi, j’ai bien chaud. Tu veux du thé ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так, дя́кую!",
+     "Oui, merci !"
+    ],
+    [
+     "Olena",
+     "f",
+     "А фільм? Тобі́ не ну́дно?",
+     "Et le film ? Tu ne t’ennuies pas ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ні, мені́ ціка́во! Але́ ва́жко розумі́ти.",
+     "Non, il m’intéresse ! Mais c’est difficile à comprendre."
+    ],
+    [
+     "Olena",
+     "f",
+     "Тобі́ тре́ба диви́тися фі́льми щодня́.",
+     "Tu dois regarder des films tous les jours."
+    ],
+    [
+     "Luc",
+     "m",
+     "До́бре! А за́раз мені́ потрі́бна допомо́га: хто цей чолові́к?",
+     "D’accord ! Mais là, j’ai besoin d’aide : qui est cet homme ?"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Мені́ хо́лодно",
+    "Мені́ тре́ба працюва́ти",
+    "Тобі́ не ну́дно?"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« J’ai froid. »",
+   "r": [
+    "Мені́ хо́лодно.",
+    "Я холо́дний.",
+    "Я хо́лодно.",
+    "Мене́ хо́лодно."
+   ],
+   "e": "Le froid vient « à moi ». Я холо́дний dit que tu es froid au toucher."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Elle s’ennuie. »",
+   "rep": [
+    "Їй нудно",
+    "Вона нудьгує"
+   ],
+   "e": "Їй, puis le mot en -о."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Tu as peur ? » (à une amie)",
+   "rep": [
+    "Тобі страшно",
+    "Чи тобі страшно",
+    "Ти боїшся",
+    "Чи ти боїшся"
+   ],
+   "e": "La peur vient « à toi » : тобі́."
+  },
+  {
+   "t": "choix",
+   "q": "« Nous devons travailler. »",
+   "r": [
+    "Нам тре́ба працюва́ти.",
+    "Ми тре́ба працюва́ти.",
+    "Нам тре́ба працю́ємо.",
+    "Нас тре́ба працюва́ти."
+   ],
+   "e": "Le datif, тре́ба, puis l’infinitif."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris le contraire de ва́жко.",
+   "rep": [
+    "легко",
+    "неважко"
+   ],
+   "e": "Ва́жко : difficile. Ле́гко : facile."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Йому́ су́мно.",
+   "r": [
+    "Il est triste.",
+    "Elle est triste.",
+    "Il s’ennuie.",
+    "Il a froid."
+   ],
+   "e": "Су́мно : triste. Ну́дно : qui s’ennuie."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Je dois appeler Olena. »",
+   "rep": [
+    "Мені треба подзвонити Олені",
+    "Мені треба Олені подзвонити",
+    "Треба мені подзвонити Олені",
+    "Олені мені треба подзвонити"
+   ],
+   "e": "Мені́ : qui doit. Оле́ні : qui reçoit l’appel."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : ___ тре́ба спа́ти. (він)",
+   "rep": [
+    "Йому"
+   ],
+   "e": "Celui qui doit est au datif."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets au passé : Мені́ хо́лодно.",
+   "rep": [
+    "Мені було холодно",
+    "Було мені холодно",
+    "Мені холодно було"
+   ],
+   "e": "Було́ ne change pas, homme ou femme."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : Мені́ ___ допомо́га.",
+   "r": [
+    "потрі́бна",
+    "потрі́бен",
+    "потрі́бне",
+    "потрі́бні"
+   ],
+   "e": "Допомо́га est féminin et sujet : потрі́бна s’accorde."
+  },
+  {
+   "t": "choix",
+   "q": "Ton amie veut t’expliquer un mot que tu connais déjà. Tu réponds Не тре́ба. Que dis-tu ?",
+   "r": [
+    "Ce n’est pas la peine.",
+    "Je ne comprends pas.",
+    "Je ne sais pas.",
+    "Tu dois le faire."
+   ],
+   "e": "Не тре́ба : pas besoin."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Нам ду́же ве́село!",
+   "rep": [
+    "Нам дуже весело"
+   ],
+   "fr": "on s’amuse beaucoup",
+   "e": "Ве́село finit en -о, comme хо́лодно."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "жарко",
+   "fr": "trop chaud",
+   "e": "Ж : deux courbes adossées à un trait central. Р descend."
+  }
+ ],
+ "date": "2026-05-01",
+ "version": 1
+}

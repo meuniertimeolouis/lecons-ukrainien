@@ -1,0 +1,322 @@
+{
+ "id": "m21-3-volossia",
+ "module": "21. Décrire et comparer",
+ "titre": "Le visage, les cheveux, l’allure",
+ "but": "Décrire le physique d’une personne.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Deux tournures suffisent. Pour l’allure : la personne + un adjectif accordé. Pour un trait du visage : у ньо́го, у не́ї + le trait, sans є."
+  },
+  {
+   "t": "decoupe",
+   "fr": "Elle est grande.",
+   "l": [
+    [
+     "Вона́",
+     "elle"
+    ],
+    [
+     "висо́ка",
+     "grande"
+    ]
+   ],
+   "son": "Вона́ висо́ка."
+  },
+  {
+   "t": "decoupe",
+   "fr": "Elle a les cheveux longs.",
+   "l": [
+    [
+     "У не́ї",
+     "chez elle"
+    ],
+    [
+     "до́вге",
+     "long"
+    ],
+    [
+     "воло́сся",
+     "chevelure"
+    ]
+   ],
+   "son": "У не́ї до́вге воло́сся."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Mot",
+    "Genre",
+    "Exemple"
+   ],
+   "l": [
+    [
+     "воло́сся",
+     "neutre singulier",
+     "коро́тк**е** воло́сся"
+    ],
+    [
+     "о́чі",
+     "pluriel",
+     "зеле́н**і** о́чі"
+    ],
+    [
+     "окуля́ри",
+     "pluriel",
+     "чо́рн**і** окуля́ри"
+    ],
+    [
+     "борода́",
+     "féminin",
+     "до́вг**а** борода́"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "висо́кий, висо́ка",
+     "grand, grande"
+    ],
+    [
+     "низьки́й, низька́",
+     "petit, petite (taille)"
+    ],
+    [
+     "струнки́й, струнка́",
+     "mince"
+    ],
+    [
+     "молоди́й, молода́",
+     "jeune"
+    ],
+    [
+     "сві́тле воло́сся",
+     "cheveux clairs, blonds"
+    ],
+    [
+     "те́мне воло́сся",
+     "cheveux foncés"
+    ],
+    [
+     "ка́рі о́чі",
+     "yeux marron"
+    ],
+    [
+     "блаки́тні о́чі",
+     "yeux bleus"
+    ],
+    [
+     "борода́",
+     "barbe"
+    ],
+    [
+     "Він но́сить окуля́ри.",
+     "Il porte des lunettes."
+    ],
+    [
+     "Вона́ в черво́ному све́трі.",
+     "Elle est en pull rouge."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Воло́сся finit en -я et se traduit par un pluriel. C’est pourtant un neutre singulier : до́вге воло́сся, jamais до́вга ni до́вгі. Autre piège, la taille : « il est grand » se dit Він висо́кий. Вели́кий parle du volume ou de l’importance."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Range воло́сся avec вікно́ : до́вге, те́мне. Range о́чі avec дру́зі : ка́рі, зеле́ні."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Я вже в кафе́. Де твоя́ сестра́?",
+     "Je suis déjà au café. Où est ta sœur ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Вона́ бі́ля вікна́.",
+     "Elle est près de la fenêtre."
+    ],
+    [
+     "Luc",
+     "m",
+     "Яка́ вона́?",
+     "Comment est-elle ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Висо́ка, у не́ї коро́тке те́мне воло́сся.",
+     "Grande, elle a les cheveux courts et foncés."
+    ],
+    [
+     "Luc",
+     "m",
+     "Вона́ но́сить окуля́ри?",
+     "Elle porte des lunettes ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Так. І вона́ в черво́ному све́трі.",
+     "Oui. Et elle est en pull rouge."
+    ],
+    [
+     "Luc",
+     "m",
+     "А, ба́чу!",
+     "Ah, je la vois !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "до́вге те́мне воло́сся",
+    "зеле́ні о́чі"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Complète : У не́ї ___ воло́сся.",
+   "r": [
+    "до́вге",
+    "до́вга",
+    "до́вгі",
+    "до́вгий"
+   ],
+   "e": "Воло́сся est neutre singulier : -е."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Elle a les yeux verts. »",
+   "rep": [
+    "У неї зелені очі",
+    "В неї зелені очі",
+    "У неї очі зелені",
+    "В неї очі зелені"
+   ],
+   "e": "О́чі est un pluriel : зеле́ні."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec те́мний : У ньо́го ___ воло́сся.",
+   "rep": [
+    "темне"
+   ],
+   "e": "Neutre singulier : -е."
+  },
+  {
+   "t": "choix",
+   "q": "« Des yeux marron »",
+   "r": [
+    "ка́рі о́чі",
+    "ка́рий о́чі",
+    "ка́ре о́чі",
+    "ка́ра о́чі"
+   ],
+   "e": "О́чі est un pluriel : -і. Ка́рий se dit surtout des yeux."
+  },
+  {
+   "t": "choix",
+   "q": "Ivan mesure 1,95 m. Que dis-tu ?",
+   "r": [
+    "Він висо́кий.",
+    "Він вели́кий.",
+    "Він до́вгий.",
+    "Він низьки́й."
+   ],
+   "e": "La taille d’une personne : висо́кий. До́вгий se dit d’un objet long."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Elle est grande et mince. »",
+   "rep": [
+    "Вона висока і струнка",
+    "Вона висока й струнка",
+    "Вона висока та струнка",
+    "Вона струнка і висока",
+    "Вона струнка й висока",
+    "Вона струнка та висока"
+   ],
+   "e": "Deux adjectifs, deux -а."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Il porte des lunettes noires. »",
+   "rep": [
+    "Він носить чорні окуляри"
+   ],
+   "e": "L’adjectif se place devant окуля́ри."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "У ньо́го коро́тке воло́сся.",
+   "r": [
+    "Il a les cheveux courts.",
+    "Il a une barbe courte.",
+    "Il a les cheveux longs.",
+    "Elle a les cheveux courts."
+   ],
+   "e": "У ньо́го : lui. Коро́тке : court."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec черво́ний : Вона́ в ___ све́трі.",
+   "rep": [
+    "червоному",
+    "червонім"
+   ],
+   "e": "« En pull rouge » : в + locatif, donc -ому."
+  },
+  {
+   "t": "choix",
+   "q": "Quelle description est juste ?",
+   "r": [
+    "сві́тле воло́сся і блаки́тні о́чі",
+    "сві́тла воло́сся і блаки́тні о́чі",
+    "сві́тлі воло́сся і блаки́тні о́чі",
+    "сві́тле воло́сся і блаки́тне о́чі"
+   ],
+   "e": "Воло́сся : -е. О́чі : -і."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "борода",
+   "fr": "barbe",
+   "e": "Б a une queue en l’air, р et д descendent sous la ligne."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "У не́ї до́вге воло́сся.",
+   "rep": [
+    "У неї довге волосся"
+   ],
+   "fr": "elle a les cheveux longs",
+   "e": "Deux с dans воло́сся."
+  }
+ ],
+ "date": "2026-05-24",
+ "version": 1
+}

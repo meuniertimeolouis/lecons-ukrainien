@@ -1,0 +1,283 @@
+{
+ "id": "m21-2-dobre",
+ "module": "21. Décrire et comparer",
+ "titre": "До́брий ou до́бре",
+ "but": "Choisir entre l’adjectif et l’adverbe.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "L’adjectif décrit un nom et s’accorde avec lui. L’adverbe décrit un verbe : il dit comment on fait. Il finit le plus souvent en -о et ne s’accorde jamais."
+  },
+  {
+   "t": "arbre",
+   "q": "Que décris-tu ?",
+   "l": [
+    [
+     "Un nom : une personne, une chose",
+     "до́бра по́друга",
+     "яки́й? quel genre de ?"
+    ],
+    [
+     "Un verbe : une action",
+     "до́бре гово́рить",
+     "як? comment ?"
+    ]
+   ]
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "пові́льн**ий**",
+     "пові́льн**о**",
+     "lent, lentement"
+    ],
+    [
+     "га́рн**ий**",
+     "га́рн**о**",
+     "beau, bien (joliment)"
+    ],
+    [
+     "пога́н**ий**",
+     "пога́н**о**",
+     "mauvais, mal"
+    ],
+    [
+     "ти́х**ий**",
+     "ти́х**о**",
+     "silencieux, à voix basse"
+    ],
+    [
+     "швидк**и́й**",
+     "шви́дк**о**",
+     "rapide, vite"
+    ],
+    [
+     "голосн**и́й**",
+     "го́лосн**о**",
+     "bruyant, à voix haute"
+    ],
+    [
+     "до́бр**ий**",
+     "до́бр**е**",
+     "bon, bien : en -е"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Вона́ га́рно співа́є.",
+     "Elle chante bien."
+    ],
+    [
+     "Він шви́дко гово́рить.",
+     "Il parle vite."
+    ],
+    [
+     "Я пові́льно чита́ю.",
+     "Je lis lentement."
+    ],
+    [
+     "Вони́ го́лосно гово́рять.",
+     "Ils parlent fort."
+    ],
+    [
+     "Ми пога́но чу́ємо.",
+     "Nous entendons mal."
+    ],
+    [
+     "Ти ду́же до́бре пи́шеш.",
+     "Tu écris très bien."
+    ],
+    [
+     "швидки́й по́тяг",
+     "un train rapide"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Він гово́рить до́брий est une faute : до́брий ne peut pas décrire « parle ». Le français te piège quand il emploie un adjectif après un verbe : « il parle fort » se dit Він го́лосно гово́рить."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Pose la question sur le mot décrit. Яки́й? donne -ий, -а, -е. Як? donne le plus souvent -о, mais до́бре."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Ти вже до́бре гово́риш украї́нською!",
+     "Tu parles déjà bien ukrainien !"
+    ],
+    [
+     "Luc",
+     "m",
+     "Дя́кую, але́ я говорю́ пові́льно.",
+     "Merci, mais je parle lentement."
+    ],
+    [
+     "Olena",
+     "f",
+     "Це норма́льно. Ти мене́ до́бре розумі́єш?",
+     "C’est normal. Tu me comprends bien ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Не за́вжди. Ти шви́дко гово́риш!",
+     "Pas toujours. Tu parles vite !"
+    ],
+    [
+     "Olena",
+     "f",
+     "До́бре, я бу́ду говори́ти пові́льно.",
+     "D’accord, je parlerai lentement."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Вона́ га́рно співа́є",
+    "ду́же до́бре"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Complète : Він ___ гово́рить украї́нською.",
+   "r": [
+    "до́бре",
+    "до́брий",
+    "до́бра",
+    "до́бро"
+   ],
+   "e": "On décrit « parle » : adverbe. Le nom добро́ veut dire « le bien »."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Elle chante bien. »",
+   "rep": [
+    "Вона гарно співає",
+    "Вона добре співає",
+    "Вона співає гарно",
+    "Вона співає добре"
+   ],
+   "e": "On décrit « chante » : га́рно ou до́бре."
+  },
+  {
+   "t": "choix",
+   "q": "« Une bonne amie »",
+   "r": [
+    "до́бра по́друга",
+    "до́бре по́друга",
+    "до́брий по́друга",
+    "до́бро по́друга"
+   ],
+   "e": "On décrit un nom féminin : adjectif en -а."
+  },
+  {
+   "t": "saisie",
+   "q": "Forme l’adverbe à partir de швидки́й.",
+   "rep": [
+    "швидко"
+   ],
+   "e": "-ий devient -о, et l’accent recule : шви́дко."
+  },
+  {
+   "t": "saisie",
+   "q": "Forme l’adverbe à partir de ти́хий.",
+   "rep": [
+    "тихо"
+   ],
+   "e": "-ий devient -о."
+  },
+  {
+   "t": "saisie",
+   "q": "Forme l’adverbe à partir de до́брий.",
+   "rep": [
+    "добре"
+   ],
+   "e": "Ici, -ий devient -е. Le nom добро́ veut dire « le bien »."
+  },
+  {
+   "t": "choix",
+   "q": "« Il parle fort. »",
+   "r": [
+    "Він го́лосно гово́рить.",
+    "Він голосни́й гово́рить.",
+    "Він ти́хо гово́рить.",
+    "Він голосна́ гово́рить."
+   ],
+   "e": "« Fort » décrit « parle » : го́лосно. Ти́хо dit le contraire."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Il ne chante pas très bien. »",
+   "rep": [
+    "Він не дуже добре співає",
+    "Він співає не дуже добре"
+   ],
+   "e": "Не nie « très bien » et se place devant ду́же."
+  },
+  {
+   "t": "choix",
+   "q": "Quelle phrase est juste ?",
+   "r": [
+    "Це швидки́й по́тяг.",
+    "Це шви́дко по́тяг.",
+    "Це швидка́ по́тяг.",
+    "Це швидке́ по́тяг."
+   ],
+   "e": "По́тяг est un nom masculin : adjectif en -ий."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Вона́ чита́є ти́хо.",
+   "r": [
+    "Elle lit à voix basse.",
+    "Elle lit vite.",
+    "Elle lit à voix haute.",
+    "Elle lit mal."
+   ],
+   "e": "Ти́хо : sans bruit."
+  },
+  {
+   "t": "saisie",
+   "q": "Corrige la phrase : Він пога́ний пи́ше.",
+   "rep": [
+    "Він погано пише",
+    "Він пише погано"
+   ],
+   "e": "On décrit « écrit » : пога́но."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Ти ду́же до́бре чита́єш.",
+   "rep": [
+    "Ти дуже добре читаєш"
+   ],
+   "fr": "tu lis très bien",
+   "e": "До́бре finit par е."
+  }
+ ],
+ "date": "2026-05-23",
+ "version": 1
+}

@@ -1,0 +1,341 @@
+{
+ "id": "m18-1-zi-mnoiu",
+ "module": "18. Avec et par : l’instrumental",
+ "titre": "Avec moi, avec toi : зі мно́ю, з тобо́ю",
+ "but": "Dire avec qui, quand la personne est un pronom.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "« Avec quelqu’un » se dit з, puis la personne à l’instrumental. Tu connais déjà ce з et ce cas : З Різдво́м! Chaque pronom a sa forme."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Qui",
+    "Avec cette personne",
+    "Sens"
+   ],
+   "l": [
+    [
+     "я",
+     "зі мно́ю",
+     "avec moi"
+    ],
+    [
+     "ти",
+     "з тобо́ю",
+     "avec toi"
+    ],
+    [
+     "він",
+     "з ним",
+     "avec lui"
+    ],
+    [
+     "вона́",
+     "з не́ю",
+     "avec elle"
+    ],
+    [
+     "ми",
+     "з на́ми",
+     "avec nous"
+    ],
+    [
+     "ви",
+     "з ва́ми",
+     "avec vous"
+    ],
+    [
+     "вони́",
+     "з ни́ми",
+     "avec eux, avec elles"
+    ],
+    [
+     "хто?",
+     "з ким?",
+     "avec qui ?"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Devant мно́ю, з devient зі : trois consonnes de suite seraient dures à dire."
+  },
+  {
+   "t": "decoupe",
+   "fr": "Toi et moi, nous sommes amis.",
+   "l": [
+    [
+     "Ми",
+     "nous"
+    ],
+    [
+     "з тобо́ю",
+     "avec toi"
+    ],
+    [
+     "дру́зі",
+     "amis"
+    ]
+   ],
+   "son": "Ми з тобо́ю дру́зі."
+  },
+  {
+   "t": "texte",
+   "x": "Ми з тобо́ю veut dire « toi et moi », à deux. Le ти est déjà compté dans ми."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Ти зі мно́ю?",
+     "Tu viens avec moi ?"
+    ],
+    [
+     "Я з тобо́ю.",
+     "Je suis avec toi."
+    ],
+    [
+     "З ким ти гово́риш?",
+     "Avec qui parles-tu ?"
+    ],
+    [
+     "Я хо́чу поговори́ти з ним.",
+     "Je veux parler avec lui."
+    ],
+    [
+     "Я зго́ден з тобо́ю.",
+     "Je suis d’accord avec toi. (un homme parle)"
+    ],
+    [
+     "Я зго́дна з тобо́ю.",
+     "Je suis d’accord avec toi. (une femme parle)"
+    ],
+    [
+     "Ході́мо з на́ми!",
+     "Viens avec nous !"
+    ],
+    [
+     "ра́зом",
+     "ensemble"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "З ме́не ne veut pas dire « avec moi ». Ме́не est le génitif, et з + génitif veut dire « de ». Autre piège, une seule lettre d’écart : з ним, avec lui ; з ни́ми, avec eux."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Récite en trois groupes : мно́ю, тобо́ю, не́ю ; puis на́ми, ва́ми, ни́ми ; puis ним, tout seul."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Я йду в кіно́. Ти зі мно́ю?",
+     "Je vais au cinéma. Tu viens avec moi ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Так! А Іва́н?",
+     "Oui ! Et Ivan ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Він теж з на́ми.",
+     "Il vient aussi avec nous."
+    ],
+    [
+     "Olena",
+     "f",
+     "А Окса́на? Ти говори́в з не́ю?",
+     "Et Oksana ? Tu as parlé avec elle ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ще ні.",
+     "Pas encore."
+    ],
+    [
+     "Olena",
+     "f",
+     "До́бре, я поговорю́ з не́ю.",
+     "D’accord, je vais lui parler."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Ти зі мно́ю?",
+    "З ким ти гово́риш?",
+    "Я з ни́ми"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Tu viens avec moi ? »",
+   "r": [
+    "Ти зі мно́ю?",
+    "Ти з ме́не?",
+    "Ти з я?",
+    "Ти зі мені́?"
+   ],
+   "e": "Я devient мно́ю après з, « avec ». Ме́не est le génitif, мені́ le datif."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « avec toi ».",
+   "rep": [
+    "з тобою",
+    "із тобою"
+   ],
+   "e": "Ти devient тобо́ю."
+  },
+  {
+   "t": "choix",
+   "q": "Tu parles d’Oksana : « Je parle avec elle. »",
+   "r": [
+    "Я говорю́ з не́ю.",
+    "Я говорю́ з її́.",
+    "Я говорю́ з не́ї.",
+    "Я говорю́ з ним."
+   ],
+   "e": "Вона́ devient не́ю. З не́ї voudrait dire « d’elle », з ним « avec lui »."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « avec moi ».",
+   "rep": [
+    "зі мною",
+    "із мною"
+   ],
+   "e": "Зі devant мно́ю, pour pouvoir le prononcer."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Він з ни́ми.",
+   "r": [
+    "Il est avec eux.",
+    "Il est avec lui.",
+    "Il est avec nous.",
+    "Il est avec elle."
+   ],
+   "e": "Ни́ми a deux syllabes : eux. Ним n’en a qu’une : lui."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Avec qui parles-tu ? »",
+   "rep": [
+    "З ким ти говориш",
+    "Ти з ким говориш"
+   ],
+   "e": "La question commence par з ким, d’un seul bloc."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Я не з ни́ми, я з ___ (ви).",
+   "rep": [
+    "вами"
+   ],
+   "e": "Ви devient ва́ми, comme ми devient на́ми."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le mot manuscrit.",
+   "son": "з ним",
+   "r": [
+    "з ним",
+    "з ними",
+    "з нами",
+    "з нею"
+   ],
+   "cursif": true,
+   "e": "Après м, plus rien : з ни́ми a deux syllabes."
+  },
+  {
+   "t": "choix",
+   "q": "Que signifie Ми з тобо́ю дру́зі ?",
+   "r": [
+    "Toi et moi, nous sommes amis.",
+    "Nous sommes amis avec vous.",
+    "Nous avons les mêmes amis.",
+    "Tu viens avec nos amis."
+   ],
+   "e": "Ми з тобо́ю : deux personnes, toi et moi."
+  },
+  {
+   "t": "saisie",
+   "q": "Tu es un homme. Écris « Je suis d’accord avec toi. »",
+   "rep": [
+    "Я згоден з тобою",
+    "Я з тобою згоден",
+    "Я згодний з тобою",
+    "Я згоден із тобою",
+    "Я із тобою згоден",
+    "Я згодний із тобою",
+    "Згоден з тобою",
+    "З тобою згоден",
+    "Згодний з тобою",
+    "Згоден із тобою",
+    "Із тобою згоден",
+    "Згодний із тобою"
+   ],
+   "e": "Зго́ден pour un homme, puis з тобо́ю."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Je veux parler avec lui. »",
+   "rep": [
+    "Я хочу поговорити з ним",
+    "Я хочу з ним поговорити",
+    "Я хочу говорити з ним",
+    "Я хочу з ним говорити",
+    "Я хочу поговорити із ним",
+    "Я хочу із ним поговорити",
+    "Я хочу говорити із ним",
+    "Я хочу із ним говорити",
+    "Хочу поговорити з ним",
+    "Хочу з ним поговорити",
+    "Хочу говорити з ним",
+    "Хочу з ним говорити",
+    "Хочу поговорити із ним",
+    "Хочу із ним поговорити",
+    "Хочу говорити із ним",
+    "Хочу із ним говорити"
+   ],
+   "e": "Він devient ним. Le second verbe reste à l’infinitif."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Ти з на́ми?",
+   "rep": [
+    "Ти з нами"
+   ],
+   "fr": "tu viens avec nous ?",
+   "e": "На́ми : avec nous. Ва́ми serait « avec vous »."
+  }
+ ],
+ "date": "2026-05-04",
+ "version": 1
+}

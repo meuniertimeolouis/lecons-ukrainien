@@ -1,0 +1,366 @@
+{
+ "id": "m15-bilan",
+ "module": "15. Manger, boire, acheter",
+ "titre": "Bilan du module",
+ "but": "Commander, faire le marché, cuisiner et payer.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "Une fiche pour tout le module"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Situation",
+    "Ce que tu dis",
+    "Le point à surveiller"
+   ],
+   "l": [
+    [
+     "commander",
+     "Мені́, будь ла́ска, ка́ву.",
+     "accusatif"
+    ],
+    [
+     "une quantité",
+     "пля́шка води́, кілогра́м я́блук",
+     "génitif"
+    ],
+    [
+     "au marché",
+     "Скі́льки ко́штує карто́пля?",
+     "singulier"
+    ],
+    [
+     "la cuisson",
+     "сма́жена ри́ба, сма́жене м’я́со",
+     "accord"
+    ],
+    [
+     "avec, sans",
+     "з молоко́м, без молока́",
+     "la fin du mot"
+    ],
+    [
+     "s’habiller",
+     "ношу́ щодня́, за́раз одяга́ю",
+     "habitude ou geste"
+    ],
+    [
+     "payer",
+     "Я плачу́ за хліб.",
+     "accent et за"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Мені́, будь ла́ска, пля́шку води́.",
+     "Une bouteille d’eau, s’il vous plaît."
+    ],
+    [
+     "Ще щось?",
+     "Autre chose ?"
+    ],
+    [
+     "Ри́би нема́є.",
+     "Il n’y a pas de poisson."
+    ],
+    [
+     "ка́ва без цу́кру",
+     "café sans sucre"
+    ],
+    [
+     "Мені́ подо́баються ці штани́.",
+     "Ce pantalon me plaît."
+    ],
+    [
+     "Ось ва́ша ре́шта.",
+     "Voici votre monnaie."
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À la maison"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Що ми сього́дні готу́ємо?",
+     "Qu’est-ce qu’on prépare aujourd’hui ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Борщ і варе́ники з карто́плею.",
+     "Un borchtch et des varenyky aux pommes de terre."
+    ],
+    [
+     "Olena",
+     "f",
+     "До́бре. А що в нас є?",
+     "D’accord. Et qu’est-ce qu’on a ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Є цибу́ля й ма́сло. Карто́плі нема́є.",
+     "Il y a des oignons et du beurre. Il n’y a pas de pommes de terre."
+    ],
+    [
+     "Olena",
+     "f",
+     "Тоді́ йдемо́ на ри́нок!",
+     "Alors on va au marché !"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Au marché"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "До́брий день! Мені́, будь ла́ска, два кілогра́ми карто́плі.",
+     "Bonjour ! Deux kilos de pommes de terre, s’il vous plaît."
+    ],
+    [
+     "La vendeuse",
+     "f",
+     "Будь ла́ска. Ще щось?",
+     "Voilà. Autre chose ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так, кілогра́м мо́ркви й пля́шку со́ку.",
+     "Oui, un kilo de carottes et une bouteille de jus."
+    ],
+    [
+     "La vendeuse",
+     "f",
+     "Сто п’ятдеся́т гри́вень. Ка́рткою чи готі́вкою?",
+     "Cent cinquante hryvnias. Par carte ou en espèces ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Готі́вкою. Ось дві́сті.",
+     "En espèces. Voici deux cents."
+    ],
+    [
+     "La vendeuse",
+     "f",
+     "Ось ва́ша ре́шта, п’ятдеся́т гри́вень.",
+     "Voici votre monnaie, cinquante hryvnias."
+    ],
+    [
+     "Luc",
+     "m",
+     "Дя́кую, до поба́чення!",
+     "Merci, au revoir !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Мені́, будь ла́ска, борщ",
+    "Пля́шка со́ку",
+    "Я плачу́ за ка́ву"
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À voix haute"
+  },
+  {
+   "t": "texte",
+   "x": "L’appli ne t’entend pas : fais cette partie seul à voix haute, puis avec ton amie."
+  },
+  {
+   "t": "texte",
+   "x": "Joue la scène au café : commande un plat et une boisson pour toi, puis pour ton amie, dis si tu veux du sucre, demande l’addition et paie."
+  },
+  {
+   "t": "texte",
+   "x": "Explique ton plat préféré : ce que tu achètes, en quelle quantité, comment tu le prépares, avec quoi et sans quoi."
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Au serveur : « Une bouteille d’eau, s’il vous plaît. » Commence par « Мені́ ».",
+   "rep": [
+    "Мені будь ласка пляшку води",
+    "Мені пляшку води будь ласка"
+   ],
+   "e": "Accusatif pour la bouteille, génitif pour l’eau."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « un kilo de pommes de terre ».",
+   "rep": [
+    "кілограм картоплі"
+   ],
+   "e": "Карто́пля reste au singulier."
+  },
+  {
+   "t": "choix",
+   "q": "« Combien coûtent les oignons ? »",
+   "r": [
+    "Скі́льки ко́штує цибу́ля?",
+    "Скі́льки ко́штує цибу́лю?",
+    "Скі́льки ко́штують цибу́ля?",
+    "Скі́льки ко́штує цибу́лі?"
+   ],
+   "e": "Цибу́ля est au singulier et sujet du verbe."
+  },
+  {
+   "t": "choix",
+   "q": "Un ami est allergique au lait. Quel café lui apportes-tu ?",
+   "r": [
+    "ка́ва без молока́",
+    "ка́ва з молоко́м",
+    "ка́ва без цу́кру",
+    "ка́ва з цу́кром"
+   ],
+   "e": "Без молока́ est la seule ligne qui exclut le lait."
+  },
+  {
+   "t": "saisie",
+   "q": "Accorde : ___ ри́ба (сма́жений).",
+   "rep": [
+    "смажена"
+   ],
+   "e": "Ри́ба est féminin : -а."
+  },
+  {
+   "t": "choix",
+   "q": "Que veut dire « Чому́ ти пла́чеш? »",
+   "r": [
+    "Pourquoi pleures-tu ?",
+    "Pourquoi paies-tu ?",
+    "Combien paies-tu ?",
+    "Avec quoi paies-tu ?"
+   ],
+   "e": "« Tu paies » se dit ти пла́тиш."
+  },
+  {
+   "t": "choix",
+   "q": "Quelle phrase dit ce qu’il porte d’habitude ?",
+   "r": [
+    "Він но́сить чо́рне взуття́.",
+    "Він одяга́є чо́рне взуття́.",
+    "Він шука́є чо́рне взуття́.",
+    "Він купу́є чо́рне взуття́."
+   ],
+   "e": "Носи́ти : porter d’habitude."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Ce pantalon me plaît. »",
+   "rep": [
+    "Мені подобаються ці штани",
+    "Ці штани мені подобаються",
+    "Мені ці штани подобаються",
+    "Подобаються мені ці штани"
+   ],
+   "e": "Штани́ est au pluriel : ці, подо́баються."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Ось ва́ша ре́шта.",
+   "r": [
+    "Voici votre monnaie.",
+    "Voici votre ticket.",
+    "Voici votre remise.",
+    "Voici votre carte."
+   ],
+   "e": "Ре́шта : ce qui reste, l’argent rendu."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "сма́жена карто́пля без цибу́лі",
+   "rep": [
+    "смажена картопля без цибулі"
+   ],
+   "fr": "des pommes de terre sautées sans oignons",
+   "e": "Цибу́лі : génitif après без."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "готівка",
+   "fr": "l’argent liquide",
+   "e": "Г est une vague, т a trois jambages, в monte."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Je ne mange pas de poisson. »",
+   "rep": [
+    "Я не їм риби",
+    "Я не їм рибу",
+    "Не їм риби",
+    "Не їм рибу"
+   ],
+   "e": "Après не, le génitif : ри́би. L’accusatif ри́бу s’entend aussi."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « un café sans sucre ».",
+   "rep": [
+    "кава без цукру"
+   ],
+   "e": "Цу́кор devient цу́кру."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : Мені́, будь ла́ска, ___ молока́.",
+   "r": [
+    "скля́нку",
+    "скля́нка",
+    "скля́нкою",
+    "скля́нці"
+   ],
+   "e": "Tu commandes le verre : accusatif."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Тут чи з собо́ю?",
+   "r": [
+    "Sur place ou à emporter ?",
+    "Par carte ou en espèces ?",
+    "Avec ou sans sucre ?",
+    "Ici ou en terrasse ?"
+   ],
+   "e": "З собо́ю : avec soi."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Je paie le café. »",
+   "rep": [
+    "Я плачу за каву",
+    "Плачу за каву",
+    "Я за каву плачу",
+    "За каву плачу я"
+   ],
+   "e": "За + accusatif : за ка́ву."
+  }
+ ],
+ "date": "2026-04-21",
+ "version": 1
+}
