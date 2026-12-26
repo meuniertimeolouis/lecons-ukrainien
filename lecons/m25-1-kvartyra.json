@@ -362,5 +362,20 @@
   }
  ],
  "date": "2026-06-15",
- "version": 1
+ "videos": [
+  {
+   "id": "Hl6Xusy41EY",
+   "titre": "Rent a flat - Learn Ukrainian (beginner level - ep.2)",
+   "chaine": "Slow Ukrainian",
+   "duree": "02:26",
+   "langue": "ukrainien",
+   "regarder": "Écoute deux fois : d’abord pour repérer зніма́ти et купи́ти кварти́ру, puis pour noter ce qu’il faut payer chaque mois. Комуна́лка est le mot familier pour комуна́льні по́слуги.",
+   "compte_rendu": [
+    "Pourquoi est-il difficile d’acheter un appartement, d’après Євге́н ?",
+    "Quelles sont les trois dépenses comprises dans la комуна́лка ?",
+    "Pourquoi le chauffage est-il nécessaire en Ukraine ? Et toi, préfères-tu louer, acheter ou vivre avec tes parents ?"
+   ]
+  }
+ ],
+ "version": 2
 }

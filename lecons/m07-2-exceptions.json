@@ -266,5 +266,20 @@
   }
  ],
  "date": "2026-02-09",
- "version": 1
+ "videos": [
+  {
+   "id": "Vl5MAW3AYoU",
+   "titre": "Gender of Ukrainian Nouns | Basic Ukrainian Grammar",
+   "chaine": "Learn Ukrainian with Vakulenko",
+   "duree": "04:17",
+   "langue": "anglais",
+   "regarder": "Écoute d’abord la règle (consonne, -а ou -я, -о ou -е), puis les exceptions : dis chaque mot avec мій, моя́ ou моє́. Le mot соба́ка n’y est pas.",
+   "compte_rendu": [
+    "Pourquoi Петро́ et Мико́ла sont-ils masculins malgré leur voyelle finale ?",
+    "Cite trois noms féminins qui finissent pourtant par une consonne.",
+    "Quel signe, dans l’orthographe, annonce les neutres comme життя́ ?"
+   ]
+  }
+ ],
+ "version": 2
 }

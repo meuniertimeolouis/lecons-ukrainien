@@ -302,5 +302,20 @@
   }
  ],
  "date": "2026-05-01",
- "version": 1
+ "videos": [
+  {
+   "id": "Gm15PMtJAow",
+   "titre": "Comment dire \"il me faut...\" en ukrainien 🇺🇦 – GRAMMAIRE UKRAINIENNE",
+   "chaine": "Anna x Objectif Ukraine",
+   "duree": "02:23",
+   "langue": "français",
+   "regarder": "Repère comment le mot change selon le genre de l’objet. Devant un verbe, Anna dit потрі́бно : c’est l’équivalent de тре́ба dans la leçon.",
+   "compte_rendu": [
+    "Quel objet masculin faut-il à Anna, et quelle forme emploie-t-elle ?",
+    "Et pour l’objet féminin ?",
+    "Quel objet neutre donne-t-elle en exemple ?"
+   ]
+  }
+ ],
+ "version": 2
 }

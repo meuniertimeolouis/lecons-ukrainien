@@ -358,8 +358,8 @@
    "t": "dialogue",
    "l": [
     [
-     "Ivan",
-     "m",
+     "Oksana",
+     "f",
      "Хто це?",
      "Qui est-ce ?"
     ],
@@ -370,8 +370,8 @@
      "C’est ma meilleure amie."
     ],
     [
-     "Ivan",
-     "m",
+     "Oksana",
+     "f",
      "Як її́ зва́ти?",
      "Comment s’appelle-t-elle ?"
     ],
@@ -547,5 +547,5 @@
   }
  ],
  "module": "7. Le genre et l’accord",
- "version": 5
+ "version": 6
 }

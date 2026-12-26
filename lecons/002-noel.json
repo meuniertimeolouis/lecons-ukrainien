@@ -395,7 +395,8 @@
    "t": "saisie",
    "q": "Écris « Bonne année ! ».",
    "rep": [
-    "З Новим роком"
+    "З Новим роком",
+    "Щасливого Нового року"
    ],
    "e": "З + instrumental : Нови́м ро́ком. Рік devient ро́ком."
   },
@@ -494,5 +495,5 @@
   }
  ],
  "module": "3. Souhaiter",
- "version": 4
+ "version": 5
 }

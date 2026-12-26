@@ -215,20 +215,20 @@
   {
    "t": "dictee",
    "q": "Écouter, 3. Où est le rendez-vous ? Écris le lieu.",
-   "son": "Приві́т, це Іри́на! За́втра ми зустріча́ємося не в кафе́, а в музе́ї. Купи́, будь ла́ска, квитки́.",
+   "son": "Приві́т, це Окса́на! За́втра ми зустріча́ємося не в кафе́, а в музе́ї. Купи́, будь ла́ска, квитки́.",
    "rep": [
     "в музеї",
     "у музеї",
     "музей",
     "музеї"
    ],
-   "fr": "salut, c’est Iryna, demain on se retrouve non pas au café mais au musée, achète les billets, s’il te plaît",
+   "fr": "salut, c’est Oksana, demain on se retrouve non pas au café mais au musée, achète les billets, s’il te plaît",
    "e": "Не в кафе́, а в музе́ї : le bon lieu suit а."
   },
   {
    "t": "ecoute",
-   "q": "Écouter, 4. Même message. Que te demande Iryna ?",
-   "son": "Приві́т, це Іри́на! За́втра ми зустріча́ємося не в кафе́, а в музе́ї. Купи́, будь ла́ска, квитки́.",
+   "q": "Écouter, 4. Même message. Que te demande Oksana ?",
+   "son": "Приві́т, це Окса́на! За́втра ми зустріча́ємося не в кафе́, а в музе́ї. Купи́, будь ла́ска, квитки́.",
    "r": [
     "D’acheter les billets",
     "De réserver une table",
@@ -483,5 +483,5 @@
   }
  ],
  "date": "2026-07-08",
- "version": 1
+ "version": 2
 }

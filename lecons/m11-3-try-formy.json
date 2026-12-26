@@ -119,11 +119,11 @@
     [
      "Olena",
      "f",
-     "Лю́ку, у те́бе є брати́?",
-     "Luc, tu as des frères ?"
+     "Ві́кторе, у те́бе є брати́?",
+     "Viktor, tu as des frères ?"
     ],
     [
-     "Luc",
+     "Viktor",
      "m",
      "Так, у ме́не два бра́ти. А в те́бе?",
      "Oui, j’ai deux frères. Et toi ?"
@@ -131,11 +131,11 @@
     [
      "Olena",
      "f",
-     "У ме́не одна́ сестра́. Вона́ студе́нтка.",
-     "J’ai une sœur. Elle est étudiante."
+     "У ме́не оди́н брат і одна́ сестра́. Вона́ студе́нтка.",
+     "J’ai un frère et une sœur. Elle est étudiante."
     ],
     [
-     "Luc",
+     "Viktor",
      "m",
      "У її́ гру́пі є хло́пці?",
      "Il y a des garçons dans son groupe ?"
@@ -276,5 +276,5 @@
   }
  ],
  "date": "2026-03-18",
- "version": 1
+ "version": 2
 }

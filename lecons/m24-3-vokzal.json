@@ -337,5 +337,20 @@
   }
  ],
  "date": "2026-06-10",
- "version": 1
+ "videos": [
+  {
+   "id": "TDhPRiX_zwQ",
+   "titre": "At the train station - Ukrainian for holidays (season 2) with Ukrainian subtitles!",
+   "chaine": "Ukrainian Learner",
+   "duree": "03:19",
+   "langue": "ukrainien",
+   "regarder": "Écoute le dialogue au guichet sans lire les sous-titres, puis une seconde fois avec : ils portent les accents toniques. On y entend по́тяг et по́їзд pour le même train, et плацка́рт (wagon ouvert à couchettes) face à купе́йний (à compartiments).",
+   "compte_rendu": [
+    "Où va le voyageur, et prend-il un aller simple ou un aller-retour ?",
+    "À quelle heure part le train, et à quelle heure arrive-t-il ?",
+    "Quels sont le numéro du wagon, celui de la place et le prix du billet ?"
+   ]
+  }
+ ],
+ "version": 2
 }

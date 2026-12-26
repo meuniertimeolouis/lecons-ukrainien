@@ -295,5 +295,20 @@
   }
  ],
  "date": "2026-03-09",
- "version": 1
+ "videos": [
+  {
+   "id": "Jov8xPqq7cM",
+   "titre": "Ukrainian prepositions У, В and НА and the difference between them",
+   "chaine": "Speak Ukrainian",
+   "duree": "12:19",
+   "langue": "anglais",
+   "regarder": "Suis le début, sur le lieu : у (в) ou на, puis le locatif. La suite, sur les jours et les mois, annonce le module 11. Attention : Inna y parle d’accusatif, ce qui vaut pour les jours, mais les mois prennent le locatif (у тра́вні).",
+   "compte_rendu": [
+    "Comment dit-on « dans la maison » et « sur la table » dans la vidéo ?",
+    "Quel mot change de consonne au locatif, et pour dire quoi ?",
+    "Quel cas suit toujours ces prépositions quand elles indiquent un lieu ?"
+   ]
+  }
+ ],
+ "version": 2
 }

@@ -306,5 +306,20 @@
   }
  ],
  "date": "2026-03-22",
- "version": 1
+ "videos": [
+  {
+   "id": "0Dkug4_mrDA",
+   "titre": "Telling the time in Ukrainian",
+   "chaine": "Speak Ukrainian",
+   "duree": "09:18",
+   "langue": "anglais",
+   "regarder": "Inna montre la façon la plus simple : l’heure au féminin, puis les minutes. Elle ne traite ni la demie, ni le quart, ni О котрі́й?",
+   "compte_rendu": [
+    "Pourquoi dit-on пе́рша et non пе́рший pour une heure ?",
+    "Comment Inna dit-elle « il est 2 h 20 » ?",
+    "À quel cas met-elle le mot « minutes » après vingt, et à quel nombre ?"
+   ]
+  }
+ ],
+ "version": 2
 }

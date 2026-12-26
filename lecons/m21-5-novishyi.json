@@ -307,5 +307,20 @@
   }
  ],
  "date": "2026-05-26",
- "version": 1
+ "videos": [
+  {
+   "id": "ky03UJiVAwY",
+   "titre": "Weather Small Talk & Comparing Things in Ukrainian | Beginner Lesson",
+   "chaine": "Taste Ukrainian",
+   "duree": "02:05",
+   "langue": "ukrainien et anglais",
+   "regarder": "Un court dialogue sur la météo, puis la formation des comparatifs. On y compare surtout des adverbes : спеко́тніше a le même suffixe que нові́ший, avec -е à la fin. Repère aussi ніж.",
+   "compte_rendu": [
+    "Quel temps annonce-t-on pour les deux prochains jours, puis pour vendredi ?",
+    "Pourquoi fait-il moins chaud aujourd’hui, d’après le dialogue ?",
+    "Que deviennent ма́ло, до́вгий et ра́но au comparatif ?"
+   ]
+  }
+ ],
+ "version": 2
 }

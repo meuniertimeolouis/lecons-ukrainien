@@ -329,5 +329,20 @@
   }
  ],
  "date": "2026-07-02",
- "version": 1
+ "videos": [
+  {
+   "id": "GoKE5dvECz4",
+   "titre": "Ukrainian A2 Listening Practice | Podcast Episode 16 — Ukrainian Screen Magic",
+   "chaine": "InnerUkr: Learn Ukrainian",
+   "duree": "05:27",
+   "langue": "ukrainien",
+   "regarder": "Fais comme à l’examen : une écoute sans sous-titres pour le sujet, une seconde pour les détails, puis seulement les sous-titres. Le récit va de 0:47 à 4:06. À 4:35, le sous-titre écrit приві́т au lieu de при́від (une occasion).",
+   "compte_rendu": [
+    "Quel jour fête-t-on le cinéma ukrainien ?",
+    "Qu’a fabriqué Йо́сип Тимче́нко, dans quelle ville et en quelle année ?",
+    "Où a eu lieu la première séance, et qu’est-ce qui change au cinéma dans les années 1930 ?"
+   ]
+  }
+ ],
+ "version": 2
 }

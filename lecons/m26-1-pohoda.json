@@ -308,5 +308,20 @@
   }
  ],
  "date": "2026-06-19",
- "version": 1
+ "videos": [
+  {
+   "id": "_7QdHBcJs5Y",
+   "titre": "It snowed - Ukrainian for pre-intermediate level A2 + SUBTITLES #learnukrainian #speakukrainian",
+   "chaine": "Slow Ukrainian",
+   "duree": "03:59",
+   "langue": "ukrainien",
+   "regarder": "Євге́н filme sa rue sous la neige et parle lentement. Relève les mots du temps : сніг, те́пло, холодні́ше, гра́дус, лід. Vers la fin, il montre un lac.",
+   "compte_rendu": [
+    "Pourquoi la neige de la veille a-t-elle vite disparu ?",
+    "Quelle température fait-il aujourd’hui, et que porte Євге́н sur la tête ?",
+    "Pourquoi ne peut-on pas encore marcher sur le lac ?"
+   ]
+  }
+ ],
+ "version": 2
 }

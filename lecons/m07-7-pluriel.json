@@ -197,8 +197,8 @@
     [
      "Olena",
      "f",
-     "Це мої́ дру́зі, Іва́н і Окса́на.",
-     "Ce sont mes amis, Ivan et Oksana."
+     "Це мої́ дру́зі, Рома́н і Ка́тя.",
+     "Ce sont mes amis, Roman et Katia."
     ]
    ]
   },
@@ -333,5 +333,5 @@
   }
  ],
  "date": "2026-02-14",
- "version": 1
+ "version": 2
 }

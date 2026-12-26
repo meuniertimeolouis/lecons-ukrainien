@@ -321,5 +321,20 @@
   }
  ],
  "date": "2026-05-19",
- "version": 1
+ "videos": [
+  {
+   "id": "joyRboUuAIQ",
+   "titre": "Learn Ukrainian: Talking About Being Ill | Comprehensible Input (A1)",
+   "chaine": "Slow and Easy Ukrainian",
+   "duree": "15:16",
+   "langue": "ukrainien",
+   "regarder": "Tout est en ukrainien, très lent, avec des gestes. Écoute d’abord ce qu’elle a, puis les trois conseils, puis les médicaments. Vers la fin, elle redonne У ме́не боли́ть… et У ме́не боля́ть… : note quelles parties du corps vont avec chaque forme.",
+   "compte_rendu": [
+    "Quels symptômes a-t-elle, et lesquels n’a-t-elle pas ?",
+    "Quels sont ses trois conseils quand on a un rhume ?",
+    "Que faut-il prendre pour le nez bouché, pour la toux, et chez qui aller quand on a mal aux dents ?"
+   ]
+  }
+ ],
+ "version": 2
 }

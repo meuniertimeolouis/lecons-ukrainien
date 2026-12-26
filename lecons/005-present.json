@@ -215,7 +215,7 @@
   },
   {
    "t": "texte",
-   "x": "Les verbes en -увати perdent -ува- au présent : працюва́ти donne працю́ю. Les verbes en -бити intercalent un л avec я et вони́ : люблю́, лю́блять."
+   "x": "Les verbes en -увати et -ювати perdent -ва- au présent : працюва́ти donne працю́ю. Les verbes en -бити intercalent un л avec я et вони́ : люблю́, лю́блять."
   },
   {
    "t": "titre",
@@ -504,7 +504,7 @@
     "працюю",
     "я працюю"
    ],
-   "e": "Працюва́ти perd -ува- : працю́ю."
+   "e": "Працюва́ти perd -ва- : працю́ю."
   },
   {
    "t": "dictee",
@@ -525,5 +525,20 @@
   }
  ],
  "module": "8. Le présent",
- "version": 5
+ "videos": [
+  {
+   "id": "FUVjkkcGI70",
+   "titre": "TOP 10 des verbes ukrainiens au présent 🇺🇦",
+   "chaine": "Anna x Objectif Ukraine",
+   "duree": "06:15",
+   "langue": "français",
+   "regarder": "Dix verbes, avec leurs six personnes : mets la vidéo en pause et dis la forme de ти avant Anna. Elle commence par « être », le cas à part.",
+   "compte_rendu": [
+    "Quel verbe ne se dit pas au présent en ukrainien ?",
+    "Que dit-on alors pour « je suis à l’école » ?",
+    "Cite quatre des neuf autres verbes, avec leurs formes de я et de ти."
+   ]
+  }
+ ],
+ "version": 6
 }

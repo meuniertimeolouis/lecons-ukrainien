@@ -297,5 +297,20 @@
   }
  ],
  "date": "2026-04-14",
- "version": 1
+ "videos": [
+  {
+   "id": "JXva0izKkQw",
+   "titre": "Comment dire \"je voudrais ...\" en ukrainien 🇺🇦 – GRAMMAIRE UKRAINIENNE",
+   "chaine": "Anna x Objectif Ukraine",
+   "duree": "02:58",
+   "langue": "français",
+   "regarder": "Une autre façon polie de demander, en plus de Мені́, будь ла́ска : Я хоті́в би pour un homme, Я хоті́ла б pour une femme. Retiens-la comme une formule toute faite.",
+   "compte_rendu": [
+    "Quel temps du verbe « vouloir » et quel petit mot forment « je voudrais » ?",
+    "Quelle boisson demande-t-on dans l’exemple, et en quelle quantité ?",
+    "Où « elle » voudrait-elle partir ?"
+   ]
+  }
+ ],
+ "version": 2
 }

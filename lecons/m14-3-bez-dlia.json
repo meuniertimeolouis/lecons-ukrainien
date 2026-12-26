@@ -124,7 +124,7 @@
    "t": "dialogue",
    "l": [
     [
-     "Iryna",
+     "Oksana",
      "f",
      "Де ти?",
      "Où es-tu ?"
@@ -136,7 +136,7 @@
      "Je suis près de la gare, en face du théâtre."
     ],
     [
-     "Iryna",
+     "Oksana",
      "f",
      "Що ти там ро́биш?",
      "Qu’est-ce que tu fais là-bas ?"
@@ -148,7 +148,7 @@
      "J’achète un cadeau pour Olena."
     ],
     [
-     "Iryna",
+     "Oksana",
      "f",
      "А для ме́не?",
      "Et pour moi ?"
@@ -160,7 +160,7 @@
      "Pour toi, un café après le travail !"
     ],
     [
-     "Iryna",
+     "Oksana",
      "f",
      "До́бре. Але́ без цу́кру!",
      "D’accord. Mais sans sucre !"
@@ -301,5 +301,5 @@
   }
  ],
  "date": "2026-04-08",
- "version": 1
+ "version": 2
 }

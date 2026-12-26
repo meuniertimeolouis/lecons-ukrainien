@@ -104,7 +104,7 @@
   {
    "t": "culture",
    "titre": "Le réflexe",
-   "x": "Avant de choisir le verbe, cherche le mot de temps. « Pendant combien de temps ? Combien de fois ? » : imperfectif. « Et soudain, et enfin » : perfectif."
+   "x": "Avant de choisir le verbe, cherche le mot de temps. « Pendant combien de temps ? À quelle fréquence ? » : imperfectif. « Et soudain, et enfin » : perfectif."
   },
   {
    "t": "titre",
@@ -282,5 +282,5 @@
   }
  ],
  "date": "2026-04-26",
- "version": 1
+ "version": 2
 }

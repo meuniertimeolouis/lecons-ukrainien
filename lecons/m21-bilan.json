@@ -109,7 +109,7 @@
    "t": "dialogue",
    "l": [
     [
-     "Ivan",
+     "Viktor",
      "m",
      "Хто ця ді́вчина на фо́то?",
      "Qui est cette jeune fille sur la photo ?"
@@ -121,7 +121,7 @@
      "C’est Olena, ma meilleure amie."
     ],
     [
-     "Ivan",
+     "Viktor",
      "m",
      "Яка́ вона́?",
      "Comment est-elle ?"
@@ -133,7 +133,7 @@
      "Sincère, gaie et très intelligente."
     ],
     [
-     "Ivan",
+     "Viktor",
      "m",
      "А це її́ брат?",
      "Et ça, c’est son frère ?"
@@ -141,11 +141,11 @@
     [
      "Luc",
      "m",
-     "Так, це Андрі́й. Він ста́рший за Оле́ну на три ро́ки.",
-     "Oui, c’est Andriy. Il a trois ans de plus qu’Olena."
+     "Так, це Іва́н. Він ста́рший за Оле́ну на три ро́ки.",
+     "Oui, c’est Ivan. Il a trois ans de plus qu’Olena."
     ],
     [
-     "Ivan",
+     "Viktor",
      "m",
      "Він ви́щий за те́бе?",
      "Il est plus grand que toi ?"
@@ -157,7 +157,7 @@
      "Oui. Il a les cheveux foncés et une barbe."
     ],
     [
-     "Ivan",
+     "Viktor",
      "m",
      "А хто в си́ній су́кні?",
      "Et qui est en robe bleue ?"
@@ -352,5 +352,5 @@
   }
  ],
  "date": "2026-05-28",
- "version": 1
+ "version": 2
 }

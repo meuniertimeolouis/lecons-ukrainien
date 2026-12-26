@@ -38,7 +38,7 @@
   },
   {
    "t": "texte",
-   "x": "Pour un lieu, до marque le point d’arrivée : до вокза́лу, « jusqu’à la gare ». Pour une ville, до Ки́єва et в Ки́їв se disent tous les deux."
+   "x": "Pour un lieu, до marque le point d’arrivée : до вокза́лу, « jusqu’à la gare ». Au sens de « à », до шко́ли et в шко́лу se disent tous les deux, comme до Ки́єва et в Ки́їв."
   },
   {
    "t": "mots",
@@ -270,5 +270,5 @@
   }
  ],
  "date": "2026-04-09",
- "version": 1
+ "version": 2
 }

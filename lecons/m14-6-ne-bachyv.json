@@ -274,5 +274,20 @@
   }
  ],
  "date": "2026-04-11",
- "version": 1
+ "videos": [
+  {
+   "id": "FafVwRIxhpg",
+   "titre": "Genitive case in the Ukrainian language",
+   "chaine": "Speak Ukrainian",
+   "duree": "17:25",
+   "langue": "anglais",
+   "regarder": "Les huit premières minutes environ passent en revue les terminaisons : écoute sans tout noter. La suite donne les emplois, dont les deux principaux. Inna dit « toujours » le génitif après une négation ; la leçon précise que l’accusatif s’entend aussi à l’oral.",
+   "compte_rendu": [
+    "Quels sont, selon Inna, les deux emplois principaux du génitif ?",
+    "Quel exemple de boisson donne-t-elle pour passer de « je veux » à « je ne veux pas » ?",
+    "Après quels petits mots de quantité faut-il aussi le génitif ? Cites-en deux."
+   ]
+  }
+ ],
+ "version": 2
 }

@@ -282,5 +282,20 @@
   }
  ],
  "date": "2026-03-28",
- "version": 1
+ "videos": [
+  {
+   "id": "LxapPRK3q-s",
+   "titre": "Comment parler des activités quotidiennes en ukrainien?",
+   "chaine": "Anna x Objectif Ukraine",
+   "duree": "05:49",
+   "langue": "français",
+   "regarder": "Suis la journée en trois temps, matin, après-midi, soir, et note un verbe pour chacun. Le verbe ходи́ти (aller souvent) sera expliqué au module 24.",
+   "compte_rendu": [
+    "À quelle heure se réveille-t-on dans l’exemple ?",
+    "Que fait-on juste après le petit déjeuner ?",
+    "Cite trois activités du soir, dans l’ordre de la vidéo."
+   ]
+  }
+ ],
+ "version": 2
 }

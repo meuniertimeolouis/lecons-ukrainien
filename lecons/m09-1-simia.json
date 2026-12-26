@@ -276,5 +276,20 @@
   }
  ],
  "date": "2026-02-27",
- "version": 1
+ "videos": [
+  {
+   "id": "1fwJhxs1Frk",
+   "titre": "Vocabulaire de la Famille en Ukrainien ! 🇺🇦",
+   "chaine": "Anna x Objectif Ukraine",
+   "duree": "04:30",
+   "langue": "français",
+   "regarder": "Répète chaque phrase, avec мій ou моя́ devant le membre de la famille. Les métiers y changent de fin après працю́є : tu l’apprendras au module 18, contente-toi de les reconnaître.",
+   "compte_rendu": [
+    "Que fait la sœur d’Anna, dans la phrase d’exemple ?",
+    "Comment dit-on « mon cousin » et « ma cousine » ?",
+    "Que dit-elle du grand-père et de la grand-mère ?"
+   ]
+  }
+ ],
+ "version": 2
 }

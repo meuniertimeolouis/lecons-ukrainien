@@ -130,7 +130,7 @@
    "t": "dialogue",
    "l": [
     [
-     "Iryna",
+     "Hanna",
      "f",
      "Тара́се, ти вже почи́стив зу́би?",
      "Taras, tu t’es déjà brossé les dents ?"
@@ -142,7 +142,7 @@
      "Pas encore. Où est ma brosse à dents ?"
     ],
     [
-     "Iryna",
+     "Hanna",
      "f",
      "Бі́ля ми́ла. А ру́ки поми́в?",
      "À côté du savon. Et les mains, tu les as lavées ?"
@@ -154,7 +154,7 @@
      "Oui. Et où est la serviette ?"
     ],
     [
-     "Iryna",
+     "Hanna",
      "f",
      "Ось він. А ву́ха?",
      "La voilà. Et les oreilles ?"
@@ -308,5 +308,5 @@
   }
  ],
  "date": "2026-05-17",
- "version": 1
+ "version": 2
 }

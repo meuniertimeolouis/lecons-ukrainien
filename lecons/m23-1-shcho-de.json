@@ -260,5 +260,20 @@
   }
  ],
  "date": "2026-06-03",
- "version": 1
+ "videos": [
+  {
+   "id": "govC_AlJ5fA",
+   "titre": "Slow Ukrainian - Sunday morning in Kyiv (pre-Intermediate level SUBTITLES)",
+   "chaine": "Slow Ukrainian",
+   "duree": "07:13",
+   "langue": "ukrainien",
+   "regarder": "Євге́н parle un dimanche de février 2023, une tasse à la main. Relève les petits mots qui relient ses phrases : що, бо, тому́ що, коли́, якщо́. Il dit par exemple « Я не зна́ю, що кра́ще ».",
+   "compte_rendu": [
+    "Pourquoi Євге́н boit-il du thé pendant qu’il parle ?",
+    "Pourquoi tout est-il gris dehors, et qu’attend-il ?",
+    "Quelle bonne nouvelle annonce-t-il à Kyiv, et que peut-on faire de nouveau grâce à elle ?"
+   ]
+  }
+ ],
+ "version": 2
 }

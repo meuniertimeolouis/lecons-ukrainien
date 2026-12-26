@@ -136,7 +136,7 @@
    "t": "dialogue",
    "l": [
     [
-     "Ivan",
+     "Roman",
      "m",
      "З ким ти живе́ш?",
      "Avec qui vis-tu ?"
@@ -144,11 +144,11 @@
     [
      "Luc",
      "m",
-     "З бра́том. А ти?",
-     "Avec mon frère. Et toi ?"
+     "З дру́гом. А ти?",
+     "Avec un ami. Et toi ?"
     ],
     [
-     "Ivan",
+     "Roman",
      "m",
      "З батька́ми. А Оле́на?",
      "Avec mes parents. Et Olena ?"
@@ -160,7 +160,7 @@
      "Elle vit avec une amie."
     ],
     [
-     "Ivan",
+     "Roman",
      "m",
      "З Марі́єю?",
      "Avec Maria ?"
@@ -315,5 +315,5 @@
   }
  ],
  "date": "2026-05-05",
- "version": 1
+ "version": 2
 }

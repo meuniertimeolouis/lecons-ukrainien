@@ -44,7 +44,7 @@
   },
   {
    "t": "texte",
-   "x": "Ніж perd son і : ноже́м. Au masculin, après ж, ч, ш, ц, la fin est -ем. Pour une langue, l’adjectif suffit : le mot мо́вою, « langue », est sous-entendu."
+   "x": "Ніж perd son і : ноже́м. Au masculin, après ж, ч, ш, et pour les noms en -ець, la fin est -ем. Pour une langue, l’adjectif suffit : le mot мо́вою, « langue », est sous-entendu."
   },
   {
    "t": "arbre",
@@ -289,5 +289,5 @@
   }
  ],
  "date": "2026-05-06",
- "version": 1
+ "version": 2
 }

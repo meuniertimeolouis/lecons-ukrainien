@@ -126,31 +126,31 @@
    "t": "dialogue",
    "l": [
     [
-     "Ivan",
+     "Roman",
      "m",
      "Ким працю́є твоя́ сестра́?",
      "Que fait ta sœur dans la vie ?"
     ],
     [
-     "Olena",
+     "Oksana",
      "f",
      "Вона́ вчи́телька. А твоя́?",
      "Elle est enseignante. Et la tienne ?"
     ],
     [
-     "Ivan",
+     "Roman",
      "m",
      "Ще студе́нтка. Вона́ хо́че ста́ти лі́каркою.",
      "Encore étudiante. Elle veut devenir médecin."
     ],
     [
-     "Olena",
+     "Oksana",
      "f",
      "А ти? Ким ти хо́чеш ста́ти?",
      "Et toi ? Que veux-tu devenir ?"
     ],
     [
-     "Ivan",
+     "Roman",
      "m",
      "Я бу́ду юри́стом. Мій та́то теж юри́ст.",
      "Je serai juriste. Mon père aussi est juriste."
@@ -290,5 +290,20 @@
   }
  ],
  "date": "2026-05-07",
- "version": 1
+ "videos": [
+  {
+   "id": "6WCgEXrezyo",
+   "titre": "Interview in slow easy Ukrainian with SUBTITLES (pre-intermediate Ukrainian)",
+   "chaine": "Slow Ukrainian",
+   "duree": "05:19",
+   "langue": "ukrainien",
+   "regarder": "Écoute surtout la première moitié : І́нна y raconte ses études, puis son travail. Repère les deux formes журналі́стом et журналі́сткою après працюва́ти. Plus loin, on entend « да ? » : c’est du russe, dis так.",
+   "compte_rendu": [
+    "Qu’est-ce qu’І́нна a étudié, et dans quelle université ?",
+    "Quel est son métier, et depuis quelle année l’exerce-t-elle ?",
+    "Dans quel pays est-elle allée pour son travail, et en quelle saison ?"
+   ]
+  }
+ ],
+ "version": 2
 }

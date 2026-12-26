@@ -80,7 +80,7 @@
   },
   {
    "t": "texte",
-   "x": "Devant -е, trois mots courants changent de consonne. Хло́пець finit par -ь, mais les noms en -ець font -че."
+   "x": "Devant -е, trois mots courants changent de consonne. Хло́пець finit par -ь, mais donne хло́пче. Украї́нець, lui, suit la règle : украї́нцю."
   },
   {
    "t": "transfo",
@@ -290,7 +290,6 @@
   }
  ],
  "date": "2026-01-15",
- "version": 1,
  "videos": [
   {
    "id": "-zJICaUujGk",
@@ -305,5 +304,6 @@
     "Quelle terminaison prend un nom masculin en -ь ou en -й ?"
    ]
   }
- ]
+ ],
+ "version": 2
 }

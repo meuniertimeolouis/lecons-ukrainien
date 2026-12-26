@@ -291,5 +291,20 @@
   }
  ],
  "date": "2026-05-14",
- "version": 1
+ "videos": [
+  {
+   "id": "X_0YvNNGkTk",
+   "titre": "Ukrainian podcast #9 Hobby - Хобі. SLOW UKRAINIAN",
+   "chaine": "Speak Ukrainian",
+   "duree": "02:49",
+   "langue": "ukrainien",
+   "regarder": "De 0:18 à 2:18, écoute une première fois sans sous-titres, puis avec. Tu y retrouves гра́ти у футбо́л dès 0:18 et займа́тися + instrumental vers 0:50.",
+   "compte_rendu": [
+    "Quels sont les deux loisirs cités en exemple au tout début ?",
+    "Quel sport pratique Inna, et que fait-elle le soir quand elle a du temps ?",
+    "Quel est son loisir le plus important, et en quoi consiste-t-il ?"
+   ]
+  }
+ ],
+ "version": 2
 }

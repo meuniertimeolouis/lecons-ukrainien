@@ -305,5 +305,20 @@
   }
  ],
  "date": "2026-06-01",
- "version": 1
+ "videos": [
+  {
+   "id": "PkpzcVzPY5Y",
+   "titre": "3 Ways to Decline Invitation in Ukrainian | UA & EN subs",
+   "chaine": "VERBA SCHOOL",
+   "duree": "04:50",
+   "langue": "ukrainien",
+   "regarder": "Trois petits dialogues, vers 1:06, 1:57 et 3:00, chacun suivi d’une explication lente. Le résumé des trois phrases est à 3:32. Retiens залюбки́ : c’est un synonyme de із задово́ленням.",
+   "compte_rendu": [
+    "De quels quatre éléments se compose un refus poli, selon Ні́ка ?",
+    "Dans les trois dialogues, qu’est-ce qu’on propose à Ні́ка, et pour quelle raison refuse-t-elle chaque fois ?",
+    "Quand emploie-t-on la deuxième formule, « мабу́ть, без ме́не » ?"
+   ]
+  }
+ ],
+ "version": 2
 }
