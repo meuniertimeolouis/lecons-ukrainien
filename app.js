@@ -152,10 +152,10 @@ function garder() {
 
 /* ---------- Outils d’affichage ---------- */
 // La police place mal l’accent sur le і cyrillique : on affiche le í latin, identique à l’œil.
-// Sur я, ю, є, ї elle le décale à droite, où il ressemble à une apostrophe : le style « ac » le pose au milieu.
+// Sur ї elle le mêle aux deux points : le style « ac » le pose au-dessus.
 // Les espaces insécables évitent un « ? » ou un « » » seul en début de ligne.
 const joli = (x) => x.replace(/і\u0301/g, "í").replace(/І\u0301/g, "Í").replace(/ ([?!:;»])/g, "\u00a0$1").replace(/« /g, "«\u00a0")
-  .split(/([яюєїЯЮЄЇ])\u0301/).map((p, i) => (i % 2 ? h("span", { class: "ac" + (/[яює]/.test(p) ? "" : " haut") }, p) : p));
+  .split(/([їЇ])\u0301/).map((p, i) => (i % 2 ? h("span", { class: p === "Ї" ? "ac haut" : "ac" }, p) : p));
 function h(balise, attrs = {}, ...enfants) {
   const e = document.createElement(balise);
   for (const [k, v] of Object.entries(attrs)) {
@@ -170,6 +170,45 @@ const uk = (x, c = "uk") => h("span", { lang: "uk", class: c }, x);
 const vue = document.getElementById("vue");
 function montrer(...e) { vue.replaceChildren(...e.flat(2).filter(Boolean)); }
 const melanger = (t) => { t = [...t]; for (let i = t.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [t[i], t[j]] = [t[j], t[i]]; } return t; };
+
+/* ---------- Dessins : icônes et point de croix ---------- */
+const svg = (vb, dedans, classe) => { const s = h("span", { class: classe, "aria-hidden": "true" }); s.innerHTML = `<svg viewBox="${vb}">${dedans}</svg>`; return s; };
+const TRAITS = {
+  son: "M4 9.500v5h3.500L12.500 19V5L7.500 9.500zM16 9a4 4 0 0 1 0 6M18.500 6.500a8 8 0 0 1 0 11", juste: "M5 12.500l4.500 4.500L19 7.500", faux: "M6.500 6.500l11 11m0-11l-11 11",
+  retour: "M14.500 5.500L8 12l6.500 6.500", ouvrir: "M6 9.500l6 6 6-6", lire: "M8 5.500v13l10.500-6.500z",
+};
+const icone = (nom) => svg("0 0 24 24", `<path d="${TRAITS[nom]}"/>`, "icone i-" + nom);
+// fil(x, y) donne la couleur du point (0 : aucun, 1 : rouge, 2 : encre), brode(x, y) dit s’il est déjà brodé.
+function points(l, H, fil, brode) {
+  const d = {};
+  for (let y = 0; y < H; y++) for (let x = 0; x < l; x++) {
+    const f = fil(x, y);
+    if (f) { const c = brode(x, y) ? "fil" + f : "vide"; d[c] = (d[c] ?? "") + `M${x + 0.16} ${y + 0.16}l.68.68m0-.68l-.68.68`; }
+  }
+  return Object.entries(d).map(([c, t]) => `<path class="${c}" d="${t}"/>`).join("");
+}
+// Le motif de la bande, répété tous les 16 points : une étoile à huit branches, un losange entre deux étoiles, deux lisières.
+function motif(x, y) {
+  const a = Math.max(Math.abs(x), Math.abs(y)), b = Math.min(Math.abs(x), Math.abs(y)), d = 8 - Math.abs(x) + Math.abs(y);
+  if (Math.abs(y) === 7) return x % 2 ? 0 : 1;
+  if (!a) return 2;
+  if (b && b < a && a < 7 && (a < 4 || (b >= a - 3 && b < 4))) return a < 4 ? 2 : 1;
+  return d === 0 || d === 2 ? 2 : Math.abs(x) === 8 && Math.abs(y) === 5 ? 1 : 0;
+}
+// La bande d’un niveau : une colonne de points par leçon, brodée quand la leçon est acquise.
+function bande(l) {
+  const c = (l.length - 1) / 2, faits = l.map((x) => acquise(x.id));
+  return svg(`0 0 ${l.length} 15`, points(l.length, 15, (x, y) => motif(((Math.round(x - c) % 16) + 24) % 16 - 8, y - 7), (x) => faits[x]), "bande");
+}
+// L’étoile à huit branches du résultat : brodée depuis le centre, à proportion du score.
+function etoile(part) {
+  const fil = (x, y) => { const a = Math.max(Math.abs(x), Math.abs(y)), b = Math.min(Math.abs(x), Math.abs(y)); return !a ? 2 : b && b < a && (a < 5 || (b >= a - 4 && b < 5)) ? (a < 4 ? 2 : 1) : 0; };
+  let d = "";
+  for (let r = 0; r < 9; r++) d += `<g style="--r:${r}">${points(17, 17, (x, y) => (Math.max(Math.abs(x - 8), Math.abs(y - 8)) === r ? fil(x - 8, y - 8) : 0), () => r <= 8 * part)}</g>`;
+  return svg("0 0 17 17", d, "etoile");
+}
+// Une croix par question : juste, ratée, reprise, ou pas encore faite.
+const couture = (etats) => h("div", { class: "couture", "aria-hidden": "true" }, etats.map((e) => svg("0 0 1 1", '<path d="M.16.16l.68.68m0-.68l-.68.68"/>', e || "vide")));
 
 /* ---------- Voix : enregistrements de l’appli, sinon voix du système ---------- */
 const voixUk = () => window.speechSynthesis?.getVoices().find((v) => /^uk/i.test(v.lang));
@@ -204,7 +243,7 @@ async function enoncer(a) {
   if (lecteur.ended) { dernier = ""; dire(a.mot); }
 }
 const taire = () => { lecteur.pause(); fini?.(); };
-const ecouter = (x, v, texte = "Écouter") => audible(x, v) && h("button", { class: "voix", type: "button", "aria-label": "Écouter " + net(x).replace(ACCENT, ""), onclick: () => dire(x, v) }, texte);
+const ecouter = (x, v, texte = "") => audible(x, v) && h("button", { class: texte ? "voix" : "voix seule", type: "button", "aria-label": "Écouter " + net(x).replace(ACCENT, ""), onclick: () => dire(x, v) }, icone("son"), texte);
 
 /* ---------- Texte enrichi ---------- */
 const riche = (x) => x.split("**").map((p, i) => (i % 2 ? h("b", { class: "fin" }, p) : p));
@@ -229,19 +268,24 @@ const NIVEAUX = [["A1", 13], ["A2", 28], ["B1", 55]];
 const niveau = (nom) => (NIVEAUX.find(([, fin]) => parseInt(nom, 10) <= fin) ?? [""])[0];
 // Ce que l’élève a déroulé ou replié reste ainsi quand il revient d’une leçon.
 const deroule = new Map();
-function depliant(classe, nom, sous, l, ouvert, contenu) {
+function depliant(classe, nom, titre, l, ouvert, dessin, contenu) {
   const n = l.filter((x) => acquise(x.id)).length;
   return h("details", { class: classe, open: deroule.get(nom) ?? ouvert },
-    h("summary", { onclick: (e) => deroule.set(nom, !e.currentTarget.parentNode.open) }, h("strong", {}, nom, sous && h("span", {}, sous)), h("small", {}, n === l.length ? "Acquis" : `${n} sur ${l.length}`)), contenu);
+    h("summary", { onclick: (e) => deroule.set(nom, !e.currentTarget.parentNode.open) }, titre, h("small", {}, n === l.length ? "Acquis" : `${n} sur ${l.length}`), icone("ouvrir"), dessin), contenu);
+}
+function titreModule(nom) {
+  const [, n, reste] = nom.match(/^(\d+)\. (.*)$/) ?? [null, "", nom];
+  return h("strong", {}, n && h("span", { class: "chiffre" }, n), n && " ", h("span", {}, reste));
 }
 function parcours(toutes, suivante) {
   const groupes = new Map();
   for (const m of modules(toutes)) { const v = niveau(m[0]); if (!groupes.has(v)) groupes.set(v, []); groupes.get(v).push(m); }
   return [...groupes].map(([v, ms]) => {
-    const dedans = ms.map(([nom, l]) => nom ? depliant("module", nom, "", l, l.includes(suivante), liste(l, toutes)) : liste(l, toutes));
+    const dedans = ms.map(([nom, l]) => nom ? depliant("module", nom, titreModule(nom), l, l.includes(suivante), null, liste(l, toutes)) : liste(l, toutes));
     if (!v) return dedans;
     const [a, b] = [ms[0], ms.at(-1)].map(([nom]) => parseInt(nom, 10));
-    return depliant("niveau", "Niveau " + v, a === b ? `Module ${a}` : `Modules ${a} à ${b}`, ms.flatMap(([, l]) => l), false, dedans);
+    const l = ms.flatMap(([, l]) => l);
+    return depliant("niveau", "Niveau " + v, h("strong", {}, "Niveau " + v, h("span", {}, a === b ? `Module ${a}` : `Modules ${a} à ${b}`)), l, false, bande(l), dedans);
   });
 }
 function liste(l, toutes) {
@@ -249,19 +293,34 @@ function liste(l, toutes) {
   return h("ol", { class: "liste" }, l.map((x) => {
     const f = faites[x.id], ok = acquise(x.id), avenir = x.date > j;
     return h("li", {}, h("a", { href: "#/lecon/" + x.id, class: ok ? "faite" : f ? "reprendre" : avenir ? "avenir" : "" },
-      h("span", { class: "num" }, String(toutes.indexOf(x) + 1)),
+      h("span", { class: "num" }, ok ? icone("juste") : f ? icone("faux") : String(toutes.indexOf(x) + 1)),
       h("span", {}, h("strong", {}, x.titre), h("small", {}, f ? `${ok ? "Acquise" : "À reprendre"} : ${f.score} sur ${f.total}` : avenir ? "Prévue le " + enClair(x.date) : x.but))));
   }));
 }
+// Le mot affiché en grand : le premier mot court et enregistré de la leçon.
+function motDe(l) {
+  const m = l.cours.filter((b) => b.t === "mots").flatMap((b) => b.l).filter(([u]) => net(u).replace(ACCENT, "").length < 15);
+  return m.find(([u]) => cleSon(u)) ?? m[0];
+}
+let ecrit = false; // le mot ne s’écrit sous les yeux qu’à l’ouverture de l’appli
+function une(l, toutes) {
+  if (!l) return h("header", { class: "une" }, h("div", {}, h("h1", {}, "Tu es à jour"), h("p", { class: "doux" }, "Passe aux révisions en attendant la prochaine leçon."), h("div", { class: "rang" }, h("a", { class: "bouton principal", href: "#/revisions" }, "Réviser"))));
+  const m = motDe(l), anime = !ecrit; ecrit = true;
+  return h("header", { class: "une" },
+    h("div", { class: "une-texte" }, h("p", { class: "doux" }, `À faire maintenant : leçon ${toutes.indexOf(l) + 1}`), h("h1", {}, l.titre), h("p", {}, l.but),
+      h("a", { class: "bouton principal", href: "#/lecon/" + l.id }, faites[l.id] ? "Reprendre la leçon" : "Commencer la leçon")),
+    m && h("div", { class: "cahier" }, h("span", { class: anime ? "plume" : "" }, cursif(m[0])),
+      h("div", { class: "legende" }, ecouter(m[0]), h("span", {}, uk(m[0]), h("span", { class: "doux" }, m[1])))));
+}
 function accueil() {
-  const toutes = lecons(), suivante = aFaire();
-  montrer(
-    h("h1", {}, "Leçons"),
-    h("p", { class: "doux" }, suivante ? "À faire maintenant : " + suivante.titre + "." : "Tu es à jour. Passe aux révisions en attendant la prochaine."),
-    suivante && h("div", { class: "rang" }, h("a", { class: "bouton principal", href: "#/lecon/" + suivante.id }, "Commencer")),
+  const toutes = lecons(), suivante = aFaire(), n = dues().length;
+  montrer(une(suivante, toutes),
+    n > 0 && h("div", { class: "rappel" }, h("p", {}, n > 1 ? `${n} mots à revoir aujourd’hui` : "1 mot à revoir aujourd’hui"), h("a", { class: "bouton", href: "#/revisions" }, "Réviser")),
+    h("h2", { class: "titre-parcours" }, "Ton parcours"),
+    h("p", { class: "doux" }, "Chaque leçon acquise brode une colonne de la bande."),
     parcours(toutes, suivante),
-    h("div", { class: "rang" }, h("button", { onclick: async (e) => { e.target.disabled = true; e.target.textContent = "Recherche…"; await chercher(); if (onglet() === "lecons" && !location.hash.includes("/lecon/")) accueil(); } }, "Chercher de nouvelles leçons")),
-    h("p", { class: "doux", role: "status" }, etatReseau));
+    h("div", { class: "rang reseau" }, h("button", { onclick: async (e) => { e.target.disabled = true; e.target.textContent = "Recherche…"; await chercher(); if (onglet() === "lecons" && !location.hash.includes("/lecon/")) accueil(); } }, "Chercher de nouvelles leçons"),
+      h("p", { class: "doux", role: "status" }, etatReseau)));
 }
 
 const RENDU = {
@@ -269,10 +328,11 @@ const RENDU = {
   texte: (b) => h("p", {}, b.x),
   attention: (b) => h("div", { class: "attention" }, h("strong", {}, "Attention"), h("p", {}, b.x)),
   culture: (b) => h("aside", { class: "culture" }, h("strong", {}, b.titre), h("p", {}, b.x)),
-  mots: (b) => h("div", { class: "mots" }, b.l.map(([u, f]) => h("div", { class: "mot" }, h("div", {}, uk(u), cursif(u)), h("span", { class: "fr" }, f), ecouter(u)))),
+  mots: (b) => h("div", { class: "mots" }, b.l.map(([u, f]) => h("div", { class: "mot" }, ecouter(u) || h("span"), h("div", {}, uk(u), h("span", { class: "fr" }, f)), cursif(u)))),
   dialogue: (b) => {
     const v4 = b.l[0].length > 3, r = b.l.map((x) => (v4 ? x : [x[0], "f", x[1], x[2]]));
-    const rangs = r.map(([q, v, u, f]) => h("div", { class: "rep" }, h("b", {}, q), uk(u), ecouter(u, v), h("span", { class: "fr" }, f)));
+    const voix = [...new Set(r.map((x) => x[0]))], duo = voix.length === 2; // à deux, chacun son côté
+    const rangs = r.map(([q, v, u, f], i) => h("div", { class: "rep" + (duo && q === voix[1] ? " droite" : "") }, r[i - 1]?.[0] !== q && h("b", {}, q), h("div", { class: "bulle" }, h("div", {}, uk(u), h("span", { class: "fr" }, f)), ecouter(u, v))));
     const tout = h("button", { type: "button", onclick: async () => {
       tout.disabled = true;
       for (const [i, [, v, u]] of r.entries()) {
@@ -280,11 +340,11 @@ const RENDU = {
         dernier = ""; rangs[i].classList.add("actif"); await dire(u, v); rangs[i].classList.remove("actif");
       }
       tout.disabled = false;
-    } }, "Écouter tout le dialogue");
+    } }, icone("son"), "Écouter tout le dialogue");
     return [h("div", { class: "dialogue" }, rangs), r.every(([, v, u]) => cleSon(u, v)) && h("div", { class: "rang" }, tout)];
   },
   tableau: (b) => h("div", { class: "defile" }, h("table", {}, h("thead", {}, h("tr", {}, b.tete.map((x) => h("th", {}, x)))), h("tbody", {}, b.l.map((r) => h("tr", {}, r.map((x) => h("td", {}, dit(x)))))))),
-  manuscrit: (b) => h("div", { class: "mots" }, b.l.map((x) => h("div", { class: "cur" }, cursif(x), h("span", { class: "doux", lang: "uk" }, x), ecouter(x)))),
+  manuscrit: (b) => h("div", { class: "mots" }, b.l.map((x) => h("div", { class: "cur" }, h("div", { class: "ligne" }, cursif(x)), h("div", { class: "legende" }, ecouter(x), uk(x))))),
   epeler: (b) => h("div", { class: "epeler" }, [...b.mot].map((c) => {
     const a = lettre(c);
     return h("button", { type: "button", onclick: () => dire(a.mot) }, uk(c, "imp"), uk(c, "cursif"), h("span", { class: "api" }, a.api === "ʲ" ? "muet" : "[" + a.api + "]"), h("small", {}, a.comme), h("small", { lang: "uk" }, a.mot));
@@ -307,14 +367,32 @@ async function copier(zone, texte) {
   const avant = zone.value; zone.value = texte; zone.select();
   const ok = document.execCommand("copy"); zone.value = avant; return ok;
 }
+// « De 2:10 à 4:29 » ou « À partir de 1:25 » : la vidéo démarre au bon moment.
+function depart(texte) {
+  const [, m, s] = texte.match(/(?:[Dd]e|À partir de) (\d+):(\d\d)/) ?? [null, 0, 0];
+  return m * 60 + +s;
+}
+// Le lecteur ne se charge qu’au clic. YouTube exige de connaître la page qui l’intègre : dans l’appli Android,
+// ouverte depuis un fichier, il passe par video.html, une petite page servie par l’appli elle-même (Accueil.java).
+function ecran(x) {
+  const boite = h("div", { class: "ecran" }), t = depart(x.regarder), info = h("span", { role: "status" });
+  boite.append(h("button", { type: "button", "aria-label": "Lire la vidéo « " + x.titre + " »", onclick: () => {
+    if (!navigator.onLine) { info.textContent = "Connecte-toi à internet pour lire la vidéo."; return; }
+    taire();
+    const suite = `${x.id}?autoplay=1&playsinline=1&rel=0&hl=fr&start=${t}`;
+    boite.replaceChildren(h("iframe", { src: (location.protocol === "file:" ? "https://fr.lecons.ukrainien/video.html#" : "https://www.youtube-nocookie.com/embed/") + suite,
+      title: x.titre, allow: "autoplay; encrypted-media; fullscreen; picture-in-picture", allowfullscreen: true, referrerpolicy: "strict-origin-when-cross-origin" }));
+  } }, icone("lire"), h("span", {}, "Lire la vidéo", t > 0 && ` à partir de ${Math.floor(t / 60)}:${String(t % 60).padStart(2, "0")}`), info));
+  return boite;
+}
 function videos(l) {
   const v = (Array.isArray(l.videos) ? l.videos : []).filter((x) => /^[\w-]{11}$/.test(x?.id) && typeof x.titre === "string" && typeof x.regarder === "string" && textes(x.compte_rendu));
   return v.length > 0 && h("section", {}, h("h2", {}, v.length > 1 ? "Vidéos à regarder" : "Vidéo à regarder"), v.map((x) => {
     const url = "https://www.youtube.com/watch?v=" + x.id, etat = h("span", { class: "doux", role: "status" });
     const zone = h("textarea", { rows: 6, "aria-label": "Ton compte rendu", placeholder: "Tes réponses, en français", oninput: () => ecrire("cr-" + x.id, zone.value) });
     zone.value = lire("cr-" + x.id, "");
-    return h("div", { class: "video" }, h("strong", {}, x.titre), h("p", { class: "doux" }, [x.chaine, x.duree, x.langue && "en " + x.langue, "internet nécessaire"].filter(Boolean).join(", ")), h("p", {}, x.regarder),
-      h("div", { class: "rang" }, h("a", { class: "bouton", href: url, target: "_blank", rel: "noopener", onclick: (e) => { if (PC) { e.preventDefault(); PC.invoke("ouvrir_video", { id: x.id }); } } }, "Voir sur YouTube")),
+    return h("div", { class: "video" }, h("strong", {}, x.titre), h("p", { class: "doux" }, [x.chaine, x.duree, x.langue && "en " + x.langue, "internet nécessaire"].filter(Boolean).join(", ")), h("p", {}, x.regarder), ecran(x),
+      h("p", { class: "secours" }, "Si elle ne démarre pas, ", h("a", { href: url, target: "_blank", rel: "noopener", onclick: (e) => { if (PC) { e.preventDefault(); PC.invoke("ouvrir_video", { id: x.id }); } } }, "ouvre-la sur YouTube"), "."),
       h("p", {}, h("strong", {}, "Ton compte rendu"), " Réponds sans revenir en arrière, puis envoie-le à Claude pour correction."),
       h("ol", {}, x.compte_rendu.map((q) => h("li", {}, q))), zone,
       h("div", { class: "rang" }, h("button", { type: "button", onclick: async () => {
@@ -327,13 +405,16 @@ function videos(l) {
 function lecon(id) {
   const l = lecons().find((x) => x.id === id);
   if (!l) return accueil();
-  montrer(
-    h("a", { class: "retour", href: "#/" }, "Toutes les leçons"),
-    h("h1", {}, l.titre), h("p", { class: "doux" }, l.but),
-    l.date > auj() && h("p", { class: "doux" }, `Cette leçon est prévue le ${enClair(l.date)}. Rien ne t’empêche de la commencer.`),
+  const freres = lecons().filter((x) => x.module === l.module);
+  const corps = h("article", {},
+    h("a", { class: "retour", href: "#/" }, icone("retour"), "Toutes les leçons"),
+    h("header", { class: "tete" }, h("p", { class: "doux" }, l.module && `Module ${l.module.replace(/^(\d+)\. /, "$1, ")}, leçon ${freres.indexOf(l) + 1} sur ${freres.length}`), h("h1", {}, l.titre), h("p", { class: "but" }, l.but),
+      l.date > auj() && h("p", { class: "doux" }, `Cette leçon est prévue le ${enClair(l.date)}. Rien ne t’empêche de la commencer.`)),
     l.cours.map((b) => RENDU[b.t](b)),
     videos(l),
-    h("div", { class: "rang" }, h("a", { class: "bouton principal", href: "#/test/" + id }, `Passer le test (${l.test.length} questions)`)));
+    h("div", { class: "epreuve" }, h("p", {}, "La leçon est acquise à partir de 90 % de bonnes réponses du premier coup."), h("a", { class: "bouton principal", href: "#/test/" + id }, `Passer le test (${l.test.length} questions)`)));
+  const titres = [...corps.querySelectorAll("h2")];
+  montrer(h("div", { class: "lecon" }, corps, titres.length > 1 && h("aside", { class: "sommaire", "aria-label": "Dans cette leçon" }, titres.map((t) => h("button", { type: "button", onclick: () => t.scrollIntoView({ behavior: matchMedia("(prefers-reduced-motion:reduce)").matches ? "auto" : "smooth" }) }, t.textContent)))));
 }
 
 /* ---------- Tests ---------- */
@@ -376,29 +457,30 @@ function test(id) {
   // Une question ratée repasse à la fin, jusqu’à la bonne réponse. Seul le premier essai compte dans le score.
   const file = l.test.map((q) => ({ q })), n = l.test.length;
   let i = 0, score = 0;
-  const erreurs = [];
+  const erreurs = [], etats = l.test.map(() => "");
 
   const suite = () => {
     if (i === n) noter();
     if (i < file.length) question(file[i]); else bilan();
   };
   function question({ q, reprise }) {
-    const zone = h("div"), verdict = h("div", { "aria-live": "polite" });
+    const zone = h("div"), verdict = h("div", { "aria-live": "polite" }), rail = couture(etats);
     let fini = false;
     const conclure = (juste, attendu) => {
       if (fini) return;
       fini = true;
       if (!juste) file.push({ q, reprise: true });
+      const k = l.test.indexOf(q); etats[k] = !juste ? "rate" : reprise ? "repris" : "reussi"; rail.replaceWith(couture(etats));
       if (!reprise) { if (juste) score++; else erreurs.push({ q, attendu }); }
       const b = h("button", { class: "principal", onclick: () => { i++; suite(); } }, i + 1 === n && file.length > n ? "Reprendre les questions ratées" : i + 1 < file.length ? "Question suivante" : "Voir le résultat");
       verdict.replaceChildren(
-        h("div", { class: "verdict " + (juste ? "juste" : "faux") }, h("strong", {}, juste ? "Juste" : "Faux"),
+        h("div", { class: "verdict " + (juste ? "juste" : "faux") }, icone(juste ? "juste" : "faux"), h("strong", {}, juste ? "Juste" : "Faux"),
           !juste && h("p", {}, "Réponse attendue : ", h("strong", {}, attendu)), q.fr && h("p", {}, "Sens : " + q.fr + "."), q.e && h("p", {}, q.e),
           ["choix", "saisie", "manuscrit", "ordre"].includes(q.t) && cleSon(attendu) && h("p", {}, ecouter(attendu, "f", "Écouter la réponse"))), b);
       b.focus({ preventScroll: true }); b.scrollIntoView({ block: "nearest" });
     };
 
-    const rejouer = q.son && h("button", { type: "button", class: "grand-son", onclick: () => dire(q.son) }, "Réécouter");
+    const rejouer = q.son && h("button", { type: "button", class: "grand-son", onclick: () => dire(q.son) }, icone("son"), "Réécouter");
     if (q.son) { zone.append(rejouer); dernier = ""; dire(q.son); }
     if (q.t === "paires") paires(zone, q.l, (ok) => conclure(ok, q.l.join(", ")));
     else if (q.t === "choix" || q.t === "ecoute") {
@@ -436,12 +518,11 @@ function test(id) {
         champ.disabled = true; cl.remove(); v.remove(); aide.remove();
         conclure(reps.some((r) => normal(r) === dit), reps[0]);
       } }, champ, aide, cl, v);
-      if (q.t === "manuscrit") zone.append(h("p", {}, uk(q.mot, "cursif")));
+      if (q.t === "manuscrit") zone.append(h("div", { class: "ligne modele" }, uk(q.mot, "cursif")));
       zone.append(f);
     }
-    montrer(h("a", { class: "retour", href: "#/lecon/" + id }, "Revenir au cours"),
-      h("div", { class: "doux" }, reprise ? `À reprendre : encore ${file.length - i}` : `Question ${i + 1} sur ${n}`),
-      h("div", { class: "jauge" }, h("i", { style: `width:${(i / file.length) * 100}%` })),
+    montrer(h("div", { class: "epreuve-tete" }, h("a", { class: "retour", href: "#/lecon/" + id }, icone("retour"), "Revenir au cours"),
+      h("div", { class: "doux" }, reprise ? `À reprendre : encore ${file.length - i}` : `Question ${i + 1} sur ${n}`)), rail,
       h("div", { class: "question" }, q.q), zone, verdict);
     scrollTo(0, 0);
     if (matchMedia("(pointer:fine)").matches) zone.querySelector("input")?.focus();
@@ -456,9 +537,8 @@ function test(id) {
   function bilan() {
     dernier = "";
     const ok = score >= 0.9 * n, apres = aFaire();
-    montrer(h("h1", {}, `${score} sur ${n}`),
-      h("p", {}, h("strong", {}, ok ? "Leçon acquise. " : "Leçon à reprendre. "), ok ? (erreurs.length ? "Relis le point manqué." : "Aucune erreur.") : "Il faut 90 % de bonnes réponses du premier coup. Relis ces points, puis refais le test."),
-      erreurs.map(({ q, attendu }) => h("div", { class: "verdict faux" }, h("div", {}, q.q), h("strong", {}, attendu), q.e && h("p", {}, q.e))),
+    montrer(h("div", { class: "resultat" }, etoile(score / n), h("div", {}, h("h1", {}, `${score} sur ${n}`), h("p", {}, h("strong", {}, ok ? "Leçon acquise. " : "Leçon à reprendre. "), ok ? (erreurs.length ? "Relis le point manqué." : "Aucune erreur.") : "Il faut 90 % de bonnes réponses du premier coup. Relis ces points, puis refais le test."))),
+      erreurs.map(({ q, attendu }) => h("div", { class: "verdict faux" }, icone("faux"), h("div", {}, q.q), h("strong", {}, attendu), q.e && h("p", {}, q.e))),
       h("p", { class: "doux" }, "Les mots de la leçon sont dans tes révisions."),
       h("div", { class: "rang" }, ok && apres && h("a", { class: "bouton principal", href: "#/lecon/" + apres.id }, "Leçon suivante"),
         h("button", { class: ok ? "" : "principal", onclick: () => test(id) }, "Refaire le test"), h("a", { class: "bouton", href: "#/lecon/" + id }, "Relire le cours"), h("a", { class: "bouton", href: "#/" }, "Revenir aux leçons")));
@@ -489,9 +569,9 @@ function revisions() {
       if (su) { const d = new Date(); d.setHours(0, 0, 0, 0); c.le = d.getTime() + DELAIS[c.boite] * JOUR; } else { c.le = 0; file.push([mot, c]); }
       c.vu = Date.now(); garder(); compter(); carte();
     };
-    const boite = h("div", { class: "carte" }, h("div", {}, c.f)), actions = h("div", { class: "rang" });
+    const boite = h("div", { class: "carte" }, h("div", { class: "sens-carte" }, c.f)), actions = h("div", { class: "rang actions" });
     const voir = h("button", { class: "principal", onclick: () => {
-      boite.append(uk(mot), cursif(mot)); dernier = ""; if (cleSon(mot)) dire(mot);
+      boite.append(uk(mot), h("div", { class: "ligne" }, cursif(mot))); boite.classList.add("retournee"); dernier = ""; if (cleSon(mot)) dire(mot);
       const su = h("button", { class: "principal", onclick: () => noter(true) }, "Je savais");
       actions.replaceChildren(h("button", { onclick: () => noter(false) }, "À revoir"), su, ecouter(mot) || "");
       su.focus({ preventScroll: true });
@@ -513,6 +593,7 @@ function lettres(id) {
   if (id && ALPHABET[id]) return uneLettre(+id);
   const sue = (a) => { const c = lettresSues[a.min]; return c && c.juste >= 3 && c.juste > 2 * c.faux; };
   montrer(h("h1", {}, "Lettres"), h("p", { class: "doux" }, `Imprimé, manuscrit et son. Tu en maîtrises ${ALPHABET.filter(sue).length} sur 33.`),
+    couture(ALPHABET.map((a) => (sue(a) ? "acquis" : ""))),
     h("div", { class: "rang" }, h("a", { class: "bouton principal", href: "#/lettres/serie" }, "S’entraîner")),
     h("div", { class: "filtres", role: "group", "aria-label": "Filtrer les lettres" }, GROUPES.map(([g, n]) => h("button", { type: "button", "aria-pressed": String(g === groupe), onclick: () => { groupe = g; lettres(); } }, n))),
     h("div", { class: "grille" }, ALPHABET.map((a, i) => (groupe === "toutes" || a.groupe === groupe) && h("a", { href: "#/lettres/" + i, class: sue(a) ? "sue" : "" },
@@ -520,7 +601,7 @@ function lettres(id) {
 }
 function uneLettre(i) {
   const a = ALPHABET[i];
-  montrer(h("a", { class: "retour", href: "#/lettres" }, "Toutes les lettres"), h("h1", {}, "La lettre ", uk(a.maj + " " + a.min, "")), fiche(a),
+  montrer(h("a", { class: "retour", href: "#/lettres" }, icone("retour"), "Toutes les lettres"), h("h1", {}, "La lettre ", uk(a.maj + " " + a.min, "")), fiche(a),
     a.min !== "ь" && h("p", {}, "Son nom : ", uk(a.nom), " ", ecouter(a.nom)),
     h("h2", {}, "Trace-la"), h("p", { class: "doux" }, "Repasse sur le modèle avec le doigt, un stylet ou la souris."), tracer(a),
     h("div", { class: "rang" }, i > 0 && h("a", { class: "bouton", href: "#/lettres/" + (i - 1) }, "Précédente"), i < 32 && h("a", { class: "bouton principal", href: "#/lettres/" + (i + 1) }, "Suivante")));
@@ -550,9 +631,10 @@ function serie() {
   const poids = (a) => { const c = lettresSues[a.min]; return Math.random() * (c ? (1 + c.faux) / (1 + c.juste) : 1.5) + (a.groupe === "manuscrit" ? 0.25 : 0); };
   const file = [...ALPHABET].sort((a, b) => poids(b) - poids(a)).slice(0, 12);
   let i = 0, justes = 0;
+  const etats = file.map(() => "");
   const suivante = () => {
     if (i === file.length) {
-      return montrer(h("h1", {}, `${justes} sur ${file.length}`), h("p", {}, justes === file.length ? "Aucune erreur." : "Les lettres ratées reviendront plus vite."),
+      return montrer(h("div", { class: "resultat" }, etoile(justes / file.length), h("div", {}, h("h1", {}, `${justes} sur ${file.length}`), h("p", {}, justes === file.length ? "Aucune erreur." : "Les lettres ratées reviendront plus vite."))),
         h("div", { class: "rang" }, h("button", { class: "principal", onclick: serie }, "Une autre série"), h("a", { class: "bouton", href: "#/lettres" }, "Revoir les lettres")));
     }
     const a = file[i], genres = ["lire", "ecrire", "son"].concat(a.min === "ь" ? [] : ["entendre", "entendre"]), g = genres[Math.floor(Math.random() * genres.length)];
@@ -560,19 +642,19 @@ function serie() {
     for (const x of melanger(ALPHABET)) if (pieges.length < 3 && x !== a && !pieges.includes(x)) pieges.push(x);
     const face = { lire: (x) => uk(x.min, "imp"), ecrire: (x) => uk(x.min, "cursif"), son: (x) => x.comme, entendre: (x) => uk(x.min, "cursif") }[g];
     const consigne = { lire: "Quelle est cette lettre à l’imprimé ?", ecrire: "Quelle est sa forme manuscrite ?", son: "Quel son fait cette lettre ?", entendre: "Écoute la lettre, puis un mot qui la contient. Choisis la forme manuscrite." }[g];
-    const sujet = { lire: () => uk(a.min, "cursif geante"), ecrire: () => uk(a.min, "imp geante"), son: () => uk(a.min, "cursif geante"), entendre: () => h("button", { type: "button", class: "grand-son", onclick: () => enoncer(a) }, "Réécouter") }[g]();
-    const suite = h("div", { "aria-live": "polite" });
+    const sujet = { lire: () => uk(a.min, "cursif geante"), ecrire: () => uk(a.min, "imp geante"), son: () => uk(a.min, "cursif geante"), entendre: () => h("button", { type: "button", class: "grand-son", onclick: () => enoncer(a) }, icone("son"), "Réécouter") }[g]();
+    const suite = h("div", { "aria-live": "polite" }), rail = couture(etats);
     const zone = h("div", { class: "choix " + (g === "son" ? "" : "carres") }, melanger([a, ...pieges.slice(0, 3)]).map((x) => h("button", { type: "button", "data-l": x.min, onclick: (e) => {
       const ok = x === a, c = (lettresSues[a.min] ??= { juste: 0, faux: 0, vu: 0 });
       for (const b of zone.children) { b.disabled = true; if (b.dataset.l === a.min) b.classList.add("bon"); }
       if (ok) justes++; else e.currentTarget.classList.add("mauvais");
-      c[ok ? "juste" : "faux"]++; c.vu = Date.now(); garder();
+      c[ok ? "juste" : "faux"]++; c.vu = Date.now(); garder(); etats[i] = ok ? "reussi" : "rate"; rail.replaceWith(couture(etats));
       const n = h("button", { class: "principal", onclick: () => { i++; suivante(); } }, "Suite");
-      suite.replaceChildren(h("div", { class: "verdict " + (ok ? "juste" : "faux") }, h("strong", {}, ok ? "Juste" : "Faux"), fiche(a)), n);
+      suite.replaceChildren(h("div", { class: "verdict " + (ok ? "juste" : "faux") }, icone(ok ? "juste" : "faux"), h("strong", {}, ok ? "Juste" : "Faux"), fiche(a)), n);
       dernier = ""; dire(a.mot); n.focus({ preventScroll: true }); n.scrollIntoView({ block: "nearest" });
     } }, face(x))));
-    montrer(h("a", { class: "retour", href: "#/lettres" }, "Arrêter"), h("div", { class: "doux" }, `Lettre ${i + 1} sur ${file.length}`), h("div", { class: "jauge" }, h("i", { style: `width:${(i / file.length) * 100}%` })),
-      h("div", { class: "question" }, consigne), h("div", { class: "sujet" }, sujet), zone, suite);
+    montrer(h("div", { class: "epreuve-tete" }, h("a", { class: "retour", href: "#/lettres" }, icone("retour"), "Arrêter"), h("div", { class: "doux" }, `Lettre ${i + 1} sur ${file.length}`)), rail,
+      h("div", { class: "question" }, consigne), h("div", { class: "sujet" + (g === "lire" || g === "son" ? " ligne" : "") }, sujet), zone, suite);
     scrollTo(0, 0);
     if (g === "entendre") enoncer(a);
   };
@@ -610,6 +692,7 @@ function router() {
   const [, page, id] = location.hash.split("/");
   for (const a of document.querySelectorAll("nav a")) a.toggleAttribute("aria-current", a.dataset.onglet === onglet());
   ({ lecon, test, lettres, revisions, reglages })[page]?.(id) ?? (page ? null : accueil());
+  document.body.classList.toggle("concentre", page === "test" || id === "serie");
   scrollTo(0, 0); compter();
 }
 addEventListener("hashchange", () => { taire(); router(); });

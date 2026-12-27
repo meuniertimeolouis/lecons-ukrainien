@@ -1,7 +1,8 @@
-#installer{max-width:724px;margin:calc(16px + env(safe-area-inset-top)) auto -8px;padding:14px 16px;background:var(--note);border-radius:14px}
-#installer ol{margin:6px 0;padding-left:22px}#installer p{margin:0}
-@media(max-width:759px){#installer{margin-left:18px;margin-right:18px}}
+#installer,#voix-etat{max-width:960px;margin:calc(16px + env(safe-area-inset-top)) 20px 0}
+#installer{padding:18px 20px;background:var(--note);border-radius:10px}
+#installer strong{font:600 19px/1.35 Titre,serif}#installer ol{margin:8px 0;padding-left:22px}#installer p{margin:0}
+#installer:not([hidden])~main{padding-top:20px}
+#voix-etat{color:var(--doux);font-size:15px}#installer:not([hidden])+#voix-etat{margin-top:14px}
+@media(min-width:1040px){#installer,#voix-etat{margin-left:auto;margin-right:auto}}
 @media(hover:none){.dit,button,nav a{touch-action:manipulation}}
 nav,button{-webkit-user-select:none;user-select:none}
-#voix-etat{max-width:724px;margin:calc(12px + env(safe-area-inset-top)) auto -12px;padding:0 18px;color:var(--doux);font-size:15px}
-#installer:not([hidden])+#voix-etat{margin-top:20px}
