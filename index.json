@@ -771,6 +771,82 @@
   {
    "id": "m28-bilan",
    "version": 3
+  },
+  {
+   "id": "m29-1-formy",
+   "version": 1
+  },
+  {
+   "id": "m29-2-rozmova",
+   "version": 1
+  },
+  {
+   "id": "m30-1-koly",
+   "version": 1
+  },
+  {
+   "id": "m30-2-poky",
+   "version": 1
+  },
+  {
+   "id": "m30-3-pislia-toho-iak",
+   "version": 1
+  },
+  {
+   "id": "m30-4-zasmiiavsia",
+   "version": 1
+  },
+  {
+   "id": "m30-5-prykhodyv",
+   "version": 1
+  },
+  {
+   "id": "m30-6-istoriia",
+   "version": 1
+  },
+  {
+   "id": "m30-bilan",
+   "version": 1
+  },
+  {
+   "id": "m31-1-svii",
+   "version": 1
+  },
+  {
+   "id": "m31-2-sebe",
+   "version": 1
+  },
+  {
+   "id": "m31-3-iakyi",
+   "version": 1
+  },
+  {
+   "id": "m31-4-z-iakym",
+   "version": 1
+  },
+  {
+   "id": "m31-5-chyi",
+   "version": 1
+  },
+  {
+   "id": "m31-bilan",
+   "version": 1
+  },
+  {
+   "id": "m32-1-pratsiuvatymu",
+   "version": 1
+  },
+  {
+   "id": "m32-2-koly-pryidu",
+   "version": 1
+  },
+  {
+   "id": "m32-3-plany",
+   "version": 1
+  },
+  {
+   "id": "m32-bilan",
+   "version": 1
   }
  ]
 }

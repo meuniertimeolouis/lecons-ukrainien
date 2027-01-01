@@ -1,0 +1,291 @@
+{
+ "id": "m31-3-iakyi",
+ "module": "31. Свій, себе́, яки́й, чий",
+ "titre": "Qui, que : яки́й",
+ "but": "Relier deux phrases sans répéter le nom.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "« Qui » et « que » se disent яки́й. Son genre et son nombre viennent du nom qui précède. Son cas vient de son rôle dans la seconde phrase. Une virgule le précède toujours."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "Це ді́вчина. **Вона́** живе́ тут.",
+     "Це ді́вчина, **яка́** живе́ тут.",
+     "вона́, sujet : яка́"
+    ],
+    [
+     "Це кни́га. Я чита́ю **її́**.",
+     "Це кни́га, **яку́** я чита́ю.",
+     "її́, complément : яку́"
+    ],
+    [
+     "Це друг. Я зустрі́в **його́**.",
+     "Це друг, **яко́го** я зустрі́в.",
+     "його́, complément, une personne : яко́го"
+    ]
+   ]
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Le nom",
+    "Qui (sujet)",
+    "Que (complément)"
+   ],
+   "l": [
+    [
+     "un homme",
+     "яки́й",
+     "яко́го"
+    ],
+    [
+     "une chose au masculin",
+     "яки́й",
+     "яки́й"
+    ],
+    [
+     "un féminin",
+     "яка́",
+     "яку́"
+    ],
+    [
+     "un neutre",
+     "яке́",
+     "яке́"
+    ],
+    [
+     "des choses",
+     "які́",
+     "які́"
+    ],
+    [
+     "des personnes",
+     "які́",
+     "яки́х"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "лю́ди, які́ допомага́ють",
+     "des gens qui aident"
+    ],
+    [
+     "фільм, яки́й мені́ подо́бається",
+     "un film qui me plaît"
+    ],
+    [
+     "фільм, яки́й я диви́вся",
+     "le film que j’ai regardé"
+    ],
+    [
+     "мі́сто, яке́ я люблю́",
+     "la ville que j’aime"
+    ],
+    [
+     "дру́зі, які́ живу́ть у Ки́єві",
+     "des amis qui vivent à Kyiv"
+    ],
+    [
+     "дру́зі, яки́х я запроси́в",
+     "les amis que j’ai invités"
+    ],
+    [
+     "Це те, що тре́ба!",
+     "C’est exactement ce qu’il faut !"
+    ],
+    [
+     "той, хто зна́є",
+     "celui qui sait"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "« La fille que je connais » n’est pas ді́вчина, яка́ я зна́ю. Le complément demande l’accusatif : яку́. Et хто ne relie pas deux phrases après un nom : ді́вчина, хто живе́ тут est une faute. Dans les livres, tu liras aussi що à la place de яки́й : ді́вчина, що живе́ тут."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Coupe en deux phrases et remets le pronom. Вона́ donne яка́, її́ donne яку́, його́ donne яко́го pour une personne."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Хто ця ді́вчина, яка́ стої́ть бі́ля вікна́?",
+     "Qui est cette fille qui est debout près de la fenêtre ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Це Окса́на, по́друга, яку́ я запроси́ла.",
+     "C’est Oksana, l’amie que j’ai invitée."
+    ],
+    [
+     "Luc",
+     "m",
+     "А хло́пець, яки́й гра́є на гіта́рі?",
+     "Et le garçon qui joue de la guitare ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Це її́ брат Андрі́й.",
+     "C’est son frère, Andriy."
+    ],
+    [
+     "Luc",
+     "m",
+     "Пі́сня, яку́ він співа́є, ду́же га́рна.",
+     "La chanson qu’il chante est très belle."
+    ],
+    [
+     "Olena",
+     "f",
+     "Він співа́є пісні́, які́ сам пи́ше!",
+     "Il chante des chansons qu’il écrit lui-même !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Це кни́га, яку́ я чита́ю",
+    "Це те, що тре́ба!"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Це ді́вчина, ___ живе́ тут.",
+   "r": [
+    "яка́",
+    "яку́",
+    "яки́й",
+    "хто"
+   ],
+   "e": "Féminin, sujet de живе́ : яка́."
+  },
+  {
+   "t": "choix",
+   "q": "Кни́га, ___ я чита́ю, ду́же ціка́ва.",
+   "r": [
+    "яку́",
+    "яка́",
+    "яки́й",
+    "яко́ї"
+   ],
+   "e": "Je lis le livre : complément, accusatif féminin."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec яки́й : Це друг, ___ я запроси́в.",
+   "rep": [
+    "якого"
+   ],
+   "e": "Un homme, complément : accusatif яко́го, comme його́."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec яки́й : Мені́ подо́бається фільм, ___ ми диви́лися.",
+   "rep": [
+    "який"
+   ],
+   "e": "Une chose au masculin : l’accusatif est égal au nominatif."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Це хло́пець, яки́й зна́є Оле́ну.",
+   "r": [
+    "C’est le garçon qui connaît Olena.",
+    "C’est le garçon qu’Olena connaît.",
+    "C’est la fille qui connaît Olena.",
+    "Ce garçon ne connaît pas Olena."
+   ],
+   "e": "Яки́й est sujet, Оле́ну est complément. « Qu’Olena connaît » serait яко́го зна́є Оле́на."
+  },
+  {
+   "t": "saisie",
+   "q": "Relie avec яки́й : Це лю́ди. Вони́ допомага́ють. Écris « Ce sont des gens qui aident. »",
+   "rep": [
+    "Це люди які допомагають"
+   ],
+   "e": "Вони́ donne які́. À l’écrit, une virgule avant які́."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « La chanson que tu chantes est belle. »",
+   "rep": [
+    "Пісня яку ти співаєш гарна"
+   ],
+   "e": "Яку́ ти співа́єш est entouré de deux virgules."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Це мі́сто, яке́ я люблю́.",
+   "rep": [
+    "Це місто яке я люблю"
+   ],
+   "fr": "c’est la ville que j’aime",
+   "e": "Мі́сто est neutre : яке́."
+  },
+  {
+   "t": "choix",
+   "q": "« Les amis que j’ai invités sont déjà là. » Дру́зі, ___ я запроси́в, уже́ тут.",
+   "r": [
+    "яки́х",
+    "які́",
+    "яко́го",
+    "хто"
+   ],
+   "e": "Des personnes, complément : accusatif égal au génitif, яки́х."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec яки́й : Дру́зі, ___ живу́ть у Ки́єві, приї́дуть за́втра.",
+   "rep": [
+    "які"
+   ],
+   "e": "Sujet de живу́ть, au pluriel : які́."
+  },
+  {
+   "t": "choix",
+   "q": "« C’est exactement ce qu’il faut ! »",
+   "r": [
+    "Це те, що тре́ба!",
+    "Це яке́ тре́ба!",
+    "Це той, хто тре́ба!",
+    "Це що, те тре́ба!"
+   ],
+   "e": "« Ce que » sans nom devant : те, що."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "якого",
+   "fr": "que, accusatif de яки́й",
+   "e": "Я commence par un crochet, г est une vague."
+  }
+ ],
+ "date": "2026-07-24",
+ "version": 1
+}

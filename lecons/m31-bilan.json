@@ -1,0 +1,344 @@
+{
+ "id": "m31-bilan",
+ "module": "31. Свій, себе́, яки́й, чий",
+ "titre": "Bilan du module",
+ "but": "Éviter les répétitions et relier deux phrases.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La fiche"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Tu veux dire",
+    "Le mot",
+    "L’exemple"
+   ],
+   "l": [
+    [
+     "son propre",
+     "свій",
+     "Він лю́бить свою́ робо́ту."
+    ],
+    [
+     "celui d’un autre",
+     "його́, її́",
+     "Він взяв її́ кни́гу."
+    ],
+    [
+     "soi, à soi, avec soi",
+     "се́бе, собі́, собо́ю",
+     "Я купи́в собі́ ка́ву."
+    ],
+    [
+     "lui-même, sans aide",
+     "сам, сама́",
+     "Вона́ сама́ це зроби́ла."
+    ],
+    [
+     "qui, que",
+     "яки́й",
+     "кни́га, яку́ я чита́ю"
+    ],
+    [
+     "avec qui, dont",
+     "з яки́м, про яки́й",
+     "друг, з яки́м я живу́"
+    ],
+    [
+     "où",
+     "де, у яко́му",
+     "мі́сто, де я живу́"
+    ],
+    [
+     "à qui, dont le",
+     "чий",
+     "друг, чия́ сестра́ тут"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Візьми́ свої́ ре́чі.",
+     "Prends tes affaires."
+    ],
+    [
+     "Розкажи́ про се́бе.",
+     "Parle-moi de toi."
+    ],
+    [
+     "люди́на, яку́ я поважа́ю",
+     "une personne que je respecte"
+    ],
+    [
+     "люди́на, яка́ мені́ допомогла́",
+     "une personne qui m’a aidé"
+    ],
+    [
+     "Чия́ це ду́мка?",
+     "De qui est cette idée ?"
+    ],
+    [
+     "поважа́ти",
+     "respecter"
+    ],
+    [
+     "ду́мка",
+     "pensée, opinion"
+    ],
+    [
+     "смішни́й",
+     "drôle"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Розкажи́ про люди́ну, яку́ ти поважа́єш.",
+     "Parle-moi d’une personne que tu respectes."
+    ],
+    [
+     "Luc",
+     "m",
+     "Це сусі́д, з яки́м я ча́сто розмовля́ю.",
+     "C’est un voisin avec qui je parle souvent."
+    ],
+    [
+     "Olena",
+     "f",
+     "Чому́ са́ме він?",
+     "Pourquoi lui ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Він сам ви́вчив три мо́ви. І за́вжди допомага́є свої́м сусі́дам.",
+     "Il a appris trois langues tout seul. Et il aide toujours ses voisins."
+    ],
+    [
+     "Olena",
+     "f",
+     "А його́ дружи́на?",
+     "Et sa femme ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Вона́ лі́карка, яку́ зна́є все мі́сто.",
+     "C’est un médecin que toute la ville connaît."
+    ],
+    [
+     "Olena",
+     "f",
+     "А що він ка́же про се́бе?",
+     "Et que dit-il de lui-même ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Нічо́го. Він ніко́ли не гово́рить про се́бе.",
+     "Rien. Il ne parle jamais de lui."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Візьми́ свої́ ре́чі",
+    "Люди́на, яку́ я поважа́ю"
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À voix haute"
+  },
+  {
+   "t": "texte",
+   "x": "L’appli ne t’entend pas : fais cette partie seul à voix haute, puis avec ton amie."
+  },
+  {
+   "t": "texte",
+   "x": "Présente à voix haute une personne que tu respectes, en cinq phrases, avec яки́й, з яки́м et свій."
+  },
+  {
+   "t": "texte",
+   "x": "Regarde autour de toi et demande à qui sont cinq objets : Чий це…? Чия́ це…? Puis réponds."
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Oksana a oublié ses clés à elle. Окса́на забу́ла ___ ключі́.",
+   "r": [
+    "свої́",
+    "її́",
+    "себе́",
+    "чиї́"
+   ],
+   "e": "Le propriétaire est le sujet : свій."
+  },
+  {
+   "t": "saisie",
+   "q": "« Il ne parle jamais de lui. » Complète d’un mot : Він ніко́ли не гово́рить про ___.",
+   "rep": [
+    "себе"
+   ],
+   "e": "« Lui » est le sujet : се́бе."
+  },
+  {
+   "t": "choix",
+   "q": "« La personne que je respecte »",
+   "r": [
+    "люди́на, яку́ я поважа́ю",
+    "люди́на, яка́ я поважа́ю",
+    "люди́на, яко́го я поважа́ю",
+    "люди́на, хто я поважа́ю"
+   ],
+   "e": "Люди́на est un féminin, complément : яку́."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec яки́й : Це сусі́д, з ___ я розмовля́ю.",
+   "rep": [
+    "яким"
+   ],
+   "e": "З + instrumental : з яки́м."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « À qui est cette veste ? »",
+   "rep": [
+    "Чия це куртка",
+    "Чия ця куртка",
+    "Чия куртка"
+   ],
+   "e": "Ку́ртка est féminin : чия́."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Іва́н подзвони́в його́ сестрі́.",
+   "r": [
+    "Ivan a appelé la sœur d’un autre.",
+    "Ivan a appelé sa propre sœur.",
+    "La sœur d’Ivan a téléphoné.",
+    "Ivan a appelé ta sœur."
+   ],
+   "e": "Його́ : pas celle d’Ivan. La sienne : свої́й сестрі́."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Le film que nous avons regardé était drôle. »",
+   "rep": [
+    "Фільм який ми дивилися був смішний",
+    "Смішний був фільм який ми дивилися"
+   ],
+   "e": "Фільм est une chose : яки́й, entre deux virgules avec la suite."
+  },
+  {
+   "t": "saisie",
+   "q": "Une femme parle. Écris « Je me suis acheté un billet. » avec купи́ти.",
+   "rep": [
+    "Я купила собі квиток",
+    "купила собі квиток",
+    "Я собі купила квиток",
+    "собі купила квиток"
+   ],
+   "e": "Pour moi-même : собі́."
+  },
+  {
+   "t": "choix",
+   "q": "« Le stylo dont j’ai besoin »",
+   "r": [
+    "ру́чка, яка́ мені́ потрі́бна",
+    "ру́чка, яку́ мені́ потрі́бна",
+    "ру́чка, про яку́ мені́ потрі́бна",
+    "ру́чка, чия́ мені́ потрі́бна"
+   ],
+   "e": "Le stylo est le sujet de потрі́бна : яка́."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec яки́й : Дру́зі, про ___ я розповіда́в, приї́хали.",
+   "rep": [
+    "яких"
+   ],
+   "e": "Про + accusatif de personnes au pluriel : яки́х."
+  },
+  {
+   "t": "saisie",
+   "q": "« Il a appris l’ukrainien tout seul. » Complète d’un mot : Він ___ ви́вчив украї́нську.",
+   "rep": [
+    "сам"
+   ],
+   "e": "Celui qui agit sans aide : сам."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Це по́друга, чий брат живе́ тут.",
+   "rep": [
+    "Це подруга чий брат живе тут"
+   ],
+   "fr": "c’est une amie dont le frère vit ici",
+   "e": "Чий s’accorde avec брат."
+  },
+  {
+   "t": "choix",
+   "q": "« Sa mère est médecin. » (la mère d’Ivan)",
+   "r": [
+    "Його́ ма́ма лі́карка.",
+    "Своя́ ма́ма лі́карка.",
+    "Чия́ ма́ма лі́карка.",
+    "Йому́ ма́ма лі́карка."
+   ],
+   "e": "Ма́ма est le sujet : свій est impossible."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « l’ami avec qui j’habite ».",
+   "rep": [
+    "друг з яким я живу",
+    "друг з яким я мешкаю",
+    "друг із яким я живу",
+    "друг із яким я мешкаю",
+    "товариш з яким я живу",
+    "товариш з яким я мешкаю",
+    "товариш із яким я живу",
+    "товариш із яким я мешкаю"
+   ],
+   "e": "З + instrumental, puis le sujet et le verbe."
+  },
+  {
+   "t": "choix",
+   "q": "« Prends ton parapluie avec toi. » Візьми́ з ___ парасо́льку.",
+   "r": [
+    "собо́ю",
+    "тобо́ю",
+    "собі́",
+    "се́бе"
+   ],
+   "e": "Le sujet caché est ти : собо́ю."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "поважаю",
+   "fr": "je respecte",
+   "e": "Ж : deux courbes adossées à un trait central."
+  }
+ ],
+ "date": "2026-07-27",
+ "version": 1
+}

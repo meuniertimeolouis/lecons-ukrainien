@@ -1,0 +1,284 @@
+{
+ "id": "m30-2-poky",
+ "module": "30. Raconter au passé",
+ "titre": "Pendant que, jusqu’à ce que : по́ки, по́ки не",
+ "but": "Dire que deux actions durent ensemble, ou qu’une attente a une fin.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "По́ки veut dire « pendant que » ou « tant que » : les deux situations durent ensemble. По́ки не + perfectif veut dire « jusqu’à ce que » : la seconde action met fin à la première."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Le sens",
+    "L’exemple",
+    "En français"
+   ],
+   "l": [
+    [
+     "pendant que",
+     "По́ки я готува́в, вона́ чита́ла.",
+     "Pendant que je cuisinais, elle lisait."
+    ],
+    [
+     "tant que",
+     "Їж, по́ки борщ гаря́чий!",
+     "Mange tant que le borchtch est chaud !"
+    ],
+    [
+     "jusqu’à ce que",
+     "Я чека́в, по́ки вона́ не прийшла́.",
+     "J’ai attendu jusqu’à ce qu’elle arrive."
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Ce не ne nie rien. Il marque la limite, comme le « ne » de « avant qu’il ne parte ». Il se place devant le verbe. Tu entendras aussi la phrase sans не, avec le même sens, et до́ки à la place de по́ки."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "по́ки що",
+     "pour l’instant"
+    ],
+    [
+     "почека́ти",
+     "attendre un peu (perfectif)"
+    ],
+    [
+     "прибира́ти",
+     "faire le ménage, ranger"
+    ],
+    [
+     "ми́ти по́суд",
+     "faire la vaisselle"
+    ],
+    [
+     "закі́нчитися",
+     "se terminer (perfectif)"
+    ],
+    [
+     "запізни́тися",
+     "être en retard (perfectif)"
+    ],
+    [
+     "По́ки що все до́бре.",
+     "Pour l’instant, tout va bien."
+    ],
+    [
+     "Почека́й, по́ки я не подзвоню́.",
+     "Attends jusqu’à ce que j’appelle."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Я чека́в, по́ки вона́ не прийшла́ ne veut pas dire qu’elle n’est pas venue : elle est venue, et l’attente a pris fin. Ne traduis pas ce не."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Demande-toi si la seconde action arrête la première. Oui : по́ки не + perfectif. Non : по́ки seul."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Ви́бач, я запізни́лася. Ти до́вго чека́в?",
+     "Excuse-moi, je suis en retard. Tu as attendu longtemps ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Годи́ну. По́ки я чека́в, я приготува́в вече́рю.",
+     "Une heure. Pendant que j’attendais, j’ai préparé le dîner."
+    ],
+    [
+     "Olena",
+     "f",
+     "А я стоя́ла на зупи́нці, по́ки не приї́хав авто́бус.",
+     "Et moi, je suis restée à l’arrêt jusqu’à ce que le bus arrive."
+    ],
+    [
+     "Luc",
+     "m",
+     "Ти вже ї́ла?",
+     "Tu as déjà mangé ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Ні, по́ки що нічо́го не ї́ла.",
+     "Non, pour l’instant je n’ai rien mangé."
+    ],
+    [
+     "Luc",
+     "m",
+     "Тоді́ сіда́й і їж, по́ки борщ гаря́чий!",
+     "Alors assieds-toi et mange tant que le borchtch est chaud !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "По́ки що все до́бре",
+    "По́ки я чека́в"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Pendant que je cuisinais, elle lisait. »",
+   "r": [
+    "По́ки я готува́в, вона́ чита́ла.",
+    "По́ки я не готува́в, вона́ чита́ла.",
+    "По́ки я не приготува́в, вона́ чита́ла.",
+    "Пі́сля я готува́в, вона́ чита́ла."
+   ],
+   "e": "Deux actions en même temps : по́ки sans не, deux imperfectifs."
+  },
+  {
+   "t": "saisie",
+   "q": "« J’ai attendu jusqu’à ce qu’elle arrive. » Complète d’un mot : Я чека́в, по́ки вона́ ___ прийшла́.",
+   "rep": [
+    "не"
+   ],
+   "e": "Ce не marque la limite de l’attente."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Вона́ чека́ла, по́ки не закі́нчився дощ.",
+   "r": [
+    "Elle a attendu la fin de la pluie.",
+    "Elle a attendu, mais la pluie ne s’est pas arrêtée.",
+    "Elle est partie avant la pluie.",
+    "Elle attendait, et la pluie a commencé."
+   ],
+   "e": "По́ки не + perfectif : l’attente s’arrête quand la pluie s’arrête."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec диви́тися ou подиви́тися au passé : По́ки Оле́на вчи́лася, Люк ___ серіа́л.",
+   "rep": [
+    "дивився"
+   ],
+   "e": "Les deux activités durent ensemble : imperfectif."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris à un ami « Attends jusqu’à ce que j’appelle. » avec почека́ти et подзвони́ти.",
+   "rep": [
+    "Почекай поки я не подзвоню",
+    "Почекай поки я подзвоню",
+    "Почекай доки я не подзвоню",
+    "Почекай доки я подзвоню",
+    "Зачекай поки я не подзвоню",
+    "Зачекай поки я подзвоню",
+    "Зачекай доки я не подзвоню",
+    "Зачекай доки я подзвоню",
+    "Чекай поки я не подзвоню",
+    "Чекай поки я подзвоню",
+    "Чекай доки я не подзвоню",
+    "Чекай доки я подзвоню",
+    "Почекай поки не подзвоню",
+    "Почекай поки подзвоню",
+    "Почекай доки не подзвоню",
+    "Почекай доки подзвоню",
+    "Зачекай поки не подзвоню",
+    "Зачекай поки подзвоню",
+    "Зачекай доки не подзвоню",
+    "Зачекай доки подзвоню",
+    "Чекай поки не подзвоню",
+    "Чекай поки подзвоню",
+    "Чекай доки не подзвоню",
+    "Чекай доки подзвоню"
+   ],
+   "e": "По́ки не, puis le perfectif au futur : подзвоню́."
+  },
+  {
+   "t": "ordre",
+   "q": "Une femme parle. Remets dans l’ordre : « Pendant que tu dormais, j’ai tout fait. »",
+   "rep": [
+    "Поки ти спав я все зробила",
+    "Поки ти спав я зробила все",
+    "Я все зробила поки ти спав",
+    "Я зробила все поки ти спав"
+   ],
+   "e": "Спав dure, зроби́ла est un résultat obtenu pendant ce temps."
+  },
+  {
+   "t": "choix",
+   "q": "On te demande si ça va. « Pour l’instant, tout va bien. »",
+   "r": [
+    "По́ки що все до́бре.",
+    "По́ки не все до́бре.",
+    "По́ки все, до́бре.",
+    "По́ки коли́ все до́бре."
+   ],
+   "e": "« Pour l’instant » : по́ки що, en deux mots."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "По́ки я чита́в, вона́ спа́ла.",
+   "rep": [
+    "Поки я читав вона спала"
+   ],
+   "fr": "pendant que je lisais, elle dormait",
+   "e": "По́ки en tête, virgule entre les deux parties."
+  },
+  {
+   "t": "choix",
+   "q": "Luc est resté au travail jusqu’à la dernière page. Він не пішо́в додо́му, по́ки не ___ звіт (le rapport).",
+   "r": [
+    "написа́в",
+    "писа́в",
+    "пи́ше",
+    "писа́ти"
+   ],
+   "e": "Après по́ки не, l’action atteint son terme : perfectif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète par « tant que » : Їж, ___ суп гаря́чий!",
+   "rep": [
+    "поки",
+    "доки"
+   ],
+   "e": "La soupe est encore chaude : по́ки sans не."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec прихо́дити ou прийти́ au passé : Ми чека́ли, по́ки Іва́н не ___.",
+   "rep": [
+    "прийшов"
+   ],
+   "e": "L’arrivée met fin à l’attente : perfectif."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "прибирати",
+   "fr": "faire le ménage, ranger",
+   "e": "П a deux jambages arrondis en haut, и deux arrondis en bas. Б monte."
+  }
+ ],
+ "date": "2026-07-16",
+ "version": 1
+}

@@ -1,0 +1,274 @@
+{
+ "id": "m30-4-zasmiiavsia",
+ "module": "30. Raconter au passé",
+ "titre": "Se mettre à : поча́в, засмія́вся",
+ "but": "Raconter le début d’une action.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Pour dire qu’une action commence, tu as trois moyens. Le premier sert presque partout. Les deux autres tiennent en un mot, et ce sont des perfectifs."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Le moyen",
+    "Pour quoi",
+    "L’exemple"
+   ],
+   "l": [
+    [
+     "поча́ти + imperfectif",
+     "une activité",
+     "Він поча́в танцюва́ти."
+    ],
+    [
+     "за-",
+     "un son, une émotion, une maladie",
+     "Вона́ засмія́лася."
+    ],
+    [
+     "по-",
+     "un déplacement",
+     "Ді́ти побі́гли."
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Сміє́ться : il rit. Засмія́вся : il s’est mis à rire, ou il a ri tout à coup. Le préfixe за- montre l’instant où le rire part."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "засмія́тися",
+     "se mettre à rire"
+    ],
+    [
+     "запла́кати",
+     "se mettre à pleurer"
+    ],
+    [
+     "заспіва́ти",
+     "se mettre à chanter"
+    ],
+    [
+     "закрича́ти",
+     "se mettre à crier"
+    ],
+    [
+     "заговори́ти",
+     "prendre la parole"
+    ],
+    [
+     "захворі́ти",
+     "tomber malade"
+    ],
+    [
+     "Він закоха́вся в Оле́ну.",
+     "Il est tombé amoureux d’Olena. (закоха́тися в + accusatif)"
+    ],
+    [
+     "побі́гти",
+     "se mettre à courir, partir en courant"
+    ],
+    [
+     "полеті́ти",
+     "s’envoler, partir en avion"
+    ],
+    [
+     "танцюва́ти",
+     "danser"
+    ],
+    [
+     "конце́рт",
+     "concert"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "За- n’annonce pas toujours un début : зароби́ти veut dire « gagner de l’argent », et забу́ти « oublier ». N’invente pas de verbe en за-. Dans le doute, prends поча́ти. Autre piège : поча́в заспіва́ти est une faute, car поча́ти veut un imperfectif."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Un rire, une larme, un cri, un chant : за-. Un départ : по-. Le reste : поча́в, puis l’imperfectif."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Ну що, як конце́рт?",
+     "Alors, ce concert ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Споча́тку було́ ти́хо. А по́тім усі́ заспіва́ли!",
+     "Au début, c’était calme. Et puis tout le monde s’est mis à chanter !"
+    ],
+    [
+     "Olena",
+     "f",
+     "І ти теж?",
+     "Et toi aussi ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Я не знав слів, тому́ поча́в танцюва́ти.",
+     "Je ne connaissais pas les paroles, alors je me suis mis à danser."
+    ],
+    [
+     "Olena",
+     "f",
+     "А Окса́на?",
+     "Et Oksana ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Вона́ засмія́лася. А по́тім поча́вся дощ, і ми побі́гли додо́му.",
+     "Elle s’est mise à rire. Et puis il s’est mis à pleuvoir, et nous sommes rentrés en courant."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Вона́ засмія́лася",
+    "Усі́ заспіва́ли"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Elle s’est mise à rire. »",
+   "r": [
+    "Вона́ засмія́лася.",
+    "Вона́ смія́лася.",
+    "Вона́ почала́ засмія́тися.",
+    "Вона́ сміє́ться."
+   ],
+   "e": "За- montre le début du rire. Смія́лася dirait seulement qu’elle riait."
+  },
+  {
+   "t": "choix",
+   "q": "Він поча́в ___.",
+   "r": [
+    "танцюва́ти",
+    "потанцюва́ти",
+    "танцюва́в",
+    "затанцюва́ти"
+   ],
+   "e": "Après поча́ти : un infinitif imperfectif, toujours."
+  },
+  {
+   "t": "saisie",
+   "q": "« Tout le monde s’est mis à chanter. » Complète en un mot, avec заспіва́ти : Усі́ ___.",
+   "rep": [
+    "заспівали"
+   ],
+   "e": "Усі́ est un pluriel : -ли."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Ivan est tombé malade. » avec захворі́ти.",
+   "rep": [
+    "Іван захворів"
+   ],
+   "e": "Захворі́ти en un mot. Хворі́в dirait qu’il était malade."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Ра́птом дити́на запла́кала.",
+   "r": [
+    "Soudain, l’enfant s’est mis à pleurer.",
+    "L’enfant pleurait tout le temps.",
+    "Soudain, l’enfant s’est mis à rire.",
+    "L’enfant a cessé de pleurer."
+   ],
+   "e": "За- + пла́кати : le début des larmes."
+  },
+  {
+   "t": "choix",
+   "q": "« Les enfants sont partis en courant. »",
+   "r": [
+    "Ді́ти побі́гли.",
+    "Ді́ти бі́гли.",
+    "Ді́ти прибі́гли.",
+    "Ді́ти забу́ли."
+   ],
+   "e": "По- marque le départ. Прибі́гли veut dire « sont arrivés en courant »."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Il s’est mis à danser, et elle s’est mise à rire. »",
+   "rep": [
+    "Він почав танцювати а вона засміялася",
+    "Він почав танцювати а засміялася вона"
+   ],
+   "e": "Une activité : поча́в + infinitif. Un rire : засмія́лася."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec почина́ти ou поча́ти au passé : Ра́птом Оле́на ___ співа́ти.",
+   "rep": [
+    "почала"
+   ],
+   "e": "Ра́птом : perfectif. L’accent tombe à la fin, почала́."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Вона́ засмія́лася, а він запла́кав.",
+   "rep": [
+    "Вона засміялася а він заплакав"
+   ],
+   "fr": "elle s’est mise à rire, et lui à pleurer",
+   "e": "Deux préfixes за-, deux débuts."
+  },
+  {
+   "t": "choix",
+   "q": "Que veut dire Він зароби́в сто гри́вень ?",
+   "r": [
+    "Il a gagné cent hryvnias.",
+    "Il s’est mis à compter cent hryvnias.",
+    "Il a perdu cent hryvnias.",
+    "Il a commencé à travailler pour cent hryvnias."
+   ],
+   "e": "Зароби́ти n’a pas le sens de « commencer à faire »."
+  },
+  {
+   "t": "saisie",
+   "q": "« Il est tombé amoureux d’Oksana. » Complète avec закоха́тися : Він ___ в Окса́ну.",
+   "rep": [
+    "закохався",
+    "закохавсь"
+   ],
+   "e": "Le début du sentiment. Après в, l’accusatif : Окса́ну."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "заспівати",
+   "fr": "se mettre à chanter",
+   "e": "З a la forme d’un 3, п deux jambages, в monte."
+  }
+ ],
+ "date": "2026-07-18",
+ "version": 1
+}

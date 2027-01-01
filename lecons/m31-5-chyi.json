@@ -1,0 +1,280 @@
+{
+ "id": "m31-5-chyi",
+ "module": "31. Свій, себе́, яки́й, чий",
+ "titre": "À qui ? Dont : чий",
+ "but": "Demander à qui est une chose et relier avec « dont ».",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Чий demande le propriétaire. Il s’accorde avec la chose possédée, jamais avec le propriétaire."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "La chose",
+    "La question",
+    "Une réponse"
+   ],
+   "l": [
+    [
+     "un masculin",
+     "Чий це телефо́н?",
+     "Мій."
+    ],
+    [
+     "un féminin",
+     "Чия́ це су́мка?",
+     "Оле́ни."
+    ],
+    [
+     "un neutre",
+     "Чиє́ це фо́то?",
+     "Мого́ бра́та."
+    ],
+    [
+     "un pluriel",
+     "Чиї́ це ключі́?",
+     "Їх забу́в Іва́н."
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Чий relie aussi deux phrases, comme « dont », quand le possesseur est une personne. Pour une chose, prends яко́го ou яко́ї après le nom. Cette seconde tournure convient aussi aux personnes."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "Це друг. **Його́** сестра́ живе́ у Льво́ві.",
+     "Це друг, **чия́** сестра́ живе́ у Льво́ві.",
+     "dont la sœur vit à Lviv"
+    ],
+    [
+     "Це мі́сто. **Його́** ву́лиці ду́же старі́.",
+     "Це мі́сто, ву́лиці **яко́го** ду́же старі́.",
+     "dont les rues sont très anciennes"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Чий це зо́шит?",
+     "À qui est ce cahier ?"
+    ],
+    [
+     "Чия́ че́рга?",
+     "À qui le tour ?"
+    ],
+    [
+     "Чиї́ це окуля́ри?",
+     "À qui sont ces lunettes ?"
+    ],
+    [
+     "Чию́ маши́ну ти взяв?",
+     "Tu as pris la voiture de qui ? (à un homme)"
+    ],
+    [
+     "Ні, це не моє́.",
+     "Non, ce n’est pas à moi."
+    ],
+    [
+     "че́рга",
+     "tour, file d’attente"
+    ],
+    [
+     "окуля́ри",
+     "lunettes (toujours au pluriel)"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Ne traduis pas « à qui est ce sac » par кому́ : кому́ veut dire « à qui » avec donner ou écrire. Autre erreur : Чий це су́мка? Le mot s’accorde avec су́мка, donc чия́, même si tu penses à un homme."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Remplace par мій : мій телефо́н, моя́ су́мка, моє́ фо́то, мої́ ключі́. Чий prend la même fin : чий, чия́, чиє́, чиї́."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Чиї́ це окуля́ри?",
+     "À qui sont ces lunettes ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Не мої́. Мо́же, Окса́ни?",
+     "Pas à moi. Peut-être à Oksana ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "А чия́ це су́мка?",
+     "Et à qui est ce sac ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Це су́мка по́други, чий день наро́дження ми святкува́ли.",
+     "C’est le sac de l’amie dont nous avons fêté l’anniversaire."
+    ],
+    [
+     "Luc",
+     "m",
+     "Вона́ вчо́ра пішла́ без су́мки?",
+     "Elle est partie hier sans son sac ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Так! За́раз подзвоню́ їй.",
+     "Oui ! Je l’appelle tout de suite."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Чия́ це су́мка?",
+    "Чиї́ це ключі́?"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "___ це су́мка?",
+   "r": [
+    "Чия́",
+    "Чий",
+    "Кому́",
+    "Чиє́"
+   ],
+   "e": "Су́мка est féminin : чия́, comme моя́."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec чий : ___ це ключі́?",
+   "rep": [
+    "Чиї"
+   ],
+   "e": "Ключі́ est un pluriel : чиї́, comme мої́."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « À qui est ce téléphone ? »",
+   "rep": [
+    "Чий це телефон",
+    "Чий цей телефон",
+    "Чий телефон"
+   ],
+   "e": "Телефо́н est masculin : чий."
+  },
+  {
+   "t": "choix",
+   "q": "« À qui as-tu écrit ? » (à un homme)",
+   "r": [
+    "Кому́ ти написа́в?",
+    "Чий ти написа́в?",
+    "Чиє́ ти написа́в?",
+    "Чию́ ти написа́в?"
+   ],
+   "e": "Écrire à quelqu’un : datif кому́. Чий cherche un propriétaire."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Чия́ че́рга?",
+   "r": [
+    "À qui le tour ?",
+    "À qui est cette place ?",
+    "Où est la file ?",
+    "Quand est-ce mon tour ?"
+   ],
+   "e": "Че́рга : le tour, la file."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec чий : Це друг, ___ сестра́ живе́ у Льво́ві.",
+   "rep": [
+    "чия"
+   ],
+   "e": "L’accord se fait avec сестра́, pas avec друг."
+  },
+  {
+   "t": "choix",
+   "q": "« Une amie dont le frère étudie à Paris »",
+   "r": [
+    "по́друга, чий брат у́читься в Пари́жі",
+    "по́друга, чия́ брат у́читься в Пари́жі",
+    "по́друга, яка́ брат у́читься в Пари́жі",
+    "по́друга, кому́ брат у́читься в Пари́жі"
+   ],
+   "e": "Брат est masculin : чий, même si l’amie est une femme."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Tu as pris le livre de qui ? » (à un homme)",
+   "rep": [
+    "Чию книгу ти взяв",
+    "Ти взяв чию книгу",
+    "Чию ти взяв книгу",
+    "Чию ти книгу взяв"
+   ],
+   "e": "Кни́гу est à l’accusatif, чию́ aussi."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Чиї́ це окуля́ри?",
+   "rep": [
+    "Чиї це окуляри"
+   ],
+   "fr": "à qui sont ces lunettes",
+   "e": "Окуля́ри est toujours au pluriel : чиї́."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec яки́й : Це мі́сто, ву́лиці ___ ду́же старі́.",
+   "rep": [
+    "якого"
+   ],
+   "e": "Les rues de la ville : génitif neutre, яко́го après le nom."
+  },
+  {
+   "t": "saisie",
+   "q": "On te montre un cahier. Écris « Ce n’est pas à moi. » en commençant par Це.",
+   "rep": [
+    "Це не моє",
+    "Це не мій",
+    "Це не мій зошит"
+   ],
+   "e": "Моє́ reste neutre quand on ne nomme pas l’objet. Мій s’accorde avec зо́шит."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "чергу",
+   "fr": "tour, file (accusatif)",
+   "e": "Ч ressemble à un 4 ouvert, р et у descendent."
+  }
+ ],
+ "date": "2026-07-26",
+ "version": 1
+}

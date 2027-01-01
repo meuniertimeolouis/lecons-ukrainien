@@ -1,0 +1,321 @@
+{
+ "id": "m32-bilan",
+ "module": "32. Parler de l’avenir",
+ "titre": "Bilan du module",
+ "but": "Parler de demain et de tes projets.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La fiche"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Tu annonces",
+    "La forme",
+    "L’exemple"
+   ],
+   "l": [
+    [
+     "une occupation",
+     "бу́ду + imperfectif",
+     "За́втра я бу́ду працюва́ти."
+    ],
+    [
+     "la même, en un mot",
+     "imperfectif + -му",
+     "За́втра я працюва́тиму."
+    ],
+    [
+     "un résultat",
+     "perfectif conjugué",
+     "Я зроблю́ це за́втра."
+    ],
+    [
+     "dès que, quand",
+     "futur des deux côtés",
+     "Що́йно приї́ду, подзвоню́."
+    ],
+    [
+     "un projet",
+     "збира́юся, плану́ю + infinitif",
+     "Я збира́юся пої́хати."
+    ],
+    [
+     "une date",
+     "génitif",
+     "насту́пного ро́ку"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Я чека́тиму на те́бе.",
+     "Je t’attendrai."
+    ],
+    [
+     "Коли́ ма́тимеш час, напиши́.",
+     "Quand tu auras le temps, écris."
+    ],
+    [
+     "Ми ско́ро поба́чимося.",
+     "Nous nous verrons bientôt."
+    ],
+    [
+     "Усе́ бу́де, як ти хо́чеш.",
+     "Tout sera comme tu veux."
+    ],
+    [
+     "Які́ в те́бе пла́ни?",
+     "Quels sont tes projets ?"
+    ],
+    [
+     "незаба́ром",
+     "bientôt, sous peu"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Коли́ ти приї́деш до Ки́єва?",
+     "Quand viendras-tu à Kyiv ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Насту́пного мі́сяця. Уже́ збира́юся купи́ти квитки́.",
+     "Le mois prochain. Je compte déjà acheter les billets."
+    ],
+    [
+     "Olena",
+     "f",
+     "Чудо́во! Що ми роби́тимемо?",
+     "Super ! Qu’est-ce qu’on fera ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Я хо́чу поба́чити все. По́ки ти працюва́тимеш, я гуля́тиму мі́стом.",
+     "Je veux tout voir. Pendant que tu travailleras, je me promènerai en ville."
+    ],
+    [
+     "Olena",
+     "f",
+     "А коли́ закі́нчу, покажу́ тобі́ свої́ улю́блені місця́.",
+     "Et quand j’aurai fini, je te montrerai mes endroits préférés."
+    ],
+    [
+     "Luc",
+     "m",
+     "Що́йно куплю́ квитки́, напишу́ тобі́ да́ту.",
+     "Dès que j’achète les billets, je t’écris la date."
+    ],
+    [
+     "Olena",
+     "f",
+     "До́бре. Я чека́тиму!",
+     "D’accord. J’attendrai !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Я чека́тиму на те́бе",
+    "Ми ско́ро поба́чимося"
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À voix haute"
+  },
+  {
+   "t": "texte",
+   "x": "L’appli ne t’entend pas : fais cette partie seul à voix haute, puis avec ton amie."
+  },
+  {
+   "t": "texte",
+   "x": "Dis à voix haute trois projets pour cette année, du plus sûr au plus rêvé, avec збира́юся, плану́ю et мрі́ю."
+  },
+  {
+   "t": "texte",
+   "x": "Raconte ton prochain voyage au futur, en cinq phrases, avec що́йно, по́ки et un verbe en -тиму."
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Dis-le en un mot : Вона́ бу́де чека́ти. Вона́ ___.",
+   "rep": [
+    "чекатиме"
+   ],
+   "e": "Чека́ти + -ме."
+  },
+  {
+   "t": "choix",
+   "q": "Tu promets un résultat : « Je ferai tout demain. » За́втра я все ___.",
+   "r": [
+    "зроблю́",
+    "роби́тиму",
+    "зроби́тиму",
+    "бу́ду зроби́ти"
+   ],
+   "e": "Un résultat : perfectif conjugué, sans бу́ду ni -му."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec подзвони́ти, avec я : Що́йно приї́ду, ___ тобі́.",
+   "rep": [
+    "подзвоню"
+   ],
+   "e": "Un fait unique à venir : perfectif futur."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "По́ки ти працюва́тимеш, я гуля́тиму мі́стом.",
+   "r": [
+    "Pendant que tu travailleras, je me promènerai en ville.",
+    "Quand tu auras fini, nous nous promènerons.",
+    "Tu travaillais et je me promenais.",
+    "Je travaillerai pendant que tu te promèneras."
+   ],
+   "e": "Deux futurs en -му, -меш : deux durées en même temps."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets au futur en un mot : Ми займа́ємося спо́ртом. Ми ___ спо́ртом.",
+   "rep": [
+    "займатимемося",
+    "займатимемось"
+   ],
+   "e": "Infinitif займа́ти- + -мемо + -ся."
+  },
+  {
+   "t": "choix",
+   "q": "« Le mois prochain, je compte acheter une voiture. »",
+   "r": [
+    "Насту́пного мі́сяця я збира́юся купи́ти маши́ну.",
+    "Насту́пний мі́сяць я збира́юся купи́ти маши́ну.",
+    "Насту́пного мі́сяця я збира́ю купи́ти маши́ну.",
+    "Насту́пного мі́сяця я збира́юся куплю́ маши́ну."
+   ],
+   "e": "Date au génitif, збира́юся avec -ся, puis l’infinitif."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Quand tu viendras, nous irons au cinéma. »",
+   "rep": [
+    "Коли ти прийдеш ми підемо в кіно",
+    "Ми підемо в кіно коли ти прийдеш"
+   ],
+   "e": "Futur des deux côtés."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris à un ami « Je t’attendrai à l’entrée. » avec чека́ти.",
+   "rep": [
+    "Я чекатиму на тебе біля входу",
+    "Я чекатиму тебе біля входу",
+    "Я буду чекати на тебе біля входу",
+    "Я буду чекати тебе біля входу",
+    "чекатиму на тебе біля входу",
+    "чекатиму тебе біля входу",
+    "буду чекати на тебе біля входу",
+    "буду чекати тебе біля входу",
+    "Я чекатиму біля входу",
+    "Я буду чекати біля входу",
+    "чекатиму біля входу",
+    "буду чекати біля входу"
+   ],
+   "e": "Чека́тиму ou бу́ду чека́ти, puis бі́ля + génitif."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Я працюва́тиму до шо́стої.",
+   "rep": [
+    "Я працюватиму до шостої"
+   ],
+   "fr": "je travaillerai jusqu’à six heures",
+   "e": "До + génitif."
+  },
+  {
+   "t": "choix",
+   "q": "Chaque été, c’est pareil : Коли́ Люк ___ до ба́тька, вони́ гра́ють у футбо́л.",
+   "r": [
+    "приїжджа́є",
+    "приї́де",
+    "приї́хав",
+    "приїжджа́тиме"
+   ],
+   "e": "Une habitude présente : présent des deux côtés."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « J’écrirai quand je serai à la maison. » en commençant par Я.",
+   "rep": [
+    "Я напишу коли буду вдома",
+    "Я напишу коли буду удома",
+    "Я напишу коли я буду вдома",
+    "Я писатиму коли буду вдома",
+    "Я буду писати коли буду вдома",
+    "Я напишу коли буду дома"
+   ],
+   "e": "Коли́ + futur, comme en français."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec мрі́яти, avec ми : Ми ___ жи́ти бі́ля мо́ря.",
+   "rep": [
+    "мріємо"
+   ],
+   "e": "Мрі́яти se conjugue comme чита́ти : мрі́ю, мрі́ємо."
+  },
+  {
+   "t": "choix",
+   "q": "Lis : З понеді́лка магази́н не працюва́тиме. Відкри́ємося насту́пного ти́жня. Que se passe-t-il ?",
+   "r": [
+    "Le magasin ferme lundi et rouvre la semaine suivante.",
+    "Le magasin ouvre lundi prochain.",
+    "Le magasin sera ouvert dès lundi.",
+    "Le magasin ferme pour toujours."
+   ],
+   "e": "Не працюва́тиме : il sera fermé. Відкри́ємося : un futur perfectif."
+  },
+  {
+   "t": "saisie",
+   "q": "Une femme parle. Écris « Je compte apprendre l’ukrainien. » avec збира́тися et ви́вчити.",
+   "rep": [
+    "Я збираюся вивчити українську мову",
+    "Я збираюся вивчити українську",
+    "Я збираюсь вивчити українську мову",
+    "Я збираюсь вивчити українську",
+    "збираюся вивчити українську мову",
+    "збираюся вивчити українську",
+    "збираюсь вивчити українську мову",
+    "збираюсь вивчити українську"
+   ],
+   "e": "Збира́юся + infinitif."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "побачимося",
+   "fr": "nous nous verrons",
+   "e": "П deux jambages, б monte, ч comme un 4 ouvert."
+  }
+ ],
+ "date": "2026-07-31",
+ "version": 1
+}

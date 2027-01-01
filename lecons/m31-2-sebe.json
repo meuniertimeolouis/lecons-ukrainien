@@ -1,0 +1,261 @@
+{
+ "id": "m31-2-sebe",
+ "module": "31. Свій, себе́, яки́й, чий",
+ "titre": "Себе́ : soi-même",
+ "but": "Parler de ce qu’on fait pour soi, sur soi, avec soi.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Себе́ renvoie au sujet, quelle que soit la personne : moi, toi, lui, nous. Il n’a ni genre, ni pluriel, ni nominatif. Trois formes suffisent."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "La forme",
+    "Le cas",
+    "L’exemple"
+   ],
+   "l": [
+    [
+     "себе́",
+     "génitif, accusatif",
+     "Він лю́бить ті́льки себе́."
+    ],
+    [
+     "собі́",
+     "datif, locatif",
+     "Я купи́в собі́ ка́ву."
+    ],
+    [
+     "собо́ю",
+     "instrumental",
+     "Візьми́ з собо́ю парасо́льку."
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Après une préposition, l’accent de себе́ recule : про се́бе, для се́бе, до се́бе. C’est le même recul que dans про ме́не et до те́бе."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Розкажи́ про се́бе.",
+     "Parle-moi de toi."
+    ],
+    [
+     "Будь собо́ю!",
+     "Sois toi-même !"
+    ],
+    [
+     "Вір у се́бе!",
+     "Crois en toi !"
+    ],
+    [
+     "Уяви́ собі́!",
+     "Figure-toi !"
+    ],
+    [
+     "впе́внений у собі́",
+     "sûr de soi"
+    ],
+    [
+     "Я в се́бе вдо́ма.",
+     "Je suis chez moi."
+    ],
+    [
+     "Я сам це зроби́в.",
+     "Je l’ai fait moi-même, tout seul. (un homme parle)"
+    ],
+    [
+     "Вона́ сама́ це сказа́ла.",
+     "Elle l’a dit elle-même."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "« Je me suis acheté un café » n’est pas Я купи́в мені́ ка́ву : dis собі́. Autre piège : « lui-même » a deux traductions. S’il insiste sur la personne qui agit, c’est сам : Він сам це зроби́в. S’il complète le verbe, c’est себе́ : Він ба́чить себе́ в дзе́ркалі."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Dis ta phrase avec « à moi » ou « de moi ». Si « moi » est aussi le sujet, prends собі́, се́бе ou собо́ю."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Що ти купи́в?",
+     "Qu’est-ce que tu as acheté ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Собі́ ка́ву, а тобі́ чай.",
+     "Un café pour moi et un thé pour toi."
+    ],
+    [
+     "Olena",
+     "f",
+     "Дя́кую! За́втра в ме́не співбе́сіда. Тре́ба розказа́ти про се́бе.",
+     "Merci ! Demain, j’ai un entretien. Il faut que je parle de moi."
+    ],
+    [
+     "Luc",
+     "m",
+     "Будь собо́ю, і все бу́де до́бре.",
+     "Sois toi-même, et tout ira bien."
+    ],
+    [
+     "Olena",
+     "f",
+     "А що взя́ти з собо́ю?",
+     "Et qu’est-ce que je dois prendre avec moi ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Па́спорт і ру́чку. І вір у се́бе!",
+     "Ton passeport et un stylo. Et crois en toi !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Розкажи́ про се́бе",
+    "Будь собо́ю!"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Je me suis acheté un café. »",
+   "r": [
+    "Я купи́в собі́ ка́ву.",
+    "Я купи́в мені́ ка́ву.",
+    "Я купи́в себе́ ка́ву.",
+    "Я купи́в собо́ю ка́ву."
+   ],
+   "e": "Pour qui ? Pour le sujet lui-même, au datif : собі́."
+  },
+  {
+   "t": "saisie",
+   "q": "« Parle-moi de toi. » Complète d’un mot : Розкажи́ про ___.",
+   "rep": [
+    "себе"
+   ],
+   "e": "Про + accusatif. Le sujet caché est ти, donc се́бе et pas те́бе."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris à un ami « Sois toi-même ! »",
+   "rep": [
+    "Будь собою",
+    "Будь самим собою",
+    "Будь сам собою"
+   ],
+   "e": "Бу́ти + instrumental : собо́ю."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Він ду́має ті́льки про се́бе.",
+   "r": [
+    "Il ne pense qu’à lui-même.",
+    "Il ne pense qu’à elle.",
+    "Il pense seulement à toi.",
+    "Il réfléchit tout seul."
+   ],
+   "e": "Се́бе renvoie au sujet : він."
+  },
+  {
+   "t": "choix",
+   "q": "« Il l’a fait lui-même, sans aide. »",
+   "r": [
+    "Він сам це зроби́в.",
+    "Він себе́ це зроби́в.",
+    "Він собі́ це зроби́в.",
+    "Він собо́ю це зроби́в."
+   ],
+   "e": "« Lui-même » insiste sur celui qui agit : сам."
+  },
+  {
+   "t": "saisie",
+   "q": "« Prends ton passeport avec toi. » Complète : Візьми́ з ___ па́спорт.",
+   "rep": [
+    "собою"
+   ],
+   "e": "З + instrumental, et le sujet est ти : собо́ю."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Elle s’est acheté une nouvelle robe. »",
+   "rep": [
+    "Вона купила собі нову сукню",
+    "Вона собі купила нову сукню"
+   ],
+   "e": "Собі́ : pour elle-même."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Він розповіда́в про се́бе.",
+   "rep": [
+    "Він розповідав про себе"
+   ],
+   "fr": "il parlait de lui",
+   "e": "Après про, l’accent recule : се́бе."
+  },
+  {
+   "t": "choix",
+   "q": "Ivan a offert un café à un autre homme. Іва́н купи́в ___ ка́ву.",
+   "r": [
+    "йому́",
+    "собі́",
+    "себе́",
+    "сам"
+   ],
+   "e": "Le café est pour un autre : йому́. Собі́ voudrait dire qu’Ivan l’a acheté pour lui-même."
+  },
+  {
+   "t": "saisie",
+   "q": "Une femme parle. « Je l’ai fait moi-même. » Complète d’un mot : Я ___ це зроби́ла.",
+   "rep": [
+    "сама"
+   ],
+   "e": "Сам s’accorde : сама́ pour une femme."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris à un ami « Crois en toi ! »",
+   "rep": [
+    "Вір у себе",
+    "Вір в себе"
+   ],
+   "e": "Ві́рити у + accusatif, et le sujet est ти : се́бе."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "собою",
+   "fr": "instrumental de себе́",
+   "e": "С reste ouvert, б monte, ю relie un trait à un rond."
+  }
+ ],
+ "date": "2026-07-23",
+ "version": 1
+}

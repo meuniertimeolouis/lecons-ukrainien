@@ -1,0 +1,284 @@
+{
+ "id": "m32-1-pratsiuvatymu",
+ "module": "32. Parler de l’avenir",
+ "titre": "Працюва́тиму : le futur en un mot",
+ "but": "Former et reconnaître l’autre futur imperfectif.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Бу́ду працюва́ти a un jumeau en un seul mot : працюва́тиму. Le sens est le même. Pars de l’infinitif imperfectif entier et colle la terminaison derrière -ти. L’accent ne bouge pas."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Personne",
+    "La terminaison",
+    "Travailler",
+    "Étudier"
+   ],
+   "l": [
+    [
+     "я",
+     "-му",
+     "працюва́тиму",
+     "вчи́тимуся"
+    ],
+    [
+     "ти",
+     "-меш",
+     "працюва́тимеш",
+     "вчи́тимешся"
+    ],
+    [
+     "він, вона́",
+     "-ме",
+     "працюва́тиме",
+     "вчи́тиметься"
+    ],
+    [
+     "ми",
+     "-мемо",
+     "працюва́тимемо",
+     "вчи́тимемося"
+    ],
+    [
+     "ви",
+     "-мете",
+     "працюва́тимете",
+     "вчи́тиметеся"
+    ],
+    [
+     "вони́",
+     "-муть",
+     "працюва́тимуть",
+     "вчи́тимуться"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Le -ся reste à la toute fin. Cette forme est fréquente dans les messages, les annonces et les livres."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Магази́н працюва́тиме до дев’я́тої.",
+     "Le magasin sera ouvert jusqu’à neuf heures."
+    ],
+    [
+     "Я чека́тиму бі́ля вхо́ду.",
+     "J’attendrai à l’entrée."
+    ],
+    [
+     "За́втра йти́ме дощ.",
+     "Demain, il pleuvra."
+    ],
+    [
+     "Ми вчи́тимемося ра́зом.",
+     "Nous étudierons ensemble."
+    ],
+    [
+     "Що ти роби́тимеш за́втра?",
+     "Que feras-tu demain ?"
+    ],
+    [
+     "Я ї́стиму вдо́ма.",
+     "Je mangerai à la maison."
+    ],
+    [
+     "незаба́ром",
+     "bientôt, sous peu"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Le perfectif n’a pas cette forme : прочита́тиму n’existe pas, dis прочита́ю. Ne mélange pas non plus les deux futurs : бу́ду працюва́тиму est une faute. Choisis бу́ду, ou -му."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Vois-tu -ти- suivi de -му, -меш, -ме ? Mets mentalement бу́ду devant l’infinitif et lis : чека́тиму, бу́ду чека́ти."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Що ти роби́тимеш у субо́ту?",
+     "Que feras-tu samedi ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Вра́нці вчи́тимуся, а вдень гра́тиму у футбо́л.",
+     "Le matin, j’étudierai, et l’après-midi je jouerai au foot."
+    ],
+    [
+     "Olena",
+     "f",
+     "А вве́чері?",
+     "Et le soir ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Уве́чері відпочива́тиму. А ти?",
+     "Le soir, je me reposerai. Et toi ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Я працюва́тиму до шо́стої, а по́тім чека́тиму на те́бе в кафе́.",
+     "Je travaillerai jusqu’à six heures, puis je t’attendrai au café."
+    ],
+    [
+     "Luc",
+     "m",
+     "Домо́вилися!",
+     "C’est entendu !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Я чека́тиму бі́ля вхо́ду",
+    "Що ти роби́тимеш за́втра?"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Quelle forme a le même sens que я бу́ду чита́ти ?",
+   "r": [
+    "я чита́тиму",
+    "я прочита́ю",
+    "я чита́ю",
+    "я прочита́тиму"
+   ],
+   "e": "Чита́ти + -му. Прочита́ю promet la fin du livre."
+  },
+  {
+   "t": "saisie",
+   "q": "Dis-le en un mot : Він бу́де працюва́ти. Він ___.",
+   "rep": [
+    "працюватиме"
+   ],
+   "e": "Infinitif працюва́ти + -ме."
+  },
+  {
+   "t": "saisie",
+   "q": "Dis-le en un mot : Ми бу́демо чека́ти. Ми ___.",
+   "rep": [
+    "чекатимемо"
+   ],
+   "e": "Infinitif чека́ти + -мемо."
+  },
+  {
+   "t": "choix",
+   "q": "« Je lirai ce livre jusqu’au bout. » Я ___ цю кни́гу.",
+   "r": [
+    "прочита́ю",
+    "прочита́тиму",
+    "бу́ду прочита́ти",
+    "бу́ду чита́тиму"
+   ],
+   "e": "Un résultat : perfectif conjugué. Il n’a ni бу́ду ni -му."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "За́втра йти́ме дощ.",
+   "r": [
+    "Demain, il pleuvra.",
+    "Il pleut depuis hier.",
+    "Demain, il ne pleuvra pas.",
+    "Il ira sous la pluie."
+   ],
+   "e": "Йти́ме : іти́ + -ме."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets au futur en un mot : Вони́ вча́ться. Вони́ ___.",
+   "rep": [
+    "вчитимуться",
+    "учитимуться"
+   ],
+   "e": "-муть se place avant -ся, et -ся reste à la fin."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « J’attendrai à l’entrée. »",
+   "rep": [
+    "Я чекатиму біля входу",
+    "Я біля входу чекатиму"
+   ],
+   "e": "Чека́тиму tient en un mot. Бі́ля + génitif."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris à un ami « Que feras-tu demain ? » avec роби́ти, en un mot ou en deux.",
+   "rep": [
+    "Що ти робитимеш завтра",
+    "Що ти будеш робити завтра",
+    "Що робитимеш завтра",
+    "Що будеш робити завтра",
+    "Що ти завтра робитимеш",
+    "Що ти завтра будеш робити",
+    "Що завтра робитимеш",
+    "Що завтра будеш робити"
+   ],
+   "e": "Роби́тимеш et бу́деш роби́ти disent la même chose."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Магази́н працюва́тиме в субо́ту.",
+   "rep": [
+    "Магазин працюватиме в суботу"
+   ],
+   "fr": "le magasin sera ouvert samedi",
+   "e": "Працюва́тиме : on entend l’infinitif entier, puis -ме."
+  },
+  {
+   "t": "choix",
+   "q": "Вона́ ___ до п’я́тої.",
+   "r": [
+    "працюва́тиме",
+    "бу́де працюва́тиме",
+    "працюва́тиму",
+    "працю́тиме"
+   ],
+   "e": "-ме pour вона́, sans бу́де, sur l’infinitif entier."
+  },
+  {
+   "t": "saisie",
+   "q": "Dis-le en deux mots : Я гра́тиму. Я ___.",
+   "rep": [
+    "буду грати"
+   ],
+   "e": "Le même futur, avec бу́ду."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "чекатиму",
+   "fr": "j’attendrai",
+   "e": "т a trois jambages reliés en haut, м commence par un crochet."
+  }
+ ],
+ "date": "2026-07-28",
+ "version": 1
+}

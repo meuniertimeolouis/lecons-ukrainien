@@ -1,0 +1,305 @@
+{
+ "id": "m32-3-plany",
+ "module": "32. Parler de l’avenir",
+ "titre": "Mes projets : збира́юся, плану́ю, мрі́ю",
+ "but": "Annoncer un projet et dire s’il est sûr.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Quatre verbes vont du plus proche au plus lointain. Tous se construisent avec l’infinitif."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Le verbe",
+    "Le degré",
+    "L’exemple"
+   ],
+   "l": [
+    [
+     "я збира́юся",
+     "c’est décidé, je m’y prépare",
+     "Я збира́юся пої́хати до Льво́ва."
+    ],
+    [
+     "я плану́ю",
+     "c’est prévu",
+     "Ми плану́ємо відкри́ти кафе́."
+    ],
+    [
+     "я хо́чу",
+     "c’est un souhait",
+     "Я хо́чу ви́вчити украї́нську."
+    ],
+    [
+     "я мрі́ю",
+     "c’est un rêve",
+     "Вона́ мрі́є жи́ти бі́ля мо́ря."
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Pour dater, « prochain » se met au génitif sans préposition : насту́пного ти́жня, насту́пного ро́ку. Tu entendras aussi у насту́пному ро́ці. Че́рез рік veut dire « dans un an »."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "насту́пного ти́жня",
+     "la semaine prochaine"
+    ],
+    [
+     "насту́пного мі́сяця",
+     "le mois prochain"
+    ],
+    [
+     "насту́пного ро́ку",
+     "l’année prochaine"
+    ],
+    [
+     "до кінця́ ро́ку",
+     "d’ici la fin de l’année"
+    ],
+    [
+     "у майбу́тньому",
+     "à l’avenir"
+    ],
+    [
+     "з понеді́лка",
+     "à partir de lundi"
+    ],
+    [
+     "Які́ в те́бе пла́ни на лі́то?",
+     "Quels sont tes projets pour l’été ?"
+    ],
+    [
+     "Я пообіця́в собі́ ви́вчити мо́ву.",
+     "Je me suis promis d’apprendre la langue. (un homme parle)"
+    ],
+    [
+     "мета́",
+     "but, objectif"
+    ],
+    [
+     "відкри́ти",
+     "ouvrir (perfectif)"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Sans -ся, le verbe change de sens : я збира́ю veut dire « je ramasse, je collectionne ». Pour un projet, dis я збира́юся. Et « l’année prochaine » n’est pas у насту́пний рік : dis насту́пного ро́ку."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Trois questions dans l’ordre : quoi, quand, à quel point c’est sûr. Le verbe répond à la troisième."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Які́ в те́бе пла́ни на цей рік?",
+     "Quels sont tes projets pour cette année ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Збира́юся ви́вчити украї́нську. Я пообіця́в собі́ вчи́тися щодня́.",
+     "Je compte apprendre l’ukrainien. Je me suis promis d’étudier chaque jour."
+    ],
+    [
+     "Olena",
+     "f",
+     "Чудо́ва мета́! А влі́тку?",
+     "Bel objectif ! Et cet été ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Плану́ю пої́хати до Льво́ва. А ти?",
+     "Je prévois d’aller à Lviv. Et toi ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Я мрі́ю відкри́ти свою́ кав’я́рню.",
+     "Je rêve d’ouvrir mon propre café."
+    ],
+    [
+     "Luc",
+     "m",
+     "Тоді́ я бу́ду твої́м пе́ршим го́стем!",
+     "Alors je serai ton premier client !"
+    ],
+    [
+     "Olena",
+     "f",
+     "Домо́вилися! А спорт?",
+     "C’est entendu ! Et le sport ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Почну́ з понеді́лка. Мо́же бу́ти.",
+     "Je commence lundi. Peut-être."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Які́ в те́бе пла́ни?",
+    "Насту́пного ро́ку"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Je compte aller à Lviv. »",
+   "r": [
+    "Я збира́юся пої́хати до Льво́ва.",
+    "Я збира́ю пої́хати до Льво́ва.",
+    "Я збира́юся пої́ду до Льво́ва.",
+    "Я йду пої́хати до Льво́ва."
+   ],
+   "e": "Збира́тися avec -ся, puis l’infinitif."
+  },
+  {
+   "t": "saisie",
+   "q": "« L’année prochaine, je travaillerai à Kyiv. » Complète en deux mots : ___ я працюва́тиму в Ки́єві.",
+   "rep": [
+    "Наступного року"
+   ],
+   "e": "Génitif sans préposition."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Nous prévoyons d’ouvrir un café. » avec планува́ти et відкри́ти.",
+   "rep": [
+    "Ми плануємо відкрити кафе",
+    "Плануємо відкрити кафе",
+    "Ми плануємо відкрити кав’ярню",
+    "Плануємо відкрити кав’ярню"
+   ],
+   "e": "Планува́ти donne плану́ємо, le -ва- disparaît."
+  },
+  {
+   "t": "choix",
+   "q": "Lequel de ces projets est le plus sûr ?",
+   "r": [
+    "Збира́юся купи́ти маши́ну.",
+    "Мрі́ю купи́ти маши́ну.",
+    "Хо́чу купи́ти маши́ну.",
+    "Мо́же, куплю́ маши́ну."
+   ],
+   "e": "Збира́юся : la décision est prise. Les autres disent un rêve, un souhait, un doute."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Вона́ мрі́є жи́ти бі́ля мо́ря.",
+   "r": [
+    "Elle rêve de vivre près de la mer.",
+    "Elle prévoit de partir à la mer.",
+    "Elle vit près de la mer.",
+    "Elle a rêvé de la mer cette nuit."
+   ],
+   "e": "Мрі́яти + infinitif : rêver de faire. Le rêve de la nuit se dit autrement."
+  },
+  {
+   "t": "saisie",
+   "q": "Demande à un ami « Quels sont tes projets pour l’été ? » en commençant par Які́.",
+   "rep": [
+    "Які в тебе плани на літо",
+    "Які у тебе плани на літо",
+    "Які твої плани на літо",
+    "Які плани на літо"
+   ],
+   "e": "План на + accusatif."
+  },
+  {
+   "t": "ordre",
+   "q": "Un homme parle. Remets dans l’ordre : « Je me suis promis d’étudier chaque jour. »",
+   "rep": [
+    "Я пообіцяв собі вчитися щодня",
+    "Я пообіцяв собі щодня вчитися"
+   ],
+   "e": "Собі́ : à moi-même."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec збира́тися : Що ти ___ роби́ти в субо́ту?",
+   "rep": [
+    "збираєшся"
+   ],
+   "e": "Ти : -єш, puis -ся."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Насту́пного ти́жня я пої́ду до Ки́єва.",
+   "rep": [
+    "Наступного тижня я поїду до Києва"
+   ],
+   "fr": "la semaine prochaine, j’irai à Kyiv",
+   "e": "Génitif pour la date, perfectif pour le départ."
+  },
+  {
+   "t": "choix",
+   "q": "Que veut dire Він збира́є ма́рки ?",
+   "r": [
+    "Il collectionne les timbres.",
+    "Il compte acheter des timbres.",
+    "Il prévoit d’envoyer une lettre.",
+    "Il rêve de voyager."
+   ],
+   "e": "Sans -ся : ramasser, collectionner."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot : Я почну́ вчи́тися ___ понеді́лка. (à partir de lundi)",
+   "rep": [
+    "з",
+    "від"
+   ],
+   "e": "З + génitif : le point de départ."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "майбутньому",
+   "fr": "avenir (après у)",
+   "e": "Й porte un arc, б monte, у descend."
+  }
+ ],
+ "date": "2026-07-30",
+ "videos": [
+  {
+   "id": "IQPjlaQDnQg",
+   "titre": "Easy Ukrainian Podcast: 7 New Year's Resolutions for 2027 | Listening Practice (A2-B1)",
+   "chaine": "Learn Ukrainian with Vakulenko",
+   "duree": "27:03",
+   "langue": "ukrainien",
+   "regarder": "De 24:06 à 26:27, deux amis reprennent lentement leurs sept objectifs pour 2027, puis font un pari. Repère les futurs бу́де купува́ти, прочита́ю, бу́де ночува́ти et заспіва́є. Le reste de l’épisode, plus long, se regarde ensuite.",
+   "compte_rendu": [
+    "Quel objectif Andriy choisit-il, et jusqu’à quand se donne-t-il ?",
+    "Que va faire Marichka de son téléphone à partir du 1er janvier ?",
+    "Que devra faire celui qui perd le pari ?"
+   ]
+  }
+ ],
+ "version": 1
+}

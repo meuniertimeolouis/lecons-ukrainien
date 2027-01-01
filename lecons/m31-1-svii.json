@@ -1,0 +1,290 @@
+{
+ "id": "m31-1-svii",
+ "module": "31. Свій, себе́, яки́й, чий",
+ "titre": "Свій : mon propre, son propre",
+ "but": "Dire que la chose appartient au sujet de la phrase.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Quand le possesseur est le sujet de la phrase, l’ukrainien dit свій, pour toutes les personnes. « Son » est ambigu en français, pas en ukrainien."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "Він лю́бить **свою́** сестру́.",
+     "Він лю́бить **його́** сестру́.",
+     "sa propre sœur / la sœur d’un autre"
+    ],
+    [
+     "Вона́ взяла́ **свої́** ключі́.",
+     "Вона́ взяла́ **її́** ключі́.",
+     "ses propres clés / les clés d’une autre"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Свій se décline comme мій."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Le cas",
+    "Masculin",
+    "Féminin",
+    "Pluriel"
+   ],
+   "l": [
+    [
+     "accusatif",
+     "свій дім, свого́ бра́та",
+     "свою́ сестру́",
+     "свої́ ключі́"
+    ],
+    [
+     "génitif",
+     "свого́ бра́та",
+     "своє́ї сестри́",
+     "свої́х дру́зів"
+    ],
+    [
+     "datif",
+     "своє́му бра́тові",
+     "свої́й сестрі́",
+     "свої́м дру́зям"
+    ],
+    [
+     "instrumental",
+     "зі свої́м бра́том",
+     "зі своє́ю сестро́ю",
+     "зі свої́ми дру́зями"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Я люблю́ свою́ робо́ту.",
+     "J’aime mon travail."
+    ],
+    [
+     "Візьми́ свій телефо́н.",
+     "Prends ton téléphone."
+    ],
+    [
+     "Вона́ живе́ зі свої́м бра́том.",
+     "Elle vit avec son frère."
+    ],
+    [
+     "Розкажи́ про свою́ сім’ю́.",
+     "Parle-moi de ta famille."
+    ],
+    [
+     "Ко́жен ма́є свій план.",
+     "Chacun a son plan."
+    ],
+    [
+     "У ме́не є своя́ кімна́та.",
+     "J’ai ma propre chambre."
+    ],
+    [
+     "чужи́й",
+     "à quelqu’un d’autre, étranger"
+    ],
+    [
+     "Це чужа́ су́мка.",
+     "C’est le sac de quelqu’un d’autre."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Він лю́бить його́ дружи́ну dit qu’il aime la femme d’un autre. Pour la sienne : свою́. Autre piège : свій n’accompagne pas le sujet. « Sa sœur vit ici » : Його́ сестра́ живе́ тут. Seule exception courante, « avoir à soi » : У ме́не є своя́ кімна́та."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Trouve le sujet du verbe. C’est lui le propriétaire ? Свій, même pour « mon » et « ton »."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Лю́ку, це твоя́ ку́ртка?",
+     "Luc, c’est ta veste ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ні, чужа́. Я свою́ забу́в удо́ма.",
+     "Non, c’est celle de quelqu’un d’autre. J’ai oublié la mienne à la maison."
+    ],
+    [
+     "Olena",
+     "f",
+     "А чия́ це?",
+     "Et elle est à qui ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Іва́нова. Він за́вжди забува́є свої́ ре́чі.",
+     "À Ivan. Il oublie toujours ses affaires."
+    ],
+    [
+     "Olena",
+     "f",
+     "Подзвони́ його́ сестрі́, вона́ тут.",
+     "Appelle sa sœur, elle est ici."
+    ],
+    [
+     "Luc",
+     "m",
+     "Вона́ са́ме розмовля́є зі свої́м хло́пцем.",
+     "Elle est justement en train de parler avec son copain."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Я люблю́ свою́ робо́ту",
+    "Візьми́ свій телефо́н"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Ivan a une sœur et il l’aime. Іва́н лю́бить ___ сестру́.",
+   "r": [
+    "свою́",
+    "його́",
+    "своя́",
+    "її́"
+   ],
+   "e": "Le propriétaire est le sujet : свій, à l’accusatif féminin."
+  },
+  {
+   "t": "choix",
+   "q": "Que veut dire Оле́на взяла́ її́ кни́гу ?",
+   "r": [
+    "Olena a pris le livre d’une autre.",
+    "Olena a pris son propre livre.",
+    "Olena a repris ton livre.",
+    "Olena a pris le livre d’un homme."
+   ],
+   "e": "Її́ renvoie à une autre femme. Son propre livre : свою́ кни́гу."
+  },
+  {
+   "t": "saisie",
+   "q": "« Prends ton téléphone. » Complète : Візьми́ ___ телефо́н.",
+   "rep": [
+    "свій",
+    "твій"
+   ],
+   "e": "Le sujet caché est ти : свій. Твій se comprend, свій est plus naturel."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Elle vit avec son frère. » (son propre frère)",
+   "rep": [
+    "Вона живе зі своїм братом",
+    "Вона живе із своїм братом",
+    "Вона мешкає зі своїм братом",
+    "Вона проживає зі своїм братом"
+   ],
+   "e": "Instrumental : свої́м бра́том. Devant св-, з devient зі."
+  },
+  {
+   "t": "choix",
+   "q": "« Sa sœur vit à Kyiv. » (il s’agit d’Ivan)",
+   "r": [
+    "Його́ сестра́ живе́ в Ки́єві.",
+    "Своя́ сестра́ живе́ в Ки́єві.",
+    "Свою́ сестру́ живе́ в Ки́єві.",
+    "Йому́ сестра́ живе́ в Ки́єві."
+   ],
+   "e": "La sœur est le sujet : свій est impossible."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec свій : Люк дзво́нить ___ сестрі́.",
+   "rep": [
+    "своїй"
+   ],
+   "e": "Datif féminin : свої́й, comme мої́й."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Ivan oublie toujours ses affaires. »",
+   "rep": [
+    "Іван завжди забуває свої речі",
+    "Іван свої речі завжди забуває"
+   ],
+   "e": "Ses propres affaires : свої́ ре́чі."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Він розповіда́в про його́ робо́ту.",
+   "r": [
+    "Il parlait du travail d’un autre.",
+    "Il parlait de son propre travail.",
+    "Il parlait de ton travail.",
+    "Il parlait à son collègue."
+   ],
+   "e": "Його́ : le travail de quelqu’un d’autre. Le sien : про свою́ робо́ту."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Я люблю́ свою́ робо́ту.",
+   "rep": [
+    "Я люблю свою роботу"
+   ],
+   "fr": "j’aime mon travail",
+   "e": "Accusatif féminin : свою́ робо́ту."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec свій : Ми ї́демо до ___ дру́зів.",
+   "rep": [
+    "своїх"
+   ],
+   "e": "До + génitif pluriel : свої́х."
+  },
+  {
+   "t": "choix",
+   "q": "« C’est le sac de quelqu’un d’autre. »",
+   "r": [
+    "Це чужа́ су́мка.",
+    "Це своя́ су́мка.",
+    "Це її́ су́мка.",
+    "Це моя́ су́мка."
+   ],
+   "e": "Чужи́й est le contraire de свій."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "своїми",
+   "fr": "instrumental pluriel de свій",
+   "e": "Deux points sur ї, puis м avec son crochet."
+  }
+ ],
+ "date": "2026-07-22",
+ "version": 1
+}

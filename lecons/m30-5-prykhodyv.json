@@ -1,0 +1,277 @@
+{
+ "id": "m30-5-prykhodyv",
+ "module": "30. Raconter au passé",
+ "titre": "Venu et reparti : прихо́див ou прийшо́в",
+ "but": "Dire si le résultat d’une action existe encore.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Une action qui se défait, comme entrer et sortir, a deux passés. Le perfectif dit que le résultat est encore là. L’imperfectif peut dire que l’action a eu lieu, mais que son effet a disparu."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Le perfectif",
+    "L’imperfectif"
+   ],
+   "l": [
+    [
+     "Іва́н прийшо́в. (il est ici)",
+     "Іва́н прихо́див. (il est passé, puis reparti)"
+    ],
+    [
+     "Він відчини́в вікно́. (elle est ouverte)",
+     "Він відчиня́в вікно́. (elle est refermée)"
+    ],
+    [
+     "Він узя́в кни́гу. (il l’a encore)",
+     "Він брав кни́гу. (il l’a rendue)"
+    ],
+    [
+     "Батьки́ приї́хали. (ils sont là)",
+     "Батьки́ приїжджа́ли. (ils sont repartis)"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "L’imperfectif garde son autre sens, l’habitude : Він прихо́див щодня́. Le contexte tranche."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "відчиня́ти, відчини́ти",
+     "ouvrir (une porte, une fenêtre)"
+    ],
+    [
+     "зачиня́ти, зачини́ти",
+     "fermer"
+    ],
+    [
+     "приїжджа́ти, приї́хати",
+     "arriver en véhicule"
+    ],
+    [
+     "поверта́ти, поверну́ти",
+     "rendre"
+    ],
+    [
+     "две́рі",
+     "porte (toujours au pluriel)"
+    ],
+    [
+     "Хто прихо́див?",
+     "Qui est passé ?"
+    ],
+    [
+     "До те́бе прихо́див Іва́н.",
+     "Ivan est passé te voir."
+    ],
+    [
+     "зно́ву",
+     "de nouveau"
+    ],
+    [
+     "мину́лого ти́жня",
+     "la semaine dernière"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "До те́бе прийшо́в Іва́н annonce qu’Ivan attend à la porte. S’il est reparti, dis До те́бе прихо́див Іва́н. Le français dit « est venu » dans les deux cas."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Regarde la scène au moment où tu parles. Il est là, c’est ouvert, tu l’as en main : perfectif. Plus rien à voir : imperfectif."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Я ба́чу дві ча́шки. Хто прихо́див?",
+     "Je vois deux tasses. Qui est passé ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Прихо́див Іва́н. Ви́пив ча́ю й пішо́в.",
+     "Ivan. Il a bu du thé et il est parti."
+    ],
+    [
+     "Olena",
+     "f",
+     "А чому́ тут так хо́лодно?",
+     "Et pourquoi il fait si froid ici ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Я відчиня́в вікно́. Вже зачини́в.",
+     "J’avais ouvert la fenêtre. Je l’ai refermée."
+    ],
+    [
+     "Olena",
+     "f",
+     "А де мій підру́чник?",
+     "Et où est mon manuel ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Його́ взяв Іва́н.",
+     "C’est Ivan qui l’a pris."
+    ],
+    [
+     "Olena",
+     "f",
+     "Зно́ву? Він уже́ брав його́ мину́лого ти́жня!",
+     "Encore ? Il l’avait déjà emprunté la semaine dernière !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "До те́бе прихо́див Іва́н",
+    "Хто відчиня́в вікно́?"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Ivan est passé à midi, puis il est reparti. Le soir, tu le dis à Olena.",
+   "r": [
+    "До те́бе прихо́див Іва́н.",
+    "До те́бе прийшо́в Іва́н.",
+    "До те́бе прихо́дить Іва́н.",
+    "До те́бе при́йде Іва́н."
+   ],
+   "e": "Il n’est plus là : imperfectif passé."
+  },
+  {
+   "t": "choix",
+   "q": "On sonne. Tu ouvres, c’est Ivan. Tu cries à Olena :",
+   "r": [
+    "Іва́н прийшо́в!",
+    "Іва́н прихо́див!",
+    "Іва́н пішо́в!",
+    "Іва́н при́йде!"
+   ],
+   "e": "Il est à la porte : le résultat est là, perfectif."
+  },
+  {
+   "t": "saisie",
+   "q": "La fenêtre est fermée, mais il fait froid. Complète avec відчиня́ти ou відчини́ти au passé : Хто ___ вікно́?",
+   "rep": [
+    "відчиняв"
+   ],
+   "e": "Elle a été ouverte, puis refermée : imperfectif. Хто appelle un verbe au masculin."
+  },
+  {
+   "t": "saisie",
+   "q": "Le livre n’est plus sur l’étagère, Ivan l’a chez lui. Complète avec бра́ти ou взя́ти au passé : Іва́н ___ кни́гу.",
+   "rep": [
+    "взяв",
+    "узяв"
+   ],
+   "e": "Il l’a encore : perfectif."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Мину́лого ти́жня приїжджа́ли батьки́.",
+   "r": [
+    "Mes parents sont venus la semaine dernière et ils sont repartis.",
+    "Mes parents sont arrivés et ils sont encore là.",
+    "Mes parents viendront la semaine prochaine.",
+    "Mes parents n’ont pas pu venir."
+   ],
+   "e": "Приїжджа́ли : la visite est terminée."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Qui est passé ? » à ton retour : le visiteur est reparti.",
+   "rep": [
+    "Хто приходив",
+    "Хто заходив",
+    "Хто тут був",
+    "Хто приходив сюди",
+    "Хто сюди приходив"
+   ],
+   "e": "Хто + imperfectif masculin singulier, même si l’on attend une femme."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Mes parents sont venus me voir et sont déjà repartis. »",
+   "rep": [
+    "До мене приїжджали батьки і вже поїхали",
+    "Батьки приїжджали до мене і вже поїхали",
+    "До мене батьки приїжджали і вже поїхали"
+   ],
+   "e": "Приїжджа́ли pour la visite finie, пої́хали pour le départ."
+  },
+  {
+   "t": "choix",
+   "q": "Dans quelle phrase la fenêtre est-elle ouverte en ce moment ?",
+   "r": [
+    "Я відчини́в вікно́.",
+    "Я відчиня́в вікно́.",
+    "Я зачини́в вікно́.",
+    "Я не відчиня́в вікна́."
+   ],
+   "e": "Le perfectif laisse son résultat : la fenêtre est ouverte."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "До те́бе прихо́див Іва́н.",
+   "rep": [
+    "До тебе приходив Іван"
+   ],
+   "fr": "Ivan est passé te voir",
+   "e": "Прихо́див : il est reparti."
+  },
+  {
+   "t": "saisie",
+   "q": "Un homme a emprunté un livre et l’a rendu. Complète avec бра́ти ou взя́ти au passé : Я вже ___ цю кни́гу в бібліоте́ці.",
+   "rep": [
+    "брав"
+   ],
+   "e": "Le livre est revenu à la bibliothèque : imperfectif."
+  },
+  {
+   "t": "choix",
+   "q": "Il venait tous les jours. Він ___ щодня́.",
+   "r": [
+    "прихо́див",
+    "прийшо́в",
+    "при́йде",
+    "пішо́в"
+   ],
+   "e": "Une habitude au passé : imperfectif aussi."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "відчиняти",
+   "fr": "ouvrir",
+   "e": "В et д se distinguent par la hauteur : в monte, д descend."
+  }
+ ],
+ "date": "2026-07-19",
+ "version": 1
+}

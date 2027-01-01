@@ -1,0 +1,315 @@
+{
+ "id": "m30-6-istoriia",
+ "module": "30. Raconter au passé",
+ "titre": "Raconter une histoire entière",
+ "but": "Construire un récit, du décor à la chute.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Une histoire suit toujours le même chemin. Chaque étape a son mot d’entrée et son aspect."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "L’étape",
+    "Le mot d’entrée",
+    "Le verbe"
+   ],
+   "l": [
+    [
+     "l’habitude",
+     "рані́ше, зазвича́й",
+     "imperfectif : Рані́ше я ї́здив авто́бусом."
+    ],
+    [
+     "le jour précis",
+     "одно́го ра́зу, одно́го дня",
+     "perfectif : Одно́го ра́зу я загуби́в ключі́."
+    ],
+    [
+     "la surprise",
+     "ра́птом, ви́явилося, що",
+     "perfectif : Ра́птом хтось подзвони́в."
+    ],
+    [
+     "la fin",
+     "наре́шті, на ща́стя",
+     "perfectif : На ща́стя, я їх знайшо́в."
+    ],
+    [
+     "depuis",
+     "відто́ді",
+     "présent : Відто́ді я все перевіря́ю."
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Ви́явилося, що veut dire « il s’est avéré que ». La phrase qui suit garde le temps de la découverte : Ви́явилося, що ключі́ лежа́ли на робо́ті."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "рані́ше",
+     "avant, autrefois"
+    ],
+    [
+     "зазвича́й",
+     "d’habitude"
+    ],
+    [
+     "одно́го ра́зу",
+     "un jour, une fois"
+    ],
+    [
+     "ви́явилося, що",
+     "il s’est avéré que"
+    ],
+    [
+     "на ща́стя",
+     "heureusement"
+    ],
+    [
+     "відто́ді",
+     "depuis ce temps-là"
+    ],
+    [
+     "загуби́ти, вона́ загуби́ла",
+     "perdre (perfectif)"
+    ],
+    [
+     "знайти́",
+     "trouver (perfectif)"
+    ],
+    [
+     "хтось",
+     "quelqu’un"
+    ],
+    [
+     "смішна́ істо́рія",
+     "une histoire drôle"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "« Un jour, j’ai rencontré… » ne se traduit pas par оди́н день, qui compte la durée : un seul jour. Dis одно́го дня ou одно́го ра́зу, au génitif, sans préposition."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Avant de parler, trouve le moment où tout bascule. Avant lui : imperfectif. À partir de lui : perfectif."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Хо́чеш смішну́ істо́рію?",
+     "Tu veux une histoire drôle ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Звича́йно, розкажи́!",
+     "Bien sûr, raconte !"
+    ],
+    [
+     "Olena",
+     "f",
+     "Одно́го ра́зу я прийшла́ додо́му, а ключі́в нема́є.",
+     "Un jour, je suis arrivée chez moi, et pas de clés."
+    ],
+    [
+     "Luc",
+     "m",
+     "І що ти зроби́ла?",
+     "Et qu’est-ce que tu as fait ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "До́вго шука́ла в су́мці, а по́тім подзвони́ла Іва́нові.",
+     "J’ai longtemps cherché dans mon sac, puis j’ai appelé Ivan."
+    ],
+    [
+     "Luc",
+     "m",
+     "І де були́ ключі́?",
+     "Et où étaient les clés ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Ви́явилося, що вони́ були́ у две́рях!",
+     "Il s’est avéré qu’elles étaient sur la porte !"
+    ],
+    [
+     "Luc",
+     "m",
+     "А тепе́р?",
+     "Et maintenant ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Відто́ді я споча́тку дивлю́ся на две́рі!",
+     "Depuis, je regarde d’abord la porte !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Одно́го ра́зу я загуби́в ключі́",
+    "На ща́стя, я їх знайшо́в"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Un jour, j’ai rencontré Ivan. »",
+   "r": [
+    "Одно́го ра́зу я зустрі́в Іва́на.",
+    "Оди́н день я зустрі́в Іва́на.",
+    "Одно́го ра́зу я зустріча́в Іва́на.",
+    "Раз день я зустрі́в Іва́на."
+   ],
+   "e": "Одно́го ра́зу au génitif, puis le perfectif : c’est l’événement de l’histoire."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec ї́здити au passé, un homme parle : Рані́ше я за́вжди ___ авто́бусом.",
+   "rep": [
+    "їздив"
+   ],
+   "e": "Une habitude d’autrefois : imperfectif."
+  },
+  {
+   "t": "saisie",
+   "q": "Un homme parle. Écris « Heureusement, j’ai trouvé les clés. » avec знайти́.",
+   "rep": [
+    "На щастя я знайшов ключі",
+    "На щастя знайшов ключі",
+    "На щастя я ключі знайшов",
+    "На щастя ключі знайшов"
+   ],
+   "e": "Знайшо́в, знайшла́ : même modèle que прийшо́в."
+  },
+  {
+   "t": "choix",
+   "q": "Quel mot annonce la découverte ? Я ду́мав, що загуби́в телефо́н. ___, що він був у су́мці.",
+   "r": [
+    "Ви́явилося",
+    "Зазвича́й",
+    "Відто́ді",
+    "Одно́го ра́зу"
+   ],
+   "e": "Ви́явилося, що : il s’est avéré que."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Рані́ше вона́ не люби́ла ка́ву, але́ відто́ді п’є її́ щодня́.",
+   "r": [
+    "Elle n’aimait pas le café, et depuis elle en boit tous les jours.",
+    "Elle aimait le café, et depuis elle n’en boit plus.",
+    "Elle n’a jamais aimé le café.",
+    "Elle boira du café dès demain."
+   ],
+   "e": "Рані́ше ouvre le passé, відто́ді mène au présent."
+  },
+  {
+   "t": "ordre",
+   "q": "Un homme parle. Remets dans l’ordre : « Un jour, j’ai perdu mes clés. »",
+   "rep": [
+    "Одного разу я загубив ключі",
+    "Одного разу я ключі загубив",
+    "Я одного разу загубив ключі"
+   ],
+   "e": "Le jour précis, puis le perfectif загуби́в."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète en deux mots par « un jour, une fois » : ___ Оле́на приї́хала до Льво́ва.",
+   "rep": [
+    "Одного разу",
+    "Одного дня",
+    "Якось раз"
+   ],
+   "e": "Génitif sans préposition."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Ви́явилося, що він був удо́ма.",
+   "rep": [
+    "Виявилося що він був удома"
+   ],
+   "fr": "il s’est avéré qu’il était à la maison",
+   "e": "Ви́явилося, virgule, що."
+  },
+  {
+   "t": "choix",
+   "q": "Dans quel ordre raconter ?",
+   "r": [
+    "рані́ше, одно́го ра́зу, відто́ді",
+    "відто́ді, рані́ше, одно́го ра́зу",
+    "одно́го ра́зу, відто́ді, рані́ше",
+    "відто́ді, одно́го ра́зу, рані́ше"
+   ],
+   "e": "L’habitude, le jour précis, puis les conséquences."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec шука́ти ou пошука́ти au passé : Оле́на до́вго ___ ключі́.",
+   "rep": [
+    "шукала"
+   ],
+   "e": "До́вго : une durée, donc imperfectif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec лежа́ти au passé : Ви́явилося, що ключі́ ___ на столі́.",
+   "rep": [
+    "лежали"
+   ],
+   "e": "Ils y étaient déjà : imperfectif. Ключі́ est un pluriel."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "зазвичай",
+   "fr": "d’habitude",
+   "e": "Deux з en forme de 3, ч comme un 4 ouvert."
+  }
+ ],
+ "date": "2026-07-20",
+ "videos": [
+  {
+   "id": "7NNhKJX46zI",
+   "titre": "Ukrainian B1 Listening Practice | Podcast Episode 15 — Back to School 2000s",
+   "chaine": "InnerUkr: Learn Ukrainian",
+   "duree": "03:27",
+   "langue": "ukrainien",
+   "regarder": "Des souvenirs d’école racontés au passé. Repère l’imperfectif des habitudes (купува́ти, збира́лася, зустріча́лися) et les quelques perfectifs, comme взяла́ à 1:28. Mets les sous-titres ukrainiens dès la deuxième écoute.",
+   "compte_rendu": [
+    "À quoi servait le щоде́нник pour l’enseignant, et qui y avait-il sur le sien au début de l’école ?",
+    "Que se passait-il le 1er septembre, et où ?",
+    "Quelles corvées les élèves faisaient-ils l’été et après les cours, et qui s’enfuyait ?"
+   ]
+  }
+ ],
+ "version": 1
+}

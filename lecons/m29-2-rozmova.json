@@ -1,0 +1,300 @@
+{
+ "id": "m29-2-rozmova",
+ "module": "29. Test d’entrée du B1",
+ "titre": "Test d’entrée 2 : comprendre et répondre",
+ "but": "Vérifier que tu comprends un message et que tu sais y répondre.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "Ton résultat"
+  },
+  {
+   "t": "texte",
+   "x": "Ce second test porte sur des situations. Additionne tes erreurs des deux tests, sur vingt-six questions. Les seuils sont un repère choisi pour ce parcours : le standard officiel n’en fixe pas."
+  },
+  {
+   "t": "arbre",
+   "q": "Combien d’erreurs en tout ?",
+   "l": [
+    [
+     "0 à 4",
+     "Почина́й!",
+     "Commence le module 30."
+    ],
+    [
+     "5 à 10",
+     "Повтори́!",
+     "Refais les leçons ratées, puis commence."
+    ],
+    [
+     "11 ou plus",
+     "Не поспіша́й!",
+     "Refais d’abord les bilans des modules 14 à 24."
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Спро́буй ще раз.",
+     "Essaie encore une fois."
+    ],
+    [
+     "Я помили́вся.",
+     "Je me suis trompé. (un homme parle)"
+    ],
+    [
+     "Я помили́лася.",
+     "Je me suis trompée. (une femme parle)"
+    ],
+    [
+     "Я ще плу́таю ці слова́.",
+     "Je confonds encore ces mots."
+    ],
+    [
+     "Що це означа́є?",
+     "Qu’est-ce que ça veut dire ?"
+    ],
+    [
+     "Поясни́, будь ла́ска.",
+     "Explique, s’il te plaît."
+    ],
+    [
+     "Не поспіша́й.",
+     "Ne te presse pas."
+    ],
+    [
+     "ма́йже",
+     "presque"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Comprendre ne suffit pas pour passer au B1. Si tu réussis les écoutes et que tu rates les phrases à écrire, ton niveau est celui de tes phrases."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Devant une phrase à écrire, trouve d’abord le verbe. Il te donne le cas de tout le reste."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Ну що, як тест?",
+     "Alors, ce test ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Непога́но. Чоти́ри поми́лки.",
+     "Pas mal. Quatre fautes."
+    ],
+    [
+     "Olena",
+     "f",
+     "А де ти помили́вся?",
+     "Et où est-ce que tu t’es trompé ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Я ще плу́таю «чита́в» і «прочита́в».",
+     "Je confonds encore « чита́в » et « прочита́в »."
+    ],
+    [
+     "Olena",
+     "f",
+     "Нічо́го, ско́ро бу́де ле́гше.",
+     "Ce n’est rien, bientôt ce sera plus facile."
+    ],
+    [
+     "Luc",
+     "m",
+     "Тоді́ почина́ймо!",
+     "Alors commençons !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Спро́буй ще раз",
+    "Я ще плу́таю ці слова́"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Приві́т! Я бу́ду за два́дцять хвили́н. Почека́й мене́ бі́ля вхо́ду.",
+   "r": [
+    "Elle arrive dans vingt minutes et te demande de l’attendre à l’entrée.",
+    "Elle t’attend depuis vingt minutes à l’entrée.",
+    "Elle ne viendra pas et te rappellera dans vingt minutes.",
+    "Elle arrive à vingt heures et t’attendra à la sortie."
+   ],
+   "e": "За два́дцять хвили́н : dans vingt minutes. Почека́й est un impératif : c’est toi qui attends. Raté : modules 13 et 22."
+  },
+  {
+   "t": "choix",
+   "q": "Lis l’annonce : Продаю́ стіл і два стільці́. Ма́йже нові́. Дзвоні́ть пі́сля шо́стої. Que dois-tu faire ?",
+   "r": [
+    "Appeler après 18 heures.",
+    "Passer avant 18 heures.",
+    "Appeler six jours plus tard.",
+    "Écrire pour vendre ta table."
+   ],
+   "e": "Пі́сля + génitif : пі́сля шо́стої, après six heures. Raté : modules 13 et 14."
+  },
+  {
+   "t": "saisie",
+   "q": "On te propose un café. Écris « Oui, avec plaisir ! »",
+   "rep": [
+    "Так із задоволенням",
+    "Так з задоволенням",
+    "Із задоволенням",
+    "З задоволенням",
+    "Так залюбки",
+    "Залюбки"
+   ],
+   "e": "Із задово́ленням : з + instrumental. Raté : module 22."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « J’ai mal à la tête. »",
+   "rep": [
+    "У мене болить голова",
+    "В мене болить голова",
+    "Мене болить голова",
+    "Болить голова"
+   ],
+   "e": "La tête est le sujet : боли́ть голова́. Raté : module 20."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Je m’intéresse à l’histoire. »",
+   "rep": [
+    "Я цікавлюся історією",
+    "Цікавлюся історією",
+    "Я цікавлюсь історією",
+    "Цікавлюсь історією",
+    "Мене цікавить історія"
+   ],
+   "e": "Ціка́витися + instrumental, sans préposition. Raté : module 18."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Olena est plus grande que sa sœur. »",
+   "rep": [
+    "Олена вища за сестру"
+   ],
+   "e": "Comparatif + за + accusatif. Raté : module 21."
+  },
+  {
+   "t": "choix",
+   "q": "Une amie t’écrit : Я скла́ла і́спит! Que réponds-tu ?",
+   "r": [
+    "Віта́ю! Я ра́дий за те́бе!",
+    "Шкода́! Трима́йся!",
+    "Нема́ за що!",
+    "Смачно́го!"
+   ],
+   "e": "Elle a réussi son examen : tu la félicites. Raté : module 27."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Подзвони́ мені́ за́втра вра́нці.",
+   "rep": [
+    "Подзвони мені завтра вранці"
+   ],
+   "fr": "appelle-moi demain matin",
+   "e": "Impératif, puis datif. Raté : modules 17 et 22."
+  },
+  {
+   "t": "saisie",
+   "q": "À quelle date ? Écris en lettres « le 15 mars ».",
+   "rep": [
+    "п’ятнадцятого березня"
+   ],
+   "e": "Pour dater un événement, tout passe au génitif : -ого, puis бе́резня. Raté : module 14."
+  },
+  {
+   "t": "choix",
+   "q": "« Je ne sais pas s’il viendra. » Я не зна́ю, ___ він при́йде.",
+   "r": [
+    "чи",
+    "якщо́",
+    "щоб",
+    "бо"
+   ],
+   "e": "La question cachée attend oui ou non : чи. Якщо́ veut dire « si » pour une condition. Raté : module 23."
+  },
+  {
+   "t": "saisie",
+   "q": "Un homme parle. Écris « J’ai habité à Paris. »",
+   "rep": [
+    "Я жив у Парижі",
+    "Я жив в Парижі",
+    "Я мешкав у Парижі",
+    "Я мешкав в Парижі",
+    "Я проживав у Парижі",
+    "Я проживав в Парижі",
+    "жив у Парижі",
+    "жив в Парижі",
+    "мешкав у Парижі",
+    "мешкав в Парижі",
+    "проживав у Парижі",
+    "проживав в Парижі"
+   ],
+   "e": "Une situation qui a duré : imperfectif passé, puis locatif. Raté : modules 10 et 12."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "повідомлення",
+   "fr": "message",
+   "e": "В monte, д descend, м commence par un crochet. Raté : module 1."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Je travaillerai demain. » en commençant par За́втра.",
+   "rep": [
+    "Завтра я буду працювати",
+    "Завтра я працюватиму",
+    "Завтра я попрацюю",
+    "Завтра буду працювати",
+    "Завтра працюватиму",
+    "Завтра попрацюю"
+   ],
+   "e": "Бу́ду + infinitif imperfectif. Si tu as écrit працюва́тиму, c’est juste aussi : module 32. Raté : module 12."
+  }
+ ],
+ "date": "2026-07-14",
+ "videos": [
+  {
+   "id": "GnNGTgbDihE",
+   "titre": "Ukrainian A2 Listening Practice | Podcast Episode 3 — Борщ",
+   "chaine": "InnerUkr: Learn Ukrainian",
+   "duree": "04:18",
+   "langue": "ukrainien",
+   "regarder": "Un récit lent de niveau A2, entièrement en ukrainien. Si tu le comprends à la première écoute, tu es prêt pour le B1. Écoute sans sous-titres, puis vérifie avec les sous-titres ukrainiens.",
+   "compte_rendu": [
+    "Sur quoi prépare-t-on le borchtch d’habitude, et qu’utilise-t-elle à la place ?",
+    "Dans quel ordre les trois dernières choses vont-elles dans la cuve, et laquelle faut-il d’abord faire revenir à la poêle ?",
+    "Que dit-elle de la recette des autres familles ?"
+   ]
+  }
+ ],
+ "version": 1
+}

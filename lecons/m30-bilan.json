@@ -1,0 +1,330 @@
+{
+ "id": "m30-bilan",
+ "module": "30. Raconter au passé",
+ "titre": "Bilan du module",
+ "but": "Raconter une histoire sans hésiter sur l’aspect.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La fiche"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Tu racontes",
+    "Le verbe",
+    "L’exemple"
+   ],
+   "l": [
+    [
+     "le décor, puis l’événement",
+     "imperfectif, коли́ + perfectif",
+     "Я спав, коли́ ти подзвони́ла."
+    ],
+    [
+     "deux choses en même temps",
+     "по́ки + imperfectif",
+     "По́ки я готува́в, вона́ чита́ла."
+    ],
+    [
+     "la fin d’une attente",
+     "по́ки не + perfectif",
+     "Я чека́в, по́ки він не прийшо́в."
+    ],
+    [
+     "l’ordre des actions",
+     "пі́сля то́го як, перш ніж, що́йно",
+     "Поду́май, перш ніж відпові́сти."
+    ],
+    [
+     "un début",
+     "поча́в + imperfectif, за-, по-",
+     "Вона́ засмія́лася."
+    ],
+    [
+     "une visite finie",
+     "imperfectif",
+     "Прихо́див Іва́н."
+    ],
+    [
+     "le jour précis",
+     "одно́го ра́зу + perfectif",
+     "Одно́го ра́зу я загуби́в ключі́."
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Я якра́з вече́ряв.",
+     "J’étais justement en train de dîner. (un homme parle)"
+    ],
+    [
+     "По́ки що все до́бре.",
+     "Pour l’instant, tout va bien."
+    ],
+    [
+     "Я що́йно прийшла́.",
+     "Je viens d’arriver. (une femme parle)"
+    ],
+    [
+     "Усі́ засмія́лися.",
+     "Tout le monde s’est mis à rire."
+    ],
+    [
+     "Хто прихо́див?",
+     "Qui est passé ?"
+    ],
+    [
+     "На ща́стя, я все знайшо́в.",
+     "Heureusement, j’ai tout retrouvé. (un homme parle)"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Як ти познайо́мився з Окса́ною?",
+     "Comment as-tu fait la connaissance d’Oksana ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Це до́вга істо́рія. Рані́ше я щодня́ ї́здив на робо́ту авто́бусом.",
+     "C’est une longue histoire. Avant, j’allais tous les jours au travail en bus."
+    ],
+    [
+     "Olena",
+     "f",
+     "І що?",
+     "Et alors ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Одно́го ра́зу я чита́в у авто́бусі, і ра́птом хтось засмія́вся.",
+     "Un jour, je lisais dans le bus, et soudain quelqu’un s’est mis à rire."
+    ],
+    [
+     "Olena",
+     "f",
+     "Це була́ Окса́на?",
+     "C’était Oksana ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так! Ви́явилося, що ми чита́ли ту са́му кни́гу.",
+     "Oui ! Il s’est avéré que nous lisions le même livre."
+    ],
+    [
+     "Olena",
+     "f",
+     "А що було́ пі́сля то́го, як ви познайо́милися?",
+     "Et que s’est-il passé, après que vous avez fait connaissance ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ми говори́ли, по́ки авто́бус не приї́хав на вокза́л. А моя́ зупи́нка була́ в це́нтрі!",
+     "Nous avons parlé jusqu’à ce que le bus arrive à la gare. Et mon arrêt était au centre !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Це до́вга істо́рія",
+    "Ра́птом хтось засмія́вся"
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À voix haute"
+  },
+  {
+   "t": "texte",
+   "x": "L’appli ne t’entend pas : fais cette partie seul à voix haute, puis avec ton amie."
+  },
+  {
+   "t": "texte",
+   "x": "Raconte à voix haute une soirée où tu as été interrompu : le décor en deux phrases, puis l’événement, puis ce que tu as fait."
+  },
+  {
+   "t": "texte",
+   "x": "Raconte une histoire drôle en cinq phrases, avec рані́ше, одно́го ра́зу, ра́птом, на ща́стя et відто́ді."
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "L’appel a coupé le dîner. Ми ___, коли́ подзвони́в Іва́н.",
+   "r": [
+    "вече́ряли",
+    "повече́ряли",
+    "повече́ряємо",
+    "вече́ряємо"
+   ],
+   "e": "Le dîner durait : imperfectif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec засина́ти ou засну́ти au passé : Люк чита́в кни́гу й ра́птом ___.",
+   "rep": [
+    "заснув"
+   ],
+   "e": "Un événement soudain : perfectif."
+  },
+  {
+   "t": "choix",
+   "q": "« J’ai attendu jusqu’à ce que le bus arrive. »",
+   "r": [
+    "Я чека́в, по́ки не приї́хав авто́бус.",
+    "Я чека́в, по́ки ї́хав авто́бус.",
+    "Я чека́в пі́сля то́го, як приї́хав авто́бус.",
+    "Я чека́в, що́йно приї́хав авто́бус."
+   ],
+   "e": "L’arrivée met fin à l’attente : по́ки не + perfectif."
+  },
+  {
+   "t": "saisie",
+   "q": "Un homme parle. Écris « Pendant que tu dormais, j’ai préparé le dîner. » à Olena, avec приготува́ти вече́рю.",
+   "rep": [
+    "Поки ти спала я приготував вечерю",
+    "Поки ти спала приготував вечерю",
+    "Я приготував вечерю поки ти спала",
+    "приготував вечерю поки ти спала",
+    "Поки ти спала я вечерю приготував",
+    "Поки ти спала вечерю приготував"
+   ],
+   "e": "Спа́ла dure, приготува́в est un résultat."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Він подзвони́в, перш ніж прийти́.",
+   "r": [
+    "Il a appelé avant de venir.",
+    "Il est venu sans appeler.",
+    "Il a appelé après être venu.",
+    "Il appellera quand il viendra."
+   ],
+   "e": "Перш ніж + infinitif : avant de."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Après avoir déjeuné, ils sont allés au musée. »",
+   "rep": [
+    "Після того як вони пообідали вони пішли в музей",
+    "Вони пішли в музей після того як вони пообідали"
+   ],
+   "e": "Пі́сля то́го як + phrase, puis l’action suivante."
+  },
+  {
+   "t": "saisie",
+   "q": "Une femme parle. Écris « Je viens de rentrer. » avec поверну́тися.",
+   "rep": [
+    "Я щойно повернулася",
+    "Щойно повернулася",
+    "Я щойно повернулась",
+    "Щойно повернулась",
+    "Я тільки-но повернулася",
+    "Тільки-но повернулася"
+   ],
+   "e": "Що́йно + perfectif passé."
+  },
+  {
+   "t": "choix",
+   "q": "« Elle s’est mise à pleurer. »",
+   "r": [
+    "Вона́ запла́кала.",
+    "Вона́ пла́кала.",
+    "Вона́ почала́ запла́кати.",
+    "Вона́ попла́кала."
+   ],
+   "e": "За- montre le début des larmes. Попла́кала : elle a pleuré un peu."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec танцюва́ти à la bonne forme : Усі́ почали́ ___.",
+   "rep": [
+    "танцювати"
+   ],
+   "e": "Après поча́ти : infinitif imperfectif."
+  },
+  {
+   "t": "choix",
+   "q": "Andriy a sonné, personne n’a ouvert, il est parti. Tu l’apprends à Olena.",
+   "r": [
+    "До те́бе прихо́див Андрі́й.",
+    "До те́бе прийшо́в Андрі́й.",
+    "До те́бе при́йде Андрі́й.",
+    "До те́бе прихо́дить Андрі́й."
+   ],
+   "e": "Il n’est plus là : imperfectif passé."
+  },
+  {
+   "t": "saisie",
+   "q": "La porte est ouverte, il entre du froid. Complète avec відчиня́ти ou відчини́ти au passé : Хто ___ две́рі?",
+   "rep": [
+    "відчинив"
+   ],
+   "e": "Le résultat se voit encore : perfectif."
+  },
+  {
+   "t": "saisie",
+   "q": "« Un jour, elle a perdu son téléphone. » Complète avec загуби́ти : Одно́го ра́зу вона́ ___ телефо́н.",
+   "rep": [
+    "загубила"
+   ],
+   "e": "L’événement de l’histoire : perfectif."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "На ща́стя, він усе́ знайшо́в.",
+   "rep": [
+    "На щастя він усе знайшов"
+   ],
+   "fr": "heureusement, il a tout retrouvé",
+   "e": "На ща́стя en deux mots."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Il s’est avéré qu’il dormait. »",
+   "rep": [
+    "Виявилося що він спав",
+    "Виявилось що він спав"
+   ],
+   "e": "Ви́явилося, що, puis l’imperfectif : il dormait déjà."
+  },
+  {
+   "t": "choix",
+   "q": "Lis : Рані́ше Оле́на жила́ в Оде́сі. Одно́го ра́зу вона́ приї́хала до Ки́єва на конце́рт і закоха́лася в мі́сто. Відто́ді вона́ живе́ там. Où vit Olena ?",
+   "r": [
+    "À Kyiv, depuis ce voyage.",
+    "À Odesa, comme avant.",
+    "À Odesa, depuis le concert.",
+    "À Kyiv, pour quelques jours."
+   ],
+   "e": "Відто́ді вона́ живе́ там : там reprend la ville dont elle est tombée amoureuse, Ки́їв."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "повернулася",
+   "fr": "elle est revenue",
+   "e": "П a deux jambages, в monte, р descend."
+  }
+ ],
+ "date": "2026-07-21",
+ "version": 1
+}

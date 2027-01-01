@@ -1,0 +1,275 @@
+{
+ "id": "m30-3-pislia-toho-iak",
+ "module": "30. Raconter au passé",
+ "titre": "Après que, avant de, dès que",
+ "but": "Placer une action avant ou après une autre.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Пі́сля et пе́ред demandent un nom : пі́сля обі́ду. Devant une phrase, il faut une formule plus longue."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Le sens",
+    "La formule",
+    "L’exemple"
+   ],
+   "l": [
+    [
+     "après que, après avoir",
+     "пі́сля то́го як + phrase",
+     "Пі́сля то́го як ми пообі́дали, ми пішли́ гуля́ти."
+    ],
+    [
+     "avant de",
+     "перш ніж + infinitif",
+     "Перш ніж піти́, зачини́ вікно́."
+    ],
+    [
+     "avant que",
+     "перш ніж + phrase",
+     "Він пішо́в, перш ніж я відповіла́."
+    ],
+    [
+     "dès que",
+     "що́йно, як ті́льки + phrase",
+     "Що́йно він прийшо́в, поча́вся дощ."
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "« Avant de » se dit aussi пе́ред тим як + infinitif. Au milieu de la phrase, la virgule se place souvent devant як : пі́сля то́го, як. Ces actions sont finies l’une après l’autre : deux perfectifs."
+  },
+  {
+   "t": "texte",
+   "x": "Seul devant un verbe au passé, що́йно veut dire « venir de » : Я що́йно прийшо́в, je viens d’arriver."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "одра́зу",
+     "tout de suite"
+    ],
+    [
+     "поверну́тися",
+     "revenir, rentrer (perfectif)"
+    ],
+    [
+     "зачини́ти",
+     "fermer (perfectif)"
+    ],
+    [
+     "відпові́сти",
+     "répondre (perfectif)"
+    ],
+    [
+     "лягти́ спа́ти",
+     "se coucher (perfectif)"
+    ],
+    [
+     "Я що́йно прочита́ла.",
+     "Je viens de lire. (une femme parle)"
+    ],
+    [
+     "Як ті́льки він подзвони́в, я пішла́.",
+     "Dès qu’il a appelé, je suis partie."
+    ],
+    [
+     "Поду́май, перш ніж відпові́сти.",
+     "Réfléchis avant de répondre."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "« Après avoir mangé » contient un infinitif, l’ukrainien n’en met pas : пі́сля то́го як я пообі́дав, avec le sujet et le verbe conjugué. Пі́сля ми пообі́дали est une faute."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Regarde ce qui suit « après ». Un nom : пі́сля + génitif. Un verbe : пі́сля то́го як + phrase."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Що ти роби́ла пі́сля то́го, як поверну́лася додо́му?",
+     "Qu’est-ce que tu as fait après être rentrée ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Одра́зу лягла́ спа́ти.",
+     "Je me suis couchée tout de suite."
+    ],
+    [
+     "Luc",
+     "m",
+     "І не повече́ряла?",
+     "Et tu n’as pas dîné ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Я повече́ряла, перш ніж піти́ з робо́ти.",
+     "J’ai dîné avant de partir du travail."
+    ],
+    [
+     "Luc",
+     "m",
+     "А моє́ повідо́млення ти прочита́ла?",
+     "Et mon message, tu l’as lu ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Що́йно прочита́ла. За́раз відпові́м!",
+     "Je viens de le lire. Je réponds tout de suite !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Я що́йно прийшо́в",
+    "Перш ніж відпові́сти"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Après avoir dîné, nous sommes sortis nous promener. » ___, ми пішли́ гуля́ти.",
+   "r": [
+    "Пі́сля то́го як ми повече́ряли",
+    "Пі́сля ми повече́ряли",
+    "Пі́сля повече́ряти",
+    "Перш ніж ми повече́ряли"
+   ],
+   "e": "Une phrase suit : пі́сля то́го як. Перш ніж voudrait dire « avant »."
+  },
+  {
+   "t": "choix",
+   "q": "Complète : ___ обі́ду ми пішли́ в музе́й.",
+   "r": [
+    "Пі́сля",
+    "Пі́сля то́го як",
+    "Що́йно",
+    "Перш ніж"
+   ],
+   "e": "Обі́ду est un nom au génitif : пі́сля suffit."
+  },
+  {
+   "t": "saisie",
+   "q": "« Ferme la fenêtre avant de partir. » Complète en deux mots : Зачини́ вікно́, ___ піти́.",
+   "rep": [
+    "перш ніж",
+    "перш як"
+   ],
+   "e": "Avant de + infinitif : перш ніж."
+  },
+  {
+   "t": "saisie",
+   "q": "Un homme parle. Écris « Je viens d’arriver. » avec прийти́.",
+   "rep": [
+    "Я щойно прийшов",
+    "Щойно прийшов",
+    "Я тільки-но прийшов",
+    "Тільки-но прийшов"
+   ],
+   "e": "Що́йно + perfectif passé. Ne cherche pas de verbe pour « venir de »."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Він пішо́в, перш ніж я відповіла́.",
+   "r": [
+    "Il est parti avant que je réponde.",
+    "Il est parti après ma réponse.",
+    "J’ai répondu avant son départ.",
+    "Il est parti parce que je n’ai pas répondu."
+   ],
+   "e": "Перш ніж : avant que. Son départ vient en premier."
+  },
+  {
+   "t": "ordre",
+   "q": "Un homme parle. Remets dans l’ordre : « Dès qu’il a appelé, je suis parti. »",
+   "rep": [
+    "Щойно він подзвонив я пішов",
+    "Я пішов щойно він подзвонив"
+   ],
+   "e": "Що́йно + phrase : les deux actions se suivent de près."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec поверта́тися ou поверну́тися au passé : Пі́сля то́го як Оле́на ___ додо́му, вона́ лягла́ спа́ти.",
+   "rep": [
+    "повернулася",
+    "повернулась"
+   ],
+   "e": "Le retour est terminé avant le coucher : perfectif."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Поду́май, перш ніж відпові́сти.",
+   "rep": [
+    "Подумай перш ніж відповісти"
+   ],
+   "fr": "réfléchis avant de répondre",
+   "e": "Перш ніж, puis l’infinitif."
+  },
+  {
+   "t": "choix",
+   "q": "Que veut dire Я що́йно поверну́лася ?",
+   "r": [
+    "Je viens de rentrer.",
+    "Je rentre bientôt.",
+    "Dès que je rentre.",
+    "Je suis rentrée seulement hier."
+   ],
+   "e": "Що́йно sans seconde partie de phrase : il y a un instant."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « avant de répondre ».",
+   "rep": [
+    "перш ніж відповісти",
+    "перш ніж відповідати",
+    "перед тим як відповісти",
+    "перед тим як відповідати"
+   ],
+   "e": "Même personne pour les deux actions : infinitif."
+  },
+  {
+   "t": "saisie",
+   "q": "« Après avoir lu le message, il a répondu. » Complète avec прочита́ти : Пі́сля то́го як він ___ повідо́млення, він відпові́в.",
+   "rep": [
+    "прочитав"
+   ],
+   "e": "Un verbe conjugué au passé, pas l’infinitif du français."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "щойно",
+   "fr": "à l’instant, dès que",
+   "e": "Щ se termine par une petite queue, й porte son arc."
+  }
+ ],
+ "date": "2026-07-17",
+ "version": 1
+}

@@ -1,0 +1,270 @@
+{
+ "id": "m32-2-koly-pryidu",
+ "module": "32. Parler de l’avenir",
+ "titre": "Dès que j’arrive, je t’appelle",
+ "but": "Mettre le bon temps après коли́, що́йно et по́ки.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Après « dès que », « avant que » ou « jusqu’à ce que », le français met souvent un présent ou un subjonctif. L’ukrainien regarde le calendrier : ce qui arrivera est au futur, dans les deux parties de la phrase."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "En français",
+    "En ukrainien"
+   ],
+   "l": [
+    [
+     "Dès que j’arrive, je t’appelle.",
+     "Що́йно приї́ду, подзвоню́ тобі́."
+    ],
+    [
+     "Quand tu auras le temps, écris-moi.",
+     "Коли́ ма́тимеш час, напиши́ мені́."
+    ],
+    [
+     "Attends qu’il arrive.",
+     "Почека́й, по́ки він не при́йде."
+    ],
+    [
+     "Je finirai avant que tu viennes.",
+     "Я закі́нчу, перш ніж ти при́йдеш."
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "L’aspect se choisit comme au passé. Un fait unique : perfectif. Une durée : imperfectif, avec бу́ду ou -му. По́ки ти спа́тимеш, я приготу́ю сніда́нок."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Що́йно приї́ду, подзвоню́.",
+     "Dès que j’arrive, j’appelle."
+    ],
+    [
+     "Коли́ ма́тимеш час?",
+     "Quand auras-tu le temps ?"
+    ],
+    [
+     "Я напишу́, коли́ бу́ду вдо́ма.",
+     "J’écrirai quand je serai à la maison."
+    ],
+    [
+     "Коли́ закі́нчиш, скажи́ мені́.",
+     "Quand tu auras fini, dis-le-moi."
+    ],
+    [
+     "ма́ти час",
+     "avoir le temps"
+    ],
+    [
+     "приготува́ти, я приготу́ю",
+     "préparer (perfectif)"
+    ],
+    [
+     "закі́нчити, я закі́нчу",
+     "finir (perfectif ; закінчи́ти se dit aussi, les deux accents sont admis)"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Що́йно я приїжджа́ю, подзвоню́ mélange deux temps. Le présent après коли́ reste juste pour une habitude : Коли́ я приїжджа́ю до Ки́єва, я дзвоню́ Оле́ні, chaque fois que je viens, je l’appelle."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Demande-toi si c’est déjà arrivé. Pas encore : futur des deux côtés de la virgule."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Ти подзво́ниш, коли́ приї́деш?",
+     "Tu appelleras quand tu arriveras ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так, що́йно ви́йду з по́тяга.",
+     "Oui, dès que je descends du train."
+    ],
+    [
+     "Olena",
+     "f",
+     "До́бре. По́ки ти ї́хатимеш, я приготу́ю вече́рю.",
+     "D’accord. Pendant que tu seras en route, je préparerai le dîner."
+    ],
+    [
+     "Luc",
+     "m",
+     "Не почина́й ї́сти, по́ки я не прийду́!",
+     "Ne commence pas à manger avant que j’arrive !"
+    ],
+    [
+     "Olena",
+     "f",
+     "Не хвилю́йся, я чека́тиму.",
+     "Ne t’inquiète pas, j’attendrai."
+    ],
+    [
+     "Luc",
+     "m",
+     "А коли́ повече́ряємо, пі́демо гуля́ти.",
+     "Et quand nous aurons dîné, nous irons nous promener."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Що́йно приї́ду, подзвоню́",
+    "Коли́ ма́тимеш час?"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Dès que j’arrive, je t’appelle. »",
+   "r": [
+    "Що́йно приї́ду, подзвоню́ тобі́.",
+    "Що́йно приїжджа́ю, подзвоню́ тобі́.",
+    "Що́йно приї́хав, подзвоню́ тобі́.",
+    "Що́йно приї́ду, дзвони́в тобі́."
+   ],
+   "e": "L’arrivée est à venir : futur des deux côtés."
+  },
+  {
+   "t": "saisie",
+   "q": "« Quand il viendra, nous dînerons. » Complète avec прийти́ : Коли́ він ___, ми повече́ряємо.",
+   "rep": [
+    "прийде"
+   ],
+   "e": "Un fait unique et à venir : perfectif futur."
+  },
+  {
+   "t": "saisie",
+   "q": "« Attends qu’elle rentre. » Complète avec поверну́тися : Почека́й, по́ки вона́ не ___.",
+   "rep": [
+    "повернеться"
+   ],
+   "e": "По́ки не + perfectif. L’événement est à venir, donc au futur."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris à un ami « Quand tu auras le temps, écris-moi. » en commençant par Коли́.",
+   "rep": [
+    "Коли ти матимеш час напиши мені",
+    "Коли ти матимеш час пиши мені",
+    "Коли ти будеш мати час напиши мені",
+    "Коли ти будеш мати час пиши мені",
+    "Коли матимеш час напиши мені",
+    "Коли матимеш час пиши мені",
+    "Коли будеш мати час напиши мені",
+    "Коли будеш мати час пиши мені",
+    "Коли у тебе буде час напиши мені",
+    "Коли у тебе буде час пиши мені",
+    "Коли в тебе буде час напиши мені",
+    "Коли в тебе буде час пиши мені"
+   ],
+   "e": "Ма́тимеш est un futur : tu n’as pas encore ce temps libre."
+  },
+  {
+   "t": "choix",
+   "q": "Chaque fois qu’elle vient à Lviv, elle m’appelle. Коли́ вона́ ___ до Льво́ва, вона́ дзво́нить мені́.",
+   "r": [
+    "приїжджа́є",
+    "приї́де",
+    "приї́хала",
+    "приїжджа́ла"
+   ],
+   "e": "Une habitude présente : présent des deux côtés."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Я закі́нчу, перш ніж ти при́йдеш.",
+   "r": [
+    "J’aurai fini avant ton arrivée.",
+    "Je finirai après ton arrivée.",
+    "J’ai fini quand tu es venu.",
+    "Tu arriveras avant que je finisse."
+   ],
+   "e": "Перш ніж : avant que. Ma fin vient en premier."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « J’écrirai quand je serai à la maison. »",
+   "rep": [
+    "Я напишу коли буду вдома",
+    "Я напишу коли вдома буду",
+    "Коли буду вдома я напишу"
+   ],
+   "e": "Бу́ду seul veut dire « je serai »."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au futur avec спа́ти, en un mot ou en deux : По́ки ти ___, я приготу́ю сніда́нок.",
+   "rep": [
+    "спатимеш",
+    "будеш спати"
+   ],
+   "e": "Une durée à venir : imperfectif futur."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Що́йно приї́ду, подзвоню́.",
+   "rep": [
+    "Щойно приїду подзвоню"
+   ],
+   "fr": "dès que j’arrive, j’appelle",
+   "e": "Deux perfectifs au futur."
+  },
+  {
+   "t": "choix",
+   "q": "« Quand tu auras fini, dis-le-moi. » Коли́ ___, скажи́ мені́.",
+   "r": [
+    "закі́нчиш",
+    "закі́нчив",
+    "закі́нчуєш",
+    "закі́нчити"
+   ],
+   "e": "Le futur antérieur français devient un simple perfectif futur."
+  },
+  {
+   "t": "saisie",
+   "q": "« Dès que tu sauras, appelle. » Complète par « dès que » : ___ дізна́єшся, подзвони́.",
+   "rep": [
+    "Щойно",
+    "Як тільки",
+    "Коли тільки",
+    "Тільки-но"
+   ],
+   "e": "Що́йно ou як ті́льки, puis le futur."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "приготую",
+   "fr": "je préparerai",
+   "e": "П, р, и, г : la petite vague est г, р descend."
+  }
+ ],
+ "date": "2026-07-29",
+ "version": 1
+}
