@@ -195,9 +195,10 @@
    "t": "saisie",
    "q": "Complète avec яки́й : Це буди́нок, у ___ я живу́.",
    "rep": [
-    "якому"
+    "якому",
+    "якім"
    ],
-   "e": "У + locatif masculin : у яко́му."
+   "e": "У + locatif masculin : у яко́му. Les dictionnaires donnent aussi у які́м."
   },
   {
    "t": "choix",
@@ -308,5 +309,5 @@
    ]
   }
  ],
- "version": 1
+ "version": 2
 }

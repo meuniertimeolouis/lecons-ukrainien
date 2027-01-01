@@ -105,7 +105,7 @@
   },
   {
    "t": "attention",
-   "x": "Він лю́бить його́ дружи́ну dit qu’il aime la femme d’un autre. Pour la sienne : свою́. Autre piège : свій n’accompagne pas le sujet. « Sa sœur vit ici » : Його́ сестра́ живе́ тут. Seule exception courante, « avoir à soi » : У ме́не є своя́ кімна́та."
+   "x": "Він лю́бить його́ дружи́ну dit qu’il aime la femme d’un autre. Pour la sienne : свою́. Autre piège : свій n’accompagne pas le sujet. « Sa sœur vit ici » : Його́ сестра́ живе́ тут. Exception courante, « avoir à soi » : У ме́не є своя́ кімна́та."
   },
   {
    "t": "culture",
@@ -286,5 +286,5 @@
   }
  ],
  "date": "2026-07-22",
- "version": 1
+ "version": 2
 }

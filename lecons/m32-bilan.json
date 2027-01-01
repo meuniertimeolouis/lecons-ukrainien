@@ -284,12 +284,12 @@
   },
   {
    "t": "choix",
-   "q": "Lis : З понеді́лка магази́н не працюва́тиме. Відкри́ємося насту́пного ти́жня. Que se passe-t-il ?",
+   "q": "Lis : Магази́н не працюва́тиме до кінця́ ти́жня. Відкри́ємося в понеді́лок. Que se passe-t-il ?",
    "r": [
-    "Le magasin ferme lundi et rouvre la semaine suivante.",
-    "Le magasin ouvre lundi prochain.",
-    "Le magasin sera ouvert dès lundi.",
-    "Le magasin ferme pour toujours."
+    "Le magasin est fermé toute la semaine et rouvre lundi.",
+    "Le magasin est ouvert toute la semaine et ferme lundi.",
+    "Le magasin est fermé le lundi et ouvert les autres jours.",
+    "Le magasin ferme pour toujours à la fin de la semaine."
    ],
    "e": "Не працюва́тиме : il sera fermé. Відкри́ємося : un futur perfectif."
   },
@@ -317,5 +317,5 @@
   }
  ],
  "date": "2026-07-31",
- "version": 1
+ "version": 2
 }

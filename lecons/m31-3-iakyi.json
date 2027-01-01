@@ -10,7 +10,7 @@
   },
   {
    "t": "texte",
-   "x": "« Qui » et « que » se disent яки́й. Son genre et son nombre viennent du nom qui précède. Son cas vient de son rôle dans la seconde phrase. Une virgule le précède toujours."
+   "x": "« Qui » et « que » se disent яки́й. Son genre et son nombre viennent du nom qui précède. Son cas vient de son rôle dans la seconde phrase. Une virgule sépare toujours les deux phrases."
   },
   {
    "t": "transfo",
@@ -287,5 +287,5 @@
   }
  ],
  "date": "2026-07-24",
- "version": 1
+ "version": 2
 }

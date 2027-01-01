@@ -49,7 +49,7 @@
   },
   {
    "t": "texte",
-   "x": "Ви́явилося, що veut dire « il s’est avéré que ». La phrase qui suit garde le temps de la découverte : Ви́явилося, що ключі́ лежа́ли на робо́ті."
+   "x": "Ви́явилося, що veut dire « il s’est avéré que ». Mets l’imperfectif passé pour ce qui était déjà vrai : Ви́явилося, що ключі́ лежа́ли на робо́ті. Si c’est encore vrai aujourd’hui, le présent convient : Ви́явилося, що вона́ живе́ бі́ля ме́не."
   },
   {
    "t": "mots",
@@ -311,5 +311,5 @@
    ]
   }
  ],
- "version": 1
+ "version": 2
 }

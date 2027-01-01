@@ -1,4 +1,5 @@
 {
+ "interface": 1,
  "lecons": [
   {
    "id": "001-saluer",
@@ -778,7 +779,7 @@
   },
   {
    "id": "m29-2-rozmova",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m30-1-koly",
@@ -802,31 +803,31 @@
   },
   {
    "id": "m30-6-istoriia",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m30-bilan",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m31-1-svii",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m31-2-sebe",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m31-3-iakyi",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m31-4-z-iakym",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m31-5-chyi",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m31-bilan",
@@ -842,11 +843,11 @@
   },
   {
    "id": "m32-3-plany",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m32-bilan",
-   "version": 1
+   "version": 2
   }
  ]
 }

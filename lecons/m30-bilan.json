@@ -110,8 +110,8 @@
     [
      "Luc",
      "m",
-     "Одно́го ра́зу я чита́в у авто́бусі, і ра́птом хтось засмія́вся.",
-     "Un jour, je lisais dans le bus, et soudain quelqu’un s’est mis à rire."
+     "Одно́го ра́зу я чита́в кни́гу в авто́бусі, і ра́птом хтось засмія́вся.",
+     "Un jour, je lisais un livre dans le bus, et soudain quelqu’un s’est mis à rire."
     ],
     [
      "Olena",
@@ -302,9 +302,11 @@
    "q": "Écris « Il s’est avéré qu’il dormait. »",
    "rep": [
     "Виявилося що він спав",
-    "Виявилось що він спав"
+    "Виявилось що він спав",
+    "Виявилося що він спить",
+    "Виявилось що він спить"
    ],
-   "e": "Ви́явилося, що, puis l’imperfectif : il dormait déjà."
+   "e": "Ви́явилося, що, puis l’imperfectif : il dormait déjà. Le présent спить se dit aussi, vu depuis le moment de la découverte."
   },
   {
    "t": "choix",
@@ -326,5 +328,5 @@
   }
  ],
  "date": "2026-07-21",
- "version": 1
+ "version": 2
 }
