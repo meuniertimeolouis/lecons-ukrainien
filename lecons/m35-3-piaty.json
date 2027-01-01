@@ -1,0 +1,273 @@
+{
+ "id": "m35-3-piaty",
+ "module": "35. Les nombres déclinés",
+ "titre": "De cinq à dix : п’яти́, десяти́, сорока́, ста",
+ "but": "Employer les nombres à partir de 5 après une préposition.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Les nombres en -ть et 7, 8 prennent -и au génitif, au datif et au locatif, avec l’accent à la fin. L’instrumental est en -ма. Le nom prend le même cas, au pluriel."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Le nombre",
+    "Génitif",
+    "Un exemple"
+   ],
+   "l": [
+    [
+     "п’ять",
+     "п’яти́",
+     "бли́зько п’яти́ хвили́н"
+    ],
+    [
+     "шість",
+     "шести́",
+     "до шести́ ро́ків"
+    ],
+    [
+     "сім",
+     "семи́",
+     "пі́сля семи́ днів"
+    ],
+    [
+     "де́сять",
+     "десяти́",
+     "від п’яти́ до десяти́ люде́й"
+    ],
+    [
+     "два́дцять",
+     "двадцяти́",
+     "бли́зько двадцяти́ гри́вень"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "40, 90 et 100 n’ont qu’une autre forme, en -а, pour tous les cas : сорока́, дев’яно́ста, ста."
+  },
+  {
+   "t": "texte",
+   "x": "Avec des personnes, tu liras aussi п’ятьо́х студе́нтів, десятьо́х люде́й. Les deux séries sont justes. De même, бі́льше ста et бі́льше ніж сто se valent."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "від п’яти́ до десяти́ хвили́н",
+     "de cinq à dix minutes"
+    ],
+    [
+     "бли́зько двадцяти́ люде́й",
+     "environ vingt personnes"
+    ],
+    [
+     "ді́ти до шести́ ро́ків",
+     "les enfants de moins de six ans"
+    ],
+    [
+     "бі́льше ста разі́в",
+     "plus de cent fois"
+    ],
+    [
+     "Мені́ ма́йже со́рок ро́ків.",
+     "J’ai presque quarante ans."
+    ],
+    [
+     "ме́нше сорока́ гри́вень",
+     "moins de quarante hryvnias"
+    ],
+    [
+     "Я був там із п’ятьма́ дру́зями.",
+     "J’y étais avec cinq amis."
+    ],
+    [
+     "бли́зько",
+     "environ, près de (+ génitif)"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "L’heure n’utilise pas ces nombres mais les rangs : з дев’я́тої до шо́стої, « de neuf heures à six heures ». Від двох до трьох годи́н parle d’une durée."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Une préposition devant un nombre en -ть ? Remplace ь par и et pousse l’accent à la fin : п’ять, п’яти́."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Скі́льки люде́й бу́де на вечі́рці?",
+     "Combien de personnes y aura-t-il à la soirée ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Бли́зько двадцяти́.",
+     "Environ vingt."
+    ],
+    [
+     "Olena",
+     "f",
+     "Ого́! А скі́льки ти мо́жеш заплати́ти за ї́жу?",
+     "Oh là là ! Et combien peux-tu payer pour la nourriture ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "До ста є́вро.",
+     "Jusqu’à cent euros."
+    ],
+    [
+     "Olena",
+     "f",
+     "До́бре. Магази́н за п’ять хвили́н від нас.",
+     "D’accord. Le magasin est à cinq minutes de chez nous."
+    ],
+    [
+     "Luc",
+     "m",
+     "Чудо́во, пі́демо за де́сять хвили́н. Він працю́є до дев’я́тої.",
+     "Parfait, on y va dans dix minutes. Il est ouvert jusqu’à neuf heures."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "від п’яти́ до десяти́",
+    "бли́зько ста люде́й"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« De cinq à dix minutes »",
+   "r": [
+    "від п’яти́ до десяти́ хвили́н",
+    "від п’ять до де́сять хвили́н",
+    "від п’я́тої до деся́тої хвили́н",
+    "від п’ятьма́ до десятьма́ хвили́н"
+   ],
+   "e": "Від et до demandent le génitif des nombres."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec два́дцять : Там було́ бли́зько ___ люде́й.",
+   "rep": [
+    "двадцяти",
+    "двадцятьох"
+   ],
+   "e": "Бли́зько + génitif : двадцяти́."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec шість : Для діте́й до ___ ро́ків.",
+   "rep": [
+    "шести"
+   ],
+   "e": "Le і devient е, et l’accent passe à la fin : шести́."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec сто : Він чита́в це бі́льше ___ разі́в.",
+   "rep": [
+    "ста"
+   ],
+   "e": "Сто n’a qu’une autre forme : ста."
+  },
+  {
+   "t": "choix",
+   "q": "« Le magasin est ouvert de neuf heures à six heures. » Магази́н працю́є ___.",
+   "r": [
+    "з дев’я́тої до шо́стої",
+    "з дев’яти́ до шести́ годи́ну",
+    "з де́в’ять до шість",
+    "від дев’ятьма́ до шістьма́"
+   ],
+   "e": "L’heure se dit avec les rangs."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec со́рок : Це ко́штує ме́нше ___ гри́вень.",
+   "rep": [
+    "сорока"
+   ],
+   "e": "Une seule autre forme : сорока́."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Ми чека́ли бли́зько десяти́ хвили́н.",
+   "r": [
+    "Nous avons attendu environ dix minutes.",
+    "Nous avons attendu environ vingt minutes.",
+    "Nous attendrons moins de dix minutes.",
+    "Nous étions à dix minutes de là."
+   ],
+   "e": "Бли́зько десяти́ : « environ dix »."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Il habite ici depuis moins de cinq ans. »",
+   "rep": [
+    "Він живе тут менше п’яти років",
+    "Він тут живе менше п’яти років"
+   ],
+   "e": "Ме́нше + génitif : п’яти́ ро́ків."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Там було́ бли́зько ста люде́й.",
+   "rep": [
+    "Там було близько ста людей"
+   ],
+   "fr": "il y avait là-bas environ cent personnes",
+   "e": "Ста : une syllabe, un а net."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec де́сять : Я прийду́ пі́сля ___ днів.",
+   "rep": [
+    "десяти"
+   ],
+   "e": "Пі́сля + génitif : десяти́ днів."
+  },
+  {
+   "t": "choix",
+   "q": "« Je suis parti avec cinq amis. » Я пої́хав із ___.",
+   "r": [
+    "п’ятьма́ дру́зями",
+    "п’ять дру́зів",
+    "п’яти́ дру́зями",
+    "п’ять дру́зями"
+   ],
+   "e": "Instrumental : -ма et -ями. П’ятьома́ existe aussi."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "десяти",
+   "fr": "génitif de де́сять",
+   "e": "Д descend, с reste ouvert, т a trois jambages."
+  }
+ ],
+ "date": "2026-08-17",
+ "version": 1
+}

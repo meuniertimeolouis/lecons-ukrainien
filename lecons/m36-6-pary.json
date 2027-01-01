@@ -1,0 +1,275 @@
+{
+ "id": "m36-6-pary",
+ "module": "36. Les verbes de mouvement à préfixe",
+ "titre": "L’habitude et l’interdiction : вихо́дити, приїжджа́ти",
+ "but": "Former et employer l’imperfectif de chaque verbe à préfixe.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Chaque verbe à préfixe a un partenaire imperfectif. Garde le préfixe et change le moteur : -йти devient -ходити, -їхати devient -їжджати."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "прийти́",
+     "прихо́дити",
+     "à pied"
+    ],
+    [
+     "ви́йти",
+     "вихо́дити",
+     "à pied"
+    ],
+    [
+     "перейти́",
+     "перехо́дити",
+     "à pied"
+    ],
+    [
+     "приї́хати",
+     "приїжджа́ти",
+     "en véhicule"
+    ],
+    [
+     "переї́хати",
+     "переїжджа́ти",
+     "en véhicule"
+    ]
+   ]
+  },
+  {
+   "t": "arbre",
+   "q": "Quel partenaire ?",
+   "l": [
+    [
+     "En ce moment, d’habitude",
+     "Він прихо́дить о шо́стій.",
+     "imperfectif"
+    ],
+    [
+     "Une fois, avec un résultat",
+     "Він прийшо́в о шо́стій.",
+     "perfectif"
+    ],
+    [
+     "Ne fais pas",
+     "Не перехо́дь ву́лицю тут!",
+     "imperfectif"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "О котрі́й ти вихо́диш з до́му?",
+     "À quelle heure sors-tu de chez toi ?"
+    ],
+    [
+     "Вона́ ча́сто приїжджа́є до нас.",
+     "Elle vient souvent chez nous."
+    ],
+    [
+     "Не підхо́дь до соба́ки!",
+     "N’approche pas du chien !"
+    ],
+    [
+     "Ви вихо́дите на насту́пній?",
+     "Vous descendez à la prochaine ?"
+    ],
+    [
+     "Ми переїжджа́ємо за́втра.",
+     "Nous déménageons demain."
+    ],
+    [
+     "Він за́вжди прихо́дить пі́зно.",
+     "Il arrive toujours tard."
+    ],
+    [
+     "О котрі́й прихо́дить по́тяг?",
+     "À quelle heure arrive le train ?"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Ко́жного дня він прийшо́в о шо́стій est une faute : l’habitude demande прихо́див. Et l’interdiction prend l’imperfectif : Не перехо́дь!, pas Не перейди́!"
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "« Chaque jour », « souvent », « en ce moment », « ne… pas » ? Passe à -ходити ou -їжджати."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Оле́но, о котрі́й ти за́вжди вихо́диш з до́му?",
+     "Olena, à quelle heure sors-tu d’habitude de chez toi ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "О во́сьмій. А сього́дні ви́йшла о сьо́мій.",
+     "À huit heures. Mais aujourd’hui, je suis sortie à sept heures."
+    ],
+    [
+     "Luc",
+     "m",
+     "Чому́?",
+     "Pourquoi ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "До нас приїжджа́є ті́тка, тре́ба все купи́ти.",
+     "Ma tante vient chez nous, il faut tout acheter."
+    ],
+    [
+     "Luc",
+     "m",
+     "Вона́ ча́сто приїжджа́є?",
+     "Elle vient souvent ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Ні, вона́ приї́хала впе́рше за два ро́ки!",
+     "Non, c’est la première fois en deux ans qu’elle vient !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Вона́ ча́сто приїжджа́є",
+    "О котрі́й ти вихо́диш?"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Він ча́сто ___ до нас у го́сті.",
+   "r": [
+    "прихо́дить",
+    "прийшо́в",
+    "при́йде",
+    "прийти́"
+   ],
+   "e": "Ча́сто : une habitude, donc l’imperfectif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au présent : О котрі́й ти ___ з до́му? (вихо́дити)",
+   "rep": [
+    "виходиш"
+   ],
+   "e": "Вихо́дити se conjugue comme ходи́ти."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au présent : Вона́ ча́сто ___ до Ки́єва. (приїжджа́ти)",
+   "rep": [
+    "приїжджає"
+   ],
+   "e": "-їжджати a un présent régulier en -ає."
+  },
+  {
+   "t": "choix",
+   "q": "« Ne traverse pas ici ! »",
+   "r": [
+    "Не перехо́дь тут!",
+    "Не перейди́ тут!",
+    "Не перехо́диш тут!",
+    "Не перейшо́в тут!"
+   ],
+   "e": "L’interdiction : не + impératif imperfectif."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris l’infinitif imperfectif de перейти́.",
+   "rep": [
+    "переходити"
+   ],
+   "e": "-йти devient -ходити."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris l’infinitif imperfectif de приї́хати.",
+   "rep": [
+    "приїжджати"
+   ],
+   "e": "-їхати devient -їжджати."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Ми переїжджа́ємо в субо́ту.",
+   "r": [
+    "Nous déménageons samedi.",
+    "Nous avons déménagé samedi.",
+    "Nous arrivons samedi.",
+    "Nous partons en voyage samedi."
+   ],
+   "e": "Le présent pour un projet tout proche."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « N’approche pas de la fenêtre ! »",
+   "rep": [
+    "Не підходь до вікна"
+   ],
+   "e": "Не + підхо́дь, puis до."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "О котрі́й прихо́дить по́тяг?",
+   "rep": [
+    "О котрій приходить потяг"
+   ],
+   "fr": "à quelle heure arrive le train ?",
+   "e": "Un horaire se répète : imperfectif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au passé, Olena parle : Сього́дні я ___ з до́му о сьо́мій. (une seule fois)",
+   "rep": [
+    "вийшла"
+   ],
+   "e": "Une fois, avec un résultat : ви́йшла."
+  },
+  {
+   "t": "choix",
+   "q": "Mes grands-parents venaient chaque été. Бабу́ся й діду́сь ___ щолі́та.",
+   "r": [
+    "приїжджа́ли",
+    "приї́хали",
+    "приї́дуть",
+    "прийшли́"
+   ],
+   "e": "Chaque été : une répétition au passé."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "виходиш",
+   "fr": "tu sors",
+   "e": "В monte, х : deux courbes, ш trois jambages."
+  }
+ ],
+ "date": "2026-08-25",
+ "version": 1
+}

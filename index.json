@@ -848,6 +848,114 @@
   {
    "id": "m32-bilan",
    "version": 2
+  },
+  {
+   "id": "m33-1-novoho",
+   "version": 1
+  },
+  {
+   "id": "m33-2-novomu",
+   "version": 1
+  },
+  {
+   "id": "m33-3-novym",
+   "version": 1
+  },
+  {
+   "id": "m33-4-ostannoho",
+   "version": 1
+  },
+  {
+   "id": "m33-5-moiemu",
+   "version": 1
+  },
+  {
+   "id": "m33-6-ves-pershyi",
+   "version": 1
+  },
+  {
+   "id": "m33-bilan",
+   "version": 1
+  },
+  {
+   "id": "m34-1-rodovyi",
+   "version": 1
+  },
+  {
+   "id": "m34-2-vikon",
+   "version": 1
+  },
+  {
+   "id": "m34-3-bachu-druziv",
+   "version": 1
+  },
+  {
+   "id": "m34-4-u-horakh",
+   "version": 1
+  },
+  {
+   "id": "m34-5-ochyma",
+   "version": 1
+  },
+  {
+   "id": "m34-6-novykh",
+   "version": 1
+  },
+  {
+   "id": "m34-bilan",
+   "version": 1
+  },
+  {
+   "id": "m35-1-dvokh",
+   "version": 1
+  },
+  {
+   "id": "m35-2-dvoma",
+   "version": 1
+  },
+  {
+   "id": "m35-3-piaty",
+   "version": 1
+  },
+  {
+   "id": "m35-4-dvoie",
+   "version": 1
+  },
+  {
+   "id": "m35-bilan",
+   "version": 1
+  },
+  {
+   "id": "m36-1-systema",
+   "version": 1
+  },
+  {
+   "id": "m36-2-zaity",
+   "version": 1
+  },
+  {
+   "id": "m36-3-pereity",
+   "version": 1
+  },
+  {
+   "id": "m36-4-pidiity",
+   "version": 1
+  },
+  {
+   "id": "m36-5-obiity",
+   "version": 1
+  },
+  {
+   "id": "m36-6-pary",
+   "version": 1
+  },
+  {
+   "id": "m36-7-prynesty",
+   "version": 1
+  },
+  {
+   "id": "m36-bilan",
+   "version": 1
   }
  ]
 }

@@ -1,0 +1,284 @@
+{
+ "id": "m36-7-prynesty",
+ "module": "36. Les verbes de mouvement à préfixe",
+ "titre": "Apporter, emporter, déposer : принести́, відвезти́",
+ "but": "Dire qu’on porte une chose ou qu’on conduit quelqu’un quelque part.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Porter a aussi deux moteurs : нести́, dans les mains, et везти́, dans un véhicule. Les préfixes sont les mêmes."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Le trajet",
+    "Dans les mains",
+    "En véhicule"
+   ],
+   "l": [
+    [
+     "apporter ici",
+     "принести́",
+     "привезти́"
+    ],
+    [
+     "porter là-bas",
+     "віднести́",
+     "відвезти́"
+    ],
+    [
+     "sortir",
+     "ви́нести",
+     "ви́везти"
+    ]
+   ]
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "",
+    "принести́",
+    "привезти́"
+   ],
+   "l": [
+    [
+     "je, tu, il : futur",
+     "принесу́, принесе́ш, принесе́",
+     "привезу́, привезе́ш, привезе́"
+    ],
+    [
+     "passé",
+     "прині́с, принесла́, принесли́",
+     "приві́з, привезла́, привезли́"
+    ],
+    [
+     "impératif",
+     "принеси́",
+     "привези́"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Au masculin du passé, е devient і : прині́с, приві́з. Il n’y a pas de -в."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Принеси́ води́, будь ла́ска.",
+     "Apporte de l’eau, s’il te plaît."
+    ],
+    [
+     "Я приві́з тобі́ подару́нок із Фра́нції.",
+     "Je t’ai rapporté un cadeau de France. (un homme)"
+    ],
+    [
+     "Відвези́ мене́ додо́му.",
+     "Ramène-moi à la maison."
+    ],
+    [
+     "Вона́ принесла́ торт.",
+     "Elle a apporté un gâteau."
+    ],
+    [
+     "Тре́ба віднести́ кни́жку в бібліоте́ку.",
+     "Il faut rapporter le livre à la bibliothèque."
+    ],
+    [
+     "Він відві́з сестру́ на вокза́л.",
+     "Il a conduit sa sœur à la gare."
+    ],
+    [
+     "торт",
+     "gâteau"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "« Emmène-moi » n’est pas Принеси́ мене́ : on ne porte pas quelqu’un dans ses bras. Une personne en voiture demande відвезти́. Et le masculin n’est pas прине́с mais прині́с."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Dans tes mains ? нес-. Sur des roues ? вез-. Vers toi ? при-. Loin de toi ? від-."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Лю́ку, ти приї́хав! А що ти приві́з?",
+     "Luc, tu es là ! Et qu’est-ce que tu as rapporté ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Вино́ для твої́х батькі́в і францу́зький сир.",
+     "Du vin pour tes parents et du fromage français."
+    ],
+    [
+     "Olena",
+     "f",
+     "Дя́кую! А Окса́на принесла́ торт.",
+     "Merci ! Et Oksana a apporté un gâteau."
+    ],
+    [
+     "Luc",
+     "m",
+     "Чудо́во! Тобі́ допомогти́?",
+     "Parfait ! Je peux t’aider ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Так, віднеси́, будь ла́ска, ці тарі́лки на ку́хню.",
+     "Oui, emporte ces assiettes à la cuisine, s’il te plaît."
+    ],
+    [
+     "Luc",
+     "m",
+     "А пі́сля вече́рі я відвезу́ Окса́ну додо́му.",
+     "Et après le dîner, je ramènerai Oksana chez elle."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Принеси́ води́",
+    "Відвези́ мене́ додо́му"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Ramène-moi à la maison. » (en voiture)",
+   "r": [
+    "Відвези́ мене́ додо́му.",
+    "Віднеси́ мене́ додо́му.",
+    "Принеси́ мене́ додо́му.",
+    "Відвези́ мені́ додо́му."
+   ],
+   "e": "Une personne, sur des roues : відвезти́ + accusatif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au passé, un homme parle : Я ___ тобі́ ка́ву. (принести́)",
+   "rep": [
+    "приніс"
+   ],
+   "e": "Е devient і : прині́с."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au passé : Вона́ ___ торт. (принести́)",
+   "rep": [
+    "принесла"
+   ],
+   "e": "Au féminin, le е reste : принесла́."
+  },
+  {
+   "t": "choix",
+   "q": "« Je t’ai rapporté un cadeau de France. » (en avion)",
+   "r": [
+    "Я приві́з тобі́ подару́нок із Фра́нції.",
+    "Я відві́з тобі́ подару́нок із Фра́нції.",
+    "Я відні́с тобі́ подару́нок із Фра́нції.",
+    "Я ви́ніс тобі́ подару́нок із Фра́нції."
+   ],
+   "e": "Vers toi, en véhicule : привезти́."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris à un ami « Apporte de l’eau, s’il te plaît. »",
+   "rep": [
+    "Принеси води будь ласка",
+    "Принеси воду будь ласка",
+    "Принеси будь ласка води",
+    "Принеси мені води будь ласка",
+    "Будь ласка принеси води"
+   ],
+   "e": "Принеси́, puis води́ : « un peu d’eau » est au génitif."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Він відві́з сестру́ на вокза́л.",
+   "r": [
+    "Il a conduit sa sœur à la gare.",
+    "Il est allé chercher sa sœur à la gare.",
+    "Sa sœur l’a conduit à la gare.",
+    "Il a vu sa sœur à la gare."
+   ],
+   "e": "Від- : loin d’ici, vers la gare."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au futur : За́втра я ___ фру́кти. (принести́)",
+   "rep": [
+    "принесу"
+   ],
+   "e": "Принести́ se conjugue comme нести́ : принесу́."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Il faut rapporter le livre à la bibliothèque. »",
+   "rep": [
+    "Треба віднести книжку в бібліотеку",
+    "Книжку треба віднести в бібліотеку",
+    "Треба віднести в бібліотеку книжку"
+   ],
+   "e": "Від- : on l’emporte d’ici."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Хто приві́з ці я́блука?",
+   "rep": [
+    "Хто привіз ці яблука"
+   ],
+   "fr": "qui a apporté ces pommes ?",
+   "e": "Un і à la fin : приві́з."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au passé, Olena parle : Я ___ ба́тька в аеропо́рт. (відвезти́)",
+   "rep": [
+    "відвезла"
+   ],
+   "e": "Au féminin : відвезла́."
+  },
+  {
+   "t": "choix",
+   "q": "Tu portes l’assiette à la cuisine, dans tes mains.",
+   "r": [
+    "віднести́",
+    "відвезти́",
+    "привезти́",
+    "пої́хати"
+   ],
+   "e": "Dans les mains, loin d’ici."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "принесла",
+   "fr": "elle a apporté",
+   "e": "П a deux jambages, р descend, л commence par un crochet."
+  }
+ ],
+ "date": "2026-08-26",
+ "version": 1
+}

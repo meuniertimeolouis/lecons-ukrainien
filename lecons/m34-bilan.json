@@ -1,0 +1,350 @@
+{
+ "id": "m34-bilan",
+ "module": "34. Le pluriel à tous les cas",
+ "titre": "Bilan du module",
+ "but": "Mettre un groupe au pluriel à n’importe quel cas.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La fiche"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Le cas",
+    "нові́ дру́зі",
+    "вели́кі міста́",
+    "La fin"
+   ],
+   "l": [
+    [
+     "génitif",
+     "нови́х дру́зів",
+     "вели́ких міст",
+     "-ів, rien, -ей"
+    ],
+    [
+     "datif",
+     "нови́м дру́зям",
+     "вели́ким міста́м",
+     "-ам, -ям"
+    ],
+    [
+     "accusatif",
+     "нови́х дру́зів",
+     "вели́кі міста́",
+     "gens : génitif ; choses : nominatif"
+    ],
+    [
+     "instrumental",
+     "нови́ми дру́зями",
+     "вели́кими міста́ми",
+     "-ами, -ями"
+    ],
+    [
+     "locatif",
+     "на нови́х дру́зях",
+     "у вели́ких міста́х",
+     "-ах, -ях"
+    ]
+   ]
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Le mot",
+    "Génitif",
+    "Instrumental"
+   ],
+   "l": [
+    [
+     "лю́ди",
+     "люде́й",
+     "людьми́"
+    ],
+    [
+     "ді́ти",
+     "діте́й",
+     "ді́тьми"
+    ],
+    [
+     "гро́ші",
+     "гро́шей",
+     "гроши́ма"
+    ],
+    [
+     "о́чі",
+     "оче́й",
+     "очи́ма"
+    ],
+    [
+     "две́рі",
+     "двере́й",
+     "двери́ма"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "З Нови́м ро́ком усі́х!",
+     "Bonne année à tous !"
+    ],
+    [
+     "бага́то до́брих нови́н",
+     "beaucoup de bonnes nouvelles"
+    ],
+    [
+     "від усіє́ї на́шої сім’ї́",
+     "de la part de toute notre famille"
+    ],
+    [
+     "для діте́й і батькі́в",
+     "pour les enfants et les parents"
+    ],
+    [
+     "у мої́х ро́дичів",
+     "chez des gens de ma famille"
+    ],
+    [
+     "без дороги́х подару́нків",
+     "sans cadeaux chers"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Лю́ку, як у вас святку́ють Різдво́?",
+     "Luc, comment fête-t-on Noël chez vous ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "З ро́дичами. Ми збира́ємося в мої́х батькі́в.",
+     "En famille. Nous nous réunissons chez mes parents."
+    ],
+    [
+     "Olena",
+     "f",
+     "Бага́то госте́й?",
+     "Il y a beaucoup d’invités ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "П’ятна́дцять люде́й і шість діте́й!",
+     "Quinze personnes et six enfants !"
+    ],
+    [
+     "Olena",
+     "f",
+     "А в нас співа́ють коля́дки на ву́лицях.",
+     "Chez nous, on chante des koliadky dans les rues."
+    ],
+    [
+     "Luc",
+     "m",
+     "Із ді́тьми?",
+     "Avec les enfants ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Так! Лю́ди даю́ть ді́тям цуке́рки та гро́ші.",
+     "Oui ! Les gens donnent des bonbons et de l’argent aux enfants."
+    ],
+    [
+     "Luc",
+     "m",
+     "Я хо́чу поба́чити це свої́ми очи́ма!",
+     "Je veux voir ça de mes propres yeux !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "З Нови́м ро́ком усі́х!",
+    "бага́то до́брих нови́н",
+    "свої́ми очи́ма"
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À voix haute"
+  },
+  {
+   "t": "texte",
+   "x": "L’appli ne t’entend pas : fais cette partie seul à voix haute, puis avec ton amie."
+  },
+  {
+   "t": "texte",
+   "x": "Raconte une fête de famille pendant une minute : combien de personnes, qui tu invites, à qui tu offres quelque chose, avec qui tu parles."
+  },
+  {
+   "t": "texte",
+   "x": "Décris une ville que tu aimes, au pluriel : ses rues, ses musées, ses cafés, et où tu t’y es promené."
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Beaucoup de fenêtres »",
+   "r": [
+    "бага́то ві́кон",
+    "бага́то вікні́в",
+    "бага́то ві́кна",
+    "бага́то ві́кнами"
+   ],
+   "e": "Un о se glisse près du к."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec ро́дич : Ми живемо́ в мої́х ___.",
+   "rep": [
+    "родичів"
+   ],
+   "e": "« Chez » : у + génitif pluriel."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec мій нови́й : Познайо́мся з ___ дру́зями. (deux mots)",
+   "rep": [
+    "моїми новими"
+   ],
+   "e": "Instrumental pluriel : мої́ми нови́ми."
+  },
+  {
+   "t": "choix",
+   "q": "« J’ai vu tes sœurs. »",
+   "r": [
+    "Я ба́чив твої́х сесте́р.",
+    "Я ба́чив твої́ се́стри.",
+    "Я ба́чив твої́м се́страм.",
+    "Я ба́чив твої́ми се́страми."
+   ],
+   "e": "Des personnes : accusatif égal au génitif."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Les gens donnent des bonbons aux enfants. »",
+   "rep": [
+    "Люди дають дітям цукерки",
+    "Люди дають цукерки дітям"
+   ],
+   "e": "À qui ? Ді́тям."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Ми ходи́ли по магази́нах із дру́зями.",
+   "r": [
+    "Nous avons fait les magasins avec des amis.",
+    "Nous sommes allés chez des amis.",
+    "Nos amis travaillent dans des magasins.",
+    "Nous avons fait les magasins sans nos amis."
+   ],
+   "e": "По + -ах, з + -ями."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « beaucoup de traditions ukrainiennes ».",
+   "rep": [
+    "багато українських традицій"
+   ],
+   "e": "Génitif pluriel : -их et -ій."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "У цих міста́х бага́то музе́їв.",
+   "rep": [
+    "У цих містах багато музеїв"
+   ],
+   "fr": "dans ces villes, il y a beaucoup de musées",
+   "e": "Locatif en -ах, puis génitif en -їв."
+  },
+  {
+   "t": "choix",
+   "q": "« Avec ces gens »",
+   "r": [
+    "з ци́ми людьми́",
+    "з ци́ми людя́ми",
+    "з цим людьми́",
+    "з цих люде́й"
+   ],
+   "e": "Deux formes à retenir ensemble : ци́ми людьми́."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec студе́нт, au pluriel : ___ подо́бається нови́й виклада́ч.",
+   "rep": [
+    "студентам"
+   ],
+   "e": "Подо́батися + datif : -ам."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec запита́ння : У вас є ще кі́лька ___?",
+   "rep": [
+    "запитань"
+   ],
+   "e": "Кі́лька + génitif pluriel."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec весь, au pluriel : Дя́кую ___!",
+   "rep": [
+    "всім",
+    "усім"
+   ],
+   "e": "Дя́кувати + datif."
+  },
+  {
+   "t": "choix",
+   "q": "« Dans les rues de Lviv »",
+   "r": [
+    "на ву́лицях Льво́ва",
+    "на ву́лицям Льво́ва",
+    "на ву́лиць Льво́ва",
+    "на ву́лицями Льво́ва"
+   ],
+   "e": "Où ? -ях."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « J’ai invité tous mes amis et voisins. »",
+   "rep": [
+    "Я запросив усіх друзів і сусідів",
+    "Я запросив усіх сусідів і друзів"
+   ],
+   "e": "Tous sont des personnes : -ів."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec шко́ла : У цьо́му райо́ні п’ять ___.",
+   "rep": [
+    "шкіл"
+   ],
+   "e": "О devient і quand la syllabe se ferme."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "родичами",
+   "fr": "instrumental pluriel de ро́дич",
+   "e": "Р et д descendent, ч ressemble à un 4 ouvert."
+  }
+ ],
+ "date": "2026-08-14",
+ "version": 1
+}

@@ -1,0 +1,266 @@
+{
+ "id": "m33-2-novomu",
+ "module": "33. L’adjectif à tous les cas",
+ "titre": "À qui, où : ново́му, нові́й",
+ "but": "Employer l’adjectif au datif et au locatif.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Le datif (à qui) et le locatif (où) partagent leurs formes. Masculin et neutre : -ому. Féminin : -ій."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Le cas",
+    "Masculin, neutre",
+    "Féminin"
+   ],
+   "l": [
+    [
+     "datif : à qui ?",
+     "ново́**му** сусі́дові",
+     "нов**і́й** сусі́дці"
+    ],
+    [
+     "locatif : où ?",
+     "у ново́**му** буди́нку",
+     "у нов**і́й** кварти́рі"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Dans les livres, tu liras aussi у нові́м буди́нку. C’est la même chose, avec une fin plus courte."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Ми живемо́ в суча́сному буди́нку.",
+     "Nous habitons dans un immeuble moderne."
+    ],
+    [
+     "у ти́хому райо́ні",
+     "dans un quartier calme"
+    ],
+    [
+     "на дру́гому по́версі",
+     "au premier étage"
+    ],
+    [
+     "у рі́дному мі́сті",
+     "dans sa ville natale"
+    ],
+    [
+     "Я пишу́ старо́му дру́гові.",
+     "J’écris à un vieil ami."
+    ],
+    [
+     "Вона́ допомага́є хво́рій сусі́дці.",
+     "Elle aide une voisine malade."
+    ],
+    [
+     "по́верх",
+     "étage"
+    ],
+    [
+     "суча́сний",
+     "moderne"
+    ],
+    [
+     "рі́дний",
+     "natal, à soi, proche"
+    ]
+   ]
+  },
+  {
+   "t": "culture",
+   "titre": "Le rez-de-chaussée",
+   "x": "En Ukraine, пе́рший по́верх est le rez-de-chaussée. Le premier étage français est donc дру́гий по́верх. Retire un étage quand tu traduis en français."
+  },
+  {
+   "t": "attention",
+   "x": "Нови́й et нові́й ne diffèrent que d’une lettre. У вели́кий кімна́ті est une faute : au locatif féminin, c’est у вели́кій кімна́ті."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Nom masculin ou neutre ? Finis par -ому. Nom féminin ? Finis par -ій, comme у мої́й."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Ну що, як тобі́ в нові́й кварти́рі?",
+     "Alors, comment te sens-tu dans ton nouvel appartement ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Чудо́во! Вона́ в старо́му буди́нку, на тре́тьому по́версі.",
+     "Très bien ! Il est dans un vieil immeuble, au deuxième étage."
+    ],
+    [
+     "Olena",
+     "f",
+     "А ліфт є?",
+     "Et il y a un ascenseur ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Нема́є. Тому́ я допомага́ю старі́й сусі́дці.",
+     "Non. Alors j’aide une voisine âgée."
+    ],
+    [
+     "Olena",
+     "f",
+     "Молоде́ць! А в яко́му це райо́ні?",
+     "C’est bien ! Et c’est dans quel quartier ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "У ти́хому, бі́ля мо́ря.",
+     "Dans un quartier calme, près de la mer."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "у суча́сному буди́нку",
+    "на дру́гому по́версі"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Dans une grande pièce »",
+   "r": [
+    "у вели́кій кімна́ті",
+    "у вели́кий кімна́ті",
+    "у вели́кої кімна́ті",
+    "у вели́ка кімна́та"
+   ],
+   "e": "Locatif féminin : -ій avec і."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec нови́й : Ми живемо́ в ___ буди́нку.",
+   "rep": [
+    "новому",
+    "новім"
+   ],
+   "e": "Locatif masculin : -ому."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec нови́й : Я пишу́ ___ сусі́дці.",
+   "rep": [
+    "новій"
+   ],
+   "e": "Datif féminin : нові́й сусі́дці."
+  },
+  {
+   "t": "choix",
+   "q": "« J’écris à un vieil ami. » Я пишу́ ___ дру́гові.",
+   "r": [
+    "старо́му",
+    "стари́й",
+    "старо́го",
+    "стари́м"
+   ],
+   "e": "À qui ? Datif masculin : -ому."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Він живе́ на пе́ршому по́версі.",
+   "r": [
+    "Il habite au rez-de-chaussée.",
+    "Il habite au premier étage.",
+    "Il habite au dernier étage.",
+    "Il habite au deuxième étage."
+   ],
+   "e": "Пе́рший по́верх est au niveau de la rue."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « dans un quartier calme ».",
+   "rep": [
+    "у тихому районі",
+    "в тихому районі",
+    "у спокійному районі",
+    "в спокійному районі"
+   ],
+   "e": "Райо́н est masculin : у ти́хому райо́ні."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Elle aide une voisine malade. »",
+   "rep": [
+    "Вона допомагає хворій сусідці"
+   ],
+   "e": "Допомага́ти + datif : хво́рій сусі́дці."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Ми живемо́ в ново́му райо́ні.",
+   "rep": [
+    "Ми живемо в новому районі"
+   ],
+   "fr": "nous habitons dans un nouveau quartier",
+   "e": "Le о de -ому se dit nettement."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec рі́дний : Він живе́ у ___ мі́сті.",
+   "rep": [
+    "рідному",
+    "ріднім"
+   ],
+   "e": "Мі́сто est neutre : -ому, comme le masculin."
+  },
+  {
+   "t": "choix",
+   "q": "« Au premier étage » (en comptant à la française)",
+   "r": [
+    "на дру́гому по́версі",
+    "на пе́ршому по́версі",
+    "на дру́гий по́версі",
+    "на дру́гого по́версі"
+   ],
+   "e": "On compte le rez-de-chaussée, et le locatif est en -ому."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec га́рний : У цій ___ су́кні ти як зі́рка!",
+   "rep": [
+    "гарній"
+   ],
+   "e": "Су́кня est féminin, au locatif : га́рній."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "новому",
+   "fr": "datif et locatif de нови́й",
+   "e": "Trois voyelles rondes ou ouvertes ; м commence par un crochet."
+  }
+ ],
+ "date": "2026-08-02",
+ "version": 1
+}

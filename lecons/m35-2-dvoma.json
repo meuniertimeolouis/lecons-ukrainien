@@ -1,0 +1,264 @@
+{
+ "id": "m35-2-dvoma",
+ "module": "35. Les nombres déclinés",
+ "titre": "Avec trois amis : двома́, трьома́, чотирма́",
+ "but": "Employer 2, 3 et 4 à l’instrumental et au datif.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "À l’instrumental, le nombre finit en -ма, accent sur la dernière syllabe. Au datif, il finit en -ом. Le nom suit au pluriel."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Le nombre",
+    "Avec : instrumental",
+    "À qui : datif"
+   ],
+   "l": [
+    [
+     "2",
+     "з двома́ дру́зями",
+     "двом дру́зям"
+    ],
+    [
+     "3",
+     "з трьома́ дру́зями",
+     "трьом дру́зям"
+    ],
+    [
+     "4",
+     "з чотирма́ дру́зями",
+     "чотирьо́м дру́зям"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Чотирма́ perd le ь : c’est la seule irrégularité."
+  },
+  {
+   "t": "texte",
+   "x": "Parler deux langues se dit avec l’instrumental, comme украї́нською : гово́рить двома́ мо́вами."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Я ї́хав із двома́ дру́зями.",
+     "J’ai voyagé avec deux amis."
+    ],
+    [
+     "між двома́ міста́ми",
+     "entre deux villes"
+    ],
+    [
+     "Вона́ гово́рить чотирма́ мо́вами.",
+     "Elle parle quatre langues."
+    ],
+    [
+     "пе́ред трьома́ і́спитами",
+     "avant trois examens"
+    ],
+    [
+     "кімна́та з двома́ ві́кнами",
+     "une pièce avec deux fenêtres"
+    ],
+    [
+     "Я допомі́г двом студе́нтам.",
+     "J’ai aidé deux étudiants."
+    ],
+    [
+     "двома́ рука́ми",
+     "à deux mains"
+    ],
+    [
+     "Він написа́в трьом лю́дям.",
+     "Il a écrit à trois personnes."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "З два дру́зі et з двох дру́зями mélangent deux cas. Le nombre et le nom prennent ensemble l’instrumental : з двома́ дру́зями. Et on dit чотирма́, pas чотирьма́."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "-ма répond à -ами : двома́ рука́ми. -ом répond à -ам : двом студе́нтам."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Лю́ку, з ким ти ї́деш до Ки́єва?",
+     "Luc, avec qui vas-tu à Kyiv ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "З двома́ дру́зями. А ти?",
+     "Avec deux amis. Et toi ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Я з трьома́ по́другами, але́ пізні́ше.",
+     "Moi, avec trois amies, mais plus tard."
+    ],
+    [
+     "Luc",
+     "m",
+     "Ми забронюва́ли кварти́ру з чотирма́ лі́жками.",
+     "Nous avons réservé un appartement avec quatre lits."
+    ],
+    [
+     "Olena",
+     "f",
+     "Твої́ дру́зі гово́рять украї́нською?",
+     "Tes amis parlent ukrainien ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Оди́н гово́рить двома́ мо́вами, а дру́гий трьома́!",
+     "L’un parle deux langues, et l’autre trois !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "з двома́ дру́зями",
+    "двома́ мо́вами",
+    "з чотирма́ ві́кнами"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Avec deux amis »",
+   "r": [
+    "з двома́ дру́зями",
+    "з два дру́зі",
+    "з двох дру́зями",
+    "з двом дру́зями"
+   ],
+   "e": "З + instrumental, pour le nombre et pour le nom."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec три : Я живу́ з ___ сусі́дами.",
+   "rep": [
+    "трьома"
+   ],
+   "e": "-ма répond à -ами."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec дві : Вона́ гово́рить ___ мо́вами.",
+   "rep": [
+    "двома"
+   ],
+   "e": "Parler une langue : instrumental."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec чоти́ри : Це кімна́та з ___ ві́кнами.",
+   "rep": [
+    "чотирма"
+   ],
+   "e": "Le ь disparaît : чотирма́."
+  },
+  {
+   "t": "choix",
+   "q": "« Il a écrit à trois amis. » Він написа́в ___.",
+   "r": [
+    "трьом дру́зям",
+    "трьох дру́зям",
+    "трьома́ дру́зям",
+    "три дру́зям"
+   ],
+   "e": "À qui ? Datif : -ом et -ям."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « entre deux villes ».",
+   "rep": [
+    "між двома містами",
+    "поміж двома містами"
+   ],
+   "e": "Між + instrumental : двома́ міста́ми."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Він допомі́г двом студе́нтам.",
+   "r": [
+    "Il a aidé deux étudiants.",
+    "Deux étudiants l’ont aidé.",
+    "Il a étudié avec deux étudiants.",
+    "Il a aidé douze étudiants."
+   ],
+   "e": "Допомогти́ + datif : двом студе́нтам."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « J’ai voyagé avec deux amis. »",
+   "rep": [
+    "Я їхав із двома друзями",
+    "Із двома друзями їхав я"
+   ],
+   "e": "Із + instrumental : двома́ дру́зями."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Вона́ гово́рить трьома́ мо́вами.",
+   "rep": [
+    "Вона говорить трьома мовами"
+   ],
+   "fr": "elle parle trois langues",
+   "e": "Accent sur la dernière syllabe de трьома́."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec два : Тре́ба трима́ти це ___ рука́ми.",
+   "rep": [
+    "двома"
+   ],
+   "e": "L’outil, sans préposition : двома́ рука́ми."
+  },
+  {
+   "t": "choix",
+   "q": "« Avant quatre examens »",
+   "r": [
+    "пе́ред чотирма́ і́спитами",
+    "пе́ред чотирьо́х і́спитами",
+    "пе́ред чоти́ри і́спити",
+    "пе́ред чотирьо́м і́спитам"
+   ],
+   "e": "Пе́ред + instrumental."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "двома",
+   "fr": "instrumental de два et дві",
+   "e": "Д descend, в monte, м commence par un crochet."
+  }
+ ],
+ "date": "2026-08-16",
+ "version": 1
+}

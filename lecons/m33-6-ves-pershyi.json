@@ -1,0 +1,311 @@
+{
+ "id": "m33-6-ves-pershyi",
+ "module": "33. L’adjectif à tous les cas",
+ "titre": "Tout et premier : весь, пе́рший",
+ "but": "Décliner весь et les rangs, seuls ou composés.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Весь veut dire « tout, entier ». Il se décline comme цей, avec un с à la place du ц. Уве́сь et весь sont le même mot, у- évite un choc de consonnes."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Le cas",
+    "Masculin, neutre",
+    "Féminin"
+   ],
+   "l": [
+    [
+     "nominatif",
+     "весь день, все мі́сто",
+     "вся ніч"
+    ],
+    [
+     "accusatif",
+     "весь день, все мі́сто",
+     "всю ніч"
+    ],
+    [
+     "génitif",
+     "усього́ дня",
+     "усіє́ї но́чі"
+    ],
+    [
+     "datif",
+     "усьому́ мі́сту",
+     "усі́й сім’ї́"
+    ],
+    [
+     "instrumental",
+     "з усі́м мі́стом",
+     "з усіє́ю сім’є́ю"
+    ],
+    [
+     "locatif",
+     "в усьо́му мі́сті",
+     "в усі́й Украї́ні"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Les rangs suivent нови́й, sauf тре́тій, qui est mou. Dans un nombre composé, seul le dernier mot change : у два́дцять пе́ршому столі́тті."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Я чека́в на тебе́ весь день.",
+     "Je t’ai attendue toute la journée. (un homme parle)"
+    ],
+    [
+     "Вона́ не спа́ла всю ніч.",
+     "Elle n’a pas dormi de la nuit."
+    ],
+    [
+     "в усьо́му сві́ті",
+     "dans le monde entier"
+    ],
+    [
+     "з усіє́ю сім’є́ю",
+     "avec toute la famille"
+    ],
+    [
+     "Усього́ найкра́щого!",
+     "Bonne continuation !"
+    ],
+    [
+     "з пе́ршого ра́зу",
+     "du premier coup"
+    ],
+    [
+     "у два́дцять пе́ршому столі́тті",
+     "au vingt et unième siècle"
+    ],
+    [
+     "столі́ття",
+     "siècle"
+    ],
+    [
+     "світ",
+     "monde"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "« Toute la nuit » se dit sans préposition, à l’accusatif : всю ніч, pas вся ніч. Et ne décline pas chaque nombre : у два́дцять пе́ршому, jamais двадця́тому пе́ршому."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Pour весь, pense à цей et change le début : цього́, усього́ ; ціє́ї, усіє́ї ; цій, усі́й."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Ти вчо́ра не відповіда́ла весь ве́чір!",
+     "Tu n’as pas répondu de toute la soirée hier !"
+    ],
+    [
+     "Olena",
+     "f",
+     "Ви́бач! Я була́ з усіє́ю сім’є́ю в теа́трі.",
+     "Désolée ! J’étais au théâtre avec toute la famille."
+    ],
+    [
+     "Luc",
+     "m",
+     "І як? Сподо́балося?",
+     "Et alors ? Ça t’a plu ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Ду́же! Це істо́рія про ді́вчину з дев’ятна́дцятого столі́ття.",
+     "Beaucoup ! C’est l’histoire d’une jeune fille du dix-neuvième siècle."
+    ],
+    [
+     "Luc",
+     "m",
+     "А я всю ніч чита́в. Склав і́спит із пе́ршого ра́зу!",
+     "Et moi, j’ai lu toute la nuit. J’ai eu mon examen du premier coup !"
+    ],
+    [
+     "Olena",
+     "f",
+     "Віта́ю! Розкажи́ всій гру́пі!",
+     "Félicitations ! Raconte ça à tout le groupe !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "з усіє́ю сім’є́ю",
+    "в усьо́му сві́ті",
+    "з пе́ршого ра́зу"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Elle n’a pas dormi de la nuit. » Вона́ не спа́ла ___ ніч.",
+   "r": [
+    "всю",
+    "вся",
+    "всій",
+    "все"
+   ],
+   "e": "Une durée à l’accusatif féminin : всю ніч."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec весь : Він працюва́в ___ день.",
+   "rep": [
+    "весь",
+    "увесь",
+    "ввесь",
+    "цілий"
+   ],
+   "e": "День est une chose au masculin : accusatif égal au nominatif."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « dans le monde entier ».",
+   "rep": [
+    "в усьому світі",
+    "у всьому світі",
+    "у цілому світі",
+    "в цілому світі",
+    "по всьому світу"
+   ],
+   "e": "Locatif : в усьо́му сві́ті."
+  },
+  {
+   "t": "choix",
+   "q": "« Du premier coup »",
+   "r": [
+    "з пе́ршого ра́зу",
+    "з пе́рший раз",
+    "з пе́ршим ра́зом",
+    "на пе́ршому ра́зі"
+   ],
+   "e": "Une formule au génitif : з пе́ршого ра́зу."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec весь : Ми ї́демо з ___ сім’є́ю.",
+   "rep": [
+    "усією",
+    "всією"
+   ],
+   "e": "Instrumental féminin, sur le modèle de ціє́ю."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Ми живемо́ у два́дцять пе́ршому столі́тті.",
+   "r": [
+    "Nous vivons au vingt et unième siècle.",
+    "Nous vivons au vingtième siècle.",
+    "Nous habitons au numéro vingt et un.",
+    "Nous vivons ici depuis vingt ans."
+   ],
+   "e": "Два́дцять ne bouge pas, пе́ршому est au locatif."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « J’ai réussi l’examen du premier coup. »",
+   "rep": [
+    "Я склав іспит з першого разу",
+    "Я з першого разу склав іспит"
+   ],
+   "e": "З + génitif : пе́ршого ра́зу."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Усього́ найкра́щого!",
+   "rep": [
+    "Усього найкращого"
+   ],
+   "fr": "bonne continuation",
+   "e": "Un génitif figé : on souhaite « de tout le meilleur »."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec дру́гий : Вони́ живу́ть на ___ по́версі.",
+   "rep": [
+    "другому",
+    "другім"
+   ],
+   "e": "Le rang suit нови́й : locatif en -ому."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec тре́тій : Ми чека́ли до ___ годи́ни.",
+   "rep": [
+    "третьої"
+   ],
+   "e": "Тре́тій est mou : тре́тьої."
+  },
+  {
+   "t": "choix",
+   "q": "« au vingt et unième siècle »",
+   "r": [
+    "у два́дцять пе́ршому столі́тті",
+    "у двадця́тому пе́ршому столі́тті",
+    "у два́дцять пе́рший столі́тті",
+    "у два́дцять одно́му столі́тті"
+   ],
+   "e": "Seul le dernier mot est un rang, et lui seul se décline."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec весь : Розкажи́ ___ гру́пі!",
+   "rep": [
+    "всій",
+    "усій"
+   ],
+   "e": "Datif féminin, comme цій."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "всією",
+   "fr": "instrumental de вся",
+   "e": "В monte, с reste ouvert, ю relie un trait à un rond."
+  }
+ ],
+ "date": "2026-08-06",
+ "videos": [
+  {
+   "id": "RUceAER2t5Y",
+   "titre": "Ukrainian B1 Listening Practice | Podcast Episode 7 — Natalia's buzzing home",
+   "chaine": "InnerUkr: Learn Ukrainian",
+   "duree": "5:57",
+   "langue": "ukrainien",
+   "regarder": "Une journée de Natalia dans sa maison. Tout le module y passe : із те́плого лі́жка, пухна́стим рушнико́м, зати́шним кварти́рам, з ціка́вою кни́жкою. Écoute une fois sans sous-titres, puis une fois avec.",
+   "compte_rendu": [
+    "Que lave-t-elle toujours à la main, et quelle machine s’occupe du reste ?",
+    "À quoi servent la pièce sous le toit et celle sous la terre ?",
+    "Que fait Natalia le soir pour se reposer ?"
+   ]
+  }
+ ],
+ "version": 1
+}

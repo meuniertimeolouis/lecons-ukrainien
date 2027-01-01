@@ -1,0 +1,335 @@
+{
+ "id": "m35-bilan",
+ "module": "35. Les nombres déclinés",
+ "titre": "Bilan du module",
+ "but": "Employer un nombre après n’importe quelle préposition.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La fiche"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Le nombre",
+    "Génitif, locatif",
+    "Datif",
+    "Instrumental"
+   ],
+   "l": [
+    [
+     "два, дві",
+     "двох",
+     "двом",
+     "двома́"
+    ],
+    [
+     "три",
+     "трьох",
+     "трьом",
+     "трьома́"
+    ],
+    [
+     "чоти́ри",
+     "чотирьо́х",
+     "чотирьо́м",
+     "чотирма́"
+    ],
+    [
+     "п’ять",
+     "п’яти́",
+     "п’яти́",
+     "п’ятьма́"
+    ],
+    [
+     "со́рок, сто",
+     "сорока́, ста",
+     "сорока́, ста",
+     "сорока́, ста"
+    ]
+   ]
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Ce que tu comptes",
+    "Le mot"
+   ],
+   "l": [
+    [
+     "des enfants",
+     "дво́є діте́й"
+    ],
+    [
+     "nous, vous, eux",
+     "нас тро́є"
+    ],
+    [
+     "tous les deux",
+     "обо́є, оби́два, оби́дві"
+    ],
+    [
+     "l’heure",
+     "о дев’я́тій, до шо́стої"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "за два дні до і́спиту",
+     "deux jours avant l’examen"
+    ],
+    [
+     "про́тягом п’яти́ ро́ків",
+     "pendant cinq ans"
+    ],
+    [
+     "одни́м сло́вом",
+     "en un mot"
+    ],
+    [
+     "у чотирьо́х сті́нах",
+     "entre quatre murs"
+    ],
+    [
+     "з обо́х бокі́в",
+     "des deux côtés"
+    ],
+    [
+     "від двох до чотирьо́х ро́ків",
+     "de deux à quatre ans"
+    ],
+    [
+     "бік",
+     "côté"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Оле́но, розкажи́ про свою́ сім’ю́ у двох слова́х.",
+     "Olena, parle-moi de ta famille en deux mots."
+    ],
+    [
+     "Olena",
+     "f",
+     "Нас п’я́теро: батьки́ й тро́є діте́й.",
+     "Nous sommes cinq : mes parents et trois enfants."
+    ],
+    [
+     "Luc",
+     "m",
+     "Ти ста́рша?",
+     "Tu es l’aînée ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Ні, мій брат ста́рший. Між на́ми двома́ п’ять ро́ків.",
+     "Non, mon frère est plus âgé. Il y a cinq ans entre nous deux."
+    ],
+    [
+     "Luc",
+     "m",
+     "А скі́льки мов зна́ють твої́ батьки́?",
+     "Et combien de langues connaissent tes parents ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Ма́ма гово́рить трьома́ мо́вами, а та́то двома́.",
+     "Maman parle trois langues, et papa deux."
+    ],
+    [
+     "Luc",
+     "m",
+     "А я вчу украї́нську ме́нше двох ро́ків.",
+     "Et moi, j’apprends l’ukrainien depuis moins de deux ans."
+    ],
+    [
+     "Olena",
+     "f",
+     "І вже розумі́єш усі́х чотирьо́х!",
+     "Et tu les comprends déjà tous les quatre !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "у двох слова́х",
+    "трьома́ мо́вами",
+    "бли́зько п’яти́ ро́ків"
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À voix haute"
+  },
+  {
+   "t": "texte",
+   "x": "L’appli ne t’entend pas : fais cette partie seul à voix haute, puis avec ton amie."
+  },
+  {
+   "t": "texte",
+   "x": "Présente ta famille avec des nombres pendant une minute : combien vous êtes, combien de frères et de sœurs, combien de langues parle chacun."
+  },
+  {
+   "t": "texte",
+   "x": "Raconte un voyage en donnant au moins quatre nombres : avec combien d’amis, dans combien de villes, pendant combien de jours, pour environ combien d’euros."
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Він жив у ___ краї́нах.",
+   "r": [
+    "трьох",
+    "три",
+    "трьома́",
+    "трьом"
+   ],
+   "e": "Locatif : трьох краї́нах."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec два : Ми гуля́ли з ___ соба́ками.",
+   "rep": [
+    "двома"
+   ],
+   "e": "З + instrumental."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec п’ять : Я вчу украї́нську бі́льше ___ місяці́в.",
+   "rep": [
+    "п’яти",
+    "п’ятьох"
+   ],
+   "e": "Бі́льше + génitif : п’яти́."
+  },
+  {
+   "t": "choix",
+   "q": "« Nous sommes quatre. »",
+   "r": [
+    "Нас че́тверо.",
+    "Ми є чоти́ри.",
+    "Нас є чотирьо́х.",
+    "Ми чотирьо́х."
+   ],
+   "e": "Нас + че́тверо."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « J’ai aidé trois étudiants. »",
+   "rep": [
+    "Я допоміг трьом студентам"
+   ],
+   "e": "Допомогти́ + datif : трьом студе́нтам."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Вона́ при́йде з двома́ ді́тьми.",
+   "r": [
+    "Elle viendra avec deux enfants.",
+    "Elle viendra avec douze enfants.",
+    "Deux enfants viendront avec eux.",
+    "Elle viendra chercher deux enfants."
+   ],
+   "e": "З + instrumental : двома́ ді́тьми."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « environ dix minutes », avec бли́зько.",
+   "rep": [
+    "близько десяти хвилин"
+   ],
+   "e": "Бли́зько + génitif : десяти́ хвили́н."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Ми чека́ємо двох дру́зів.",
+   "rep": [
+    "Ми чекаємо двох друзів"
+   ],
+   "fr": "nous attendons deux amis",
+   "e": "Des personnes : двох."
+  },
+  {
+   "t": "choix",
+   "q": "« Elle parle quatre langues. »",
+   "r": [
+    "Вона́ гово́рить чотирма́ мо́вами.",
+    "Вона́ гово́рить чотирьо́х мо́вах.",
+    "Вона́ гово́рить чоти́ри мо́вами.",
+    "Вона́ гово́рить чотирьо́м мо́вам."
+   ],
+   "e": "Instrumental, sans le ь : чотирма́."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot : У сестри́ ___ діте́й. (deux)",
+   "rep": [
+    "двоє"
+   ],
+   "e": "Avec ді́ти, le nombre de groupe."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec три : Я ба́чив учо́ра ___ на́ших сусі́дів.",
+   "rep": [
+    "трьох"
+   ],
+   "e": "Des personnes à l’accusatif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec сто : У за́лі було́ бли́зько ___ люде́й.",
+   "rep": [
+    "ста"
+   ],
+   "e": "Сто : ста à tous les autres cas."
+  },
+  {
+   "t": "choix",
+   "q": "« Jusqu’à neuf heures »",
+   "r": [
+    "до дев’я́тої",
+    "до дев’яти́ годи́на",
+    "до де́в’ять",
+    "до дев’ятьма́"
+   ],
+   "e": "L’heure se dit avec un rang au génitif."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « entre deux examens ».",
+   "rep": [
+    "між двома іспитами",
+    "між двома екзаменами"
+   ],
+   "e": "Між + instrumental."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "трьома",
+   "fr": "instrumental de три",
+   "e": "Т a trois jambages, р descend."
+  }
+ ],
+ "date": "2026-08-19",
+ "version": 1
+}

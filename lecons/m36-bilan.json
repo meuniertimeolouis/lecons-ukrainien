@@ -1,0 +1,350 @@
+{
+ "id": "m36-bilan",
+ "module": "36. Les verbes de mouvement à préfixe",
+ "titre": "Bilan du module",
+ "but": "Choisir le préfixe, le moteur, l’aspect et la préposition.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La fiche"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Le chemin",
+    "À pied",
+    "En véhicule",
+    "Avec"
+   ],
+   "l": [
+    [
+     "arriver",
+     "прийти́",
+     "приї́хати",
+     "до"
+    ],
+    [
+     "partir",
+     "піти́",
+     "пої́хати",
+     "до, в, на"
+    ],
+    [
+     "sortir",
+     "ви́йти",
+     "ви́їхати",
+     "з"
+    ],
+    [
+     "passer, entrer",
+     "зайти́, увійти́",
+     "заї́хати",
+     "до, в, по"
+    ],
+    [
+     "traverser",
+     "перейти́",
+     "переї́хати",
+     "че́рез"
+    ],
+    [
+     "s’approcher",
+     "підійти́",
+     "під’ї́хати",
+     "до"
+    ],
+    [
+     "aller jusqu’à",
+     "дійти́",
+     "дої́хати",
+     "до"
+    ],
+    [
+     "s’éloigner",
+     "відійти́",
+     "від’ї́хати",
+     "від"
+    ],
+    [
+     "faire le tour",
+     "обійти́",
+     "об’ї́хати",
+     "навко́ло"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "L’imperfectif garde le préfixe : -ходити, -їжджати. Porter suit le même plan : принести́, привезти́, віднести́, відвезти́."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Щасли́вої доро́ги!",
+     "Bonne route !"
+    ],
+    [
+     "Дої́хали до́бре?",
+     "Vous avez fait bon voyage ?"
+    ],
+    [
+     "Ми вже під’їжджа́ємо.",
+     "Nous arrivons, nous sommes tout près."
+    ],
+    [
+     "Напиши́, коли́ дої́деш.",
+     "Écris-moi quand tu seras arrivé."
+    ],
+    [
+     "Заї́дь по ме́не о шо́стій.",
+     "Passe me prendre à six heures. (en voiture)"
+    ],
+    [
+     "Не відхо́дь дале́ко!",
+     "Ne t’éloigne pas !"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Лю́ку, ти вже ви́їхав?",
+     "Luc, tu as déjà pris la route ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так, але́ прої́хав свою́ зупи́нку.",
+     "Oui, mais j’ai raté mon arrêt."
+    ],
+    [
+     "Olena",
+     "f",
+     "Ой! Тоді́ вихо́дь на насту́пній і перейди́ ву́лицю.",
+     "Oh ! Alors descends à la prochaine et traverse la rue."
+    ],
+    [
+     "Luc",
+     "m",
+     "А по́тім?",
+     "Et après ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Пройди́ повз це́ркву й обійди́ парк. Я ви́йду до те́бе.",
+     "Passe devant l’église et contourne le parc. Je sortirai à ta rencontre."
+    ],
+    [
+     "Luc",
+     "m",
+     "До́бре. Я приві́з тобі́ де́що з Фра́нції!",
+     "D’accord. Je t’ai rapporté quelque chose de France !"
+    ],
+    [
+     "Olena",
+     "f",
+     "Чудо́во! Підхо́дь до вхо́ду, я вже тут.",
+     "Super ! Approche-toi de l’entrée, je suis déjà là."
+    ],
+    [
+     "Luc",
+     "m",
+     "Ба́чу тебе́! Ма́йже дійшо́в.",
+     "Je te vois ! J’y suis presque."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Щасли́вої доро́ги!",
+    "Напиши́, коли́ дої́деш",
+    "Ми вже під’їжджа́ємо"
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À voix haute"
+  },
+  {
+   "t": "texte",
+   "x": "L’appli ne t’entend pas : fais cette partie seul à voix haute, puis avec ton amie."
+  },
+  {
+   "t": "texte",
+   "x": "Explique à voix haute le chemin de chez toi à un lieu proche : ce que tu traverses, devant quoi tu passes, où tu arrives."
+  },
+  {
+   "t": "texte",
+   "x": "Raconte ton dernier voyage pendant une minute : quand tu es parti, où tu es passé, ce que tu as rapporté."
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Elle s’est approchée de la porte. » Вона́ ___ до двере́й.",
+   "r": [
+    "підійшла́",
+    "відійшла́",
+    "обійшла́",
+    "ви́йшла"
+   ],
+   "e": "Під- avec до : s’approcher."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au passé : Вони́ ___ в нову́ кварти́ру. (déménager)",
+   "rep": [
+    "переїхали",
+    "перебралися"
+   ],
+   "e": "Переї́хати в + accusatif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot : Він ви́йшов ___ магази́ну.",
+   "rep": [
+    "з",
+    "із"
+   ],
+   "e": "Ви- avec з + génitif."
+  },
+  {
+   "t": "choix",
+   "q": "Ко́жного ра́нку вона́ ___ з до́му о во́сьмій.",
+   "r": [
+    "вихо́дить",
+    "ви́йшла",
+    "ви́йде",
+    "ви́йти"
+   ],
+   "e": "Chaque matin : imperfectif."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Écris-moi quand tu seras arrivé. »",
+   "rep": [
+    "Напиши мені коли доїдеш",
+    "Коли доїдеш напиши мені"
+   ],
+   "e": "Après коли́, le futur perfectif : дої́деш."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Ми обійшли́ все мі́сто.",
+   "r": [
+    "Nous avons fait le tour de toute la ville.",
+    "Nous avons traversé toute la ville en bus.",
+    "Nous sommes sortis de la ville.",
+    "Nous sommes arrivés en ville."
+   ],
+   "e": "Об- : tout autour, partout."
+  },
+  {
+   "t": "saisie",
+   "q": "Demande à pied « Comment va-t-on au musée ? » Як ___ до музе́ю?",
+   "rep": [
+    "пройти",
+    "дійти",
+    "потрапити"
+   ],
+   "e": "Про- ou до- avec до."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Він прині́с мені́ кві́ти.",
+   "rep": [
+    "Він приніс мені квіти"
+   ],
+   "fr": "il m’a apporté des fleurs",
+   "e": "Е devient і au masculin : прині́с."
+  },
+  {
+   "t": "choix",
+   "q": "« Ne t’approche pas du chien ! »",
+   "r": [
+    "Не підхо́дь до соба́ки!",
+    "Не підійди́ до соба́ки!",
+    "Не підхо́дь бі́ля соба́ки!",
+    "Не відхо́дь від соба́ки!"
+   ],
+   "e": "Interdiction à l’imperfectif, et підхо́дити до."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris à un ami « Entre ! »",
+   "rep": [
+    "Заходь",
+    "Заходь будь ласка",
+    "Заходи"
+   ],
+   "e": "Захо́дь! invite à entrer."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au futur : Я ___ по те́бе о п’я́тій. (заї́хати)",
+   "rep": [
+    "заїду"
+   ],
+   "e": "Comme ї́ду : заї́ду."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au passé, Luc parle : Я вже ___ в апте́ку. (aller et revenir)",
+   "rep": [
+    "сходив",
+    "ходив",
+    "з’їздив"
+   ],
+   "e": "Un aller-retour : сходи́в."
+  },
+  {
+   "t": "choix",
+   "q": "« Ramène Olena à la maison. » (en voiture)",
+   "r": [
+    "Відвези́ Оле́ну додо́му.",
+    "Віднеси́ Оле́ну додо́му.",
+    "Привези́ від Оле́ни додо́му.",
+    "Відвези́ Оле́ні додо́му."
+   ],
+   "e": "Une personne, en véhicule, à l’accusatif."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris l’infinitif imperfectif de ви́йти.",
+   "rep": [
+    "виходити"
+   ],
+   "e": "-йти devient -ходити, et l’accent se déplace : вихо́дити."
+  },
+  {
+   "t": "saisie",
+   "q": "« J’ai raté mon arrêt. » Une femme parle. Complète d’un mot : Я ___ свою́ зупи́нку.",
+   "rep": [
+    "проїхала",
+    "пропустила"
+   ],
+   "e": "Про- : trop loin."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "підійшла",
+   "fr": "elle s’est approchée",
+   "e": "П a deux jambages, ш trois, reliés par le bas."
+  }
+ ],
+ "date": "2026-08-27",
+ "version": 1
+}

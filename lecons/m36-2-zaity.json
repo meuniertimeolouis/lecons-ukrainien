@@ -1,0 +1,262 @@
+{
+ "id": "m36-2-zaity",
+ "module": "36. Les verbes de mouvement à préfixe",
+ "titre": "Entrer, passer, sortir : увійти́, зайти́, ви́йти",
+ "but": "Choisir le verbe et la préposition pour franchir une porte.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Le préfixe et la préposition vont par deux. On entre dans : в + accusatif, ou до + génitif. On sort de : з + génitif."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Le trajet",
+    "Le verbe",
+    "Avec"
+   ],
+   "l": [
+    [
+     "entrer",
+     "увійти́, зайти́",
+     "у кімна́ту, до кімна́ти"
+    ],
+    [
+     "passer chez, faire un saut",
+     "зайти́",
+     "до дру́га, в магази́н"
+    ],
+    [
+     "sortir",
+     "ви́йти",
+     "з кімна́ти"
+    ],
+    [
+     "sortir un instant dehors",
+     "ви́йти",
+     "на ву́лицю"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Увійти́ décrit le seul fait d’entrer, dans un récit. Зайти́ est le verbe de tous les jours : on entre en passant."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Вона́ увійшла́ в кімна́ту.",
+     "Elle est entrée dans la pièce."
+    ],
+    [
+     "Захо́дь! Захо́дьте!",
+     "Entre ! Entrez !"
+    ],
+    [
+     "Мо́жна зайти́?",
+     "On peut entrer ?"
+    ],
+    [
+     "Я зайшо́в у магази́н по хліб.",
+     "Je suis passé au magasin acheter du pain."
+    ],
+    [
+     "Він ви́йшов на ву́лицю.",
+     "Il est sorti dans la rue."
+    ],
+    [
+     "Ді́вчина ви́йшла з авто́буса.",
+     "La fille est descendue du bus."
+    ],
+    [
+     "на хвили́нку",
+     "une petite minute, un instant"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "La préposition est obligatoire : Він увійшо́в кімна́ту n’existe pas, dis увійшо́в у кімна́ту. Autre piège : pour inviter à entrer, n’emploie pas Зайди́!, un peu sec. Захо́дь! est l’usage."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "У- avec в, ви- avec з. « Chez quelqu’un » : toujours до."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Мо́жна?",
+     "On peut ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так, захо́дь! Я ду́же ра́дий.",
+     "Oui, entre ! Je suis très content."
+    ],
+    [
+     "Olena",
+     "f",
+     "Я на хвили́нку. Зайшла́ по свою́ кни́жку.",
+     "Je ne reste qu’une minute. Je suis passée chercher mon livre."
+    ],
+    [
+     "Luc",
+     "m",
+     "Вона́ на столі́. Ка́ву бу́деш?",
+     "Il est sur la table. Tu prends un café ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Ні, дя́кую. Іва́н уже́ ви́йшов з до́му, чека́є на ме́не.",
+     "Non, merci. Ivan est déjà sorti de chez lui, il m’attend."
+    ],
+    [
+     "Luc",
+     "m",
+     "Тоді́ захо́дь за́втра!",
+     "Alors passe demain !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Мо́жна зайти́?",
+    "Вона́ ви́йшла з кімна́ти"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Elle est entrée dans la pièce. » Вона́ увійшла́ ___.",
+   "r": [
+    "в кімна́ту",
+    "кімна́ту",
+    "в кімна́ті",
+    "з кімна́ти"
+   ],
+   "e": "В + accusatif : un mouvement vers l’intérieur."
+  },
+  {
+   "t": "choix",
+   "q": "« Elle est sortie de la pièce. » Вона́ ви́йшла ___.",
+   "r": [
+    "з кімна́ти",
+    "кімна́ту",
+    "від кімна́ти",
+    "в кімна́ту"
+   ],
+   "e": "Ви- avec з + génitif."
+  },
+  {
+   "t": "saisie",
+   "q": "Un ami frappe à ta porte. Écris « Entre ! »",
+   "rep": [
+    "Заходь",
+    "Заходь будь ласка",
+    "Заходи"
+   ],
+   "e": "L’impératif imperfectif invite : Захо́дь!"
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au passé, Luc parle : Я ___ у магази́н по хліб. (зайти́)",
+   "rep": [
+    "зайшов"
+   ],
+   "e": "За- : un passage rapide."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Il est sorti dans la rue. »",
+   "rep": [
+    "Він вийшов на вулицю"
+   ],
+   "e": "На + accusatif : on va dehors."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Мо́жна зайти́ на хвили́нку?",
+   "r": [
+    "On peut entrer un instant ?",
+    "On peut sortir un instant ?",
+    "Tu peux attendre une minute ?",
+    "On peut venir demain ?"
+   ],
+   "e": "Зайти́ : entrer en passant."
+  },
+  {
+   "t": "saisie",
+   "q": "« Je suis passé chez un ami. » Complète d’un mot : Я зайшо́в ___ дру́га.",
+   "rep": [
+    "до"
+   ],
+   "e": "Chez quelqu’un : до + génitif."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Вона́ ви́йшла з авто́буса.",
+   "rep": [
+    "Вона вийшла з автобуса"
+   ],
+   "fr": "elle est descendue du bus",
+   "e": "Descendre d’un véhicule : ви́йти з."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au futur : Ти ___ до ме́не за́втра? (зайти́)",
+   "rep": [
+    "зайдеш"
+   ],
+   "e": "Comme йдеш : за́йдеш."
+  },
+  {
+   "t": "saisie",
+   "q": "« Il est entré dans le café. » Complète d’un mot : Він ___ в кафе́.",
+   "rep": [
+    "зайшов",
+    "увійшов",
+    "ввійшов"
+   ],
+   "e": "Зайшо́в au quotidien, увійшо́в dans un récit."
+  },
+  {
+   "t": "choix",
+   "q": "« Je suis passée chercher mon livre. »",
+   "r": [
+    "Я зайшла́ по свою́ кни́жку.",
+    "Я зайшла́ до своє́ї кни́жки.",
+    "Я ви́йшла зі своє́ї кни́жки.",
+    "Я зайшла́ у свою́ кни́жку."
+   ],
+   "e": "Зайти́ по + accusatif : passer prendre."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "заходь",
+   "fr": "entre ! (à un ami)",
+   "e": "Х : deux courbes dos à dos ; le mot finit par ь."
+  }
+ ],
+ "date": "2026-08-21",
+ "version": 1
+}

@@ -1,0 +1,272 @@
+{
+ "id": "m36-5-obiity",
+ "module": "36. Les verbes de mouvement à préfixe",
+ "titre": "Faire le tour, faire un saut : обійти́, сходи́ти",
+ "but": "Contourner un lieu, et dire un aller-retour prévu.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Об- fait le tour : обійти́, об’ї́хати. Le complément suit sans préposition, ou avec навко́ло + génitif."
+  },
+  {
+   "t": "texte",
+   "x": "С- devant ходи́ти fait autre chose : on y va et on revient, une fois. Le futur devient alors pratique pour annoncer une course."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Tu veux dire",
+    "À pied",
+    "En véhicule"
+   ],
+   "l": [
+    [
+     "faire le tour de",
+     "обійти́ о́зеро",
+     "об’ї́хати мі́сто"
+    ],
+    [
+     "aller quelque part et revenir",
+     "сходи́ти в магази́н",
+     "з’ї́здити до Льво́ва"
+    ]
+   ]
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "Я пішо́в у магази́н.",
+     "Він пішо́в.",
+     "il n’est pas revenu"
+    ],
+    [
+     "Я **с**ходи́в у магази́н.",
+     "Він **с**ходи́в.",
+     "c’est fait, il est rentré"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Ми обійшли́ все о́зеро.",
+     "Nous avons fait tout le tour du lac."
+    ],
+    [
+     "Обійди́ буди́нок, вхід там.",
+     "Contourne l’immeuble, l’entrée est là-bas."
+    ],
+    [
+     "Сходи́ в апте́ку, будь ла́ска.",
+     "Va à la pharmacie, s’il te plaît."
+    ],
+    [
+     "Я сходжу́ по хліб.",
+     "Je vais chercher du pain et je reviens."
+    ],
+    [
+     "Ми з’ї́здили до бабу́сі.",
+     "Nous sommes allés voir grand-mère. (et revenus)"
+    ],
+    [
+     "Дава́й схо́димо в кіно́!",
+     "Allons au cinéma !"
+    ],
+    [
+     "навко́ло",
+     "autour de (+ génitif)"
+    ],
+    [
+     "о́зеро",
+     "lac"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Attention à l’accent : сходи́ти, aller et revenir, est perfectif. Схо́дити, descendre ou monter, est un autre verbe, imperfectif. Au futur : сходжу́, mais схо́диш, схо́димо."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Un aller-retour à faire une fois ? С- : сходжу́, схо́димо. Une habitude ? Sans préfixe : ходжу́."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Лю́ку, дава́й схо́димо в парк!",
+     "Luc, allons au parc !"
+    ],
+    [
+     "Luc",
+     "m",
+     "Дава́й! Обі́йдемо о́зеро?",
+     "D’accord ! On fait le tour du lac ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Так, це п’ять кіломе́трів. Але́ споча́тку я сходжу́ по во́ду.",
+     "Oui, ça fait cinq kilomètres. Mais d’abord, je vais chercher de l’eau."
+    ],
+    [
+     "Luc",
+     "m",
+     "Я вже сходи́в у магази́н. Ось вода́ і я́блука.",
+     "Je suis déjà passé au magasin. Voilà de l’eau et des pommes."
+    ],
+    [
+     "Olena",
+     "f",
+     "Чудо́во! А в неді́лю з’ї́здимо до мо́ря?",
+     "Super ! Et dimanche, on va à la mer ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Із задово́ленням!",
+     "Avec plaisir !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Ми обійшли́ о́зеро",
+    "Дава́й схо́димо в кіно́!"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Nous avons fait le tour du lac. »",
+   "r": [
+    "Ми обійшли́ о́зеро.",
+    "Ми перейшли́ о́зеро.",
+    "Ми дійшли́ до о́зера.",
+    "Ми пройшли́ повз о́зеро."
+   ],
+   "e": "Об- : tout autour."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au passé, Luc parle et il est rentré : Я вже ___ в магази́н. (сходи́ти)",
+   "rep": [
+    "сходив"
+   ],
+   "e": "Un aller-retour accompli."
+  },
+  {
+   "t": "saisie",
+   "q": "« Allons au cinéma ! » Complète d’un mot : Дава́й ___ в кіно́!",
+   "rep": [
+    "сходимо",
+    "підемо",
+    "сходим",
+    "підем",
+    "сходімо"
+   ],
+   "e": "Une sortie, aller et retour : схо́димо."
+  },
+  {
+   "t": "choix",
+   "q": "« Il est parti au magasin, il n’est pas encore là. »",
+   "r": [
+    "Він пішо́в у магази́н.",
+    "Він сходи́в у магази́н.",
+    "Він ходи́в у магази́н.",
+    "Він прийшо́в у магази́н."
+   ],
+   "e": "По- : il est parti. Сходи́в dirait qu’il est rentré."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète à l’impératif, à un ami : ___ в апте́ку, будь ла́ска. (сходи́ти)",
+   "rep": [
+    "Сходи"
+   ],
+   "e": "Сходи́ : vas-y et reviens."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Nous sommes allés voir grand-mère. »",
+   "rep": [
+    "Ми з’їздили до бабусі"
+   ],
+   "e": "En véhicule, aller et retour : з’ї́здили."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Я сходжу́ по хліб.",
+   "r": [
+    "Je vais chercher du pain.",
+    "Je vais tous les jours à la boulangerie.",
+    "Je suis rentré avec du pain.",
+    "Je mange du pain."
+   ],
+   "e": "Le futur : une course à faire une fois."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Ми обійшли́ весь парк.",
+   "rep": [
+    "Ми обійшли весь парк"
+   ],
+   "fr": "nous avons fait tout le tour du parc",
+   "e": "Об- et і, comme dans підійшли́."
+  },
+  {
+   "t": "saisie",
+   "q": "« autour du lac » Complète d’un mot : Ми гуля́ли ___ о́зера.",
+   "rep": [
+    "навколо",
+    "довкола"
+   ],
+   "e": "Навко́ло + génitif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au futur : Я ___ до ліка́рні за́втра. (сходи́ти)",
+   "rep": [
+    "сходжу"
+   ],
+   "e": "À я, accent à la fin : сходжу́."
+  },
+  {
+   "t": "choix",
+   "q": "Une habitude : « Je vais à la pharmacie chaque semaine. »",
+   "r": [
+    "Я щоти́жня ходжу́ в апте́ку.",
+    "Я щоти́жня сходжу́ в апте́ку.",
+    "Я щоти́жня пішо́в в апте́ку.",
+    "Я щоти́жня зайшо́в в апте́ку."
+   ],
+   "e": "L’habitude se dit sans préfixe."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "обійшли",
+   "fr": "ils ont fait le tour",
+   "e": "Б monte, ш a trois jambages."
+  }
+ ],
+ "date": "2026-08-24",
+ "version": 1
+}

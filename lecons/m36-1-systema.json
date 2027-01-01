@@ -1,0 +1,303 @@
+{
+ "id": "m36-1-systema",
+ "module": "36. Les verbes de mouvement à préfixe",
+ "titre": "Le système : un préfixe, un chemin",
+ "but": "Construire et comprendre n’importe quel verbe de mouvement à préfixe.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Deux moteurs suffisent : -йти à pied, -їхати en véhicule. Le préfixe dessine le chemin. Il change le sens, jamais la conjugaison."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Le préfixe",
+    "Le chemin",
+    "À pied",
+    "En véhicule"
+   ],
+   "l": [
+    [
+     "при-",
+     "on arrive",
+     "прийти́",
+     "приї́хати"
+    ],
+    [
+     "по-",
+     "on part",
+     "піти́",
+     "пої́хати"
+    ],
+    [
+     "ви-",
+     "on sort",
+     "ви́йти",
+     "ви́їхати"
+    ],
+    [
+     "за-",
+     "on passe chez, on entre",
+     "зайти́",
+     "заї́хати"
+    ],
+    [
+     "пере-",
+     "on traverse",
+     "перейти́",
+     "переї́хати"
+    ],
+    [
+     "під-",
+     "on s’approche",
+     "підійти́",
+     "під’ї́хати"
+    ],
+    [
+     "до-",
+     "on va jusqu’au bout",
+     "дійти́",
+     "дої́хати"
+    ]
+   ]
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "я йду",
+     "я **за**йду́",
+     "présent : futur"
+    ],
+    [
+     "ти йдеш",
+     "ти **за́**йдеш",
+     "l’accent passe sur le préfixe"
+    ],
+    [
+     "він ішо́в",
+     "він **за**йшо́в",
+     "même passé"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Tous ces verbes sont perfectifs : un passé, un futur, pas de présent."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Я зайду́ до те́бе за́втра.",
+     "Je passerai chez toi demain."
+    ],
+    [
+     "Ти за́йдеш на ка́ву?",
+     "Tu passeras prendre un café ?"
+    ],
+    [
+     "Він заї́хав по ме́не.",
+     "Il est passé me prendre en voiture."
+    ],
+    [
+     "Ми дійшли́ до мо́ря.",
+     "Nous sommes allés jusqu’à la mer. (à pied)"
+    ],
+    [
+     "Ми дої́хали за годи́ну.",
+     "Nous avons mis une heure pour arriver. (en véhicule)"
+    ],
+    [
+     "Вона́ вже ви́їхала.",
+     "Elle a déjà pris la route."
+    ],
+    [
+     "зайти́ по",
+     "passer prendre (+ accusatif)"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Я за́йду est une faute d’accent : à я, l’accent reste à la fin, зайду́ ; il recule aux autres personnes, за́йдеш, за́йде. Ви́йти est à part, l’accent ne quitte jamais le préfixe."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Vois le trajet comme une flèche, choisis le préfixe, puis ajoute йти ou ї́хати. Un trajet en bus ou en voiture ? Toujours -їхати."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Оле́но, ти вже ви́їхала?",
+     "Olena, tu as déjà pris la route ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Так! Я заї́ду по Окса́ну, а по́тім по те́бе.",
+     "Oui ! Je passe prendre Oksana, et ensuite toi."
+    ],
+    [
+     "Luc",
+     "m",
+     "Чудо́во. А Іва́н?",
+     "Très bien. Et Ivan ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Він уже́ пої́хав. Він хо́че дої́хати за годи́ну.",
+     "Il est déjà parti. Il veut y être en une heure."
+    ],
+    [
+     "Luc",
+     "m",
+     "До́бре. Я ви́йду за п’ять хвили́н.",
+     "D’accord. Je sors dans cinq minutes."
+    ],
+    [
+     "Olena",
+     "f",
+     "Не поспіша́й, ми приї́демо о пе́ршій.",
+     "Ne te presse pas, nous arriverons à une heure."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Я зайду́ до те́бе",
+    "Ми дійшли́ до мо́ря"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Je passerai chez toi demain. » Я ___ до те́бе за́втра.",
+   "r": [
+    "зайду́",
+    "захо́джу",
+    "ви́йду",
+    "зайшо́в"
+   ],
+   "e": "За- : on passe chez quelqu’un. Le futur a les fins de йду."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au futur : Ти ___ на ка́ву? (зайти́)",
+   "rep": [
+    "зайдеш",
+    "зайдете"
+   ],
+   "e": "Comme йдеш : за́йдеш, accent sur le préfixe."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au passé, Olena parle : Я ___ до Окса́ни. (зайти́)",
+   "rep": [
+    "зайшла"
+   ],
+   "e": "Une femme : -йшла."
+  },
+  {
+   "t": "choix",
+   "q": "Іва́н ї́де маши́ною. « Il est passé me prendre. »",
+   "r": [
+    "Він заї́хав по ме́не.",
+    "Він зайшо́в по ме́не.",
+    "Він пої́хав по ме́не.",
+    "Він ви́їхав по ме́не."
+   ],
+   "e": "En voiture : -їхати. Passer : за-."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Ми дої́хали до Льво́ва.",
+   "r": [
+    "Nous sommes arrivés jusqu’à Lviv.",
+    "Nous sommes partis de Lviv.",
+    "Nous avons traversé Lviv.",
+    "Nous allons souvent à Lviv."
+   ],
+   "e": "До- : on va jusqu’au but."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au passé : Ма́ма вже ___ з до́му маши́ною. (ви́їхати)",
+   "rep": [
+    "виїхала"
+   ],
+   "e": "Une femme, en véhicule : ви́їхала."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Nous sommes allés à pied jusqu’à la mer. »",
+   "rep": [
+    "Ми дійшли до моря пішки",
+    "Ми пішки дійшли до моря"
+   ],
+   "e": "До-, puis до + génitif."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Я зайду́ за́втра.",
+   "rep": [
+    "Я зайду завтра"
+   ],
+   "fr": "je passerai demain",
+   "e": "À я, l’accent est à la fin."
+  },
+  {
+   "t": "choix",
+   "q": "Quel préfixe dit qu’on s’approche ?",
+   "r": [
+    "під-",
+    "ви-",
+    "пере-",
+    "по-"
+   ],
+   "e": "Підійти́ : s’approcher à pied."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au futur : Вони́ ___ за годи́ну. (дої́хати)",
+   "rep": [
+    "доїдуть"
+   ],
+   "e": "Comme ї́дуть : дої́дуть."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Il est sorti de la maison. » (à pied) Він ___ з до́му.",
+   "rep": [
+    "вийшов"
+   ],
+   "e": "Ви-, accent sur le préfixe : ви́йшов."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "дійшли",
+   "fr": "ils sont arrivés jusqu’au bout",
+   "e": "Д descend, ш a trois jambages reliés par le bas."
+  }
+ ],
+ "date": "2026-08-20",
+ "version": 1
+}

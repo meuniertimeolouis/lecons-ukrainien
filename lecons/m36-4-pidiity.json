@@ -1,0 +1,267 @@
+{
+ "id": "m36-4-pidiity",
+ "module": "36. Les verbes de mouvement à préfixe",
+ "titre": "S’approcher, arriver à, s’éloigner : під-, до-, від-",
+ "but": "Dire qu’on vient près, qu’on atteint un but ou qu’on recule.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Trois préfixes mesurent la distance au but. Під- s’en approche. До- l’atteint. Від- s’en éloigne. Chacun a sa préposition."
+  },
+  {
+   "t": "frise",
+   "l": [
+    [
+     "під- … до",
+     "підійти́ до вікна́",
+     "s’approcher de la fenêtre"
+    ],
+    [
+     "до- … до",
+     "дійти́ до вікна́",
+     "arriver jusqu’à la fenêtre"
+    ],
+    [
+     "від- … від",
+     "відійти́ від вікна́",
+     "s’écarter de la fenêtre"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Un і apparaît entre le préfixe et -йти : підійти́, відійти́. En véhicule, une apostrophe : під’ї́хати, від’ї́хати."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Підійди́ сюди́!",
+     "Viens par ici !"
+    ],
+    [
+     "До ме́не підійшла́ ді́вчина.",
+     "Une fille s’est approchée de moi."
+    ],
+    [
+     "Ми не дійшли́ до кінця́.",
+     "Nous ne sommes pas allés jusqu’au bout."
+    ],
+    [
+     "Як дої́хати до теа́тру?",
+     "Comment aller au théâtre ? (en transport)"
+    ],
+    [
+     "Відійди́ від вікна́!",
+     "Écarte-toi de la fenêtre !"
+    ],
+    [
+     "По́тяг уже́ відійшо́в.",
+     "Le train est déjà parti."
+    ],
+    [
+     "Це мені́ підхо́дить.",
+     "Ça me convient."
+    ],
+    [
+     "о во́сьмій тобі́ підхо́дить?",
+     "huit heures, ça te va ?"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "« S’approcher de » n’est pas підійти́ бі́ля : le verbe demande до. Бі́ля décrit une place, sans mouvement : Він стої́ть бі́ля вікна́."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Le préfixe annonce la préposition : до- avec до, від- avec від. Seul під- change : до aussi."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Лю́ку, підійди́ сюди́! Подиви́ся на ка́рту.",
+     "Luc, viens par ici ! Regarde la carte."
+    ],
+    [
+     "Luc",
+     "m",
+     "Ми вже дійшли́ до рі́чки?",
+     "On est déjà arrivés à la rivière ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Так. Зві́дси до буди́нку два кіломе́три.",
+     "Oui. D’ici à la maison, il y a deux kilomètres."
+    ],
+    [
+     "Luc",
+     "m",
+     "Ого́! Ви́йдемо о во́сьмій? Тобі́ підхо́дить?",
+     "Oh là là ! On part à huit heures ? Ça te va ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Підхо́дить. Але́ відійди́ від води́, там хо́лодно!",
+     "Ça me va. Mais écarte-toi de l’eau, il y fait froid !"
+    ],
+    [
+     "Luc",
+     "m",
+     "До́бре, йду до те́бе.",
+     "D’accord, je viens vers toi."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Підійди́ сюди́!",
+    "Це мені́ підхо́дить"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Une fille s’est approchée de moi. » Ді́вчина підійшла́ ___.",
+   "r": [
+    "до ме́не",
+    "бі́ля ме́не",
+    "від ме́не",
+    "мені́"
+   ],
+   "e": "Підійти́ до + génitif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot : Відійди́ ___ вікна́!",
+   "rep": [
+    "від"
+   ],
+   "e": "Від- avec від + génitif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au passé : Ми не ___ до кінця́. (дійти́)",
+   "rep": [
+    "дійшли"
+   ],
+   "e": "До- : atteindre le but."
+  },
+  {
+   "t": "choix",
+   "q": "« Ça me convient. »",
+   "r": [
+    "Це мені́ підхо́дить.",
+    "Це мені́ прихо́дить.",
+    "Це мені́ дохо́дить.",
+    "Це мене́ підхо́дить."
+   ],
+   "e": "Підхо́дити + datif."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Il s’est approché de la fenêtre. »",
+   "rep": [
+    "Він підійшов до вікна"
+   ],
+   "e": "Під- avec до."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "По́тяг уже́ відійшо́в.",
+   "r": [
+    "Le train est déjà parti.",
+    "Le train est déjà arrivé.",
+    "Le train s’approche.",
+    "Le train n’est pas encore là."
+   ],
+   "e": "Від- : il s’est éloigné du quai."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris à un ami « Viens par ici ! », avec підійти́.",
+   "rep": [
+    "Підійди сюди"
+   ],
+   "e": "L’impératif : підійди́, puis сюди́."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Він підійшо́в до ме́не.",
+   "rep": [
+    "Він підійшов до мене"
+   ],
+   "fr": "il s’est approché de moi",
+   "e": "Un і relie під et -йшов."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au futur : Ти ___ до ме́не? (підійти́)",
+   "rep": [
+    "підійдеш"
+   ],
+   "e": "Accent sur le second і : піді́йдеш."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au passé, une femme parle : Я ___ до ста́нції за годи́ну. (дої́хати)",
+   "rep": [
+    "доїхала"
+   ],
+   "e": "En véhicule, jusqu’au but : дої́хала."
+  },
+  {
+   "t": "choix",
+   "q": "Il est près de la porte, sans bouger :",
+   "r": [
+    "Він стої́ть бі́ля двере́й.",
+    "Він підійшо́в до двере́й.",
+    "Він відійшо́в від двере́й.",
+    "Він дійшо́в до двере́й."
+   ],
+   "e": "Sans mouvement : стоя́ти бі́ля."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "підійди",
+   "fr": "approche-toi !",
+   "e": "Deux д qui descendent, et un petit arc sur le й."
+  }
+ ],
+ "date": "2026-08-23",
+ "videos": [
+  {
+   "id": "nB6vm9_-Cas",
+   "titre": "Ukrainian B1 Listening Practice | Podcast Episode 9 — My trip to Kyiv",
+   "chaine": "InnerUkr: Learn Ukrainian",
+   "duree": "4:22",
+   "langue": "ukrainien",
+   "regarder": "Un voyage à Kyiv raconté pas à pas. Repère приї́хали, прибу́в, спусти́лися, зайшли́, дійшли́ et пої́ду, et suis le trajet sur une carte de la ville.",
+   "compte_rendu": [
+    "D’où viennent les voyageurs, et par quel moyen ?",
+    "Où vont-ils d’abord, et comment s’y rendent-ils depuis la gare ?",
+    "Jusqu’à quel monument marchent-ils, et de quel siècle date-t-il ?"
+   ]
+  }
+ ],
+ "version": 1
+}

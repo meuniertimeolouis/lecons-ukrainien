@@ -1,0 +1,299 @@
+{
+ "id": "m33-5-moiemu",
+ "module": "33. L’adjectif à tous les cas",
+ "titre": "Мій, цей, той à tous les cas",
+ "but": "Décliner le possessif et le démonstratif devant un nom.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Ces mots suivent l’adjectif à une voyelle près : ново́му, mais моє́му ; ново́ї, mais моє́ї et ціє́ї."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Le cas",
+    "мій",
+    "моя́",
+    "цей",
+    "ця"
+   ],
+   "l": [
+    [
+     "accusatif",
+     "мій, мого́",
+     "мою́",
+     "цей, цього́",
+     "цю"
+    ],
+    [
+     "génitif",
+     "мого́",
+     "моє́ї",
+     "цього́",
+     "ціє́ї"
+    ],
+    [
+     "datif",
+     "моє́му",
+     "мої́й",
+     "цьому́",
+     "цій"
+    ],
+    [
+     "instrumental",
+     "мої́м",
+     "моє́ю",
+     "цим",
+     "ціє́ю"
+    ],
+    [
+     "locatif",
+     "у моє́му",
+     "у мої́й",
+     "у цьо́му",
+     "у цій"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Твій et свій suivent мій. Той suit цей : того́, тіє́ї, тому́, тим, тіє́ю. Наш et ваш prennent les fins de нови́й : на́шого, на́шою."
+  },
+  {
+   "t": "texte",
+   "x": "L’accent de цього́ et того́ recule après une préposition quand aucun nom ne suit : пі́сля цьо́го, до то́го."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "на мою́ ду́мку",
+     "à mon avis"
+    ],
+    [
+     "цього́ ти́жня",
+     "cette semaine"
+    ],
+    [
+     "цього́ ро́ку",
+     "cette année"
+    ],
+    [
+     "того́ дня",
+     "ce jour-là"
+    ],
+    [
+     "пі́сля цьо́го",
+     "après cela"
+    ],
+    [
+     "з твоє́ю допомо́гою",
+     "avec ton aide"
+    ],
+    [
+     "у тако́му ра́зі",
+     "dans ce cas"
+    ],
+    [
+     "у цій спра́ві",
+     "dans cette affaire"
+    ],
+    [
+     "спра́ва",
+     "affaire, dossier"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "« Cette année » n’est pas у цей рік : avec semaine, mois et année, dis le génitif seul, цього́ ро́ку. Et « à mon avis » est une formule à l’accusatif : на мою́ ду́мку."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Dis le groupe d’un trait avec le nom : мого́ бра́та, моє́му бра́тові, з мої́м бра́том, моє́ї сестри́, мої́й сестрі́, з моє́ю сестро́ю."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Ти вже познайо́мився з мої́м бра́том?",
+     "Tu as déjà fait la connaissance de mon frère ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так, цього́ ти́жня. Ми були́ в то́му кафе́ бі́ля теа́тру.",
+     "Oui, cette semaine. Nous étions dans ce café près du théâtre."
+    ],
+    [
+     "Olena",
+     "f",
+     "І що ти ска́жеш?",
+     "Et qu’est-ce que tu en dis ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "На мою́ ду́мку, він ду́же схо́жий на твою́ ма́му.",
+     "À mon avis, il ressemble beaucoup à ta mère."
+    ],
+    [
+     "Olena",
+     "f",
+     "Пра́вда! А пі́сля цьо́го ви ходи́ли в кіно́?",
+     "C’est vrai ! Et après ça, vous êtes allés au cinéma ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ні. З його́ робо́тою це ва́жко.",
+     "Non. Avec son travail, c’est difficile."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "на мою́ ду́мку",
+    "цього́ ти́жня",
+    "з мої́м бра́том"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« À mon avis »",
+   "r": [
+    "на мою́ ду́мку",
+    "на моя́ ду́мка",
+    "на моє́ї ду́мку",
+    "на мої́й ду́мку"
+   ],
+   "e": "Accusatif féminin : мою́ ду́мку."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec мій : Я дзвоню́ ___ бра́тові.",
+   "rep": [
+    "моєму",
+    "своєму"
+   ],
+   "e": "Datif masculin : моє́му. Своє́му est juste aussi, car le frère est celui du sujet."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « cette année », en deux mots.",
+   "rep": [
+    "цього року",
+    "цього року"
+   ],
+   "e": "Le génitif seul, sans préposition : цього́ ро́ку."
+  },
+  {
+   "t": "choix",
+   "q": "Ми живемо́ в ___ райо́ні.",
+   "r": [
+    "цьо́му",
+    "цій",
+    "ціє́ї",
+    "цього́"
+   ],
+   "e": "Райо́н est masculin, au locatif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec ця : Я розмовля́в із ___ ді́вчиною.",
+   "rep": [
+    "цією"
+   ],
+   "e": "Instrumental féminin : ціє́ю."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec моя́ : Це телефо́н ___ сестри́.",
+   "rep": [
+    "моєї"
+   ],
+   "e": "Génitif féminin : моє́ї."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Він прийшо́в із мої́м бра́том.",
+   "r": [
+    "Il est venu avec mon frère.",
+    "Il est venu chez mon frère.",
+    "Mon frère est venu sans lui.",
+    "Il est venu sans mon frère."
+   ],
+   "e": "Із + instrumental : мої́м бра́том."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Je l’ai fait avec ton aide. »",
+   "rep": [
+    "Я це зробив з твоєю допомогою",
+    "Я зробив це з твоєю допомогою"
+   ],
+   "e": "З + instrumental : твоє́ю допомо́гою."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Того́ дня йшов дощ.",
+   "rep": [
+    "Того дня йшов дощ"
+   ],
+   "fr": "ce jour-là, il pleuvait",
+   "e": "Devant un nom, l’accent reste à la fin : того́."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec той : Ти зна́єш ___ ді́вчину?",
+   "rep": [
+    "ту"
+   ],
+   "e": "Accusatif féminin : ту."
+  },
+  {
+   "t": "choix",
+   "q": "« Après cela, nous sommes rentrés. » Пі́сля ___ ми пішли́ додо́му.",
+   "r": [
+    "цьо́го",
+    "цьому́",
+    "цим",
+    "ціє́ї"
+   ],
+   "e": "Пі́сля + génitif. Seul après une préposition, il prend l’accent sur -ьо-."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec наш : Ми зустрі́лися з ___ сусі́дкою.",
+   "rep": [
+    "нашою"
+   ],
+   "e": "Instrumental féminin, comme ново́ю : на́шою."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "моєму",
+   "fr": "datif de мій",
+   "e": "Є est un petit arc ouvert avec un trait au milieu."
+  }
+ ],
+ "date": "2026-08-05",
+ "version": 1
+}

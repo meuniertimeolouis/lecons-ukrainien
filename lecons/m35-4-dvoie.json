@@ -1,0 +1,273 @@
+{
+ "id": "m35-4-dvoie",
+ "module": "35. Les nombres déclinés",
+ "titre": "Deux enfants, tous les deux : дво́є, обо́є",
+ "but": "Compter les enfants, les gens et les objets sans singulier.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "De 2 à 4, et parfois plus, l’ukrainien a un second jeu de nombres pour les groupes de personnes. Le nom qui suit est au génitif pluriel."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Le nombre",
+    "Le groupe",
+    "Un exemple"
+   ],
+   "l": [
+    [
+     "2",
+     "дво́є",
+     "дво́є діте́й"
+    ],
+    [
+     "3",
+     "тро́є",
+     "тро́є дру́зів"
+    ],
+    [
+     "4",
+     "че́тверо",
+     "нас че́тверо"
+    ],
+    [
+     "5",
+     "п’я́теро",
+     "п’я́теро люде́й"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Trois emplois comptent : avec ді́ти, presque toujours ; pour dire combien on est, Нас тро́є ; avec un mot sans singulier, дво́є двере́й."
+  },
+  {
+   "t": "texte",
+   "x": "« Tous les deux » se dit обо́є pour un couple ou un groupe mixte, оби́два pour deux masculins, оби́дві pour deux féminins."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "У ме́не дво́є діте́й.",
+     "J’ai deux enfants."
+    ],
+    [
+     "Нас було́ тро́є.",
+     "Nous étions trois."
+    ],
+    [
+     "Скі́льки вас?",
+     "Vous êtes combien ?"
+    ],
+    [
+     "Ми обо́є лю́бимо го́ри.",
+     "Nous aimons la montagne tous les deux."
+    ],
+    [
+     "оби́два брати́",
+     "les deux frères"
+    ],
+    [
+     "оби́дві по́други",
+     "les deux amies"
+    ],
+    [
+     "тро́є люде́й",
+     "trois personnes"
+    ],
+    [
+     "обо́є",
+     "tous les deux, l’un et l’autre"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Ми є тро́є calque le français : dis Нас тро́є. Et дво́є ne va pas avec un groupe de femmes : дві по́други, дві сестри́."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "« On est combien ? » Commence par нас, puis le nombre en -є ou -еро. Pour des enfants, дво́є діте́й d’un seul bloc."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Serveur",
+     "m",
+     "До́брий день! Скі́льки вас?",
+     "Bonjour ! Vous êtes combien ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Нас че́тверо: ми й дво́є діте́й.",
+     "Nous sommes quatre : nous et deux enfants."
+    ],
+    [
+     "Serveur",
+     "m",
+     "Це ва́ші ді́ти?",
+     "Ce sont vos enfants ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Ні, моє́ї сестри́. У не́ї тро́є, але́ оди́н захворі́в.",
+     "Non, ceux de ma sœur. Elle en a trois, mais l’un est tombé malade."
+    ],
+    [
+     "Luc",
+     "m",
+     "Вони́ обо́є лю́блять моро́зиво!",
+     "Ils aiment la glace tous les deux !"
+    ],
+    [
+     "Serveur",
+     "m",
+     "Чудо́во! У нас є п’ять смакі́в.",
+     "Parfait ! Nous avons cinq parfums."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "дво́є діте́й",
+    "Нас було́ тро́є"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« J’ai deux enfants. » У ме́не ___.",
+   "r": [
+    "дво́є діте́й",
+    "дво́є ді́ти",
+    "дві діте́й",
+    "дві ді́ти"
+   ],
+   "e": "Дво́є + génitif pluriel, d’un seul bloc."
+  },
+  {
+   "t": "saisie",
+   "q": "« Nous sommes trois. » Complète d’un mot : Нас ___.",
+   "rep": [
+    "троє",
+    "трійко"
+   ],
+   "e": "Combien on est : нас тро́є."
+  },
+  {
+   "t": "choix",
+   "q": "« Nous étions trois. »",
+   "r": [
+    "Нас було́ тро́є.",
+    "Ми було́ тро́є.",
+    "Нас були́ три.",
+    "Ми були́ три."
+   ],
+   "e": "Нас + було́ + nombre de groupe."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « trois enfants ».",
+   "rep": [
+    "троє дітей",
+    "трійко дітей"
+   ],
+   "e": "Avec ді́ти : тро́є + génitif pluriel."
+  },
+  {
+   "t": "saisie",
+   "q": "Un couple parle. « Nous aimons la musique tous les deux. » Complète d’un mot : Ми ___ лю́бимо му́зику.",
+   "rep": [
+    "обоє",
+    "удвох",
+    "вдвох"
+   ],
+   "e": "Un homme et une femme : обо́є."
+  },
+  {
+   "t": "choix",
+   "q": "« Les deux sœurs »",
+   "r": [
+    "оби́дві сестри́",
+    "оби́два сестри́",
+    "обо́є сестри́",
+    "дво́є сесте́р"
+   ],
+   "e": "Deux féminins : оби́дві."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "У не́ї тро́є діте́й.",
+   "r": [
+    "Elle a trois enfants.",
+    "Elle a trois filles.",
+    "Ses enfants ont trois ans.",
+    "Elle a trois amis."
+   ],
+   "e": "Тро́є діте́й : trois enfants, garçons et filles confondus."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Mon frère a deux enfants. »",
+   "rep": [
+    "У мого брата двоє дітей",
+    "Двоє дітей у мого брата"
+   ],
+   "e": "У + génitif, puis дво́є діте́й."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Нас че́тверо.",
+   "rep": [
+    "Нас четверо"
+   ],
+   "fr": "nous sommes quatre",
+   "e": "Accent sur la première syllabe : че́тверо."
+  },
+  {
+   "t": "saisie",
+   "q": "« Vous êtes combien ? » Écris la question du serveur.",
+   "rep": [
+    "Скільки вас",
+    "Скільки вас буде",
+    "Вас скільки"
+   ],
+   "e": "Скі́льки + génitif : вас."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot : ___ брати́ живу́ть у Ки́єві. (les deux frères)",
+   "rep": [
+    "обидва"
+   ],
+   "e": "Deux masculins : оби́два."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "двоє",
+   "fr": "deux, pour un groupe",
+   "e": "Є est un petit arc ouvert avec un trait au milieu."
+  }
+ ],
+ "date": "2026-08-18",
+ "version": 1
+}

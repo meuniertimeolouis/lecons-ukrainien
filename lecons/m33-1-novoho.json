@@ -1,0 +1,271 @@
+{
+ "id": "m33-1-novoho",
+ "module": "33. L’adjectif à tous les cas",
+ "titre": "Chercher, sans, près de : ново́го, нову́",
+ "but": "Mettre tout un groupe à l’accusatif et au génitif.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "L’adjectif prend le cas du nom. Ses fins ne sont pas celles du nom : ново́**го** сусі́д**а**, ново́**ї** кварти́р**и**."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Le cas",
+    "Masculin",
+    "Neutre",
+    "Féminin"
+   ],
+   "l": [
+    [
+     "nominatif",
+     "нови́й дім",
+     "нове́ мі́сто",
+     "нова́ шко́ла"
+    ],
+    [
+     "accusatif, une chose",
+     "нови́й дім",
+     "нове́ мі́сто",
+     "нову́ шко́лу"
+    ],
+    [
+     "accusatif, une personne",
+     "ново́го сусі́да",
+     "",
+     "нову́ сусі́дку"
+    ],
+    [
+     "génitif",
+     "ново́го до́му",
+     "ново́го мі́ста",
+     "ново́ї шко́ли"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Au masculin, l’accusatif n’a pas de forme à lui. Une chose reprend le nominatif. Une personne ou un animal reprend le génitif."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Я шука́ю за́тишну кварти́ру.",
+     "Je cherche un appartement accueillant."
+    ],
+    [
+     "бі́ля старо́го па́рку",
+     "près du vieux parc"
+    ],
+    [
+     "пі́сля до́вгого дня",
+     "après une longue journée"
+    ],
+    [
+     "без вели́кої ку́хні",
+     "sans grande cuisine"
+    ],
+    [
+     "Нема́є ві́льного мі́сця.",
+     "Il n’y a pas de place libre."
+    ],
+    [
+     "Ти зна́єш на́шого ново́го сусі́да?",
+     "Tu connais notre nouveau voisin ?"
+    ],
+    [
+     "за́тишний",
+     "accueillant, où l’on se sent bien"
+    ],
+    [
+     "просто́рий",
+     "spacieux"
+    ],
+    [
+     "райо́н",
+     "quartier"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Без вели́ка ку́хня laisse tout au nominatif : dis без вели́кої ку́хні. Autre piège, l’accent de за́тишний : tu entendras aussi зати́шний, les deux sont admis."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Trouve d’abord la fin du nom, puis colle la rime : -а ou -у appelle -ого, -и ou -і appelle -ої. Après « voir » ou « chercher » au féminin, c’est -у avec -у."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Я шука́ю нову́ кварти́ру. Ти зна́єш цей райо́н?",
+     "Je cherche un nouvel appartement. Tu connais ce quartier ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Так, тут живе́ мій ста́рший брат.",
+     "Oui, mon grand frère habite ici."
+    ],
+    [
+     "Luc",
+     "m",
+     "Я хо́чу за́тишну кварти́ру бі́ля вели́кого па́рку.",
+     "Je veux un appartement accueillant près d’un grand parc."
+    ],
+    [
+     "Olena",
+     "f",
+     "Бі́ля старо́го па́рку є одна́, але́ без вели́кої ку́хні.",
+     "Il y en a un, à côté du vieux parc, mais sans grande cuisine."
+    ],
+    [
+     "Luc",
+     "m",
+     "Нічо́го. А до метро́ дале́ко?",
+     "Ce n’est pas grave. Et le métro est loin ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Ні, п’ять хвили́н до ново́ї ста́нції.",
+     "Non, cinq minutes jusqu’à la nouvelle station."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "бі́ля старо́го па́рку",
+    "Я шука́ю нову́ кварти́ру"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Je cherche un nouvel appartement. » Я шука́ю ___ кварти́ру.",
+   "r": [
+    "нову́",
+    "нова́",
+    "ново́ї",
+    "нові́й"
+   ],
+   "e": "Complément, féminin : нову́ кварти́ру."
+  },
+  {
+   "t": "choix",
+   "q": "« Tu connais notre nouveau voisin ? » Ти зна́єш на́шого ___ сусі́да?",
+   "r": [
+    "ново́го",
+    "нови́й",
+    "ново́му",
+    "нови́м"
+   ],
+   "e": "Une personne au masculin : l’accusatif est égal au génitif."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris avec бі́ля : « près du vieux parc ».",
+   "rep": [
+    "біля старого парку"
+   ],
+   "e": "Бі́ля demande le génitif : старо́го па́рку."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec вели́кий : Ми живемо́ бі́ля ___ шко́ли.",
+   "rep": [
+    "великої"
+   ],
+   "e": "Génitif féminin : вели́кої шко́ли."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Elle attend une vieille amie. »",
+   "rep": [
+    "Вона чекає на стару подругу"
+   ],
+   "e": "Чека́ти на + accusatif : стару́ по́другу."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Я зна́ю цього́ молодо́го лі́каря.",
+   "r": [
+    "Je connais ce jeune médecin.",
+    "Je connais cette jeune médecin.",
+    "Je suis chez ce jeune médecin.",
+    "Ce jeune médecin me connaît."
+   ],
+   "e": "Молодо́го лі́каря : un homme, accusatif égal au génitif."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Нема́є ві́льного мі́сця.",
+   "rep": [
+    "Немає вільного місця"
+   ],
+   "fr": "il n’y a pas de place libre",
+   "e": "Нема́є + génitif : ві́льного мі́сця. Le г de -ого est un h soufflé."
+  },
+  {
+   "t": "choix",
+   "q": "« J’ai acheté un nouveau téléphone. » Я купи́в ___.",
+   "r": [
+    "нови́й телефо́н",
+    "ново́го телефо́н",
+    "нову́ телефо́н",
+    "нови́м телефо́н"
+   ],
+   "e": "Une chose au masculin garde la forme du nominatif."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « après une longue journée ».",
+   "rep": [
+    "після довгого дня"
+   ],
+   "e": "Пі́сля + génitif. День perd son е : дня."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec холо́дний : Я не п’ю ___ ка́ви.",
+   "rep": [
+    "холодної"
+   ],
+   "e": "Ка́ви est au génitif après la négation : холо́дної."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec просто́рий : Вони́ купи́ли ___ кварти́ру.",
+   "rep": [
+    "простору"
+   ],
+   "e": "Accusatif féminin : просто́ру кварти́ру."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "великої",
+   "fr": "génitif féminin de вели́кий",
+   "e": "В monte, л commence par un crochet, ї porte deux points."
+  }
+ ],
+ "date": "2026-08-01",
+ "version": 1
+}

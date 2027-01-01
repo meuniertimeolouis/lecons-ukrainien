@@ -1,0 +1,298 @@
+{
+ "id": "m34-5-ochyma",
+ "module": "34. Le pluriel à tous les cas",
+ "titre": "Avec des gens, de ses yeux : -ами, людьми́, очи́ма",
+ "but": "Employer l’instrumental pluriel et ses quelques formes à part.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "La fin est -ами, ou -ями après une consonne molle. Six mots très courants en ont une autre. Apprends-les comme des mots entiers."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Le mot",
+    "Avec, au moyen de",
+    "Un exemple"
+   ],
+   "l": [
+    [
+     "лю́ди",
+     "людьми́",
+     "з ци́ми людьми́"
+    ],
+    [
+     "ді́ти",
+     "ді́тьми",
+     "з мали́ми ді́тьми"
+    ],
+    [
+     "гро́ші",
+     "гроши́ма",
+     "із гроши́ма"
+    ],
+    [
+     "о́чі",
+     "очи́ма",
+     "свої́ми очи́ма"
+    ],
+    [
+     "две́рі",
+     "двери́ма",
+     "за двери́ма"
+    ],
+    [
+     "пле́чі",
+     "плечи́ма",
+     "за плечи́ма"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Emplois : avec з ; la place avec між, пе́ред, за, над ; l’outil sans préposition ; ce qu’on devient avec ста́ти."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "дру́зі",
+     "Ми ста́ли **дру́зями**.",
+     "devenir"
+    ],
+    [
+     "ру́ки",
+     "Він їсть **рука́ми**.",
+     "l’outil"
+    ],
+    [
+     "свя́та",
+     "пе́ред **свя́тами**",
+     "avant"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Я ба́чив це свої́ми очи́ма.",
+     "Je l’ai vu de mes propres yeux. (un homme)"
+    ],
+    [
+     "між дру́зями",
+     "entre amis"
+    ],
+    [
+     "Хтось стої́ть за двери́ма.",
+     "Il y a quelqu’un derrière la porte."
+    ],
+    [
+     "Ми шви́дко ста́ли дру́зями.",
+     "Nous sommes vite devenus amis."
+    ],
+    [
+     "пе́ред свя́тами",
+     "avant les fêtes"
+    ],
+    [
+     "Вона́ працю́є з ді́тьми.",
+     "Elle travaille avec des enfants."
+    ],
+    [
+     "допомогти́ гроши́ма",
+     "aider financièrement"
+    ],
+    [
+     "плече́, пле́чі",
+     "épaule, épaules"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Людя́ми, дітя́ми et о́чами n’existent pas. Et « derrière la porte » est au pluriel, car две́рі n’a pas de singulier : за двери́ма."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Deux formes en -ьми pour les gens : людьми́, ді́тьми. Ce qui va par paire sur le corps : очи́ма, плечи́ма. Le reste : -ами."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Як ти познайо́мився з Марко́м та Іва́ном?",
+     "Comment as-tu rencontré Marko et Ivan ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Пе́ред свя́тами, на конце́рті. Ми стоя́ли за двери́ма, бо не ма́ли квиткі́в.",
+     "Avant les fêtes, à un concert. Nous étions derrière la porte, parce que nous n’avions pas de billets."
+    ],
+    [
+     "Olena",
+     "f",
+     "І шви́дко ста́ли дру́зями?",
+     "Et vous êtes vite devenus amis ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так. Іва́н допомі́г мені́ гроши́ма, а Марко́ пора́дами.",
+     "Oui. Ivan m’a aidé financièrement, et Marko avec des conseils."
+    ],
+    [
+     "Olena",
+     "f",
+     "Га́рно, коли́ так між дру́зями!",
+     "C’est beau, quand c’est comme ça entre amis !"
+    ],
+    [
+     "Luc",
+     "m",
+     "З таки́ми людьми́ за́вжди ціка́во.",
+     "Avec des gens comme eux, c’est toujours intéressant."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "свої́ми очи́ма",
+    "між дру́зями",
+    "за двери́ма"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Elle travaille avec des enfants. » Вона́ працю́є з ___.",
+   "r": [
+    "ді́тьми",
+    "ді́тями",
+    "діте́й",
+    "ді́тям"
+   ],
+   "e": "Une forme à part : ді́тьми."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec лю́ди : Він лю́бить говори́ти з ___.",
+   "rep": [
+    "людьми"
+   ],
+   "e": "Une forme à part : людьми́, accent à la fin."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec дру́зі : Ми шви́дко ста́ли ___.",
+   "rep": [
+    "друзями"
+   ],
+   "e": "Ста́ти + instrumental, consonne molle : -ями."
+  },
+  {
+   "t": "choix",
+   "q": "« Derrière la porte »",
+   "r": [
+    "за двери́ма",
+    "за две́рями",
+    "за двере́й",
+    "за две́рях"
+   ],
+   "e": "Две́рі : двери́ма. Tu liras aussi дверми́."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Je l’ai vu de mes propres yeux. » (un homme parle) Я ба́чив це ___ ___. (deux mots)",
+   "rep": [
+    "своїми очима",
+    "власними очима"
+   ],
+   "e": "L’instrument, sans préposition : свої́ми очи́ма."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Ми зустрі́лися пе́ред свя́тами.",
+   "r": [
+    "Nous nous sommes vus avant les fêtes.",
+    "Nous nous sommes vus pendant les fêtes.",
+    "Nous nous verrons après les fêtes.",
+    "Nous nous sommes vus devant l’église."
+   ],
+   "e": "Пе́ред + instrumental : « avant » dans le temps."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Quelqu’un est derrière la porte. »",
+   "rep": [
+    "Хтось стоїть за дверима",
+    "За дверима хтось стоїть",
+    "За дверима стоїть хтось"
+   ],
+   "e": "За + instrumental : двери́ма."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Я живу́ з батька́ми.",
+   "rep": [
+    "Я живу з батьками"
+   ],
+   "fr": "je vis avec mes parents",
+   "e": "-ами : avec."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec ру́ки : Тут мо́жна ї́сти ___.",
+   "rep": [
+    "руками"
+   ],
+   "e": "L’outil, sans préposition : рука́ми."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « entre amis ».",
+   "rep": [
+    "між друзями",
+    "поміж друзями",
+    "серед друзів"
+   ],
+   "e": "Між + instrumental : дру́зями."
+  },
+  {
+   "t": "choix",
+   "q": "Lequel de ces groupes est juste ?",
+   "r": [
+    "з на́шими го́стями",
+    "з на́шими го́стям",
+    "з на́ших госте́йми",
+    "з на́шим го́стями"
+   ],
+   "e": "З + -ами ou -ями, adjectif en -ими."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "дітьми",
+   "fr": "instrumental pluriel de ді́ти",
+   "e": "Le ь sépare т et м : une petite boucle."
+  }
+ ],
+ "date": "2026-08-12",
+ "version": 1
+}

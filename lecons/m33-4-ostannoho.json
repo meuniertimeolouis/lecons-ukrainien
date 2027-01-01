@@ -1,0 +1,273 @@
+{
+ "id": "m33-4-ostannoho",
+ "module": "33. L’adjectif à tous les cas",
+ "titre": "Си́нього, оста́нньому : les adjectifs mous",
+ "but": "Décliner си́ній, оста́нній, сусі́дній sans hésiter.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Prends la fin dure et remplace sa voyelle par la voyelle mouillée. La consonne reste douce partout."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Dur",
+    "Mou",
+    "L’exemple"
+   ],
+   "l": [
+    [
+     "-ого, -ому",
+     "-ього, -ьому",
+     "до оста́нн**ього** дня, у сусі́дн**ьому** буди́нку"
+    ],
+    [
+     "-ої, -ою",
+     "-ьої, -ьою",
+     "без дома́шн**ьої** ї́жі, із си́н**ьою** су́мкою"
+    ],
+    [
+     "-им",
+     "-ім",
+     "за сусі́дн**ім** столо́м"
+    ],
+    [
+     "-у",
+     "-ю",
+     "в оста́нн**ю** хвили́ну"
+    ],
+    [
+     "-ій",
+     "-ій",
+     "у сусі́дн**ій** кімна́ті"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Les adjectifs de temps et de lieu sont souvent mous : ра́нній, пі́зній, оста́нній, майбу́тній, сусі́дній, дома́шній."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "у сусі́дньому буди́нку",
+     "dans l’immeuble d’à côté"
+    ],
+    [
+     "в оста́нню хвили́ну",
+     "à la dernière minute"
+    ],
+    [
+     "оста́ннім ча́сом",
+     "ces derniers temps"
+    ],
+    [
+     "до пі́знього ве́чора",
+     "jusque tard le soir"
+    ],
+    [
+     "моя́ майбу́тня робо́та",
+     "mon futur travail"
+    ],
+    [
+     "Я люблю́ дома́шню ї́жу.",
+     "J’aime la cuisine faite maison."
+    ],
+    [
+     "сусі́дній",
+     "voisin, d’à côté"
+    ],
+    [
+     "пі́зній",
+     "tardif"
+    ],
+    [
+     "ра́нній",
+     "matinal, précoce"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Оста́нного, си́ному, сусі́дну sont des fautes. La fin qu’on oublie est celle de l’instrumental masculin : си́нім све́тром, pas си́ним."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Le masculin finit en -ій ? Une fin qui commence par о prend un ь devant. У seul devient ю, -им devient -ім."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Ти ще на робо́ті?",
+     "Tu es encore au travail ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Так. Оста́ннім ча́сом я працю́ю до пі́знього ве́чора.",
+     "Oui. Ces derniers temps, je travaille jusque tard le soir."
+    ],
+    [
+     "Luc",
+     "m",
+     "Ходи́ на вече́рю! Я готу́ю дома́шню ї́жу.",
+     "Viens dîner ! Je prépare un repas maison."
+    ],
+    [
+     "Olena",
+     "f",
+     "Із задово́ленням! А де ти тепе́р живе́ш?",
+     "Avec plaisir ! Et où habites-tu maintenant ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "У сусі́дньому буди́нку, на оста́нньому по́версі.",
+     "Dans l’immeuble d’à côté, au dernier étage."
+    ],
+    [
+     "Olena",
+     "f",
+     "То ми сусі́ди! Чому́ ти ка́жеш мені́ це в оста́нню хвили́ну?",
+     "Alors on est voisins ! Pourquoi tu me le dis à la dernière minute ?"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "в оста́нню хвили́ну",
+    "у сусі́дньому буди́нку"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« À la dernière minute »",
+   "r": [
+    "в оста́нню хвили́ну",
+    "в оста́нну хвили́ну",
+    "в оста́нній хвили́ну",
+    "в оста́ння хвили́ну"
+   ],
+   "e": "Оста́нній est mou : accusatif féminin en -ю."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec сусі́дній : Він живе́ в ___ буди́нку.",
+   "rep": [
+    "сусідньому",
+    "сусіднім"
+   ],
+   "e": "Locatif masculin mou : -ьому."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec си́ній : Вона́ була́ із ___ су́мкою.",
+   "rep": [
+    "синьою"
+   ],
+   "e": "Instrumental féminin mou : -ьою."
+  },
+  {
+   "t": "choix",
+   "q": "Хто цей хло́пець у ___ све́трі?",
+   "r": [
+    "си́ньому",
+    "си́ному",
+    "си́нього",
+    "си́ній"
+   ],
+   "e": "Светр est masculin, au locatif : -ьому."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « ces derniers temps », en deux mots.",
+   "rep": [
+    "останнім часом"
+   ],
+   "e": "Un instrumental figé : оста́ннім, avec і."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Він працю́є до пі́знього ве́чора.",
+   "r": [
+    "Il travaille jusque tard le soir.",
+    "Il travaille tôt le matin.",
+    "Il travaillera demain soir.",
+    "Il travaille un soir sur deux."
+   ],
+   "e": "До + génitif mou : пі́знього ве́чора."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « J’aime beaucoup la cuisine faite maison. »",
+   "rep": [
+    "Я дуже люблю домашню їжу",
+    "Я люблю дуже домашню їжу"
+   ],
+   "e": "Accusatif féminin mou : дома́шню."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Ми живемо́ на оста́нньому по́версі.",
+   "rep": [
+    "Ми живемо на останньому поверсі"
+   ],
+   "fr": "nous habitons au dernier étage",
+   "e": "Deux н, puis ь, puis о : оста́нньому."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec оста́нній : Ми чека́ли до ___ дня.",
+   "rep": [
+    "останнього"
+   ],
+   "e": "До + génitif : оста́ннього."
+  },
+  {
+   "t": "choix",
+   "q": "« Dans la pièce d’à côté »",
+   "r": [
+    "у сусі́дній кімна́ті",
+    "у сусі́дньої кімна́ті",
+    "у сусі́дньому кімна́ті",
+    "у сусі́дня кімна́ті"
+   ],
+   "e": "Locatif féminin : -ій, pour les mous comme pour les durs."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec ї́хній : Я зна́ю ___ сестру́.",
+   "rep": [
+    "їхню"
+   ],
+   "e": "Ї́хній est mou : ї́хню."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "синього",
+   "fr": "génitif de си́ній",
+   "e": "Le ь est une petite boucle basse ; г est une vague."
+  }
+ ],
+ "date": "2026-08-04",
+ "version": 1
+}

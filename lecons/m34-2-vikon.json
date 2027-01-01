@@ -1,0 +1,297 @@
+{
+ "id": "m34-2-vikon",
+ "module": "34. Le pluriel à tous les cas",
+ "titre": "La voyelle qui apparaît : ві́кон, пісе́нь, шкіл",
+ "but": "Trouver le génitif pluriel quand le mot change à l’intérieur.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Quand la voyelle finale tombe, deux consonnes restent parfois collées. L’ukrainien glisse un о près de к, un е ailleurs."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "вікн**о́**",
+     "ві́к**о**н",
+     "о"
+    ],
+    [
+     "поми́лк**а**",
+     "помил**о́**к",
+     "о"
+    ],
+    [
+     "кни́жк**а**",
+     "книж**о́**к",
+     "о"
+    ],
+    [
+     "пі́сн**я**",
+     "піс**е́**нь",
+     "е, et ь"
+    ],
+    [
+     "ліка́рн**я**",
+     "ліка́р**е**нь",
+     "е, et ь"
+    ],
+    [
+     "сестр**а́**",
+     "сест**е́**р",
+     "е"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Un autre changement touche des mots courts : о ou е devient і, parce que la syllabe se ferme. Tu le connais déjà dans стіл, стола́."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "шк**о́**ла",
+     "шк**і**л",
+     "о : і"
+    ],
+    [
+     "г**о**ра́",
+     "г**і**р",
+     "о : і"
+    ],
+    [
+     "н**о**га́",
+     "н**і**г",
+     "о : і"
+    ],
+    [
+     "сл**о́**во",
+     "сл**і**в",
+     "о : і"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Я пишу́ без помило́к.",
+     "J’écris sans faute."
+    ],
+    [
+     "бага́то украї́нських пісе́нь",
+     "beaucoup de chansons ukrainiennes"
+    ],
+    [
+     "кі́лька чашо́к ча́ю",
+     "quelques tasses de thé"
+    ],
+    [
+     "кімна́та без ві́кон",
+     "une pièce sans fenêtre"
+    ],
+    [
+     "Нема́є слів!",
+     "Les mots me manquent !"
+    ],
+    [
+     "п’ять нови́х книжо́к",
+     "cinq nouveaux livres"
+    ],
+    [
+     "у на́шому мі́сті де́сять шкіл",
+     "dans notre ville, il y a dix écoles"
+    ],
+    [
+     "ча́шка",
+     "tasse"
+    ],
+    [
+     "кни́жка",
+     "livre (plus familier que кни́га)"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Вікн, пісн et слов sont imprononçables ou faux. Ку́хня est l’exception à retenir : ку́хонь, avec un о, parce que х est proche de к."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Enlève la voyelle et essaie de dire le mot. Si tu butes, ajoute о près de к, sinon е. Si c’est un mot court en о, essaie і."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Оле́но, переві́р мій текст, будь ла́ска.",
+     "Olena, vérifie mon texte, s’il te plaît."
+    ],
+    [
+     "Olena",
+     "f",
+     "Ма́йже без помило́к! Скі́льки слів ти вже зна́єш?",
+     "Presque sans faute ! Combien de mots connais-tu déjà ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Не зна́ю. Я вивча́ю п’ять пісе́нь на мі́сяць.",
+     "Je ne sais pas. J’apprends cinq chansons par mois."
+    ],
+    [
+     "Olena",
+     "f",
+     "Пісе́нь? Оце́ так!",
+     "Des chansons ? Ça alors !"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так. І чита́ю бага́то книжо́к для діте́й.",
+     "Oui. Et je lis beaucoup de livres pour enfants."
+    ],
+    [
+     "Olena",
+     "f",
+     "Нема́є слів. Ти молоде́ць!",
+     "Les mots me manquent. Tu es formidable !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "без помило́к",
+    "бага́то пісе́нь",
+    "Нема́є слів!"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Beaucoup de chansons »",
+   "r": [
+    "бага́то пісе́нь",
+    "бага́то пі́снів",
+    "бага́то пісні́",
+    "бага́то пі́сней"
+   ],
+   "e": "Un е sépare с et н, et ь garde la trace du я."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets au génitif pluriel : п’ять ___ (вікно́).",
+   "rep": [
+    "вікон"
+   ],
+   "e": "Un о près du к : ві́кон."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « sans faute », avec le pluriel.",
+   "rep": [
+    "без помилок"
+   ],
+   "e": "Без + génitif pluriel : помило́к."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets au génitif pluriel : де́сять ___ (шко́ла).",
+   "rep": [
+    "шкіл"
+   ],
+   "e": "La syllabe se ferme, о devient і."
+  },
+  {
+   "t": "choix",
+   "q": "« Beaucoup de montagnes »",
+   "r": [
+    "бага́то гір",
+    "бага́то гор",
+    "бага́то го́рів",
+    "бага́то го́ри"
+   ],
+   "e": "Гора́ : гір, comme нога́ : ніг."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "У не́ї бага́то сесте́р.",
+   "r": [
+    "Elle a beaucoup de sœurs.",
+    "Elle a une sœur.",
+    "Elle a beaucoup de secrets.",
+    "Elle aime beaucoup sa sœur."
+   ],
+   "e": "Сестра́ : сесте́р."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets au génitif pluriel : ві́сім ___ (сло́во).",
+   "rep": [
+    "слів"
+   ],
+   "e": "О devient і : слів."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « J’ai acheté quelques nouveaux livres. »",
+   "rep": [
+    "Я купив кілька нових книжок"
+   ],
+   "e": "Кі́лька + génitif pluriel : книжо́к."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Кі́лька чашо́к ка́ви, будь ла́ска.",
+   "rep": [
+    "Кілька чашок кави будь ласка"
+   ],
+   "fr": "quelques tasses de café, s’il vous plaît",
+   "e": "Ча́шка : чашо́к."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets au génitif pluriel : чоти́ри кімна́ти, але́ п’ять ___ (ку́хня).",
+   "rep": [
+    "кухонь"
+   ],
+   "e": "L’exception : un о, pas un е."
+  },
+  {
+   "t": "choix",
+   "q": "« Les mots me manquent ! »",
+   "r": [
+    "Нема́є слів!",
+    "Нема́є сло́ва!",
+    "Нема́є слова́!",
+    "Нема́є слова́м!"
+   ],
+   "e": "Нема́є + génitif pluriel. Au singulier, сло́ва parlerait d’un seul mot."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "пісень",
+   "fr": "génitif pluriel de пі́сня",
+   "e": "П a deux jambages reliés par le haut, н une barre au milieu."
+  }
+ ],
+ "date": "2026-08-09",
+ "version": 1
+}

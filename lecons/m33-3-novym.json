@@ -1,0 +1,254 @@
+{
+ "id": "m33-3-novym",
+ "module": "33. L’adjectif à tous les cas",
+ "titre": "Avec, sous, devenir : нови́м, ново́ю",
+ "but": "Employer l’adjectif à l’instrumental.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Masculin et neutre : -им. Féminin : -ою. Au masculin, l’adjectif et le nom n’ont pas la même voyelle."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "нови́й друг",
+     "з нови́**м** дру́г**ом**",
+     "-им, puis -ом"
+    ],
+    [
+     "вели́ке вікно́",
+     "під вели́к**им** вікн**о́м**",
+     "-им, puis -ом"
+    ],
+    [
+     "нова́ по́друга",
+     "з ново́**ю** по́друг**ою**",
+     "-ою deux fois"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Trois emplois reviennent sans cesse. Avec quelqu’un : з. La place : під, над, пе́ред, за, між. Ce qu’on devient ou ce qu’on était : ста́ти, бу́ти."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Познайо́мся з мої́м найкра́щим дру́гом.",
+     "Je te présente mon meilleur ami."
+    ],
+    [
+     "пе́ред головни́м вхо́дом",
+     "devant l’entrée principale"
+    ],
+    [
+     "під вели́ким вікно́м",
+     "sous la grande fenêtre"
+    ],
+    [
+     "Він став відо́мим.",
+     "Il est devenu célèbre."
+    ],
+    [
+     "Вона́ ціка́виться суча́сною му́зикою.",
+     "Elle s’intéresse à la musique moderne."
+    ],
+    [
+     "з вели́ким задово́ленням",
+     "avec grand plaisir"
+    ],
+    [
+     "відо́мий",
+     "connu, célèbre"
+    ],
+    [
+     "головни́й",
+     "principal"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "« Avec un nouvel ami » n’est pas з ново́м дру́гом : -ом appartient au nom, -им à l’adjectif. Et sans préposition, « devenir » demande quand même l’instrumental : Він став відо́мим лі́карем."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Au masculin, pense « нови́м дру́гом » : и d’abord, о ensuite. Au féminin, laisse rimer : ново́ю по́другою."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Де ти? Я стою́ пе́ред головни́м вхо́дом.",
+     "Où es-tu ? Je suis devant l’entrée principale."
+    ],
+    [
+     "Luc",
+     "m",
+     "Я вже тут, із мої́м нови́м сусі́дом.",
+     "Je suis déjà là, avec mon nouveau voisin."
+    ],
+    [
+     "Olena",
+     "f",
+     "А, ба́чу! Він із вели́кою су́мкою?",
+     "Ah, je vois ! Il a un grand sac ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так. Він ціка́виться суча́сною му́зикою, як і ти.",
+     "Oui. Il s’intéresse à la musique moderne, comme toi."
+    ],
+    [
+     "Olena",
+     "f",
+     "Чудо́во! А хто сього́дні співа́є?",
+     "Super ! Et qui chante ce soir ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Його́ друг. Ка́жуть, він ско́ро ста́не відо́мим.",
+     "Son ami. On dit qu’il sera bientôt célèbre."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "з нови́м дру́гом",
+    "пе́ред головни́м вхо́дом"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Avec un nouvel ami »",
+   "r": [
+    "з нови́м дру́гом",
+    "з ново́м дру́гом",
+    "з нови́м дру́гим",
+    "з нови́й дру́гом"
+   ],
+   "e": "-им pour l’adjectif, -ом pour le nom."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec нови́й : Я йду в кіно́ з ___ по́другою.",
+   "rep": [
+    "новою"
+   ],
+   "e": "Instrumental féminin : ново́ю по́другою."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Il est devenu célèbre. »",
+   "rep": [
+    "Він став відомим",
+    "Він став знаменитим",
+    "Він став популярним"
+   ],
+   "e": "Ста́ти + instrumental : відо́мим."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec вели́кий : Дива́н стої́ть під ___ вікно́м.",
+   "rep": [
+    "великим"
+   ],
+   "e": "Вікно́ est neutre : -им, comme le masculin."
+  },
+  {
+   "t": "choix",
+   "q": "Він хо́че ста́ти ___ лі́карем.",
+   "r": [
+    "відо́мим",
+    "відо́мий",
+    "відо́мого",
+    "відо́мому"
+   ],
+   "e": "Ce qu’on devient se met à l’instrumental, adjectif compris."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Вона́ чека́є пе́ред головни́м вхо́дом.",
+   "r": [
+    "Elle attend devant l’entrée principale.",
+    "Elle attend l’entrée principale.",
+    "Elle attend derrière la gare.",
+    "Elle est devant la grande maison."
+   ],
+   "e": "Пе́ред + instrumental : « devant »."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Elle s’intéresse à la musique moderne. »",
+   "rep": [
+    "Вона цікавиться сучасною музикою"
+   ],
+   "e": "Ціка́витися + instrumental, sans préposition."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Я ду́же люблю́ ка́ву з гаря́чим молоко́м.",
+   "rep": [
+    "Я дуже люблю каву з гарячим молоком"
+   ],
+   "fr": "j’aime beaucoup le café au lait chaud",
+   "e": "Гаря́чим en -им, молоко́м en -ом."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec до́брий : Він був мені́ ___ дру́гом.",
+   "rep": [
+    "добрим"
+   ],
+   "e": "Бу́ти au passé + instrumental : до́брим дру́гом."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec стари́й : Вони́ живу́ть за ___ це́рквою.",
+   "rep": [
+    "старою"
+   ],
+   "e": "За + instrumental féminin : старо́ю."
+  },
+  {
+   "t": "choix",
+   "q": "« Avec grand plaisir ! »",
+   "r": [
+    "З вели́ким задово́ленням!",
+    "З вели́кою задово́ленням!",
+    "З вели́ке задово́лення!",
+    "З вели́кому задово́ленням!"
+   ],
+   "e": "Задово́лення est neutre : вели́ким."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "відомим",
+   "fr": "instrumental de відо́мий",
+   "e": "В monte, д descend, м commence par un crochet."
+  }
+ ],
+ "date": "2026-08-03",
+ "version": 1
+}

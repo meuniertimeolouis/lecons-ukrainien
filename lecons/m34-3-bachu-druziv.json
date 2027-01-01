@@ -1,0 +1,276 @@
+{
+ "id": "m34-3-bachu-druziv",
+ "module": "34. Le pluriel à tous les cas",
+ "titre": "Voir des amis, voir des films",
+ "but": "Choisir l’accusatif pluriel selon qu’on parle de gens ou de choses.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Au pluriel, l’accusatif n’a pas de forme à lui, même au féminin. La question décide : кого́ ou що."
+  },
+  {
+   "t": "arbre",
+   "q": "Qui ou quoi ?",
+   "l": [
+    [
+     "кого́ : des personnes",
+     "Я ба́чу дру́зів, сесте́р.",
+     "génitif pluriel"
+    ],
+    [
+     "що : des choses",
+     "Я ба́чу буди́нки, ву́лиці.",
+     "nominatif pluriel"
+    ],
+    [
+     "des animaux",
+     "Я люблю́ коті́в.",
+     "génitif, le plus souvent"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "L’adjectif et le possessif suivent le même choix."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "мої́ нові́ дру́зі",
+     "Вона́ зна́є **мої́х нови́х дру́зів**.",
+     "des personnes"
+    ],
+    [
+     "мої́ нові́ книжки́",
+     "Вона́ взяла́ **мої́ нові́ книжки́**.",
+     "des choses"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "La règle vaut aussi après про, на, че́рез : чека́ти на госте́й, розповіда́ти про батькі́в."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Ми чека́ємо на госте́й.",
+     "Nous attendons des invités."
+    ],
+    [
+     "Я запроси́ла всіх дру́зів.",
+     "J’ai invité tous mes amis. (une femme)"
+    ],
+    [
+     "Вона́ ду́же лю́бить діте́й.",
+     "Elle aime beaucoup les enfants."
+    ],
+    [
+     "Розкажи́ про свої́х батькі́в.",
+     "Parle-moi de tes parents."
+    ],
+    [
+     "Він лю́бить прийма́ти госте́й.",
+     "Il aime recevoir."
+    ],
+    [
+     "Ти зна́єш цих люде́й?",
+     "Tu connais ces gens ?"
+    ],
+    [
+     "Я люблю́ старі́ фі́льми.",
+     "J’aime les vieux films."
+    ],
+    [
+     "прийма́ти, я прийма́ю",
+     "recevoir, accepter"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Я ба́чу дру́зі et я запроси́в мої́ батьки́ sont les fautes typiques : des personnes demandent дру́зів, батькі́в. Pour les femmes aussi : Я ба́чу сесте́р, pas се́стри."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Pose la question avec кого́ ou що. Кого́ finit comme ново́го : c’est le génitif."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Лю́ку, ти вже запроси́в госте́й?",
+     "Luc, tu as déjà invité les gens ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так, я запроси́в усі́х на́ших дру́зів і сусі́дів.",
+     "Oui, j’ai invité tous nos amis et les voisins."
+    ],
+    [
+     "Olena",
+     "f",
+     "А мої́х сесте́р?",
+     "Et mes sœurs ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Звича́йно! Я ду́же люблю́ твої́х сесте́р.",
+     "Bien sûr ! J’aime beaucoup tes sœurs."
+    ],
+    [
+     "Olena",
+     "f",
+     "Тоді́ я готу́ю варе́ники, а ти купи́ фру́кти й напо́ї.",
+     "Alors je prépare des varenyky, et toi, achète des fruits et des boissons."
+    ],
+    [
+     "Luc",
+     "m",
+     "До́бре. І принесу́ свої́ улю́блені пісні́!",
+     "D’accord. Et j’apporterai mes chansons préférées !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Ми чека́ємо на госте́й",
+    "Я люблю́ старі́ фі́льми"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« J’ai invité des amis. » Я запроси́в ___.",
+   "r": [
+    "дру́зів",
+    "дру́зі",
+    "дру́зям",
+    "дру́зями"
+   ],
+   "e": "Кого́ ? Des personnes : accusatif égal au génitif."
+  },
+  {
+   "t": "choix",
+   "q": "« J’aime les vieux films. » Я люблю́ ___.",
+   "r": [
+    "старі́ фі́льми",
+    "стари́х фі́льмів",
+    "стари́м фі́льмам",
+    "стари́ми фі́льмами"
+   ],
+   "e": "Що ? Des choses : accusatif égal au nominatif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec батьки́ : Розкажи́ про свої́х ___.",
+   "rep": [
+    "батьків"
+   ],
+   "e": "Про + accusatif, et ce sont des personnes."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « Nous attendons des invités. »",
+   "rep": [
+    "Ми чекаємо на гостей",
+    "Ми чекаємо гостей",
+    "Чекаємо на гостей",
+    "Чекаємо гостей"
+   ],
+   "e": "Des personnes : госте́й."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec сестра́, au pluriel : Я ба́чила твої́х ___.",
+   "rep": [
+    "сестер"
+   ],
+   "e": "Une personne au féminin suit la même règle : сесте́р."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Він зна́є цих люде́й.",
+   "r": [
+    "Il connaît ces gens.",
+    "Ces gens le connaissent.",
+    "Il connaît cet homme.",
+    "Il connaît ces enfants."
+   ],
+   "e": "Люде́й est le complément, він le sujet."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Elle aime beaucoup les enfants. »",
+   "rep": [
+    "Вона дуже любить дітей",
+    "Вона любить дітей дуже"
+   ],
+   "e": "Діте́й : accusatif égal au génitif."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Я запроси́в усі́х дру́зів.",
+   "rep": [
+    "Я запросив усіх друзів"
+   ],
+   "fr": "j’ai invité tous mes amis",
+   "e": "Усі́х suit дру́зів."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec мій нови́й, au pluriel : Ти ба́чив ___ книжки́? (deux mots)",
+   "rep": [
+    "мої нові"
+   ],
+   "e": "Des choses : la forme du nominatif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec мій нови́й, au pluriel : Ти ба́чив ___ сусі́дів? (deux mots)",
+   "rep": [
+    "моїх нових"
+   ],
+   "e": "Des personnes : la forme du génitif."
+  },
+  {
+   "t": "choix",
+   "q": "« J’aime les chats. » La forme la plus courante :",
+   "r": [
+    "Я люблю́ коті́в.",
+    "Я люблю́ кота́м.",
+    "Я люблю́ кота́ми.",
+    "Я люблю́ кота́х."
+   ],
+   "e": "Les animaux suivent d’habitude les personnes."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "гостей",
+   "fr": "accusatif et génitif pluriels de гість",
+   "e": "Г est une vague, т a trois jambages."
+  }
+ ],
+ "date": "2026-08-10",
+ "version": 1
+}

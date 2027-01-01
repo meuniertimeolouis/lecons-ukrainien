@@ -1,0 +1,288 @@
+{
+ "id": "m36-3-pereity",
+ "module": "36. Les verbes de mouvement à préfixe",
+ "titre": "Traverser, déménager, rater : пере-, про-",
+ "but": "Dire ce qu’on traverse, ce qu’on longe et ce qu’on dépasse.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Пере- va d’un côté à l’autre. Про- avance à travers ou le long, et parfois trop loin."
+  },
+  {
+   "t": "frise",
+   "l": [
+    [
+     "пере-",
+     "перейти́ ву́лицю",
+     "traverser la rue"
+    ],
+    [
+     "про-",
+     "пройти́ парк",
+     "traverser le parc, avancer dedans"
+    ],
+    [
+     "про- trop loin",
+     "прої́хати зупи́нку",
+     "rater son arrêt"
+    ]
+   ]
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Le verbe",
+    "Avec",
+    "Le sens"
+   ],
+   "l": [
+    [
+     "перейти́",
+     "ву́лицю, че́рез ву́лицю",
+     "traverser à pied"
+    ],
+    [
+     "переї́хати",
+     "в нову́ кварти́ру, до Ки́єва",
+     "déménager"
+    ],
+    [
+     "пройти́",
+     "два кіломе́три",
+     "faire une distance"
+    ],
+    [
+     "пройти́",
+     "повз буди́нок",
+     "passer devant"
+    ],
+    [
+     "прої́хати",
+     "свою́ зупи́нку",
+     "dépasser"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Перейді́ть ву́лицю.",
+     "Traversez la rue."
+    ],
+    [
+     "Ми переї́хали до Льво́ва.",
+     "Nous avons déménagé à Lviv."
+    ],
+    [
+     "Як пройти́ до вокза́лу?",
+     "Comment va-t-on à la gare à pied ?"
+    ],
+    [
+     "Ой, я прої́хала свою́ зупи́нку!",
+     "Oh, j’ai raté mon arrêt ! (une femme)"
+    ],
+    [
+     "Ми пройшли́ де́сять кіломе́трів.",
+     "Nous avons fait dix kilomètres."
+    ],
+    [
+     "Він пройшо́в повз наш буди́нок.",
+     "Il est passé devant notre immeuble."
+    ],
+    [
+     "повз",
+     "devant, le long de, sans s’arrêter (+ accusatif)"
+    ],
+    [
+     "міст, на мосту́",
+     "pont, sur le pont"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "« Déménager » n’est pas un mot spécial : переї́хати, avec le lieu d’arrivée. Et « comment aller à » se dit Як пройти́ до… à pied, Як дої́хати до… en transport. Як піти́ до вокза́лу? n’est pas naturel."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Une limite à franchir, rue, pont, frontière ? Пере-. Une longueur à parcourir ? Про-."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Ви́бачте, як пройти́ до музе́ю?",
+     "Excusez-moi, comment va-t-on au musée ?"
+    ],
+    [
+     "Une passante",
+     "f",
+     "Перейді́ть ву́лицю й пройді́ть повз це́ркву.",
+     "Traversez la rue et passez devant l’église."
+    ],
+    [
+     "Luc",
+     "m",
+     "А міст тре́ба перехо́дити?",
+     "Et il faut traverser le pont ?"
+    ],
+    [
+     "Une passante",
+     "f",
+     "Ні, музе́й пе́ред мо́стом.",
+     "Non, le musée est avant le pont."
+    ],
+    [
+     "Luc",
+     "m",
+     "Дя́кую! Я прої́хав свою́ зупи́нку і тепе́р шука́ю доро́гу.",
+     "Merci ! J’ai raté mon arrêt et maintenant je cherche mon chemin."
+    ],
+    [
+     "Une passante",
+     "f",
+     "Нічо́го, ви вже ма́йже прийшли́!",
+     "Ce n’est rien, vous y êtes presque !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Як пройти́ до музе́ю?",
+    "Ми переї́хали до Льво́ва"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Nous avons déménagé à Lviv. » Ми ___ до Льво́ва.",
+   "r": [
+    "переї́хали",
+    "прої́хали",
+    "перейшли́",
+    "приї́хали"
+   ],
+   "e": "Changer de ville ou de logement : переї́хати."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au passé, Luc parle : Я ___ свою́ зупи́нку. (rater)",
+   "rep": [
+    "проїхав",
+    "пропустив"
+   ],
+   "e": "Про- : on dépasse le but."
+  },
+  {
+   "t": "saisie",
+   "q": "Tu es à pied. Demande poliment « Comment va-t-on à la gare ? » Ви́бачте, як ___ до вокза́лу?",
+   "rep": [
+    "пройти",
+    "дійти",
+    "потрапити"
+   ],
+   "e": "Як пройти́ до… pour un chemin à pied."
+  },
+  {
+   "t": "choix",
+   "q": "« Traversez la rue. »",
+   "r": [
+    "Перейді́ть ву́лицю.",
+    "Пройді́ть повз ву́лицю.",
+    "Ви́йдіть на ву́лицю.",
+    "Приїді́ть на ву́лицю."
+   ],
+   "e": "D’un côté à l’autre : пере-."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Nous avons fait dix kilomètres. »",
+   "rep": [
+    "Ми пройшли десять кілометрів"
+   ],
+   "e": "Une distance : пройти́."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Він пройшо́в повз на́шу шко́лу.",
+   "r": [
+    "Il est passé devant notre école.",
+    "Il est entré dans notre école.",
+    "Il est sorti de notre école.",
+    "Il cherche notre école."
+   ],
+   "e": "Повз : on passe sans s’arrêter."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au passé : Вони́ ___ в нову́ кварти́ру. (déménager)",
+   "rep": [
+    "переїхали",
+    "перебралися"
+   ],
+   "e": "Переї́хати в + accusatif."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Ми перейшли́ че́рез міст.",
+   "rep": [
+    "Ми перейшли через міст"
+   ],
+   "fr": "nous avons traversé le pont",
+   "e": "Перейти́ міст ou перейти́ че́рез міст : les deux sont justes."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au futur : Я ___ ву́лицю й бу́ду там. (перейти́)",
+   "rep": [
+    "перейду"
+   ],
+   "e": "Le futur a les fins de йду : перейду́."
+  },
+  {
+   "t": "choix",
+   "q": "Tu veux y aller en métro. Tu demandes :",
+   "r": [
+    "Як дої́хати до це́нтру?",
+    "Як пройти́ до це́нтру?",
+    "Як перейти́ до це́нтру?",
+    "Як ви́їхати до це́нтру?"
+   ],
+   "e": "En transport : дої́хати до."
+  },
+  {
+   "t": "saisie",
+   "q": "« Il est passé devant l’église. » Complète d’un mot : Він пройшо́в ___ це́ркву.",
+   "rep": [
+    "повз",
+    "мимо"
+   ],
+   "e": "Повз + accusatif."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "переїхали",
+   "fr": "nous avons déménagé",
+   "e": "Х : deux courbes ; ї porte deux points."
+  }
+ ],
+ "date": "2026-08-22",
+ "version": 1
+}
