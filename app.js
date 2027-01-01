@@ -196,9 +196,10 @@ function motif(x, y) {
   return d === 0 || d === 2 ? 2 : Math.abs(x) === 8 && Math.abs(y) === 5 ? 1 : 0;
 }
 // La bande d’un niveau : une colonne de points par leçon, brodée quand la leçon est acquise.
+// La toile fait au moins 96 points de large : un niveau encore court garde la même hauteur et le même point que les autres.
 function bande(l) {
   const c = (l.length - 1) / 2, faits = l.map((x) => acquise(x.id));
-  return svg(`0 0 ${l.length} 15`, points(l.length, 15, (x, y) => motif(((Math.round(x - c) % 16) + 24) % 16 - 8, y - 7), (x) => faits[x]), "bande");
+  return svg(`0 0 ${Math.max(l.length, 96)} 15`, points(l.length, 15, (x, y) => motif(((Math.round(x - c) % 16) + 24) % 16 - 8, y - 7), (x) => faits[x]), "bande");
 }
 // L’étoile à huit branches du résultat : brodée depuis le centre, à proportion du score.
 function etoile(part) {
@@ -683,7 +684,8 @@ function reglages() {
     h("p", { class: "doux" }, "Modèle vocal : HolosTTS, de Serhiy Stetskovych (licence MIT)."),
     h("h2", {}, "Ajouter une leçon depuis un fichier"), h("p", {}, "Utile si l’appareil n’a jamais internet."),
     fichier, h("button", { onclick: () => fichier.click() }, "Choisir un fichier"), info,
-    h("h2", {}, "Tes données"), h("p", {}, "Tes résultats et tes révisions restent sur tes appareils. Ils ne passent par aucun serveur."));
+    h("h2", {}, "Tes données"), h("p", {}, "Tes résultats et tes révisions restent sur tes appareils. Ils ne passent par aucun serveur."),
+    (PC || window.Lien) && [h("h2", {}, "Mises à jour"), h("p", {}, `Les leçons et la présentation arrivent seules par internet, à l’ouverture de l’appli. Présentation n° ${window.INTERFACE_ACTIVE ?? 1}.`)]);
 }
 
 /* ---------- Navigation ---------- */
