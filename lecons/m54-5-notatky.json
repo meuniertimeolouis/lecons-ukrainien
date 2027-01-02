@@ -1,0 +1,307 @@
+{
+ "id": "m54-5-notatky",
+ "module": "54. Écrire",
+ "titre": "Напр., грн, хв : notes et relecture",
+ "but": "Noter vite ce que tu entends, puis corriger ton propre texte.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Pour prendre des notes, garde les noms et les chiffres, laisse tomber le reste. Les abréviations courantes te font gagner du temps, et tu les liras partout."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "L’abréviation",
+    "Le mot entier",
+    "En français"
+   ],
+   "l": [
+    [
+     "грн",
+     "гри́вня",
+     "hryvnia"
+    ],
+    [
+     "год",
+     "годи́на",
+     "heure"
+    ],
+    [
+     "хв",
+     "хвили́на",
+     "minute"
+    ],
+    [
+     "р.",
+     "рік",
+     "année"
+    ],
+    [
+     "вул.",
+     "ву́лиця",
+     "rue"
+    ],
+    [
+     "напр.",
+     "напри́клад",
+     "par exemple"
+    ],
+    [
+     "тел.",
+     "телефо́н",
+     "téléphone"
+    ],
+    [
+     "та ін.",
+     "та і́нші",
+     "et autres"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Pour te relire, fais quatre passages courts, un seul objectif chacun : les verbes, les fins de noms, les virgules, puis les lettres qui n’existent pas en français."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "verbes",
+     "вона́ сказа́**ла**",
+     "accord, aspect"
+    ],
+    [
+     "noms",
+     "без цу́кр**у**",
+     "cas après la préposition"
+    ],
+    [
+     "virgules",
+     "ду́маю**,** що",
+     "avant що, щоб, яки́й, бо"
+    ],
+    [
+     "lettres",
+     "и / і, є / е, г / ґ",
+     "une erreur change le mot"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "нота́тки",
+     "des notes"
+    ],
+    [
+     "скоро́чення",
+     "une abréviation"
+    ],
+    [
+     "ко́ма",
+     "une virgule"
+    ],
+    [
+     "кра́пка",
+     "un point"
+    ],
+    [
+     "поми́лка",
+     "une faute"
+    ],
+    [
+     "ви́правити",
+     "corriger"
+    ],
+    [
+     "перечита́ти",
+     "relire"
+    ],
+    [
+     "зроби́ти ви́сновок",
+     "tirer une conclusion"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Грн, год et хв n’ont pas de point, comme nos « km » et « min ». Р., вул. et напр. en ont un. Et la virgule avant що est obligatoire en ukrainien, même quand le français n’en met pas : Я зна́ю, що ти тут."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Un passage, un objectif. Chercher toutes les fautes en même temps, c’est n’en trouver aucune."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Що ти записа́в?",
+     "Qu’as-tu noté ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "«Субо́та, де́сять годи́н, ву́лиця Зеле́на».",
+     "« Samedi, dix heures, rue Zelena. »"
+    ],
+    [
+     "Olena",
+     "f",
+     "Чудо́ві нота́тки! А хто там живе́?",
+     "Excellentes notes ! Et qui habite là ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Цього́ я не записа́в.",
+     "Ça, je ne l’ai pas noté."
+    ],
+    [
+     "Olena",
+     "f",
+     "А наві́що йти?",
+     "Et pourquoi y aller ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Цього́ теж.",
+     "Ça non plus."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Зроби́ нота́тки",
+    "Я зна́ю, що ти тут"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "20 хв :",
+   "r": [
+    "vingt minutes",
+    "vingt heures",
+    "vingt hryvnias",
+    "vingt personnes"
+   ],
+   "e": "Хв : хвили́на."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris le mot entier, au génitif pluriel : 50 грн = п’ятдеся́т ___",
+   "rep": [
+    "гривень"
+   ],
+   "e": "Гри́вня : гри́вень."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris le mot entier, au génitif pluriel : 5 год = п’ять ___",
+   "rep": [
+    "годин"
+   ],
+   "e": "Годи́на : годи́н."
+  },
+  {
+   "t": "choix",
+   "q": "Où est la virgule ?",
+   "r": [
+    "Я ду́маю, що він при́йде.",
+    "Я ду́маю що, він при́йде.",
+    "Я, ду́маю що він при́йде.",
+    "Я ду́маю що він, при́йде."
+   ],
+   "e": "Toujours avant що."
+  },
+  {
+   "t": "saisie",
+   "q": "Corrige le verbe : Оле́на сказа́в. Оле́на ___.",
+   "rep": [
+    "сказала"
+   ],
+   "e": "Accord au féminin."
+  },
+  {
+   "t": "saisie",
+   "q": "Corrige le nom : ка́ва без цу́кор. Ка́ва без ___.",
+   "rep": [
+    "цукру"
+   ],
+   "e": "Без + génitif : цу́кру."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Переві́р ко́ми та кра́пки.",
+   "r": [
+    "Vérifie les virgules et les points.",
+    "Vérifie les dates et les heures.",
+    "Compte les mots et les lettres.",
+    "Écris des phrases courtes."
+   ],
+   "e": "Ко́ма : virgule. Кра́пка : point."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « J’ai trouvé deux fautes. » (un homme)",
+   "rep": [
+    "Я знайшов дві помилки"
+   ],
+   "e": "Дві + pluriel : поми́лки."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "ви́правити поми́лку",
+   "rep": [
+    "виправити помилку"
+   ],
+   "fr": "corriger une faute",
+   "e": "Accusatif : поми́лку."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris le mot entier : вул. Садо́ва = ___ Садо́ва",
+   "rep": [
+    "вулиця"
+   ],
+   "e": "Ву́лиця : la rue."
+  },
+  {
+   "t": "choix",
+   "q": "Tu relis ton texte. Combien de fautes différentes cherches-tu par passage ?",
+   "r": [
+    "une seule sorte",
+    "toutes à la fois",
+    "aucune, tu relis le sens",
+    "deux ou trois au hasard"
+   ],
+   "e": "Un passage, un objectif."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "помилка",
+   "fr": "une faute",
+   "e": "П a deux jambages, м et л commencent par un crochet, к a un trait droit."
+  }
+ ],
+ "date": "2026-11-30",
+ "version": 1
+}

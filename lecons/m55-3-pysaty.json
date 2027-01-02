@@ -1,0 +1,267 @@
+{
+ "id": "m55-3-pysaty",
+ "module": "55. Préparer l’examen B1",
+ "titre": "Écrire : une heure, deux textes",
+ "but": "Partager ton temps et rendre deux textes complets.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "L’épreuve"
+  },
+  {
+   "t": "texte",
+   "x": "Deux tâches : un e-mail qui répond à des informations lues, puis un texte d’opinion. La page officielle annonce 60 minutes dans son texte et 65 dans son titre : prépare-toi pour 60."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Minutes",
+    "Ce que tu fais"
+   ],
+   "l": [
+    [
+     "0 à 5",
+     "lire les deux sujets, numéroter les points de l’e-mail"
+    ],
+    [
+     "5 à 25",
+     "écrire l’e-mail"
+    ],
+    [
+     "25 à 30",
+     "quatre ouvertures au brouillon pour le second texte"
+    ],
+    [
+     "30 à 50",
+     "écrire le texte d’opinion"
+    ],
+    [
+     "50 à 60",
+     "quatre passages de relecture"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "La page officielle ne donne pas le nombre de mots : cherche-le dans la consigne avant d’écrire. Traite tous les points demandés avant de soigner le style."
+  },
+  {
+   "t": "titre",
+   "x": "Un e-mail modèle"
+  },
+  {
+   "t": "texte",
+   "x": "Oksana a écrit : Коли́ ти приї́деш? Де ти хо́чеш жи́ти? Що тобі́ показа́ти? Réponse : Приві́т, Окса́но! Дя́кую за лист. Я приї́ду п’я́того че́рвня, уве́чері. Якщо́ мо́жна, я хоті́в би жи́ти бі́ля це́нтру, але́ не до́рого. Найбі́льше я хо́чу поба́чити мо́ре, бо ніко́ли там не був. А яка́ пого́да в Оде́сі в че́рвні? Чека́ю на ві́дповідь! Люк"
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Я хоті́в би…",
+     "Je voudrais… (un homme)"
+    ],
+    [
+     "Якщо́ мо́жна, …",
+     "Si possible, …"
+    ],
+    [
+     "Найбі́льше я хо́чу…",
+     "Ce que je veux le plus, c’est…"
+    ],
+    [
+     "бо ніко́ли там не був",
+     "parce que je n’y suis jamais allé (un homme)"
+    ],
+    [
+     "наса́мперед",
+     "avant tout"
+    ],
+    [
+     "зокрема́",
+     "en particulier"
+    ],
+    [
+     "Сподіва́юся, що…",
+     "J’espère que…"
+    ],
+    [
+     "завда́ння",
+     "une tâche, un exercice"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "N’écris pas ton texte en français pour le traduire : tu chercherais des mots que tu n’as pas. Pars des phrases que tu sais écrire, et construis l’idée avec elles."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Numérote, écris, compte, relis. Si le temps manque, termine par О́тже et une phrase : mieux vaut un texte court et fini qu’un texte coupé."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Залиши́лося п’ять хвили́н!",
+     "Il reste cinq minutes !"
+    ],
+    [
+     "Olena",
+     "f",
+     "Що ще не гото́во?",
+     "Qu’est-ce qui n’est pas prêt ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ви́сновок. І сере́дина. І поча́ток.",
+     "La conclusion. Et le milieu. Et le début."
+    ],
+    [
+     "Olena",
+     "f",
+     "А що гото́во?",
+     "Et qu’est-ce qui est prêt ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Мій пі́дпис. Ду́же га́рний!",
+     "Ma signature. Très jolie !"
+    ],
+    [
+     "Olena",
+     "f",
+     "Насту́пного ра́зу почина́й із пла́ну.",
+     "La prochaine fois, commence par un plan."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Я хоті́в би",
+    "Сподіва́юся, що ти при́йдеш"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Complète au conditionnel, un homme : Я ___ би жи́ти бі́ля мо́ря. (хоті́ти)",
+   "rep": [
+    "хотів"
+   ],
+   "e": "Passé + би."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Я приї́ду п’я́того ___. (че́рвень)",
+   "rep": [
+    "червня"
+   ],
+   "e": "Le mois au génitif : че́рвня."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « parce que je n’y suis jamais allée », Olena parle : бо ніко́ли там не ___",
+   "rep": [
+    "була"
+   ],
+   "e": "Ніко́ли … не + passé féminin."
+  },
+  {
+   "t": "saisie",
+   "q": "« J’espère que tout ira bien. » : ___, що все бу́де до́бре.",
+   "rep": [
+    "Сподіваюся",
+    "Сподіваюсь"
+   ],
+   "e": "Сподіва́тися, що."
+  },
+  {
+   "t": "choix",
+   "q": "Il te reste trois minutes et pas de conclusion.",
+   "r": [
+    "О́тже, … en une phrase",
+    "Une nouvelle raison",
+    "Un dessin",
+    "Rien, tu relis"
+   ],
+   "e": "Un texte sans conclusion est incomplet."
+  },
+  {
+   "t": "choix",
+   "q": "Par quoi commences-tu ?",
+   "r": [
+    "numéroter les points demandés",
+    "écrire la première phrase",
+    "compter les lignes",
+    "choisir un beau mot rare"
+   ],
+   "e": "Tu dois répondre à tous les points."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : На ___, я не змо́жу. (malheureusement)",
+   "rep": [
+    "жаль"
+   ],
+   "e": "На жаль."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Я хоті́в би зна́ти, скі́льки це кошту́є.",
+   "r": [
+    "Je voudrais savoir combien ça coûte.",
+    "Je sais combien ça coûte.",
+    "Je voudrais payer moins cher.",
+    "J’ai demandé combien ça coûtait."
+   ],
+   "e": "Хоті́в би : une demande polie."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « J’espère que tu viendras. »",
+   "rep": [
+    "Сподіваюся що ти прийдеш"
+   ],
+   "e": "Virgule avant що."
+  },
+  {
+   "t": "saisie",
+   "q": "Réponds en une phrase avec бо : Чому́ ти вчиш украї́нську? — Бо я ___ цю мо́ву. (люби́ти)",
+   "rep": [
+    "люблю"
+   ],
+   "e": "Л s’ajoute : я люблю́."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Я приї́ду вве́чері.",
+   "rep": [
+    "Я приїду ввечері"
+   ],
+   "fr": "j’arriverai le soir",
+   "e": "Приї́хати, futur perfectif."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "завдання",
+   "fr": "une tâche",
+   "e": "З a la forme d’un 3, в monte, д descend, я finit par une boucle."
+  }
+ ],
+ "date": "2026-12-04",
+ "version": 1
+}

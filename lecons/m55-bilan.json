@@ -1,0 +1,348 @@
+{
+ "id": "m55-bilan",
+ "module": "55. Préparer l’examen B1",
+ "titre": "Bilan du module",
+ "but": "Second examen blanc, à passer une semaine après le premier.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La fiche"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Épreuve",
+    "Durée",
+    "Premier geste",
+    "Piège"
+   ],
+   "l": [
+    [
+     "Écouter",
+     "35 minutes",
+     "lire la question",
+     "s’arrêter avant але́ ou зате́"
+    ],
+    [
+     "Lire",
+     "65 minutes",
+     "chercher la phrase qui prouve",
+     "choisir la réponse qui copie le texte"
+    ],
+    [
+     "Écrire",
+     "60 minutes",
+     "numéroter les points",
+     "en oublier un"
+    ],
+    [
+     "Parler",
+     "15 minutes au plus",
+     "réponse, бо, напри́клад",
+     "se taire"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Я гото́вий, гото́ва.",
+     "Je suis prêt, prête."
+    ],
+    [
+     "Мо́жна почина́ти?",
+     "Peut-on commencer ?"
+    ],
+    [
+     "На мою́ ду́мку…",
+     "À mon avis…"
+    ],
+    [
+     "З одно́го бо́ку… з і́ншого…",
+     "D’un côté… de l’autre…"
+    ],
+    [
+     "Якби́ я мав ви́бір…",
+     "Si j’avais le choix… (un homme)"
+    ],
+    [
+     "Це зале́жить від люди́ни.",
+     "Cela dépend de la personne."
+    ],
+    [
+     "Ось і все.",
+     "Voilà, c’est tout."
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Écrire, 60 minutes"
+  },
+  {
+   "t": "texte",
+   "x": "Texte 1. Le propriétaire de ton futur logement t’écrit : « До́брий день! Коли́ ви плану́єте приї́хати? На скі́льки місяці́в вам потрі́бна кварти́ра? Чи є у вас твари́ни? » Réponds poliment à tout et pose deux questions sur le logement."
+  },
+  {
+   "t": "texte",
+   "x": "Texte 2. Sujet : « Чи мо́жна жи́ти без соцмере́ж? » Avis, deux raisons, exemple, conclusion."
+  },
+  {
+   "t": "titre",
+   "x": "Parler, partie 3 : un exemple"
+  },
+  {
+   "t": "texte",
+   "x": "Écoute, puis ferme la leçon et donne ta propre réponse à la même question."
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Examinatrice",
+     "f",
+     "Чи ва́рто жи́ти за кордо́ном?",
+     "Vaut-il la peine de vivre à l’étranger ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "На мою́ ду́мку, так. По-пе́рше, ти вчиш мо́ву шви́дше.",
+     "À mon avis, oui. Premièrement, on apprend la langue plus vite."
+    ],
+    [
+     "Examinatrice",
+     "f",
+     "А по-дру́ге?",
+     "Et deuxièmement ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "По-дру́ге, ти кра́ще розумі́єш і́нших люде́й. Напри́клад, ї́хні зви́чаї.",
+     "Deuxièmement, on comprend mieux les autres. Par exemple, leurs coutumes."
+    ],
+    [
+     "Examinatrice",
+     "f",
+     "А що найва́жче?",
+     "Et qu’est-ce qui est le plus dur ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Сумува́ти за роди́ною. Якби́ я міг, я взяв би всіх із собо́ю!",
+     "La famille qui manque. Si je pouvais, j’emmènerais tout le monde !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Мо́жна почина́ти?",
+    "Ось і все"
+   ]
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Après l’examen, sépare les fautes d’ukrainien des questions mal lues. Reprends d’abord ce qui revient deux fois."
+  },
+  {
+   "t": "titre",
+   "x": "À voix haute"
+  },
+  {
+   "t": "texte",
+   "x": "L’appli ne t’entend pas : fais cette partie seul à voix haute, puis avec ton amie."
+  },
+  {
+   "t": "texte",
+   "x": "Passe l’oral complet, 15 minutes au chronomètre : parle de toi, décris un lieu ou raconte un film, puis défends un avis sur les réseaux sociaux."
+  },
+  {
+   "t": "texte",
+   "x": "Enregistre-toi sur ton téléphone. Réécoute une seule fois et note les silences, puis les fautes."
+  }
+ ],
+ "test": [
+  {
+   "t": "ecoute",
+   "q": "Écouter, 1. Où a lieu la conférence ?",
+   "son": "Ле́кція про права́ люди́ни відбу́деться не в аудито́рії два́дцять, а в а́ктовій за́лі. Поча́ток о пів на четве́рту. Запи́суватися не тре́ба, вхід ві́льний.",
+   "r": [
+    "Dans la grande salle",
+    "Dans la salle 20",
+    "Dans la salle 12",
+    "Dans la rue"
+   ],
+   "e": "Не в аудито́рії два́дцять, а в а́ктовій за́лі."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écouter, 2. Même annonce. À quelle heure commence-t-elle ?",
+   "son": "Ле́кція про права́ люди́ни відбу́деться не в аудито́рії два́дцять, а в а́ктовій за́лі. Поча́ток о пів на четве́рту. Запи́суватися не тре́ба, вхід ві́льний.",
+   "r": [
+    "À 15 h 30",
+    "À 16 h 30",
+    "À 16 h 00",
+    "À 14 h 30"
+   ],
+   "e": "О пів на четве́рту : trois heures et demie."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écouter, 3. Une voisine parle d’une pharmacie. Quand y va-t-elle ?",
+   "son": "Ви чу́ли? На на́шій ву́лиці відкри́ли нову́ апте́ку. Вона́ працю́є цілодобо́во, на́віть у неді́лю. Але́ лі́ки там доро́жчі, ніж бі́ля метро́, тому́ я ходжу́ туди́ ті́льки вночі́.",
+   "r": [
+    "Seulement la nuit",
+    "Seulement le dimanche",
+    "Tous les jours",
+    "Jamais"
+   ],
+   "e": "Тому́ я ходжу́ туди́ ті́льки вночі́."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écouter, 4. Même voisine. Pourquoi pas plus souvent ?",
+   "son": "Ви чу́ли? На на́шій ву́лиці відкри́ли нову́ апте́ку. Вона́ працю́є цілодобо́во, на́віть у неді́лю. Але́ лі́ки там доро́жчі, ніж бі́ля метро́, тому́ я ходжу́ туди́ ті́льки вночі́.",
+   "r": [
+    "Les médicaments y sont plus chers",
+    "Elle est trop loin",
+    "Elle ferme tôt",
+    "Il y a trop de monde"
+   ],
+   "e": "Доро́жчі, ніж бі́ля метро́."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écouter, 5. Où cette bénévole travaille-t-elle sans doute ?",
+   "son": "Я ста́ла волонте́ркою випадко́во. По́друга попроси́ла допомогти́ оди́н раз, а тепе́р я прихо́джу щосубо́ти. Найва́жче — поясни́ти ді́тям, чому́ ми не мо́жемо забра́ти всіх соба́к додо́му.",
+   "r": [
+    "Dans un refuge pour chiens",
+    "Dans un hôpital",
+    "Dans une école",
+    "Dans une bibliothèque"
+   ],
+   "e": "Соба́ки qu’on ne peut pas tous emmener : un refuge."
+  },
+  {
+   "t": "dictee",
+   "q": "Écouter, 6. Même bénévole. Quand vient-elle ? Écris le mot.",
+   "son": "Я ста́ла волонте́ркою випадко́во. По́друга попроси́ла допомогти́ оди́н раз, а тепе́р я прихо́джу щосубо́ти. Найва́жче — поясни́ти ді́тям, чому́ ми не мо́жемо забра́ти всіх соба́к додо́му.",
+   "rep": [
+    "щосуботи",
+    "кожної суботи",
+    "кожну суботу"
+   ],
+   "fr": "une amie m’a demandé d’aider une fois, et maintenant je viens chaque samedi",
+   "e": "Щосубо́ти : chaque samedi."
+  },
+  {
+   "t": "choix",
+   "q": "Lire, 7. « Приві́т! Ви́бач, що так до́вго мовча́ла. У ме́не новина́: я переї́хала до Фра́нції й уже́ мі́сяць вчу францу́зьку. Мо́ва га́рна, але́ чому́ ви пи́шете сті́льки лі́тер, яки́х не вимовля́єте? Якби́ не мої́ сусі́ди, я б давно́ здала́ся. Вони́ щове́чора розмовля́ють зі мно́ю. Напиши́, коли́ змо́жеш приї́хати. Марі́я » Depuis combien de temps Maria apprend-elle le français ?",
+   "r": [
+    "Un mois",
+    "Un an",
+    "Une semaine",
+    "Ce n’est pas dit"
+   ],
+   "e": "Уже́ мі́сяць вчу францу́зьку."
+  },
+  {
+   "t": "choix",
+   "q": "Lire, 8. Même lettre. Qui l’aide ?",
+   "r": [
+    "Ses voisins",
+    "Son professeur",
+    "Ses collègues",
+    "Personne"
+   ],
+   "e": "Вони́ щове́чора розмовля́ють зі мно́ю."
+  },
+  {
+   "t": "choix",
+   "q": "Lire, 9. Même lettre. « Я б давно́ здала́ся » :",
+   "r": [
+    "elle aurait abandonné",
+    "elle a abandonné",
+    "elle va abandonner",
+    "elle a réussi"
+   ],
+   "e": "Якби́ не сусі́ди : une situation irréelle."
+  },
+  {
+   "t": "choix",
+   "q": "Lire, 10. « У мі́сті Зеле́ному ме́шканці ви́рішили жи́ти без маши́н одну́ неді́лю на мі́сяць. Споча́тку вла́да боя́лася проте́стів, але́ іде́я сподо́балася ма́йже всім. Ді́ти гра́ють на доро́зі, а кафе́ ста́влять столи́ про́сто не́ба. Незадово́лені лише́ такси́сти. » Vrai ou faux : la ville est sans voitures chaque dimanche.",
+   "r": [
+    "Faux, phrase 1",
+    "Vrai, phrase 1",
+    "Vrai, phrase 3",
+    "Ce n’est pas dit"
+   ],
+   "e": "Одну́ неді́лю на мі́сяць : un dimanche par mois."
+  },
+  {
+   "t": "saisie",
+   "q": "Lire, 11. Même article. Qui n’est pas content ? Écris le mot.",
+   "rep": [
+    "таксисти"
+   ],
+   "e": "Незадово́лені лише́ такси́сти."
+  },
+  {
+   "t": "saisie",
+   "q": "Écrire, 12. Complète : Я хоті́в би зна́ти, ___ є в кварти́рі інтерне́т. (si)",
+   "rep": [
+    "чи"
+   ],
+   "e": "Question rapportée : чи."
+  },
+  {
+   "t": "saisie",
+   "q": "Écrire, 13. Complète : Ми хо́чемо, щоб ви нам ___. (допомогти́, passé pluriel)",
+   "rep": [
+    "допомогли"
+   ],
+   "e": "Щоб + passé : допомогли́."
+  },
+  {
+   "t": "saisie",
+   "q": "Écrire, 14. Complète d’un mot : Незважа́ючи ___ дощ, ми гуля́ли.",
+   "rep": [
+    "на"
+   ],
+   "e": "Незважа́ючи на + accusatif : malgré."
+  },
+  {
+   "t": "ordre",
+   "q": "Écrire, 15. Remets dans l’ordre : « Plus je lis, mieux je comprends. »",
+   "rep": [
+    "Чим більше я читаю тим краще розумію"
+   ],
+   "e": "Чим… тим…, avec deux comparatifs."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "На мою́ ду́мку, це зале́жить від люди́ни.",
+   "rep": [
+    "На мою думку це залежить від людини"
+   ],
+   "fr": "à mon avis, cela dépend de la personne",
+   "e": "Від + génitif : люди́ни."
+  },
+  {
+   "t": "saisie",
+   "q": "Écrire, 17. Écris « j’ai réussi l’examen », une femme parle : Я ___ і́спит.",
+   "rep": [
+    "склала",
+    "здала"
+   ],
+   "e": "Perfectif féminin : скла́ла, ou здала́ dans la langue courante."
+  }
+ ],
+ "date": "2026-12-08",
+ "version": 1
+}

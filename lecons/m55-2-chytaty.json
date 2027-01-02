@@ -1,0 +1,277 @@
+{
+ "id": "m55-2-chytaty",
+ "module": "55. Préparer l’examen B1",
+ "titre": "Lire : 65 minutes, cinq exercices",
+ "but": "Trouver la réponse et la phrase qui la prouve.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "L’épreuve"
+  },
+  {
+   "t": "texte",
+   "x": "Cinq exercices sur des textes de la vie courante : presse, publicités, messages en ligne, notices. Une des formes demande de dire vrai ou faux et de le prouver par le texte."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "L’exercice",
+    "Ton premier geste"
+   ],
+   "l": [
+    [
+     "vrai ou faux, avec preuve",
+     "chercher la phrase exacte et la souligner"
+    ],
+    [
+     "choix multiple",
+     "éliminer les réponses impossibles, puis comparer"
+    ],
+    [
+     "associer",
+     "commencer par les plus sûres, rayer au fur et à mesure"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "65 minutes pour cinq exercices : compte 12 minutes chacun, et garde 5 minutes pour relire. Un mot inconnu ? Coupe-le, comme au module 49, et avance."
+  },
+  {
+   "t": "frise",
+   "l": [
+    [
+     "le texte dit",
+     "Я заробля́ю **ме́нше**, ніж у ба́нку.",
+     "je gagne moins qu’à la banque"
+    ],
+    [
+     "la question dit",
+     "Вона́ заробля́є **бі́льше**.",
+     "elle gagne plus : faux"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "пра́вда",
+     "vrai"
+    ],
+    [
+     "непра́вда",
+     "faux"
+    ],
+    [
+     "у те́ксті не ска́зано",
+     "ce n’est pas dit dans le texte"
+    ],
+    [
+     "рече́ння",
+     "une phrase"
+    ],
+    [
+     "оголо́шення",
+     "une annonce"
+    ],
+    [
+     "поки́нути",
+     "quitter"
+    ],
+    [
+     "у́спіх",
+     "le succès"
+    ],
+    [
+     "че́рга",
+     "une file d’attente"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Une question ne reprend pas toujours les mots du texte. Elle peut employer un synonyme, ou un mot du texte dans un sens différent. Méfie-toi de la réponse qui copie le texte mot pour mot."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Pas de preuve, pas de réponse. Si tu ne peux pas montrer la phrase, relis."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Я вже все прочита́в!",
+     "J’ai déjà tout lu !"
+    ],
+    [
+     "Olena",
+     "f",
+     "За дві хвили́ни? І яка́ ві́дповідь?",
+     "En deux minutes ? Et quelle est la réponse ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "«Пра́вда». Я так відчува́ю.",
+     "« Vrai ». Je le sens."
+    ],
+    [
+     "Olena",
+     "f",
+     "А де до́каз?",
+     "Et où est la preuve ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Е… у се́рці?",
+     "Euh… dans mon cœur ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Шука́й у дру́гому рече́нні.",
+     "Cherche dans la deuxième phrase."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "у те́ксті не ска́зано",
+    "пра́вда чи непра́вда"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Annonce : « Здає́ться кімна́та в га́рній кварти́рі бі́ля па́рку. До метро́ де́сять хвили́н пі́шки. Комуна́льні по́слуги вхо́дять у ціну́. Мо́жна з кото́м, але́ не з соба́кою. » Que loue-t-on ?",
+   "r": [
+    "Une chambre",
+    "Un appartement entier",
+    "Un bureau",
+    "Une maison près du parc"
+   ],
+   "e": "Здає́ться кімна́та."
+  },
+  {
+   "t": "choix",
+   "q": "Même annonce. Les charges :",
+   "r": [
+    "sont comprises dans le prix",
+    "se paient en plus",
+    "ne sont pas mentionnées",
+    "sont offertes le premier mois"
+   ],
+   "e": "Вхо́дять у ціну́."
+  },
+  {
+   "t": "choix",
+   "q": "Même annonce. Qui peut louer ?",
+   "r": [
+    "Quelqu’un qui a un chat",
+    "Quelqu’un qui a un chien",
+    "Quelqu’un qui a un chat et un chien",
+    "Seulement quelqu’un sans animal"
+   ],
+   "e": "Мо́жна з кото́м, але́ не з соба́кою."
+  },
+  {
+   "t": "choix",
+   "q": "Article : « Три ро́ки тому́ Марі́я поки́нула робо́ту в ба́нку і відкри́ла мале́ньку пека́рню. Споча́тку дру́зі не ві́рили в у́спіх. Тепе́р пе́ред її́ двери́ма щора́нку стої́ть че́рга. «Я заробля́ю ме́нше, ніж у ба́нку, зате́ прокида́юся з ра́дістю», — ка́же вона́. » Vrai ou faux : Maria gagne plus qu’avant.",
+   "r": [
+    "Faux, phrase 4",
+    "Vrai, phrase 4",
+    "Faux, phrase 2",
+    "Vrai, phrase 3"
+   ],
+   "e": "Ме́нше, ніж у ба́нку."
+  },
+  {
+   "t": "choix",
+   "q": "Même article. Vrai ou faux : ses amis l’ont soutenue dès le début.",
+   "r": [
+    "Faux, phrase 2",
+    "Vrai, phrase 2",
+    "Vrai, phrase 1",
+    "Ce n’est pas dit"
+   ],
+   "e": "Дру́зі не ві́рили в у́спіх."
+  },
+  {
+   "t": "saisie",
+   "q": "Même article. Où travaillait Maria ? Réponds avec в.",
+   "rep": [
+    "в банку",
+    "у банку"
+   ],
+   "e": "Поки́нула робо́ту в ба́нку."
+  },
+  {
+   "t": "saisie",
+   "q": "Même article. Quel commerce a-t-elle ouvert ? Écris le mot au nominatif.",
+   "rep": [
+    "пекарня",
+    "маленька пекарня"
+   ],
+   "e": "Пека́рню est l’accusatif de пека́рня."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « faux », comme à l’examen.",
+   "rep": [
+    "неправда"
+   ],
+   "e": "Не- et пра́вда, en un seul mot."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au locatif : у дру́гому ___ (рече́ння)",
+   "rep": [
+    "реченні"
+   ],
+   "e": "Neutre en -ння : рече́нні."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "У те́ксті про це не ска́зано.",
+   "r": [
+    "Le texte n’en parle pas.",
+    "Le texte dit le contraire.",
+    "C’est dit deux fois.",
+    "Ce texte est trop long."
+   ],
+   "e": "Ска́зано : « c’est dit »."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Elle se réveille avec joie. »",
+   "rep": [
+    "Вона прокидається з радістю"
+   ],
+   "e": "З + instrumental : ра́дістю."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "пра́вда чи непра́вда",
+   "rep": [
+    "правда чи неправда"
+   ],
+   "fr": "vrai ou faux",
+   "e": "Чи : ou, dans un choix."
+  }
+ ],
+ "date": "2026-12-03",
+ "version": 1
+}

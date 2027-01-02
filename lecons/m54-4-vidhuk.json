@@ -1,0 +1,270 @@
+{
+ "id": "m54-4-vidhuk",
+ "module": "54. Écrire",
+ "titre": "Ві́дгук : une critique de 60 mots",
+ "but": "Écrire une critique de film ou de livre dans la bonne longueur.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Soixante mots, c’est six phrases de dix mots. Chacune a un rôle fixe, celui que tu connais depuis le module des livres et des films."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "La phrase",
+    "Le modèle"
+   ],
+   "l": [
+    [
+     "1. l’œuvre",
+     "Неда́вно я подиви́вся фільм «…»."
+    ],
+    [
+     "2. le sujet",
+     "У ньо́му йде́ться про…"
+    ],
+    [
+     "3. le héros",
+     "Головни́й геро́й — …, яки́й…"
+    ],
+    [
+     "4. ce qui t’a plu",
+     "Найбі́льше мені́ сподо́балася…, бо…"
+    ],
+    [
+     "5. ce qui manque",
+     "На жаль, кіне́ць тро́хи…"
+    ],
+    [
+     "6. le conseil",
+     "Ра́джу цей фільм усі́м, хто лю́бить…"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Voici le modèle rempli, 55 mots : Неда́вно я подиви́вся фільм «Сусі́ди». У ньо́му йде́ться про двох люде́й, які́ живу́ть в одно́му буди́нку, але́ не зна́ють одне́ о́дного. Головни́й геро́й — стари́й учи́тель, яки́й гра́є на піані́но вночі́. Найбі́льше мені́ сподо́балася му́зика, бо вона́ розповіда́є бі́льше, ніж слова́. На жаль, кіне́ць тро́хи передба́чуваний. Ра́джу цей фільм усі́м, хто лю́бить ти́хі істо́рії про дру́жбу."
+  },
+  {
+   "t": "texte",
+   "x": "Un nom inventé entre guillemets ukrainiens se colle au mot фільм et ne se décline pas : у фі́льмі «Сусі́ди»."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "ві́дгук",
+     "une critique, un avis écrit"
+    ],
+    [
+     "неда́вно",
+     "récemment"
+    ],
+    [
+     "найбі́льше",
+     "le plus, surtout"
+    ],
+    [
+     "трива́ти",
+     "durer"
+    ],
+    [
+     "лапки́",
+     "les guillemets"
+    ],
+    [
+     "на ду́мку глядачі́в",
+     "de l’avis des spectateurs"
+    ],
+    [
+     "окре́мо",
+     "à part, séparément"
+    ],
+    [
+     "Вра́ження чудо́ві.",
+     "L’impression est excellente."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "У фі́льмі «Сусі́дах» est une faute : quand le mot фільм ou кни́га précède, le titre reste au nominatif. Le titre se décline seulement s’il est seul : у «Сусі́дах»."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Six phrases, puis compte tes mots. Trop court : ajoute бо. Trop long : supprime un adjectif, pas une étape."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Скі́льки слів у твоє́му ві́дгуку?",
+     "Combien de mots dans ta critique ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Чоти́ри: «Фільм до́брий. Кіт га́рний».",
+     "Quatre : « Film bon. Chat joli. »"
+    ],
+    [
+     "Olena",
+     "f",
+     "А тре́ба шістдеся́т.",
+     "Il en faut soixante."
+    ],
+    [
+     "Luc",
+     "m",
+     "Кіт ду́же, ду́же, ду́же га́рний?",
+     "Chat très, très, très joli ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Кра́ще поясни́, чому́.",
+     "Explique plutôt pourquoi."
+    ],
+    [
+     "Luc",
+     "m",
+     "Бо він спить, як я!",
+     "Parce qu’il dort comme moi !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Ра́джу цей фільм усі́м",
+    "Вра́ження чудо́ві"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Dans le film Sousidy »",
+   "r": [
+    "у фі́льмі «Сусі́ди»",
+    "у фі́льмі «Сусі́дах»",
+    "у фільм «Сусі́ди»",
+    "у фі́льму «Сусі́ди»"
+   ],
+   "e": "Après фільм, le titre ne bouge pas."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : У ньо́му йде́ться про ___. (дру́жба)",
+   "rep": [
+    "дружбу"
+   ],
+   "e": "Про + accusatif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Найбі́льше мені́ сподо́балася ___. (la musique)",
+   "rep": [
+    "музика"
+   ],
+   "e": "Nominatif : му́зика."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : геро́й, ___ гра́є на піані́но (qui)",
+   "rep": [
+    "який",
+    "що"
+   ],
+   "e": "Яки́й, masculin comme геро́й."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Неда́вно я прочита́в ціка́ву кни́гу.",
+   "r": [
+    "Récemment, j’ai lu un livre intéressant.",
+    "Je lis un livre intéressant.",
+    "Je lirai bientôt un livre.",
+    "J’ai écrit un livre intéressant."
+   ],
+   "e": "Неда́вно : récemment."
+  },
+  {
+   "t": "choix",
+   "q": "Il te manque dix mots. Tu ajoutes",
+   "r": [
+    "une raison avec бо",
+    "le même adjectif trois fois",
+    "une seconde conclusion",
+    "le prix du billet"
+   ],
+   "e": "Une raison donne du contenu, pas du remplissage."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Ра́джу цей фільм ___, хто лю́бить коме́дії. (à tous)",
+   "rep": [
+    "усім",
+    "всім"
+   ],
+   "e": "Datif : усі́м."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Malheureusement, la fin est un peu prévisible. »",
+   "rep": [
+    "На жаль кінець трохи передбачуваний"
+   ],
+   "e": "На жаль, puis une virgule."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Вра́ження чудо́ві.",
+   "rep": [
+    "Враження чудові"
+   ],
+   "fr": "l’impression est excellente",
+   "e": "Ici au pluriel, comme souvent."
+  },
+  {
+   "t": "saisie",
+   "q": "« Une critique de film » : ___ про фільм",
+   "rep": [
+    "Відгук",
+    "Рецензія"
+   ],
+   "e": "Ві́дгук : ton avis écrit."
+  },
+  {
+   "t": "saisie",
+   "q": "« Récemment » : ___ я був у кіно́.",
+   "rep": [
+    "Недавно",
+    "Нещодавно"
+   ],
+   "e": "Неда́вно ou нещода́вно."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "відгук",
+   "fr": "une critique",
+   "e": "В monte, д et у descendent, г est une petite vague, к a un trait droit."
+  }
+ ],
+ "date": "2026-11-29",
+ "version": 1
+}

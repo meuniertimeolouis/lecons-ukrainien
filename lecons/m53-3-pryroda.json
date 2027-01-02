@@ -1,0 +1,267 @@
+{
+ "id": "m53-3-pryroda",
+ "module": "53. Nature et traditions",
+ "titre": "За́мість то́го щоб… : protéger la nature",
+ "but": "Parler d’environnement et proposer de faire autrement.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "« Au lieu de » oppose ce qu’on fait et ce qu’on devrait faire. Devant un nom : за́мість + génitif. Devant un verbe : за́мість то́го щоб + infinitif."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Devant",
+    "La formule",
+    "Un exemple"
+   ],
+   "l": [
+    [
+     "un nom",
+     "**за́мість** + génitif",
+     "за́мість маши́ни"
+    ],
+    [
+     "un verbe",
+     "**за́мість то́го щоб** + infinitif",
+     "за́мість то́го щоб ї́хати маши́ною"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Trois verbes portent le sujet. Берегти́ : préserver, avec soin. Захища́ти : défendre contre une menace. Забру́днювати : polluer, de бруд, la saleté."
+  },
+  {
+   "t": "frise",
+   "l": [
+    [
+     "au lieu de quoi",
+     "**За́мість то́го щоб** купува́ти во́ду,",
+     "au lieu d’acheter de l’eau"
+    ],
+    [
+     "quoi faire",
+     "бері́ть пля́шку з до́му.",
+     "prenez une bouteille de chez vous"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "берегти́ приро́ду",
+     "préserver la nature"
+    ],
+    [
+     "забру́днювати пові́тря",
+     "polluer l’air"
+    ],
+    [
+     "сміття́",
+     "les déchets"
+    ],
+    [
+     "сортува́ти сміття́",
+     "trier les déchets"
+    ],
+    [
+     "змі́на клі́мату",
+     "le changement climatique"
+    ],
+    [
+     "поже́жа",
+     "un incendie"
+    ],
+    [
+     "пла́стик",
+     "le plastique"
+    ],
+    [
+     "за́мість",
+     "au lieu de (+ génitif)"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Сміття́ est neutre et n’a pas de pluriel : бага́то сміття́. Et бережи́, l’impératif de берегти́, sert aussi aux gens : Бережи́ себе́ veut dire « prends soin de toi »."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Critique toujours avec une solution : За́мість… кра́ще… À l’oral de l’examen, c’est un argument complet."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Ти зно́ву купи́в во́ду в пла́стику?",
+     "Tu as encore acheté de l’eau en plastique ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Забу́в пля́шку вдо́ма.",
+     "J’ai oublié ma bouteille à la maison."
+    ],
+    [
+     "Olena",
+     "f",
+     "За́мість пла́стику кра́ще скло.",
+     "Au lieu du plastique, mieux vaut le verre."
+    ],
+    [
+     "Luc",
+     "m",
+     "Ти ма́єш ра́цію. Я бу́ду берегти́ приро́ду!",
+     "Tu as raison. Je vais préserver la nature !"
+    ],
+    [
+     "Olena",
+     "f",
+     "Почни́ зі своє́ї кімна́ти.",
+     "Commence par ta chambre."
+    ],
+    [
+     "Luc",
+     "m",
+     "Там уже́ ди́ка приро́да.",
+     "Là, c’est déjà la nature sauvage."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Бережи́ приро́ду!",
+    "змі́на клі́мату"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Complète : за́мість ___ (пла́стик)",
+   "rep": [
+    "пластику"
+   ],
+   "e": "За́мість + génitif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : за́мість ___ (маши́на)",
+   "rep": [
+    "машини"
+   ],
+   "e": "Génitif féminin : маши́ни."
+  },
+  {
+   "t": "choix",
+   "q": "« Au lieu d’attendre »",
+   "r": [
+    "за́мість то́го щоб чека́ти",
+    "за́мість чека́є",
+    "за́мість що чека́ти",
+    "за́мість то́го чека́ти"
+   ],
+   "e": "Devant un verbe : за́мість то́го щоб."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète à ви : ___ приро́ду! (берегти́)",
+   "rep": [
+    "Бережіть"
+   ],
+   "e": "Г devient ж : бережі́ть."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Маши́ни ___ пові́тря. (забру́днювати)",
+   "rep": [
+    "забруднюють"
+   ],
+   "e": "Pluriel : забру́днюють."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "У лі́сі була́ поже́жа.",
+   "r": [
+    "Il y a eu un incendie dans la forêt.",
+    "Il y a eu une fête dans la forêt.",
+    "La forêt était très belle.",
+    "Il a neigé dans la forêt."
+   ],
+   "e": "Поже́жа : un incendie."
+  },
+  {
+   "t": "choix",
+   "q": "Бережи́ себе́!",
+   "r": [
+    "Prends soin de toi !",
+    "Reste chez toi !",
+    "Cache-toi !",
+    "Sers-toi !"
+   ],
+   "e": "Берегти́ : préserver."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Nous trions les déchets à la maison. »",
+   "rep": [
+    "Ми сортуємо сміття вдома",
+    "Ми вдома сортуємо сміття",
+    "Вдома ми сортуємо сміття"
+   ],
+   "e": "Сортува́ти : ми сорту́ємо."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "змі́на клі́мату",
+   "rep": [
+    "зміна клімату"
+   ],
+   "fr": "le changement climatique",
+   "e": "Génitif en -у : клі́мату."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : бага́то ___ (сміття́)",
+   "rep": [
+    "сміття"
+   ],
+   "e": "Génitif semblable au nominatif."
+  },
+  {
+   "t": "saisie",
+   "q": "« Au lieu de dormir » : за́мість то́го ___ спа́ти",
+   "rep": [
+    "щоб",
+    "щоби"
+   ],
+   "e": "За́мість то́го щоб + infinitif."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "природа",
+   "fr": "la nature",
+   "e": "П a deux jambages, р et д descendent, и a deux jambages."
+  }
+ ],
+ "date": "2026-11-24",
+ "version": 1
+}

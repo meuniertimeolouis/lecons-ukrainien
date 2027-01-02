@@ -105,7 +105,7 @@
   },
   {
    "t": "attention",
-   "x": "« Trois fois par jour » n’est pas три рази́ в день : en ukrainien, на день, три́чі на день. Et « prendre un médicament » n’emploie pas бра́ти : dis прийма́ти ou пи́ти лі́ки. Enfin, « après manger » se dit пі́сля їди́ : їда́ est le fait de manger, ї́жа la nourriture."
+   "x": "« Trois fois par jour » n’est pas три ра́зи в день : en ukrainien, на день, три́чі на день. Et « prendre un médicament » n’emploie pas бра́ти : dis прийма́ти ou пи́ти лі́ки. Enfin, « après manger » se dit пі́сля їди́ : їда́ est le fait de manger, ї́жа la nourriture."
   },
   {
    "t": "culture",
@@ -289,5 +289,5 @@
   }
  ],
  "date": "2026-09-10",
- "version": 1
+ "version": 2
 }

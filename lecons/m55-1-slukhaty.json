@@ -1,0 +1,287 @@
+{
+ "id": "m55-1-slukhaty",
+ "module": "55. Préparer l’examen B1",
+ "titre": "Écouter : 35 minutes, quatre exercices",
+ "but": "Répondre juste en deux écoutes, sans te perdre dans les détails.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "L’épreuve"
+  },
+  {
+   "t": "texte",
+   "x": "Quatre exercices, des dialogues et des monologues, chaque texte entendu deux fois. Certaines questions proposent des réponses, d’autres demandent de noter un mot ou un chiffre."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Le moment",
+    "Ce que tu fais"
+   ],
+   "l": [
+    [
+     "avant l’écoute",
+     "lire la question, souligner le mot qui décide"
+    ],
+    [
+     "première écoute",
+     "comprendre qui parle, où et pourquoi"
+    ],
+    [
+     "deuxième écoute",
+     "choisir, noter, vérifier le mot qui décide"
+    ],
+    [
+     "après",
+     "passer à la suite, même avec un doute"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Au B1, la réponse se cache souvent derrière un mot d’opposition. Le locuteur donne une fausse piste, puis corrige."
+  },
+  {
+   "t": "frise",
+   "l": [
+    [
+     "la fausse piste",
+     "Зу́стріч **не** в понеді́лок,",
+     "le rendez-vous n’est pas lundi"
+    ],
+    [
+     "la bonne",
+     "**а** в се́реду.",
+     "mais mercredi"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "не…, а…",
+     "pas…, mais…"
+    ],
+    [
+     "зате́",
+     "en revanche"
+    ],
+    [
+     "наспра́вді",
+     "en réalité"
+    ],
+    [
+     "ра́ніше… тепе́р…",
+     "avant… maintenant…"
+    ],
+    [
+     "крім",
+     "sauf, à part (+ génitif)"
+    ],
+    [
+     "лише́",
+     "seulement"
+    ],
+    [
+     "о пів на деся́ту",
+     "à neuf heures et demie"
+    ],
+    [
+     "сино́птик",
+     "un météorologue"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "О пів на деся́ту, c’est 9 h 30, pas 10 h 30 : la moitié « vers la dixième heure ». Le français part de l’heure passée, l’ukrainien va vers l’heure suivante."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Tu entends не, але́, зате́ ou наспра́вді ? La réponse arrive souvent juste après."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Ти при́йдеш у субо́ту?",
+     "Tu viens samedi ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "У субо́ту я працю́ю. Зате́ в неді́лю я ві́льний.",
+     "Samedi, je travaille. En revanche, dimanche je suis libre."
+    ],
+    [
+     "Olena",
+     "f",
+     "Чудо́во! О дев’я́тій?",
+     "Parfait ! À neuf heures ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "О дев’я́тій я ще сплю. О пів на двана́дцяту?",
+     "À neuf heures, je dors encore. À onze heures et demie ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Домо́вилися. Тре́ба щось принести́?",
+     "D’accord. Il faut apporter quelque chose ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ні, крім га́рного на́строю.",
+     "Non, à part la bonne humeur."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "не в понеді́лок, а в се́реду",
+    "о пів на деся́ту"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "ecoute",
+   "q": "Message d’un bureau. Quel jour est l’entretien ?",
+   "son": "До́брий день! Ва́ша співбе́сіда не в понеді́лок, а в се́реду, о пів на деся́ту. Візьмі́ть із собо́ю резюме́ та па́спорт. Якщо́ не змо́жете прийти́, подзвоні́ть нам.",
+   "r": [
+    "Mercredi",
+    "Lundi",
+    "Vendredi",
+    "Samedi"
+   ],
+   "e": "Не в понеді́лок, а в се́реду."
+  },
+  {
+   "t": "ecoute",
+   "q": "Même message. À quelle heure ?",
+   "son": "До́брий день! Ва́ша співбе́сіда не в понеді́лок, а в се́реду, о пів на деся́ту. Візьмі́ть із собо́ю резюме́ та па́спорт. Якщо́ не змо́жете прийти́, подзвоні́ть нам.",
+   "r": [
+    "À 9 h 30",
+    "À 10 h 30",
+    "À 10 h 00",
+    "À 9 h 00"
+   ],
+   "e": "О пів на деся́ту : neuf heures et demie."
+  },
+  {
+   "t": "dictee",
+   "q": "Même message. Que faut-il apporter avec le passeport ? Écris le mot.",
+   "son": "До́брий день! Ва́ша співбе́сіда не в понеді́лок, а в се́реду, о пів на деся́ту. Візьмі́ть із собо́ю резюме́ та па́спорт. Якщо́ не змо́жете прийти́, подзвоні́ть нам.",
+   "rep": [
+    "резюме"
+   ],
+   "fr": "l’entretien est mercredi à 9 h 30, prenez votre CV et votre passeport",
+   "e": "Резюме́ : un CV."
+  },
+  {
+   "t": "ecoute",
+   "q": "Bulletin météo. Que se passe-t-il samedi ?",
+   "son": "За слова́ми сино́птиків, у субо́ту похолоді́є. Уде́нь бу́де п’ять гра́дусів, а вночі́ мо́же піти́ сніг. У неді́лю ві́тер сти́хне, але́ бу́де ще холодні́ше.",
+   "r": [
+    "Il fait plus froid",
+    "Il fait plus chaud",
+    "Il pleut toute la journée",
+    "Le vent se calme"
+   ],
+   "e": "Похолоді́ти : se refroidir."
+  },
+  {
+   "t": "dictee",
+   "q": "Même bulletin. Combien de degrés dans la journée de samedi ? Écris le nombre en lettres.",
+   "son": "За слова́ми сино́птиків, у субо́ту похолоді́є. Уде́нь бу́де п’ять гра́дусів, а вночі́ мо́же піти́ сніг. У неді́лю ві́тер сти́хне, але́ бу́де ще холодні́ше.",
+   "rep": [
+    "п’ять",
+    "5"
+   ],
+   "fr": "samedi, cinq degrés dans la journée",
+   "e": "П’ять гра́дусів."
+  },
+  {
+   "t": "ecoute",
+   "q": "Même bulletin. Et dimanche ?",
+   "son": "За слова́ми сино́птиків, у субо́ту похолоді́є. Уде́нь бу́де п’ять гра́дусів, а вночі́ мо́же піти́ сніг. У неді́лю ві́тер сти́хне, але́ бу́де ще холодні́ше.",
+   "r": [
+    "Moins de vent, mais plus froid",
+    "Plus de vent et plus froid",
+    "Moins de vent et plus chaud",
+    "De la neige toute la journée"
+   ],
+   "e": "Але́ бу́де ще холодні́ше."
+  },
+  {
+   "t": "ecoute",
+   "q": "Un homme parle de son logement. Où vit-il maintenant ?",
+   "son": "Я вважа́ю, що жи́ти в це́нтрі зру́чно, але́ до́рого. Ра́ніше я жив бі́ля вокза́лу і ча́сто не спав че́рез шум. Тепе́р я живу́ да́лі, зате́ сплю до́бре.",
+   "r": [
+    "Plus loin du centre",
+    "En plein centre",
+    "Près de la gare",
+    "Chez son voisin"
+   ],
+   "e": "Тепе́р я живу́ да́лі."
+  },
+  {
+   "t": "ecoute",
+   "q": "Même homme. Pourquoi dormait-il mal ?",
+   "son": "Я вважа́ю, що жи́ти в це́нтрі зру́чно, але́ до́рого. Ра́ніше я жив бі́ля вокза́лу і ча́сто не спав че́рез шум. Тепе́р я живу́ да́лі, зате́ сплю до́бре.",
+   "r": [
+    "À cause du bruit",
+    "À cause du prix",
+    "À cause du froid",
+    "À cause du travail"
+   ],
+   "e": "Че́рез шум."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris l’heure en lettres : 7 h 30 = о пів на ___",
+   "rep": [
+    "восьму"
+   ],
+   "e": "La moitié de la huitième : о пів на во́сьму."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Зу́стріч не в музе́ї, ___ в кафе́.",
+   "rep": [
+    "а"
+   ],
+   "e": "Не…, а… : pas…, mais…"
+  },
+  {
+   "t": "saisie",
+   "q": "« En réalité » : ___ він живе́ в Оде́сі.",
+   "rep": [
+    "Насправді"
+   ],
+   "e": "Наспра́вді : la vérité après l’apparence."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Tous sont venus sauf Ivan. »",
+   "rep": [
+    "Усі прийшли крім Івана"
+   ],
+   "e": "Крім + génitif : Іва́на."
+  }
+ ],
+ "date": "2026-12-02",
+ "version": 1
+}

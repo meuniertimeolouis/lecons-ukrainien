@@ -1,0 +1,293 @@
+{
+ "id": "m54-bilan",
+ "module": "54. Écrire",
+ "titre": "Bilan du module",
+ "but": "Écrire les deux textes du B1, puis te corriger.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La fiche"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Le texte",
+    "L’ouverture",
+    "La fin"
+   ],
+   "l": [
+    [
+     "lettre officielle",
+     "Шано́вна па́ні…! Зверта́юся до вас…",
+     "З пова́гою"
+    ],
+    [
+     "réponse à un proche",
+     "Приві́т! Дя́кую за лист!",
+     "Обійма́ю / Чека́ю на ві́дповідь"
+    ],
+    [
+     "texte d’opinion",
+     "Бага́то хто ка́же, що…",
+     "О́тже, …"
+    ],
+    [
+     "critique",
+     "Неда́вно я подиви́вся…",
+     "Ра́джу усі́м, хто…"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Exercice 1, 25 minutes. Oksana t’écrit : « Приві́т! Я бу́ду у Фра́нції в тра́вні. Чи є в те́бе час? Що ва́рто подиви́тися? Яка́ там пого́да? » Réponds à ses trois questions et pose-lui-en une."
+  },
+  {
+   "t": "texte",
+   "x": "Exercice 2, 35 minutes. Sujet : « Чи потрі́бно вчи́ти інозе́мні мо́ви? » Écris quatre petits paragraphes, avec deux raisons et un exemple."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "інозе́мна мо́ва",
+     "une langue étrangère"
+    ],
+    [
+     "кори́сно",
+     "utile"
+    ],
+    [
+     "завдяки́ цьо́му",
+     "grâce à cela"
+    ],
+    [
+     "З нетерпі́нням чека́ю.",
+     "J’attends avec impatience."
+    ],
+    [
+     "Переда́й віта́ння бра́тові.",
+     "Transmets mes salutations à ton frère."
+    ],
+    [
+     "підсумува́ти",
+     "récapituler"
+    ],
+    [
+     "у кінці́ листа́",
+     "à la fin de la lettre"
+    ],
+    [
+     "осно́вна ду́мка",
+     "l’idée principale"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Я написа́в оби́два те́ксти!",
+     "J’ai écrit les deux textes !"
+    ],
+    [
+     "Olena",
+     "f",
+     "Покажи́. О, жо́дної поми́лки!",
+     "Montre. Oh, pas une faute !"
+    ],
+    [
+     "Luc",
+     "m",
+     "Я перечита́в чоти́ри ра́зи.",
+     "J’ai relu quatre fois."
+    ],
+    [
+     "Olena",
+     "f",
+     "А чому́ пі́дпис «З пова́гою, твій Люк»?",
+     "Et pourquoi la signature « Cordialement, ton Luc » ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Бо я тебе́ ду́же поважа́ю.",
+     "Parce que je te respecte beaucoup."
+    ],
+    [
+     "Olena",
+     "f",
+     "Напиши́ про́сто «обійма́ю».",
+     "Écris juste « je t’embrasse »."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Дя́кую за лист!",
+    "З нетерпі́нням чека́ю",
+    "О́тже, це кори́сно"
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À voix haute"
+  },
+  {
+   "t": "texte",
+   "x": "L’appli ne t’entend pas : fais cette partie seul à voix haute, puis avec ton amie."
+  },
+  {
+   "t": "texte",
+   "x": "Dis à voix haute, sans notes, les quatre ouvertures d’un texte d’opinion. Recommence jusqu’à le faire sans hésiter."
+  },
+  {
+   "t": "texte",
+   "x": "Lis ton texte d’opinion à voix haute. Là où tu butes, la phrase est trop longue : coupe-la."
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Tu finis une lettre à une école.",
+   "r": [
+    "З пова́гою",
+    "Обійма́ю",
+    "Цілу́ю",
+    "Бува́й"
+   ],
+   "e": "Officiel : З пова́гою."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets au vocatif : Шано́вний па́не ___! (Іва́н)",
+   "rep": [
+    "Іване"
+   ],
+   "e": "-е : Іва́не."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Ти пита́єш, ___ я ві́льний у субо́ту.",
+   "rep": [
+    "чи"
+   ],
+   "e": "Question rapportée : чи."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au présent : Бага́то хто ___ украї́нську. (вчи́ти)",
+   "rep": [
+    "вчить",
+    "учить"
+   ],
+   "e": "Бага́то хто + singulier."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Дя́кую за ___. (допомо́га)",
+   "rep": [
+    "допомогу"
+   ],
+   "e": "За + accusatif."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "З нетерпі́нням чека́ю на твій лист.",
+   "r": [
+    "J’attends ta lettre avec impatience.",
+    "Je t’écris sans attendre.",
+    "Ta lettre est arrivée trop tard.",
+    "Je relis ta lettre avec plaisir."
+   ],
+   "e": "Терпі́ння : la patience."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Щодо кварти́ри, вона́ ще ві́льна.",
+   "r": [
+    "Quant à l’appartement, il est encore libre.",
+    "L’appartement n’est plus libre.",
+    "Je cherche un appartement libre.",
+    "L’appartement est trop petit."
+   ],
+   "e": "Щодо + génitif."
+  },
+  {
+   "t": "choix",
+   "q": "Tu veux nuancer. Tu écris",
+   "r": [
+    "Хоча́ де́хто ду́має іна́кше, …",
+    "О́тже де́хто ду́має, …",
+    "По-пе́рше, де́хто ні, …",
+    "Напри́клад, я про́ти себе́, …"
+   ],
+   "e": "Хоча́ : bien que."
+  },
+  {
+   "t": "saisie",
+   "q": "Corrige : У фі́льмі йде́ться про війна́. …про ___.",
+   "rep": [
+    "війну"
+   ],
+   "e": "Про + accusatif : війну́."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Je m’adresse à vous avec une demande. »",
+   "rep": [
+    "Я звертаюся до вас з проханням",
+    "Я звертаюся з проханням до вас"
+   ],
+   "e": "З + instrumental."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Чека́ю на ві́дповідь.",
+   "rep": [
+    "Чекаю на відповідь"
+   ],
+   "fr": "j’attends une réponse",
+   "e": "Чека́ти на + accusatif."
+  },
+  {
+   "t": "saisie",
+   "q": "« Par exemple », en abrégé : ___",
+   "rep": [
+    "напр",
+    "наприклад"
+   ],
+   "e": "Напр., avec un point."
+  },
+  {
+   "t": "choix",
+   "q": "Quelle phrase est bien ponctuée ?",
+   "r": [
+    "Я зна́ю, що ти лю́биш чита́ти.",
+    "Я зна́ю що ти лю́биш чита́ти.",
+    "Я зна́ю що, ти лю́биш чита́ти.",
+    "Я, зна́ю, що ти лю́биш чита́ти."
+   ],
+   "e": "Virgule avant що."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "чернетка",
+   "fr": "un brouillon",
+   "e": "Ч ressemble à un 4 ouvert, р descend, т a trois jambages, к a un trait droit."
+  }
+ ],
+ "date": "2026-12-01",
+ "version": 1
+}

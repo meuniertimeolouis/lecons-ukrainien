@@ -1,0 +1,285 @@
+{
+ "id": "m53-2-zvychai",
+ "module": "53. Nature et traditions",
+ "titre": "За тради́цією… : expliquer une coutume",
+ "but": "Dire ce qu’on fait, quand, et ce que cela signifie.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Une coutume n’a pas d’auteur : c’est « on ». L’ukrainien emploie le verbe au pluriel sans sujet, ou заве́дено + infinitif."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "L’étape",
+    "La formule",
+    "Un exemple"
+   ],
+   "l": [
+    [
+     "le cadre",
+     "**За тради́цією** на…",
+     "За тради́цією на Святи́й ве́чір…"
+    ],
+    [
+     "le geste",
+     "verbe au pluriel, sans вони́",
+     "…**готу́ють** двана́дцять страв."
+    ],
+    [
+     "la règle",
+     "**заве́дено** + infinitif",
+     "Заве́дено чека́ти на пе́ршу зі́рку."
+    ],
+    [
+     "le sens",
+     "**Це символізу́є** + accusatif",
+     "Хліб символізу́є життя́."
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "За тради́цією ne prend pas de virgule en ukrainien. Святи́й ве́чір est le soir du réveillon de Noël. On y sert douze plats sans viande, dont la кутя́, et on commence quand la première étoile se lève."
+  },
+  {
+   "t": "decoupe",
+   "fr": "Selon la tradition, on ne mange pas de viande ce soir-là.",
+   "l": [
+    [
+     "За тради́цією",
+     "selon la tradition, instrumental"
+    ],
+    [
+     "цього́ ве́чора",
+     "ce soir-là, génitif de temps"
+    ],
+    [
+     "не їдя́ть",
+     "on ne mange pas, pluriel sans sujet"
+    ],
+    [
+     "м’я́са.",
+     "de viande, génitif après не"
+    ]
+   ],
+   "son": "За тради́цією цього́ ве́чора не їдя́ть м’я́са."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "зви́чай",
+     "une coutume"
+    ],
+    [
+     "Святи́й ве́чір",
+     "le réveillon de Noël"
+    ],
+    [
+     "стра́ва",
+     "un plat"
+    ],
+    [
+     "вишива́нка",
+     "une chemise brodée"
+    ],
+    [
+     "рушни́к",
+     "une serviette brodée"
+    ],
+    [
+     "верте́п",
+     "une crèche, un théâtre de Noël"
+    ],
+    [
+     "символізува́ти",
+     "symboliser (+ accusatif)"
+    ],
+    [
+     "з поколі́ння в поколі́ння",
+     "de génération en génération"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "« On mange » n’est pas Люди́на їсть : le pluriel seul suffit, Їдя́ть кутю́. Прийня́то, courant, est moins bien vu que Заве́дено. Et зви́чай, la coutume, n’est pas зви́чка, l’habitude d’une seule personne."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Quatre questions dans l’ordre : коли́, що ро́блять, як, що це символізу́є."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Чому́ на столі́ двана́дцять страв?",
+     "Pourquoi y a-t-il douze plats sur la table ?"
+    ],
+    [
+     "Iryna",
+     "f",
+     "За тради́цією. І тре́ба скуштува́ти ко́жну.",
+     "C’est la tradition. Et il faut goûter à chacun."
+    ],
+    [
+     "Luc",
+     "m",
+     "Ко́жну? Чудо́ва тради́ція!",
+     "À chacun ? Excellente tradition !"
+    ],
+    [
+     "Iryna",
+     "f",
+     "Але́ споча́тку чека́ємо на пе́ршу зі́рку.",
+     "Mais d’abord, nous attendons la première étoile."
+    ],
+    [
+     "Luc",
+     "m",
+     "Я вже ба́чу зі́рку!",
+     "Je vois déjà une étoile !"
+    ],
+    [
+     "Iryna",
+     "f",
+     "Лю́ку, це ліхта́р.",
+     "Luc, c’est un réverbère."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "За тради́цією",
+    "з поколі́ння в поколі́ння"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« On prépare douze plats. »",
+   "r": [
+    "Готу́ють двана́дцять страв.",
+    "Готу́є двана́дцять страв.",
+    "Люди́на готу́є двана́дцять страв.",
+    "Оди́н готу́є двана́дцять страв."
+   ],
+   "e": "« On » : pluriel sans sujet."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot : ___ тради́цією (selon)",
+   "rep": [
+    "За"
+   ],
+   "e": "За + instrumental."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : На Різдво́ ___ кутю́. (ї́сти, « on »)",
+   "rep": [
+    "їдять"
+   ],
+   "e": "Pluriel : їдя́ть."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Заве́дено ___ на пе́ршу зі́рку. (чека́ти)",
+   "rep": [
+    "чекати"
+   ],
+   "e": "Заве́дено + infinitif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au génitif pluriel : двана́дцять ___ (стра́ва)",
+   "rep": [
+    "страв"
+   ],
+   "e": "Douze : génitif pluriel, страв."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Хліб символізу́є життя́.",
+   "r": [
+    "Le pain symbolise la vie.",
+    "Le pain est vital.",
+    "La vie commence par le pain.",
+    "On offre du pain à vie."
+   ],
+   "e": "Символізува́ти + accusatif."
+  },
+  {
+   "t": "choix",
+   "q": "« Chaque matin, je bois un café » : c’est une",
+   "r": [
+    "зви́чка",
+    "зви́чай",
+    "тради́ція",
+    "стра́ва"
+   ],
+   "e": "Зви́чка : l’habitude d’une personne."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Nous attendons la première étoile. »",
+   "rep": [
+    "Ми чекаємо на першу зірку"
+   ],
+   "e": "Чека́ти на + accusatif."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Святи́й ве́чір",
+   "rep": [
+    "Святий вечір"
+   ],
+   "fr": "le réveillon de Noël",
+   "e": "Majuscule au premier mot : c’est une fête."
+  },
+  {
+   "t": "saisie",
+   "q": "« Une coutume » : Це ду́же стари́й ___.",
+   "rep": [
+    "звичай"
+   ],
+   "e": "Masculin : стари́й зви́чай."
+  },
+  {
+   "t": "choix",
+   "q": "Une chemise brodée :",
+   "r": [
+    "вишива́нка",
+    "рушни́к",
+    "верте́п",
+    "кутя́"
+   ],
+   "e": "Вишива́ти : broder."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "звичай",
+   "fr": "une coutume",
+   "e": "З a la forme d’un 3, в monte, ч ressemble à un 4 ouvert, й porte une brève."
+  }
+ ],
+ "date": "2026-11-23",
+ "version": 1
+}

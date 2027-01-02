@@ -1,0 +1,288 @@
+{
+ "id": "m53-bilan",
+ "module": "53. Nature et traditions",
+ "titre": "Bilan du module",
+ "but": "Décrire un paysage, expliquer une fête et défendre la nature.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La fiche"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Le but",
+    "La phrase"
+   ],
+   "l": [
+    [
+     "situer",
+     "Мі́сто лежи́ть на бе́резі рі́чки."
+    ],
+    [
+     "faire voir",
+     "Зві́дси ви́дно го́ри."
+    ],
+    [
+     "ouvrir une coutume",
+     "За тради́цією на Різдво́…"
+    ],
+    [
+     "dire ce qu’on fait",
+     "…готу́ють кутю́ й співа́ють коля́дки."
+    ],
+    [
+     "donner le sens",
+     "Це символізу́є життя́."
+    ],
+    [
+     "proposer",
+     "За́мість пла́стику кра́ще скло."
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "À l’oral, on te demande souvent de comparer avec ton pays. Prépare une fête française et explique-la avec les mêmes formules."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "коля́дка",
+     "un chant de Noël"
+    ],
+    [
+     "Карпа́ти",
+     "les Carpates"
+    ],
+    [
+     "Дніпро́",
+     "le Dnipro"
+    ],
+    [
+     "степ",
+     "la steppe"
+    ],
+    [
+     "со́няшник",
+     "un tournesol"
+    ],
+    [
+     "віно́к",
+     "une couronne de fleurs"
+    ],
+    [
+     "у на́шій краї́ні",
+     "dans notre pays"
+    ],
+    [
+     "на відмі́ну від Фра́нції",
+     "à la différence de la France"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Oksana",
+     "f",
+     "А яку́ тради́цію ма́єте ви у Фра́нції?",
+     "Et vous, quelle tradition avez-vous en France ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "У сі́чні їмо́ пирі́г, а в ньо́му хова́ють фігу́рку.",
+     "En janvier, nous mangeons une galette, et on y cache une figurine."
+    ],
+    [
+     "Oksana",
+     "f",
+     "І хто її́ зна́йде?",
+     "Et celui qui la trouve ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Той стає́ короле́м на день.",
+     "Il devient roi pour un jour."
+    ],
+    [
+     "Oksana",
+     "f",
+     "А якщо́ її́ з’ї́сти?",
+     "Et si on la mange ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Тоді́ стає́ш паціє́нтом.",
+     "Alors on devient patient."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "За тради́цією на Різдво́",
+    "на відмі́ну від Фра́нції"
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À voix haute"
+  },
+  {
+   "t": "texte",
+   "x": "L’appli ne t’entend pas : fais cette partie seul à voix haute, puis avec ton amie."
+  },
+  {
+   "t": "texte",
+   "x": "Décris en une minute un paysage que tu aimes, du plus loin au plus près, avec quatre verbes différents."
+  },
+  {
+   "t": "texte",
+   "x": "Explique une fête française à ton amie : quand, ce qu’on fait, ce qu’on mange, ce que cela symbolise."
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Complète : Зві́дси ви́дно ___. (Дніпро́)",
+   "rep": [
+    "Дніпро"
+   ],
+   "e": "Accusatif inanimé : Дніпро́."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Зві́дси ви́дно ___. (гора́)",
+   "rep": [
+    "гору"
+   ],
+   "e": "Accusatif : го́ру."
+  },
+  {
+   "t": "choix",
+   "q": "« Un village se trouve au bord du lac. »",
+   "r": [
+    "Село́ лежи́ть на бе́резі о́зера.",
+    "Село́ тече́ на бе́резі о́зера.",
+    "Село́ лежи́ть на бе́рег о́зеро.",
+    "Село́ лежа́ть на бе́резі о́зера."
+   ],
+   "e": "Лежи́ть, locatif, génitif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : На Вели́кдень ___ па́ску. (пекти́, « on »)",
+   "rep": [
+    "печуть"
+   ],
+   "e": "Вони́ печу́ть, sans вони́."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : За ___, їдя́ть кутю́. (тради́ція)",
+   "rep": [
+    "традицією"
+   ],
+   "e": "Instrumental : тради́цією."
+  },
+  {
+   "t": "choix",
+   "q": "« Chez nous, l’usage est d’enlever ses chaussures. »",
+   "r": [
+    "У нас заве́дено зніма́ти взуття́.",
+    "У нас заве́дено зніма́ємо взуття́.",
+    "Ми заве́дено зніма́ти взуття́.",
+    "У нас прийма́ти зніма́ти взуття́."
+   ],
+   "e": "Заве́дено + infinitif."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Це символізу́є нове́ життя́.",
+   "r": [
+    "Cela symbolise une vie nouvelle.",
+    "Cela change toute la vie.",
+    "C’est un nouveau symbole.",
+    "La vie est un symbole."
+   ],
+   "e": "Життя́ est neutre : нове́."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "За́мість маши́ни я ї́жджу велосипе́дом.",
+   "r": [
+    "Au lieu de la voiture, je prends le vélo.",
+    "J’ai une voiture et un vélo.",
+    "Je mets le vélo dans la voiture.",
+    "La voiture a heurté mon vélo."
+   ],
+   "e": "За́мість + génitif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Тре́ба ___ ліси́. (préserver)",
+   "rep": [
+    "берегти",
+    "захищати",
+    "зберігати"
+   ],
+   "e": "Берегти́ : préserver."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Selon la tradition, on chante des chants de Noël. »",
+   "rep": [
+    "За традицією співають колядки"
+   ],
+   "e": "Pluriel sans sujet."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Бережи́ приро́ду!",
+   "rep": [
+    "Бережи природу"
+   ],
+   "fr": "préserve la nature !",
+   "e": "Impératif de берегти́."
+  },
+  {
+   "t": "saisie",
+   "q": "« Un paysage » : Яки́й га́рний ___!",
+   "rep": [
+    "краєвид",
+    "пейзаж"
+   ],
+   "e": "Краєви́д : ce que l’œil voit."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : уздо́вж ___ (доро́га)",
+   "rep": [
+    "дороги"
+   ],
+   "e": "Уздо́вж + génitif."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "традиція",
+   "fr": "une tradition",
+   "e": "Т a trois jambages, р et д descendent, ц a une petite queue, я finit par une boucle."
+  }
+ ],
+ "date": "2026-11-25",
+ "version": 1
+}

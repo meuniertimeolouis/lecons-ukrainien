@@ -1,0 +1,282 @@
+{
+ "id": "m53-1-krayevyd",
+ "module": "53. Nature et traditions",
+ "titre": "Зві́дси ви́дно го́ри : décrire un lieu",
+ "but": "Faire voir un paysage à quelqu’un qui n’y est pas.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Une bonne description avance comme un regard : du plus loin au plus près. Le verbe « être » disparaît, chaque chose a son verbe de position."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "La chose",
+    "Son verbe",
+    "Un exemple"
+   ],
+   "l": [
+    [
+     "une ville, un lac",
+     "**лежи́ть**, розташо́ваний",
+     "Мі́сто лежи́ть між гора́ми."
+    ],
+    [
+     "une église, un arbre",
+     "**стої́ть**",
+     "На горі́ стої́ть це́рква."
+    ],
+    [
+     "une rivière",
+     "**тече́**",
+     "Че́рез мі́сто тече́ рі́чка."
+    ],
+    [
+     "une route, une forêt",
+     "**тя́гнеться**",
+     "Уздо́вж рі́чки тя́гнеться ліс."
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "« On voit » se dit ви́дно, sans sujet, avec l’accusatif : Зві́дси ви́дно го́ри. « On entend » suit le même modèle : Чу́ти мо́ре."
+  },
+  {
+   "t": "frise",
+   "l": [
+    [
+     "au loin",
+     "**Удалині́** ви́дно го́ри,",
+     "au loin, on voit des montagnes"
+    ],
+    [
+     "plus près",
+     "**внизу́** тече́ рі́чка,",
+     "en bas coule une rivière"
+    ],
+    [
+     "tout près",
+     "а **по́руч** стої́ть ха́та.",
+     "et à côté se dresse une maison"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "краєви́д",
+     "un paysage, une vue"
+    ],
+    [
+     "удалині́",
+     "au loin"
+    ],
+    [
+     "посере́дині",
+     "au milieu"
+    ],
+    [
+     "уздо́вж",
+     "le long de (+ génitif)"
+    ],
+    [
+     "навко́ло",
+     "autour (+ génitif)"
+    ],
+    [
+     "на бе́резі",
+     "sur la rive, au bord"
+    ],
+    [
+     "сте́жка",
+     "un sentier"
+    ],
+    [
+     "Тут так ти́хо!",
+     "C’est si calme ici !"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Зві́дси ви́дно гора́ est une faute : ви́дно n’a pas de sujet, la chose vue est à l’accusatif, го́ру. Au pluriel, го́ри ne change pas, donc l’erreur s’entend au singulier."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Loin, puis moins loin, puis tout près : удалині́, внизу́, по́руч. Trois phrases, trois verbes de position."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Опиши́, що ти ба́чиш!",
+     "Décris ce que tu vois !"
+    ],
+    [
+     "Luc",
+     "m",
+     "Удалині́ ви́дно го́ри. Унизу́ тече́ рі́чка.",
+     "Au loin, on voit des montagnes. En bas coule une rivière."
+    ],
+    [
+     "Olena",
+     "f",
+     "Га́рно! А по́руч?",
+     "C’est beau ! Et tout près ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "По́руч стої́ть коро́ва.",
+     "Tout près, il y a une vache."
+    ],
+    [
+     "Olena",
+     "f",
+     "Це ду́же ти́ха карти́на!",
+     "Quel tableau paisible !"
+    ],
+    [
+     "Luc",
+     "m",
+     "Не ду́же. Вона́ їсть мій рюкза́к.",
+     "Pas tellement. Elle mange mon sac à dos."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Зві́дси ви́дно го́ри",
+    "на бе́резі рі́чки"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« D’ici, on voit la rivière. »",
+   "r": [
+    "Зві́дси ви́дно рі́чку.",
+    "Зві́дси ви́дно рі́чка.",
+    "Зві́дси ви́дно рі́чкою.",
+    "Зві́дси ви́дна рі́чку."
+   ],
+   "e": "Ви́дно + accusatif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Зві́дси ви́дно ___. (це́рква)",
+   "rep": [
+    "церкву"
+   ],
+   "e": "Accusatif féminin : це́ркву."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au présent : Че́рез мі́сто ___ рі́чка. (текти́)",
+   "rep": [
+    "тече"
+   ],
+   "e": "Une rivière coule : тече́."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au présent : На горі́ ___ це́рква. (стоя́ти)",
+   "rep": [
+    "стоїть"
+   ],
+   "e": "Ce qui est dressé : стої́ть."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : уздо́вж ___ (рі́чка)",
+   "rep": [
+    "річки"
+   ],
+   "e": "Уздо́вж + génitif."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Удалині́ ви́дно ліс.",
+   "r": [
+    "Au loin, on voit une forêt.",
+    "Près d’ici, il y a une forêt.",
+    "La forêt est très grande.",
+    "On entend la forêt au loin."
+   ],
+   "e": "Удалині́ : au loin."
+  },
+  {
+   "t": "choix",
+   "q": "Mot pour un petit chemin à pied :",
+   "r": [
+    "сте́жка",
+    "доро́га",
+    "рі́чка",
+    "ву́лиця"
+   ],
+   "e": "Сте́жка : un sentier."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « La ville est située entre les montagnes. »",
+   "rep": [
+    "Місто лежить між горами"
+   ],
+   "e": "Між + instrumental : гора́ми."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "на бе́резі мо́ря",
+   "rep": [
+    "на березі моря"
+   ],
+   "fr": "au bord de la mer",
+   "e": "Бе́рег donne бе́резі : г devient з."
+  },
+  {
+   "t": "saisie",
+   "q": "« Autour du lac » : навко́ло ___ (о́зеро)",
+   "rep": [
+    "озера"
+   ],
+   "e": "Навко́ло + génitif."
+  },
+  {
+   "t": "choix",
+   "q": "Dans quel ordre décris-tu une photo ?",
+   "r": [
+    "удалині́, внизу́, по́руч",
+    "по́руч, по́руч, по́руч",
+    "спра́ва, учо́ра, пото́му",
+    "внизу́, за́втра, удалині́"
+   ],
+   "e": "Du plus loin au plus près."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "стежка",
+   "fr": "un sentier",
+   "e": "Т a trois jambages, ж se trace en deux courbes adossées à un trait central, к a un trait droit."
+  }
+ ],
+ "date": "2026-11-22",
+ "version": 1
+}

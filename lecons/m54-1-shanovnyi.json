@@ -1,0 +1,285 @@
+{
+ "id": "m54-1-shanovnyi",
+ "module": "54. Écrire",
+ "titre": "Шано́вна па́ні Іри́но : la lettre officielle",
+ "but": "Écrire à une administration, une école ou un propriétaire.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Une lettre officielle a cinq lignes obligées. Elles ne changent presque jamais : apprends-les une fois, remplis le milieu."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "La ligne",
+    "L’ukrainien"
+   ],
+   "l": [
+    [
+     "appeler",
+     "Шано́вна па́ні Іри́но! Шано́вний па́не Андрі́ю!"
+    ],
+    [
+     "dire pourquoi",
+     "Зверта́юся до вас з проха́нням…"
+    ],
+    [
+     "demander",
+     "Про́шу повідо́мити, чи…"
+    ],
+    [
+     "remercier",
+     "Заздалегі́дь дя́кую."
+    ],
+    [
+     "finir",
+     "З пова́гою, Люк"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Appeler quelqu’un demande le vocatif, sur les deux mots : па́ні ne change pas, Іри́на devient Іри́но ; пан devient па́не, Андрі́й devient Андрі́ю. Sans nom connu : Шано́вні па́ні та пано́ве!"
+  },
+  {
+   "t": "decoupe",
+   "fr": "Je m’adresse à vous pour vous demander des informations.",
+   "l": [
+    [
+     "Зверта́юся",
+     "je m’adresse"
+    ],
+    [
+     "до вас",
+     "à vous, génitif"
+    ],
+    [
+     "з проха́нням",
+     "avec une demande, instrumental"
+    ],
+    [
+     "нада́ти інформа́цію.",
+     "de fournir des informations"
+    ]
+   ],
+   "son": "Зверта́юся до вас з проха́нням нада́ти інформа́цію."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "шано́вний, шано́вна",
+     "cher, chère (respectueux)"
+    ],
+    [
+     "зверта́тися до",
+     "s’adresser à (+ génitif)"
+    ],
+    [
+     "проха́ння",
+     "une demande"
+    ],
+    [
+     "повідо́мити",
+     "informer, faire savoir"
+    ],
+    [
+     "заздалегі́дь",
+     "d’avance"
+    ],
+    [
+     "З пова́гою",
+     "Cordialement, avec respect"
+    ],
+    [
+     "дода́ток",
+     "une pièce jointe"
+    ],
+    [
+     "у ві́дповідь на ваш лист",
+     "en réponse à votre lettre"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Дороги́й et Приві́т sont réservés aux proches. Une lettre officielle commence par Шано́вний. Et n’écris pas З пова́гою suivi d’un point : une virgule ou rien, puis ton nom à la ligne."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Avant d’envoyer : vocatif, ви partout, une seule demande claire, З пова́гою."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Я написа́в університе́ту. Переві́р, будь ла́ска.",
+     "J’ai écrit à l’université. Vérifie, s’il te plaît."
+    ],
+    [
+     "Olena",
+     "f",
+     "«Приві́т, дире́кторе!»? Лю́ку!",
+     "« Salut, directeur ! » ? Luc !"
+    ],
+    [
+     "Luc",
+     "m",
+     "А як тре́ба?",
+     "Et comment faut-il écrire ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "«Шано́вний па́не дире́кторе!»",
+     "« Monsieur le directeur, »"
+    ],
+    [
+     "Luc",
+     "m",
+     "А в кінці́ — «цілу́ю»?",
+     "Et à la fin, « bisous » ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Ті́льки якщо́ не хо́чеш ві́дповіді.",
+     "Seulement si tu ne veux pas de réponse."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Шано́вна па́ні Іри́но!",
+    "З пова́гою"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Tu écris à une administration. Tu commences par",
+   "r": [
+    "Шано́вні па́ні та пано́ве!",
+    "Приві́т усі́м!",
+    "Дорогі́ дру́зі!",
+    "Гей, лю́ди!"
+   ],
+   "e": "Шано́вний : le respect."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets au vocatif : Шано́вна па́ні ___! (Окса́на)",
+   "rep": [
+    "Оксано"
+   ],
+   "e": "-а devient -о."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets au vocatif : Шано́вний ___ дире́кторе! (пан)",
+   "rep": [
+    "пане"
+   ],
+   "e": "Пан devient па́не."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Зверта́юся до вас з ___. (проха́ння)",
+   "rep": [
+    "проханням"
+   ],
+   "e": "З + instrumental : проха́нням."
+  },
+  {
+   "t": "saisie",
+   "q": "« Cordialement » : З ___",
+   "rep": [
+    "повагою"
+   ],
+   "e": "Пова́га, le respect, à l’instrumental."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Про́шу повідо́мити, коли́ почина́ється курс.",
+   "r": [
+    "Merci de m’indiquer quand commence le cours.",
+    "Je vous informe que le cours a commencé.",
+    "Je demande à quitter le cours.",
+    "Dites-moi combien coûte le cours."
+   ],
+   "e": "Про́шу + infinitif : une demande polie."
+  },
+  {
+   "t": "choix",
+   "q": "« Merci d’avance »",
+   "r": [
+    "Заздалегі́дь дя́кую.",
+    "Дя́кую вже.",
+    "Дя́кую ране́нько.",
+    "Споча́тку дя́кую."
+   ],
+   "e": "Заздалегі́дь : à l’avance."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « J’écris en réponse à votre lettre. »",
+   "rep": [
+    "Пишу у відповідь на ваш лист"
+   ],
+   "e": "У ві́дповідь на + accusatif."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "З пова́гою",
+   "rep": [
+    "З повагою"
+   ],
+   "fr": "cordialement",
+   "e": "À la fin, avant ta signature."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Зверта́юся до ___. (ви)",
+   "rep": [
+    "вас",
+    "Вас"
+   ],
+   "e": "До + génitif. La majuscule de politesse est permise dans une lettre."
+  },
+  {
+   "t": "choix",
+   "q": "Quel mot ne va pas dans une lettre officielle ?",
+   "r": [
+    "Обійма́ю",
+    "Шано́вний",
+    "Про́шу",
+    "Зверта́юся"
+   ],
+   "e": "Обійма́ю : je t’embrasse, entre proches."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "шановний",
+   "fr": "cher, respecté",
+   "e": "Ш a trois jambages reliés par le bas, в monte, й porte une brève."
+  }
+ ],
+ "date": "2026-11-26",
+ "version": 1
+}

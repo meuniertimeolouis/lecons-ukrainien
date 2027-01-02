@@ -1,0 +1,280 @@
+{
+ "id": "m54-3-tvir",
+ "module": "54. Écrire",
+ "titre": "Мій по́гляд : le texte d’opinion",
+ "but": "Défendre un avis par écrit en quatre petits paragraphes.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "La seconde tâche écrite demande ton avis sur un sujet. Le plan est toujours le même, et chaque paragraphe a sa phrase d’ouverture."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Le paragraphe",
+    "Son ouverture",
+    "Ce que tu y mets"
+   ],
+   "l": [
+    [
+     "1",
+     "Сього́дні бага́то хто ка́же, що…",
+     "le sujet, en une phrase"
+    ],
+    [
+     "2",
+     "Я вважа́ю, що… По-пе́рше, …",
+     "ton avis et la première raison"
+    ],
+    [
+     "3",
+     "По-дру́ге, … Напри́клад, …",
+     "la seconde raison et un exemple"
+    ],
+    [
+     "4",
+     "О́тже, …",
+     "la conclusion, sans idée nouvelle"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Un argument contraire rend le texte plus solide : Хоча́ де́хто ду́має іна́кше, … Une phrase suffit, puis tu reviens à ton avis."
+  },
+  {
+   "t": "frise",
+   "l": [
+    [
+     "l’autre avis",
+     "**Хоча́ де́хто ду́має іна́кше,**",
+     "bien que certains pensent autrement"
+    ],
+    [
+     "le tien",
+     "я люблю́ папе́рові книжки́.",
+     "j’aime les livres en papier"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "бага́то хто",
+     "beaucoup de gens (verbe au singulier)"
+    ],
+    [
+     "де́хто",
+     "certains, quelques-uns (verbe au singulier)"
+    ],
+    [
+     "напри́клад",
+     "par exemple"
+    ],
+    [
+     "о́тже",
+     "donc"
+    ],
+    [
+     "таки́м чи́ном",
+     "ainsi"
+    ],
+    [
+     "на відмі́ну від",
+     "à la différence de (+ génitif)"
+    ],
+    [
+     "абза́ц",
+     "un paragraphe"
+    ],
+    [
+     "черне́тка",
+     "un brouillon"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Бага́то хто ка́жуть est une faute : хто commande le singulier, бага́то хто ка́же. Même règle pour де́хто ду́має et ко́жен зна́є."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Quatre ouvertures au brouillon d’abord. Ensuite, deux phrases derrière chacune. Le texte est fait."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Те́ма: «Чи потрі́бні папе́рові книжки́?»",
+     "Sujet : « A-t-on besoin des livres en papier ? »"
+    ],
+    [
+     "Olena",
+     "f",
+     "І яка́ твоя́ ду́мка?",
+     "Et quel est ton avis ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Потрі́бні. По-пе́рше, вони́ не розряджа́ються.",
+     "Oui. Premièrement, ils ne se déchargent pas."
+    ],
+    [
+     "Olena",
+     "f",
+     "До́бре. А по-дру́ге?",
+     "Bien. Et deuxièmement ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "По-дру́ге, на них га́рно спить кіт.",
+     "Deuxièmement, le chat dort bien dessus."
+    ],
+    [
+     "Olena",
+     "f",
+     "Це вже не аргуме́нт, а фо́то.",
+     "Ça, ce n’est plus un argument, c’est une photo."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "По-пе́рше, по-дру́ге",
+    "О́тже, я вважа́ю"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Beaucoup de gens pensent »",
+   "r": [
+    "бага́то хто ду́має",
+    "бага́то хто ду́мають",
+    "бага́то ду́має",
+    "бага́то кого́ ду́має"
+   ],
+   "e": "Хто + singulier."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au présent : Де́хто ___ іна́кше. (ду́мати)",
+   "rep": [
+    "думає"
+   ],
+   "e": "Де́хто + singulier."
+  },
+  {
+   "t": "saisie",
+   "q": "« Donc » en tête de conclusion : ___, я за.",
+   "rep": [
+    "Отже",
+    "Тож",
+    "Тому"
+   ],
+   "e": "О́тже ouvre la conclusion."
+  },
+  {
+   "t": "saisie",
+   "q": "« Par exemple » : ___, мій брат чита́є щодня́.",
+   "rep": [
+    "Наприклад"
+   ],
+   "e": "Напри́клад, puis une virgule."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot, « bien que » : ___ це до́рого, я куплю́.",
+   "rep": [
+    "Хоча",
+    "Хоч"
+   ],
+   "e": "Хоча́ : bien que."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Бага́то хто ка́же, що кни́ги дорогі́.",
+   "r": [
+    "Beaucoup disent que les livres sont chers.",
+    "Beaucoup de livres sont chers.",
+    "On dit peu de choses des livres.",
+    "Qui dit que les livres sont chers ?"
+   ],
+   "e": "Бага́то хто : beaucoup de gens."
+  },
+  {
+   "t": "choix",
+   "q": "Que mets-tu dans la conclusion ?",
+   "r": [
+    "ton avis, redit autrement",
+    "un nouvel argument",
+    "une question au lecteur",
+    "une blague"
+   ],
+   "e": "Jamais d’idée nouvelle à la fin."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « J’estime que c’est utile. »",
+   "rep": [
+    "Я вважаю що це корисно"
+   ],
+   "e": "Вважа́ти, що + phrase."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "де́хто ду́має іна́кше",
+   "rep": [
+    "дехто думає інакше"
+   ],
+   "fr": "certains pensent autrement",
+   "e": "Де́хто : un seul mot."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au présent : Ко́жен ___ це. (зна́ти)",
+   "rep": [
+    "знає"
+   ],
+   "e": "Ко́жен + singulier."
+  },
+  {
+   "t": "choix",
+   "q": "Dans quel ordre ?",
+   "r": [
+    "sujet, avis, raisons, conclusion",
+    "avis, conclusion, sujet, raisons",
+    "raisons, sujet, conclusion, avis",
+    "conclusion, sujet, avis, raisons"
+   ],
+   "e": "Le lecteur doit savoir de quoi tu parles avant ton avis."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "отже",
+   "fr": "donc",
+   "e": "О est un rond, т a trois jambages, ж se trace en deux courbes adossées à un trait central."
+  }
+ ],
+ "date": "2026-11-28",
+ "version": 1
+}

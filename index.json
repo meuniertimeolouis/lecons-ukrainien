@@ -1011,7 +1011,7 @@
   },
   {
    "id": "m39-3-po-odnii",
-   "version": 1
+   "version": 2
   },
   {
    "id": "m39-4-varto",
@@ -1299,6 +1299,74 @@
   },
   {
    "id": "m52-bilan",
+   "version": 1
+  },
+  {
+   "id": "m53-1-krayevyd",
+   "version": 1
+  },
+  {
+   "id": "m53-2-zvychai",
+   "version": 1
+  },
+  {
+   "id": "m53-3-pryroda",
+   "version": 1
+  },
+  {
+   "id": "m53-bilan",
+   "version": 1
+  },
+  {
+   "id": "m54-1-shanovnyi",
+   "version": 1
+  },
+  {
+   "id": "m54-2-vidpovid",
+   "version": 1
+  },
+  {
+   "id": "m54-3-tvir",
+   "version": 1
+  },
+  {
+   "id": "m54-4-vidhuk",
+   "version": 1
+  },
+  {
+   "id": "m54-5-notatky",
+   "version": 1
+  },
+  {
+   "id": "m54-bilan",
+   "version": 1
+  },
+  {
+   "id": "m55-1-slukhaty",
+   "version": 1
+  },
+  {
+   "id": "m55-2-chytaty",
+   "version": 1
+  },
+  {
+   "id": "m55-3-pysaty",
+   "version": 1
+  },
+  {
+   "id": "m55-4-hovoryty",
+   "version": 1
+  },
+  {
+   "id": "m55-5-pomylky",
+   "version": 1
+  },
+  {
+   "id": "m55-6-ispyt",
+   "version": 1
+  },
+  {
+   "id": "m55-bilan",
    "version": 1
   }
  ]

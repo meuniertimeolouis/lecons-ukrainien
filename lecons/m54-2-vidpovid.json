@@ -1,0 +1,276 @@
+{
+ "id": "m54-2-vidpovid",
+ "module": "54. Écrire",
+ "titre": "Щодо твого́ пита́ння… : répondre à un e-mail",
+ "but": "Lire une demande, puis répondre à chaque point sans rien oublier.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "La première tâche écrite du B1 est une réponse à un texte reçu. Vérifie d’abord que tu as répondu à tout, ensuite la langue."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "L’étape",
+    "La formule"
+   ],
+   "l": [
+    [
+     "remercier",
+     "Дя́кую за лист!"
+    ],
+    [
+     "reprendre un point",
+     "Ти пита́єш, чи… / Щодо + génitif…"
+    ],
+    [
+     "répondre",
+     "Так, я змо́жу… / На жаль, не змо́жу…"
+    ],
+    [
+     "demander à ton tour",
+     "А ти не зна́єш, коли́…?"
+    ],
+    [
+     "finir",
+     "Чека́ю на ві́дповідь!"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Avant d’écrire, souligne chaque question et chaque demande du message. Numérote-les. Ta réponse aura autant de phrases que de numéros, dans le même ordre."
+  },
+  {
+   "t": "frise",
+   "l": [
+    [
+     "je reprends",
+     "**Ти пита́єш, чи** я ма́ю час.",
+     "tu demandes si j’ai le temps"
+    ],
+    [
+     "je réponds",
+     "Так, у субо́ту я ві́льний.",
+     "oui, samedi je suis libre"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Дя́кую за лист!",
+     "Merci pour ta lettre !"
+    ],
+    [
+     "щодо",
+     "au sujet de (+ génitif)"
+    ],
+    [
+     "Ти пита́єш, чи…",
+     "Tu demandes si…"
+    ],
+    [
+     "На жаль, не змо́жу.",
+     "Malheureusement, je ne pourrai pas."
+    ],
+    [
+     "З ра́дістю!",
+     "Avec joie !"
+    ],
+    [
+     "Чека́ю на ві́дповідь!",
+     "J’attends ta réponse !"
+    ],
+    [
+     "До ре́чі",
+     "à propos, au fait"
+    ],
+    [
+     "Ви́бач, що до́вго не писа́в.",
+     "Pardon de ne pas avoir écrit depuis longtemps. (un homme)"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "« Tu demandes si » n’est pas Ти пита́єш, якщо́. Une question rapportée prend чи : Ти пита́єш, чи я прийду́. Якщо́ pose une condition."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Trois questions reçues, trois réponses écrites. Compte-les avant de signer."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Ти відпові́в Окса́ні?",
+     "Tu as répondu à Oksana ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так! Написа́в «до́бре».",
+     "Oui ! J’ai écrit « d’accord »."
+    ],
+    [
+     "Olena",
+     "f",
+     "А що вона́ пита́ла?",
+     "Et que demandait-elle ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Коли́ я приї́ду, чи зустрі́ти мене́ і що я їм.",
+     "Quand j’arrive, s’il faut venir me chercher et ce que je mange."
+    ],
+    [
+     "Olena",
+     "f",
+     "І ти відпові́в «до́бре»?",
+     "Et tu as répondu « d’accord » ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Зате́ без помило́к!",
+     "Au moins, sans faute !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Дя́кую за лист!",
+    "Чека́ю на ві́дповідь"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Tu demandes si je viendrai. »",
+   "r": [
+    "Ти пита́єш, чи я прийду́.",
+    "Ти пита́єш, якщо́ я прийду́.",
+    "Ти пита́єш, що я прийду́.",
+    "Ти пита́єш, щоб я прийшо́в."
+   ],
+   "e": "Question rapportée : чи."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Щодо твого́ ___, так, я ві́льний. (пита́ння)",
+   "rep": [
+    "питання"
+   ],
+   "e": "Щодо + génitif, semblable au nominatif ici."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Дя́кую за ___! (лист)",
+   "rep": [
+    "лист"
+   ],
+   "e": "За + accusatif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Чека́ю на ___! (ві́дповідь)",
+   "rep": [
+    "відповідь"
+   ],
+   "e": "На + accusatif."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "На жаль, я не змо́жу приї́хати.",
+   "r": [
+    "Malheureusement, je ne pourrai pas venir.",
+    "Heureusement, je pourrai venir.",
+    "Je regrette d’être venu.",
+    "Je ne veux pas venir."
+   ],
+   "e": "Змо́жу : futur de змогти́."
+  },
+  {
+   "t": "saisie",
+   "q": "« Au fait » : До ___, як твій брат?",
+   "rep": [
+    "речі"
+   ],
+   "e": "До ре́чі : à propos."
+  },
+  {
+   "t": "choix",
+   "q": "Le message contient trois questions. Ta réponse :",
+   "r": [
+    "répond aux trois, dans l’ordre",
+    "répond à la plus facile",
+    "parle d’un autre sujet",
+    "répond à une, mais longuement"
+   ],
+   "e": "Chaque question attend sa réponse."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Samedi, je suis libre. » (un homme)",
+   "rep": [
+    "У суботу я вільний",
+    "Я вільний у суботу"
+   ],
+   "e": "У + accusatif pour le jour."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "З ра́дістю!",
+   "rep": [
+    "З радістю"
+   ],
+   "fr": "avec joie !",
+   "e": "Instrumental : ра́дістю."
+  },
+  {
+   "t": "saisie",
+   "q": "Réponds oui au futur : Ти змо́жеш допомогти́? — Так, ___.",
+   "rep": [
+    "зможу",
+    "я зможу"
+   ],
+   "e": "Змогти́ : я змо́жу."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Ви́бач, що до́вго не ___. (писа́ти, un homme)",
+   "rep": [
+    "писав",
+    "відповідав"
+   ],
+   "e": "Imperfectif nié : писа́в."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "відповідь",
+   "fr": "une réponse",
+   "e": "В monte, д descend, п a deux jambages, ь finit en boucle au sol."
+  }
+ ],
+ "date": "2026-11-27",
+ "version": 1
+}

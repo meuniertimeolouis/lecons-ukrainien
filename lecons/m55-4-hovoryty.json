@@ -1,0 +1,290 @@
+{
+ "id": "m55-4-hovoryty",
+ "module": "55. Préparer l’examen B1",
+ "titre": "Parler : 15 minutes, trois parties",
+ "but": "Tenir l’échange, même quand un mot manque.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "L’épreuve"
+  },
+  {
+   "t": "texte",
+   "x": "Quinze minutes au plus, trois parties, face à un examinateur qui enregistre. L’oral se passe au moins une demi-heure après l’écrit. La page officielle ne détaille pas les trois parties : entraîne-toi à parler de toi, à décrire et à défendre un avis."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Le problème",
+    "Ce que tu dis"
+   ],
+   "l": [
+    [
+     "pas compris",
+     "Ви́бачте, повторі́ть, будь ла́ска."
+    ],
+    [
+     "pas sûr",
+     "Ви ма́єте на ува́зі…?"
+    ],
+    [
+     "besoin de temps",
+     "Да́йте поду́мати. Це ціка́ве пита́ння."
+    ],
+    [
+     "un mot manque",
+     "Я не пам’ята́ю сло́ва, але́ це те, чим…"
+    ],
+    [
+     "tu t’es trompé",
+     "Ви́бачте, я хоті́в сказа́ти…"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Ces phrases montrent que tu sais tenir un échange en ukrainien. Le silence ne montre rien. Parle lentement, en phrases courtes, et finis-les."
+  },
+  {
+   "t": "decoupe",
+   "fr": "Je ne me souviens pas du mot, mais c’est ce avec quoi on ouvre la porte.",
+   "l": [
+    [
+     "Я не пам’ята́ю сло́ва,",
+     "je ne me souviens pas du mot, génitif"
+    ],
+    [
+     "але́ це те,",
+     "mais c’est ce"
+    ],
+    [
+     "чим відчиня́ють",
+     "avec quoi on ouvre, instrumental"
+    ],
+    [
+     "две́рі.",
+     "la porte"
+    ]
+   ],
+   "son": "Я не пам’ята́ю сло́ва, але́ це те, чим відчиня́ють две́рі."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Повторі́ть, будь ла́ска.",
+     "Répétez, s’il vous plaît."
+    ],
+    [
+     "Ви ма́єте на ува́зі…?",
+     "Vous voulez dire… ?"
+    ],
+    [
+     "Да́йте поду́мати.",
+     "Laissez-moi réfléchir."
+    ],
+    [
+     "Це те, чим пи́шуть.",
+     "C’est ce avec quoi on écrit."
+    ],
+    [
+     "Я хоті́в сказа́ти…",
+     "Je voulais dire… (un homme)"
+    ],
+    [
+     "Ва́жко сказа́ти, але́…",
+     "C’est difficile à dire, mais…"
+    ],
+    [
+     "щось на зразо́к",
+     "quelque chose comme (+ génitif)"
+    ],
+    [
+     "екзамена́тор",
+     "un examinateur"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Un « так » ou un « ні » tout seul ferme la conversation. Réponds en trois temps : la réponse, une raison, un exemple. Et n’apprends pas un texte par cœur : la question ne sera sans doute pas celle que tu as apprise."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Réponse, бо…, напри́клад… Trois morceaux à chaque question."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Examinatrice",
+     "f",
+     "Ви лю́бите подорожува́ти?",
+     "Aimez-vous voyager ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так, ду́же, бо я люблю́ нові́ міста́. Напри́клад, мину́лого ро́ку я був у Льво́ві.",
+     "Oui, beaucoup, parce que j’aime les villes nouvelles. Par exemple, l’année dernière, j’étais à Lviv."
+    ],
+    [
+     "Examinatrice",
+     "f",
+     "А що ви берете́ з собо́ю?",
+     "Et qu’emportez-vous avec vous ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Я не пам’ята́ю сло́ва, але́ це те, чим ро́блять фо́то.",
+     "Je ne me souviens pas du mot, mais c’est ce avec quoi on fait des photos."
+    ],
+    [
+     "Examinatrice",
+     "f",
+     "Фотоапара́т?",
+     "Un appareil photo ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так, фотоапара́т! Дя́кую.",
+     "Oui, un appareil photo ! Merci."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Да́йте поду́мати",
+    "Повторі́ть, будь ла́ска"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Tu n’as pas compris la question.",
+   "r": [
+    "Ви́бачте, повторі́ть, будь ла́ска.",
+    "Не зна́ю.",
+    "Так.",
+    "Насту́пне пита́ння!"
+   ],
+   "e": "Demander de répéter montre que tu sais parler."
+  },
+  {
+   "t": "choix",
+   "q": "Il te manque le mot « couteau ».",
+   "r": [
+    "Це те, чим рі́жуть хліб.",
+    "Це те, що рі́же хліб я.",
+    "Це рі́зати хліб.",
+    "Не пам’ята́ю, ви́бачте."
+   ],
+   "e": "Це те, чим… : ce avec quoi…"
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot : Це те, ___ пи́шуть. (avec quoi)",
+   "rep": [
+    "чим"
+   ],
+   "e": "Instrumental de що : чим."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète à ви : ___ поду́мати. (да́ти)",
+   "rep": [
+    "Дайте"
+   ],
+   "e": "Да́йте : laissez-moi, donnez-moi."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot : Я люблю́ лі́то, ___ тоді́ те́пло.",
+   "rep": [
+    "бо",
+    "адже"
+   ],
+   "e": "Бо : la raison, après une virgule."
+  },
+  {
+   "t": "saisie",
+   "q": "« Par exemple » : ___, я люблю́ пла́вати.",
+   "rep": [
+    "Наприклад"
+   ],
+   "e": "Напри́клад annonce ton exemple."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Ви ма́єте на ува́зі мою́ робо́ту?",
+   "r": [
+    "Vous voulez parler de mon travail ?",
+    "Vous faites attention à mon travail ?",
+    "Vous avez mon travail ?",
+    "Vous aimez mon travail ?"
+   ],
+   "e": "Ма́ти на ува́зі : vouloir dire."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Ва́жко сказа́ти, але́ я спро́бую.",
+   "r": [
+    "C’est difficile à dire, mais je vais essayer.",
+    "C’est lourd, mais je peux le porter.",
+    "Je ne peux rien dire.",
+    "C’est facile à dire."
+   ],
+   "e": "Спро́бувати : essayer."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au génitif : Я не пам’ята́ю ___. (сло́во)",
+   "rep": [
+    "слова"
+   ],
+   "e": "Négation : génitif, сло́ва."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Je voulais dire autre chose. » (un homme)",
+   "rep": [
+    "Я хотів сказати інше"
+   ],
+   "e": "І́нше : autre chose, au neutre."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Повторі́ть, будь ла́ска.",
+   "rep": [
+    "Повторіть будь ласка"
+   ],
+   "fr": "répétez, s’il vous plaît",
+   "e": "Impératif de ви."
+  },
+  {
+   "t": "choix",
+   "q": "« Ви лю́бите кіно́? » La meilleure réponse :",
+   "r": [
+    "Так, бо кіно́ допомага́є вчи́ти мо́ву.",
+    "Так.",
+    "Кіно́.",
+    "Ви теж?"
+   ],
+   "e": "La réponse, puis une raison."
+  }
+ ],
+ "date": "2026-12-05",
+ "version": 1
+}

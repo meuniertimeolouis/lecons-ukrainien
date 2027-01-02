@@ -1,0 +1,319 @@
+{
+ "id": "m55-5-pomylky",
+ "module": "55. Préparer l’examen B1",
+ "titre": "Douze fautes qui coûtent cher",
+ "but": "Repérer et corriger les erreurs typiques d’un francophone au B1.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Ces fautes reviennent parce que le français pense autrement. Cache la colonne de droite, corrige à voix haute, puis vérifie."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Faux",
+    "Juste",
+    "Pourquoi"
+   ],
+   "l": [
+    [
+     "Якщо́ б я знав",
+     "**Якби́** я знав",
+     "l’irréel : якби́"
+    ],
+    [
+     "Я хо́чу, що ти прийшо́в",
+     "Я хо́чу, **щоб** ти прийшо́в",
+     "une volonté : щоб + passé"
+    ],
+    [
+     "Він пита́є, якщо́ я йду",
+     "Він пита́є, **чи** я йду",
+     "question rapportée : чи"
+    ],
+    [
+     "По мої́й ду́мці",
+     "**На мою́ ду́мку**",
+     "accusatif"
+    ],
+    [
+     "більш кра́ще",
+     "**кра́ще**",
+     "un seul comparatif"
+    ],
+    [
+     "Фільм йде́ться про",
+     "**У фі́льмі** йде́ться про",
+     "sans sujet"
+    ]
+   ]
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Faux",
+    "Juste",
+    "Pourquoi"
+   ],
+   "l": [
+    [
+     "Я прийма́ю у́часть",
+     "Я **беру́** у́часть",
+     "l’expression est figée"
+    ],
+    [
+     "Бага́то хто ка́жуть",
+     "Бага́то хто **ка́же**",
+     "хто : singulier"
+    ],
+    [
+     "дя́кую тебе́",
+     "дя́кую **тобі́**",
+     "datif"
+    ],
+    [
+     "Я скінчи́в чита́в",
+     "Я **закі́нчив чита́ти**",
+     "infinitif imperfectif"
+    ],
+    [
+     "бага́то дру́зі",
+     "бага́то **дру́зів**",
+     "quantité + génitif pluriel"
+    ],
+    [
+     "Я ціка́влюся му́зика",
+     "Я ціка́влюся **му́зикою**",
+     "-ся + instrumental"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "бра́ти у́часть у",
+     "participer à (+ locatif)"
+    ],
+    [
+     "ста́вити запита́ння",
+     "poser une question"
+    ],
+    [
+     "ма́ти ра́цію",
+     "avoir raison"
+    ],
+    [
+     "зверта́ти ува́гу на",
+     "faire attention à (+ accusatif)"
+    ],
+    [
+     "ухва́лювати рі́шення",
+     "prendre une décision"
+    ],
+    [
+     "склада́ти і́спит",
+     "passer un examen"
+    ],
+    [
+     "ма́ти зна́чення",
+     "avoir de l’importance"
+    ],
+    [
+     "Я переду́мав.",
+     "J’ai changé d’avis. (un homme)"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Une expression figée ne se traduit pas mot à mot. Apprends le verbe avec son nom : бра́ти у́часть, ма́ти ра́цію, зверта́ти ува́гу."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Tu doutes d’une phrase ? Dis-la plus simplement. Mieux vaut une phrase simple et juste qu’une phrase longue et fausse."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Якби́ я знав усі́ ці пра́вила ра́ніше!",
+     "Si j’avais connu toutes ces règles plus tôt !"
+    ],
+    [
+     "Olena",
+     "f",
+     "Чудо́ве рече́ння! Жо́дної поми́лки.",
+     "Excellente phrase ! Pas une faute."
+    ],
+    [
+     "Luc",
+     "m",
+     "Спра́вді? Я хо́чу, щоб ти це записа́ла.",
+     "Vraiment ? Je veux que tu le notes."
+    ],
+    [
+     "Olena",
+     "f",
+     "І це пра́вильно!",
+     "Et ça aussi, c’est juste !"
+    ],
+    [
+     "Luc",
+     "m",
+     "То я гото́вий до і́спиту?",
+     "Alors je suis prêt pour l’examen ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Ма́йже. Скажи́ ще раз «паляни́ця».",
+     "Presque. Redis « palianytsia »."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Якби́ я знав",
+    "бра́ти у́часть"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Corrige : Якщо́ б я знав… ___ я знав…",
+   "rep": [
+    "Якби"
+   ],
+   "e": "L’irréel : якби́ + passé."
+  },
+  {
+   "t": "saisie",
+   "q": "Corrige : Я хо́чу, що ти прийшо́в. Я хо́чу, ___ ти прийшо́в.",
+   "rep": [
+    "щоб",
+    "щоби"
+   ],
+   "e": "Une volonté : щоб."
+  },
+  {
+   "t": "saisie",
+   "q": "Corrige : Він пита́є, якщо́ я вдо́ма. Він пита́є, ___ я вдо́ма.",
+   "rep": [
+    "чи"
+   ],
+   "e": "Question rapportée : чи."
+  },
+  {
+   "t": "choix",
+   "q": "« Je te remercie. »",
+   "r": [
+    "Я дя́кую тобі́.",
+    "Я дя́кую тебе́.",
+    "Я дя́кую тобо́ю.",
+    "Я дя́кую до те́бе."
+   ],
+   "e": "Дя́кувати + datif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Він бере́ ___ у конце́рті. (у́часть)",
+   "rep": [
+    "участь"
+   ],
+   "e": "Бра́ти у́часть : participer."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Вона́ ціка́виться ___. (му́зика)",
+   "rep": [
+    "музикою"
+   ],
+   "e": "-ся + instrumental."
+  },
+  {
+   "t": "choix",
+   "q": "« J’ai beaucoup d’amis en Ukraine. »",
+   "r": [
+    "У ме́не бага́то дру́зів в Украї́ні.",
+    "У ме́не бага́то дру́зі в Украї́ні.",
+    "У ме́не бага́то дру́зям в Украї́ні.",
+    "Я бага́то дру́зів в Украї́ні."
+   ],
+   "e": "Бага́то + génitif pluriel."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Я зверну́ла ува́гу на його́ крава́тку.",
+   "r": [
+    "J’ai remarqué sa cravate.",
+    "J’ai acheté sa cravate.",
+    "Il a remarqué ma cravate.",
+    "J’ai oublié sa cravate."
+   ],
+   "e": "Зверну́ти ува́гу на + accusatif."
+  },
+  {
+   "t": "saisie",
+   "q": "Corrige : більш ціка́віше. Écris un seul mot.",
+   "rep": [
+    "цікавіше"
+   ],
+   "e": "-іше suffit."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Je veux que tu m’aides. » (à une femme)",
+   "rep": [
+    "Я хочу щоб ти мені допомогла",
+    "Я хочу щоб ти допомогла мені"
+   ],
+   "e": "Щоб + passé, accordé avec ти."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "На мою́ ду́мку, ти ма́єш ра́цію.",
+   "rep": [
+    "На мою думку ти маєш рацію"
+   ],
+   "fr": "à mon avis, tu as raison",
+   "e": "Deux expressions figées dans une phrase."
+  },
+  {
+   "t": "choix",
+   "q": "« Il a fini de lire. »",
+   "r": [
+    "Він закі́нчив чита́ти.",
+    "Він закі́нчив прочита́ти.",
+    "Він закі́нчив чита́в.",
+    "Він закі́нчив чита́є."
+   ],
+   "e": "Après закі́нчити : infinitif imperfectif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au présent : Ма́ло хто це ___. (розумі́ти)",
+   "rep": [
+    "розуміє"
+   ],
+   "e": "Хто : singulier."
+  }
+ ],
+ "date": "2026-12-06",
+ "version": 1
+}

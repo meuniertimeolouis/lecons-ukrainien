@@ -1,0 +1,271 @@
+{
+ "id": "m55-6-ispyt",
+ "module": "55. Préparer l’examen B1",
+ "titre": "Examen blanc complet",
+ "but": "Passer les quatre épreuves d’affilée, sans aide.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "Mode d’emploi"
+  },
+  {
+   "t": "texte",
+   "x": "L’écoute et la lecture sont dans le test, en version courte. L’écrit se fait sur papier et l’oral à voix haute. Prévois un chronomètre et une feuille, et range tes leçons."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Épreuve",
+    "Durée réelle",
+    "Ici"
+   ],
+   "l": [
+    [
+     "Écouter",
+     "35 minutes",
+     "questions 1 à 7, deux écoutes chacune"
+    ],
+    [
+     "Lire",
+     "65 minutes",
+     "questions 8 à 13"
+    ],
+    [
+     "Écrire",
+     "60 minutes",
+     "les deux textes ci-dessous, puis les questions 14 et 15"
+    ],
+    [
+     "Parler",
+     "15 minutes au plus",
+     "les trois parties ci-dessous"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Écrire"
+  },
+  {
+   "t": "texte",
+   "x": "Texte 1. Oksana t’écrit : « Приві́т! Я шука́ю робо́ту на лі́то. Ти ж працюва́в у кафе́? Як ти знайшо́в цю робо́ту? Скі́льки там пла́тять? Що ти мені́ пора́диш? » Réponds à toutes ses questions et propose-lui ton aide."
+  },
+  {
+   "t": "texte",
+   "x": "Texte 2. Sujet : « Де кра́ще вчи́тися: удо́ма чи в гру́пі? » Donne ton avis, deux raisons, un exemple, une conclusion."
+  },
+  {
+   "t": "titre",
+   "x": "Parler"
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Розкажі́ть про ва́ше навча́ння.",
+     "Partie 1 : parlez de vos études."
+    ],
+    [
+     "Що ви роби́ли мину́лих вихідни́х?",
+     "Partie 1 : qu’avez-vous fait le week-end dernier ?"
+    ],
+    [
+     "Опиші́ть мі́сце, яке́ ви лю́бите.",
+     "Partie 2 : décrivez un lieu que vous aimez."
+    ],
+    [
+     "Розкажі́ть про фільм, яки́й вас врази́в.",
+     "Partie 2 : parlez d’un film qui vous a marqué."
+    ],
+    [
+     "Чи ва́рто жи́ти за кордо́ном?",
+     "Partie 3 : vaut-il la peine de vivre à l’étranger ?"
+    ],
+    [
+     "Що б ви зроби́ли, якби́ ви́грали мільйо́н?",
+     "Partie 3 : que feriez-vous si vous gagniez un million ?"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "L’oral est réparti ici en trois temps pour t’entraîner : parler de toi, décrire ou raconter, défendre un avis. Demande le découpage réel au centre d’examen avant de t’inscrire."
+  },
+  {
+   "t": "attention",
+   "x": "Ne t’arrête pas pour chercher un mot dans l’appli. Tu veux savoir ce que tu vaux sans aide, pas ce que l’appli sait."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Chronomètre, sans aide, jusqu’au bout. Ensuite, note chaque erreur avec le numéro du module à reprendre."
+  }
+ ],
+ "test": [
+  {
+   "t": "ecoute",
+   "q": "Écouter, 1. De combien de temps le train est-il en retard ?",
+   "son": "Ува́га! По́їзд до Ха́ркова запі́знюється на со́рок хвили́н. Він прибу́де не на дру́гу, а на п’я́ту ко́лію. Перепро́шуємо за незру́чності.",
+   "r": [
+    "Quarante minutes",
+    "Quatorze minutes",
+    "Une heure quarante",
+    "Quatre minutes"
+   ],
+   "e": "Со́рок : 40."
+  },
+  {
+   "t": "dictee",
+   "q": "Écouter, 2. Même annonce. Sur quelle voie arrive-t-il ? Écris le nombre ordinal à l’accusatif.",
+   "son": "Ува́га! По́їзд до Ха́ркова запі́знюється на со́рок хвили́н. Він прибу́де не на дру́гу, а на п’я́ту ко́лію. Перепро́шуємо за незру́чності.",
+   "rep": [
+    "п’яту",
+    "на п’яту",
+    "п’яту колію",
+    "на п’яту колію",
+    "5"
+   ],
+   "fr": "le train de Kharkiv a quarante minutes de retard, il arrive non pas voie 2 mais voie 5",
+   "e": "Не на дру́гу, а на п’я́ту."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écouter, 3. Pourquoi Ivan ne viendra-t-il pas ?",
+   "son": "Приві́т, Лю́ку, це Іва́н. Я обіця́в допомогти́ тобі́ з ремо́нтом у субо́ту, але́ захворі́в. Якщо́ хо́чеш, мій брат мо́же прийти́ за́мість ме́не. Подзвони́ йому́ сього́дні.",
+   "r": [
+    "Il est malade",
+    "Il travaille",
+    "Il a oublié",
+    "Il est en voyage"
+   ],
+   "e": "Але́ захворі́в."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écouter, 4. Même message. Que doit faire Luc ?",
+   "son": "Приві́т, Лю́ку, це Іва́н. Я обіця́в допомогти́ тобі́ з ремо́нтом у субо́ту, але́ захворі́в. Якщо́ хо́чеш, мій брат мо́же прийти́ за́мість ме́не. Подзвони́ йому́ сього́дні.",
+   "r": [
+    "Appeler le frère d’Ivan",
+    "Rappeler Ivan samedi",
+    "Faire les travaux seul",
+    "Acheter des médicaments"
+   ],
+   "e": "Подзвони́ йому́ : йому́ est le frère."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écouter, 5. Une autrice parle. À quel âge a-t-elle publié son premier livre ?",
+   "son": "Я почала́ писа́ти в шко́лі, але́ пе́ршу кни́гу ви́дала лише́ в со́рок ро́ків. Бага́то хто ка́же, що це пі́зно. А я вважа́ю, що ра́ніше мені́ не було́ що сказа́ти.",
+   "r": [
+    "À quarante ans",
+    "À l’école",
+    "À quatorze ans",
+    "À quatre-vingt-dix ans"
+   ],
+   "e": "Лише́ в со́рок ро́ків."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écouter, 6. Même autrice. Que pense-t-elle de cet âge ?",
+   "son": "Я почала́ писа́ти в шко́лі, але́ пе́ршу кни́гу ви́дала лише́ в со́рок ро́ків. Бага́то хто ка́же, що це пі́зно. А я вважа́ю, що ра́ніше мені́ не було́ що сказа́ти.",
+   "r": [
+    "Avant, elle n’avait rien à dire",
+    "C’était trop tard",
+    "Elle aurait dû arrêter",
+    "C’était à cause de l’école"
+   ],
+   "e": "А я вважа́ю, що… : son avis vient après celui des autres."
+  },
+  {
+   "t": "dictee",
+   "q": "Écouter, 7. Même autrice. Où a-t-elle commencé à écrire ? Réponds avec в.",
+   "son": "Я почала́ писа́ти в шко́лі, але́ пе́ршу кни́гу ви́дала лише́ в со́рок ро́ків. Бага́то хто ка́же, що це пі́зно. А я вважа́ю, що ра́ніше мені́ не було́ що сказа́ти.",
+   "rep": [
+    "в школі",
+    "у школі"
+   ],
+   "fr": "j’ai commencé à écrire à l’école",
+   "e": "Почала́ писа́ти в шко́лі."
+  },
+  {
+   "t": "choix",
+   "q": "Lire, 8. « Шано́вні сусі́ди! З понеді́лка по п’я́тницю в на́шому буди́нку міня́тимуть тру́би. Гаря́чої води́ не бу́де з дев’я́тої до шо́стої. Ліфт працюва́тиме, як завжди́. Якщо́ у вас є пита́ння, зверта́йтеся до Окса́ни, кварти́ра со́рок. » Que ne pourra-t-on pas faire à midi, mercredi ?",
+   "r": [
+    "Prendre une douche chaude",
+    "Prendre l’ascenseur",
+    "Appeler Oksana",
+    "Sortir de l’immeuble"
+   ],
+   "e": "Гаря́чої води́ не бу́де з дев’я́тої до шо́стої."
+  },
+  {
+   "t": "choix",
+   "q": "Lire, 9. Même avis. Vrai ou faux : l’ascenseur sera arrêté.",
+   "r": [
+    "Faux, phrase 4",
+    "Vrai, phrase 4",
+    "Vrai, phrase 2",
+    "Ce n’est pas dit"
+   ],
+   "e": "Ліфт працюва́тиме, як завжди́."
+  },
+  {
+   "t": "saisie",
+   "q": "Lire, 10. Même avis. À qui s’adresser en cas de question ? Écris le prénom au nominatif.",
+   "rep": [
+    "Оксана"
+   ],
+   "e": "До Окса́ни : génitif de Окса́на."
+  },
+  {
+   "t": "choix",
+   "q": "Lire, 11. « Ми з чолові́ком були́ в цьо́му кафе́ вдру́ге. Пе́ршого ра́зу нам усе́ сподо́балося, тому́ ми запроси́ли дру́зів. На жаль, цього́ ра́зу ми чека́ли на ї́жу годи́ну, а борщ був холо́дний. Офіціа́нт перепроси́в і не взяв гро́шей за десе́рт. Мо́же, ми ще при́йдемо, але́ без дру́зів. » Vrai ou faux : la première visite s’était mal passée.",
+   "r": [
+    "Faux, phrase 2",
+    "Vrai, phrase 2",
+    "Vrai, phrase 3",
+    "Faux, phrase 5"
+   ],
+   "e": "Пе́ршого ра́зу нам усе́ сподо́балося."
+  },
+  {
+   "t": "choix",
+   "q": "Lire, 12. Même critique. Qu’a fait le serveur ?",
+   "r": [
+    "Il a offert le dessert",
+    "Il a réchauffé le bortsch",
+    "Il a offert tout le repas",
+    "Il n’a rien fait"
+   ],
+   "e": "Не взяв гро́шей за десе́рт."
+  },
+  {
+   "t": "saisie",
+   "q": "Lire, 13. Même critique. Combien de temps ont-ils attendu ? Réponds en un mot, à l’accusatif.",
+   "rep": [
+    "годину",
+    "одну годину"
+   ],
+   "e": "Чека́ли годи́ну."
+  },
+  {
+   "t": "saisie",
+   "q": "Écrire, 14. Écris au conditionnel, Luc parle : « Je te conseillerais ce café. » Я ___ би тобі́ це кафе́. (пора́дити)",
+   "rep": [
+    "порадив"
+   ],
+   "e": "Passé masculin + би."
+  },
+  {
+   "t": "ordre",
+   "q": "Écrire, 15. Remets dans l’ordre : « Si j’avais le temps, je t’aiderais. » (un homme)",
+   "rep": [
+    "Якби я мав час я допоміг би тобі",
+    "Якби я мав час я тобі допоміг би"
+   ],
+   "e": "Якби́ + passé, puis passé + би."
+  }
+ ],
+ "date": "2026-12-07",
+ "version": 1
+}
