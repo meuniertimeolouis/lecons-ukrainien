@@ -1,0 +1,306 @@
+{
+ "id": "m49-bilan",
+ "module": "49. Deviner un mot nouveau",
+ "titre": "Bilan du module",
+ "but": "Deviner le sens de mots que tu n’as jamais vus.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La fiche"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Le morceau",
+    "L’idée",
+    "Un exemple"
+   ],
+   "l": [
+    [
+     "la racine",
+     "le sens",
+     "лік- : лі́кар, лі́ки"
+    ],
+    [
+     "-ник, -ач, -ар, -ець",
+     "celui qui",
+     "чита́ч, пе́кар"
+    ],
+    [
+     "-ниця, -ачка, -чиня",
+     "celle qui",
+     "письме́нниця"
+    ],
+    [
+     "-ість",
+     "une qualité",
+     "ра́дість"
+    ],
+    [
+     "-ння",
+     "une action",
+     "чита́ння"
+    ],
+    [
+     "-рня, -льня",
+     "un lieu",
+     "пека́рня"
+    ],
+    [
+     "без-, не-",
+     "sans, pas",
+     "безпла́тний"
+    ],
+    [
+     "між-, під-, спів-",
+     "entre, sous, ensemble",
+     "підзе́мний"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "À l’examen de lecture, ne t’arrête pas sur un mot inconnu. Coupe-le, fais une hypothèse, continue, puis vérifie avec la phrase suivante."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "слуха́ч",
+     "un auditeur"
+    ],
+    [
+     "гляда́ч",
+     "un spectateur"
+    ],
+    [
+     "безсо́ння",
+     "l’insomnie"
+    ],
+    [
+     "безробі́тний",
+     "un chômeur"
+    ],
+    [
+     "підво́дний",
+     "sous-marin"
+    ],
+    [
+     "доброта́",
+     "la bonté"
+    ],
+    [
+     "майсте́рня",
+     "un atelier"
+    ],
+    [
+     "двомо́вний",
+     "bilingue"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Oksana",
+     "f",
+     "Я сього́дні не спала́. Безсо́ння.",
+     "Je n’ai pas dormi cette nuit. Insomnie."
+    ],
+    [
+     "Luc",
+     "m",
+     "Без сну… зрозумі́ло. Чому́?",
+     "Sans sommeil… je vois. Pourquoi ?"
+    ],
+    [
+     "Oksana",
+     "f",
+     "Сусі́д відкри́в майсте́рню в підва́лі.",
+     "Le voisin a ouvert un atelier au sous-sol."
+    ],
+    [
+     "Luc",
+     "m",
+     "Майсте́рня — це мі́сце, де працю́є ма́йстер?",
+     "Un atelier, c’est l’endroit où travaille un artisan ?"
+    ],
+    [
+     "Oksana",
+     "f",
+     "Так. І цей ма́йстер працю́є вночі́!",
+     "Oui. Et cet artisan travaille la nuit !"
+    ],
+    [
+     "Luc",
+     "m",
+     "Йому́ тре́ба купи́ти спа́льню.",
+     "Il devrait s’acheter une chambre à coucher."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "слуха́ч і гляда́ч",
+    "двомо́вний словни́к"
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À voix haute"
+  },
+  {
+   "t": "texte",
+   "x": "L’appli ne t’entend pas : fais cette partie seul à voix haute, puis avec ton amie."
+  },
+  {
+   "t": "texte",
+   "x": "Choisis trois mots inconnus dans un article ukrainien. Explique à voix haute comment tu les coupes."
+  },
+  {
+   "t": "texte",
+   "x": "Décris ton métier futur et trois autres métiers avec -ник, -ач ou -ар, au masculin et au féminin."
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Слу́хати, écouter. Слуха́ч :",
+   "r": [
+    "un auditeur",
+    "l’ouïe",
+    "un son",
+    "une oreille"
+   ],
+   "e": "-ач : celui qui fait."
+  },
+  {
+   "t": "choix",
+   "q": "Безсо́ння :",
+   "r": [
+    "l’insomnie",
+    "le sommeil",
+    "un rêve",
+    "un oreiller"
+   ],
+   "e": "Без сну : sans sommeil."
+  },
+  {
+   "t": "choix",
+   "q": "Підво́дний чо́вен, avec чо́вен, « bateau » :",
+   "r": [
+    "un sous-marin",
+    "un bateau à voile",
+    "un port",
+    "une cascade"
+   ],
+   "e": "Під- et вода́ : sous l’eau."
+  },
+  {
+   "t": "saisie",
+   "q": "« Un lecteur » : ___",
+   "rep": [
+    "читач"
+   ],
+   "e": "Чита́ти et -ач."
+  },
+  {
+   "t": "saisie",
+   "q": "« La lecture » : ___",
+   "rep": [
+    "читання"
+   ],
+   "e": "Чита́ти et -ння."
+  },
+  {
+   "t": "saisie",
+   "q": "Au féminin : Він переклада́ч. Вона́ ___.",
+   "rep": [
+    "перекладачка"
+   ],
+   "e": "-ач devient -ачка."
+  },
+  {
+   "t": "saisie",
+   "q": "« La joie » : ра́дий donne ___",
+   "rep": [
+    "радість"
+   ],
+   "e": "-ість, féminin."
+  },
+  {
+   "t": "saisie",
+   "q": "« Gratuit » : ___",
+   "rep": [
+    "безплатний",
+    "безкоштовний"
+   ],
+   "e": "Без- : sans. Безпла́тний est préféré par les puristes."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Моя́ по́друга двомо́вна.",
+   "r": [
+    "Mon amie est bilingue.",
+    "Mon amie a deux sœurs.",
+    "Mon amie parle fort.",
+    "Mon amie est muette."
+   ],
+   "e": "Дво-, deux, et мо́ва, langue."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Ця доро́га небезпе́чна.",
+   "r": [
+    "Cette route est dangereuse.",
+    "Cette route est sûre.",
+    "Cette route est gratuite.",
+    "Cette route est longue."
+   ],
+   "e": "Не- et безпе́чний."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « C’est l’endroit où travaille un artisan. »",
+   "rep": [
+    "Це місце де працює майстер"
+   ],
+   "e": "Мі́сце, де : l’endroit où."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "незале́жність",
+   "rep": [
+    "незалежність"
+   ],
+   "fr": "l’indépendance",
+   "e": "Незале́жний et -ість."
+  },
+  {
+   "t": "saisie",
+   "q": "« L’endroit où on cuit le pain », пекти́ : ___",
+   "rep": [
+    "пекарня"
+   ],
+   "e": "-рня : le lieu."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "безпечний",
+   "fr": "sûr, sans danger",
+   "e": "Б monte, з a la forme d’un 3, п a deux jambages, ч ressemble à un 4 ouvert."
+  }
+ ],
+ "date": "2026-11-03",
+ "version": 1
+}

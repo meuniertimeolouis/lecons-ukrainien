@@ -1,0 +1,292 @@
+{
+ "id": "m49-2-liudy",
+ "module": "49. Deviner un mot nouveau",
+ "titre": "Чита́ч, пе́кар, письме́нниця : qui fait quoi",
+ "but": "Deviner un métier ou un rôle grâce au suffixe.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Une petite liste de suffixes désigne la personne. Ajoute-les à une racine connue, et tu as le métier."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Suffixe",
+    "Un homme",
+    "Une femme",
+    "Le mot caché"
+   ],
+   "l": [
+    [
+     "-ник, -ниця",
+     "письме́н**ник**",
+     "письме́н**ниця**",
+     "писа́ти, écrire"
+    ],
+    [
+     "-ач, -ачка",
+     "виклада́**ч**",
+     "виклада́**чка**",
+     "виклада́ти, enseigner"
+    ],
+    [
+     "-ар, -арка",
+     "пе́к**ар**",
+     "пе́к**арка**",
+     "пекти́, cuire au four"
+    ],
+    [
+     "-ець, -чиня",
+     "продав**е́ць**",
+     "продав**чи́ня**",
+     "продава́ти, vendre"
+    ],
+    [
+     "-ист, -іст, -істка",
+     "програм**і́ст**",
+     "програм**і́стка**",
+     "програ́ма, programme"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "L’ukrainien nomme volontiers la femme au féminin : виклада́чка, дире́кторка, лі́карка. Ces mots sont courants aujourd’hui, à l’oral comme dans les journaux. Tu entendras aussi le masculin pour une femme : Вона́ лі́кар."
+  },
+  {
+   "t": "decoupe",
+   "fr": "Une traductrice aide des voyageurs.",
+   "l": [
+    [
+     "Переклада́чка",
+     "-ачка : une femme qui traduit"
+    ],
+    [
+     "допомага́є",
+     "aide"
+    ],
+    [
+     "мандрівника́м.",
+     "-ник : ceux qui voyagent, datif"
+    ]
+   ],
+   "son": "Переклада́чка допомага́є мандрівника́м."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "письме́нник, письме́нниця",
+     "un écrivain, une écrivaine"
+    ],
+    [
+     "виклада́ч, виклада́чка",
+     "un prof, une prof (à l’université)"
+    ],
+    [
+     "переклада́ч, переклада́чка",
+     "un traducteur, une traductrice"
+    ],
+    [
+     "продаве́ць, продавчи́ня",
+     "un vendeur, une vendeuse"
+    ],
+    [
+     "покупе́ць",
+     "un acheteur, un client"
+    ],
+    [
+     "пе́кар",
+     "un boulanger"
+    ],
+    [
+     "мандрівни́к",
+     "un voyageur"
+    ],
+    [
+     "помічни́к",
+     "un assistant, une aide"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Un suffixe ne désigne pas toujours une personne. Ча́йник et холоди́льник, en -ник, sont des objets : une bouilloire, un réfrigérateur. C’est la phrase qui tranche."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "-ник, -ач, -ар, -ець, -іст après une racine connue : pense « celui qui… »."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Моя́ сестра́ хо́че бу́ти письме́нницею.",
+     "Ma sœur veut être écrivaine."
+    ],
+    [
+     "Luc",
+     "m",
+     "А що вона́ пи́ше?",
+     "Et qu’écrit-elle ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "По́ки що спи́ски поку́пок.",
+     "Pour l’instant, des listes de courses."
+    ],
+    [
+     "Luc",
+     "m",
+     "А твій брат ким хо́че бу́ти?",
+     "Et ton frère, que veut-il être ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Іва́н? Пе́карем. Він лю́бить пиріжки́.",
+     "Ivan ? Boulanger. Il aime les petits pâtés."
+    ],
+    [
+     "Luc",
+     "m",
+     "Тоді́ я бу́ду його́ пе́ршим покупце́м!",
+     "Alors je serai son premier client !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "письме́нник, письме́нниця",
+    "пе́рший покупе́ць"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Переклада́ти, c’est traduire. Переклада́ч est",
+   "r": [
+    "un traducteur",
+    "une traduction",
+    "un dictionnaire",
+    "un bureau"
+   ],
+   "e": "-ач : celui qui fait."
+  },
+  {
+   "t": "saisie",
+   "q": "Au féminin : Він виклада́ч. Вона́ ___.",
+   "rep": [
+    "викладачка"
+   ],
+   "e": "-ач devient -ачка."
+  },
+  {
+   "t": "saisie",
+   "q": "Au féminin : Він письме́нник. Вона́ ___.",
+   "rep": [
+    "письменниця"
+   ],
+   "e": "-ник devient -ниця."
+  },
+  {
+   "t": "saisie",
+   "q": "Au masculin : Вона́ продавчи́ня. Він ___.",
+   "rep": [
+    "продавець"
+   ],
+   "e": "-чи́ня devient -ець."
+  },
+  {
+   "t": "choix",
+   "q": "Quel mot désigne un objet ?",
+   "r": [
+    "холоди́льник",
+    "мандрівни́к",
+    "помічни́к",
+    "робітни́к"
+   ],
+   "e": "Холоди́льник : le réfrigérateur."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Моя́ сестра́ — письме́нниця.",
+   "r": [
+    "Ma sœur est écrivaine.",
+    "Ma sœur est lectrice.",
+    "Ma sœur est factrice.",
+    "Ma sœur est vendeuse."
+   ],
+   "e": "Писа́ти donne письме́нниця."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète à l’instrumental : Він хо́че бу́ти ___. (пе́кар)",
+   "rep": [
+    "пекарем"
+   ],
+   "e": "Бу́ти + instrumental : пе́карем."
+  },
+  {
+   "t": "saisie",
+   "q": "« Celui qui aide », допомага́ти : це мій ___.",
+   "rep": [
+    "помічник"
+   ],
+   "e": "Помічни́к : г devient ч devant -ник."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « La traductrice aide les voyageurs. »",
+   "rep": [
+    "Перекладачка допомагає мандрівникам"
+   ],
+   "e": "Допомага́ти + datif."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "покупе́ць",
+   "rep": [
+    "покупець"
+   ],
+   "fr": "un acheteur",
+   "e": "Купи́ти donne покупе́ць."
+  },
+  {
+   "t": "choix",
+   "q": "Програмі́стка est",
+   "r": [
+    "une femme qui programme",
+    "un petit programme",
+    "un homme qui programme",
+    "un ordinateur"
+   ],
+   "e": "-істка : une femme."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "письменник",
+   "fr": "un écrivain",
+   "e": "П a deux jambages, ь est une petite boucle au sol, м commence par un crochet."
+  }
+ ],
+ "date": "2026-10-31",
+ "version": 1
+}

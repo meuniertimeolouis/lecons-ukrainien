@@ -1,0 +1,277 @@
+{
+ "id": "m51-5-serial",
+ "module": "51. Livres, films, médias",
+ "titre": "Мо́вою оригіна́лу : séries, chaînes, commentaires",
+ "but": "Regarder en ukrainien et parler de ce que tu suis en ligne.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Trois façons de regarder, trois tournures. La langue se met à l’instrumental, sans préposition."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Tu regardes",
+    "L’ukrainien"
+   ],
+   "l": [
+    [
+     "en version originale",
+     "мо́в**ою** оригіна́лу"
+    ],
+    [
+     "avec des sous-titres",
+     "**із** субти́тр**ами**"
+    ],
+    [
+     "doublé en ukrainien",
+     "з украї́нськ**им** дубляж**е́м**"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Pour ce que tu suis, le verbe est підписа́тися на + accusatif : на кана́л, на сторі́нку. Ce que tu laisses dessous se dit під + instrumental : комента́р під ві́део."
+  },
+  {
+   "t": "decoupe",
+   "fr": "Je regarde des séries en ukrainien avec des sous-titres.",
+   "l": [
+    [
+     "Я дивлю́ся",
+     "je regarde"
+    ],
+    [
+     "серіа́ли",
+     "des séries"
+    ],
+    [
+     "украї́нською",
+     "en ukrainien, instrumental"
+    ],
+    [
+     "із субти́трами.",
+     "avec des sous-titres"
+    ]
+   ],
+   "son": "Я дивлю́ся серіа́ли украї́нською із субти́трами."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "субти́три",
+     "des sous-titres"
+    ],
+    [
+     "се́рія",
+     "un épisode"
+    ],
+    [
+     "сезо́н",
+     "une saison"
+    ],
+    [
+     "підписа́тися на кана́л",
+     "s’abonner à une chaîne"
+    ],
+    [
+     "до́пис",
+     "une publication, un post"
+    ],
+    [
+     "комента́р",
+     "un commentaire"
+    ],
+    [
+     "соцмере́жі",
+     "les réseaux sociaux"
+    ],
+    [
+     "поши́рити",
+     "partager, diffuser"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Се́рія est un faux ami : c’est un épisode, pas une série. La série entière est un серіа́л. Одна́ се́рія на ве́чір : un épisode par soir."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Pour progresser : une scène avec sous-titres, la même sans, puis une phrase répétée à voix haute."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Ти вже ди́вишся без субти́трів?",
+     "Tu regardes déjà sans sous-titres ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так! Розумі́ю ма́йже все.",
+     "Oui ! Je comprends presque tout."
+    ],
+    [
+     "Olena",
+     "f",
+     "І що було́ в оста́нній се́рії?",
+     "Et que s’est-il passé dans le dernier épisode ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Вони́ одружи́лися.",
+     "Ils se sont mariés."
+    ],
+    [
+     "Olena",
+     "f",
+     "Вони́ розлучи́лися, Лю́ку!",
+     "Ils ont divorcé, Luc !"
+    ],
+    [
+     "Luc",
+     "m",
+     "То чому́ всі пла́кали від ра́дості?",
+     "Alors pourquoi tout le monde pleurait-il de joie ?"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "мо́вою оригіна́лу",
+    "Підпиши́ся на кана́л!"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "J’ai vu deux épisodes.",
+   "r": [
+    "Я подиви́вся дві се́рії.",
+    "Я подиви́вся два серіа́ли.",
+    "Я подиви́вся два сезо́ни.",
+    "Я подиви́вся дві сце́ни."
+   ],
+   "e": "Се́рія : un épisode."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Я дивлю́ся фі́льми ___ оригіна́лу. (мо́ва)",
+   "rep": [
+    "мовою"
+   ],
+   "e": "Instrumental, sans préposition."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : серіа́л із ___ (субти́три)",
+   "rep": [
+    "субтитрами"
+   ],
+   "e": "З + instrumental pluriel."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Підпиши́ся на мій ___! (chaîne)",
+   "rep": [
+    "канал"
+   ],
+   "e": "На + accusatif inanimé."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "У цьо́му серіа́лі три сезо́ни.",
+   "r": [
+    "Cette série a trois saisons.",
+    "Cette série a trois épisodes.",
+    "Cette série dure trois heures.",
+    "J’ai vu trois séries."
+   ],
+   "e": "Сезо́н : une saison."
+  },
+  {
+   "t": "choix",
+   "q": "« Un commentaire sous la vidéo »",
+   "r": [
+    "комента́р під ві́део",
+    "комента́р на ві́део",
+    "комента́р під ві́дем",
+    "комента́р за ві́део"
+   ],
+   "e": "Ві́део ne se décline pas."
+  },
+  {
+   "t": "saisie",
+   "q": "« Un épisode par soir » : одна́ ___ на ве́чір",
+   "rep": [
+    "серія"
+   ],
+   "e": "Се́рія : faux ami."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Je regarde déjà sans sous-titres. »",
+   "rep": [
+    "Я вже дивлюся без субтитрів",
+    "Я дивлюся вже без субтитрів"
+   ],
+   "e": "Без + génitif pluriel : субти́трів."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "соцмере́жі",
+   "rep": [
+    "соцмережі"
+   ],
+   "fr": "les réseaux sociaux",
+   "e": "Соціа́льні мере́жі, en abrégé."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au génitif : Я дивлю́ся без ___. (субти́три)",
+   "rep": [
+    "субтитрів"
+   ],
+   "e": "Без + génitif pluriel."
+  },
+  {
+   "t": "choix",
+   "q": "До́пис :",
+   "r": [
+    "une publication en ligne",
+    "une inscription",
+    "une adresse",
+    "une description"
+   ],
+   "e": "Писа́ти, écrire, avec до-."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "коментар",
+   "fr": "un commentaire",
+   "e": "К et н ont un trait droit, м commence par un crochet, т a trois jambages, р descend."
+  }
+ ],
+ "date": "2026-11-15",
+ "version": 1
+}

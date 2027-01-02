@@ -1,0 +1,277 @@
+{
+ "id": "m51-1-pro-shcho",
+ "module": "51. Livres, films, médias",
+ "titre": "У фі́льмі йде́ться про… : de quoi ça parle",
+ "but": "Présenter un film ou un livre en trois phrases.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Un bon résumé commence par trois informations : le sujet, le lieu, le héros. Une phrase pour chacune, toutes au présent, comme en français."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Tu dis",
+    "La formule",
+    "Un exemple"
+   ],
+   "l": [
+    [
+     "de quoi ça parle",
+     "у + locatif, **йде́ться про** + accusatif",
+     "У фі́льмі йде́ться про дру́жбу."
+    ],
+    [
+     "où et quand",
+     "**ді́я відбува́ється** у + locatif",
+     "Ді́я відбува́ється у Льво́ві."
+    ],
+    [
+     "qui",
+     "**головни́й геро́й**, **головна́ герої́ня**",
+     "Головна́ герої́ня — лі́карка."
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Йде́ться n’a pas de sujet, comme « il s’agit ». Le livre ou le film se met donc au locatif. Si tu veux le livre comme sujet, change de verbe : Кни́га розповіда́є про…"
+  },
+  {
+   "t": "frise",
+   "l": [
+    [
+     "où",
+     "У рома́ні",
+     "dans le roman"
+    ],
+    [
+     "il s’agit",
+     "**йде́ться про**",
+     "il s’agit de"
+    ],
+    [
+     "le sujet",
+     "вели́ку роди́ну.",
+     "une grande famille, accusatif"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Про що цей фільм?",
+     "De quoi parle ce film ?"
+    ],
+    [
+     "ді́я відбува́ється",
+     "l’action se passe"
+    ],
+    [
+     "головни́й геро́й",
+     "le héros, le personnage principal"
+    ],
+    [
+     "герої́ня",
+     "une héroïne"
+    ],
+    [
+     "а́втор",
+     "un auteur"
+    ],
+    [
+     "сюже́т",
+     "l’intrigue"
+    ],
+    [
+     "оповіда́ння",
+     "une nouvelle, un récit court"
+    ],
+    [
+     "режисе́р",
+     "un réalisateur"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Фільм йде́ться про дру́жбу est une faute : йде́ться refuse un sujet. Dis У фі́льмі йде́ться про дру́жбу, ou Фільм розповіда́є про дру́жбу."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Dans l’ordre : йде́ться про…, ді́я відбува́ється…, головни́й геро́й… Trois phrases, et ton résumé est lancé."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Про що кни́га, яку́ ти чита́єш?",
+     "De quoi parle le livre que tu lis ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "У ній іде́ться про хло́пчика й ли́са.",
+     "Il y est question d’un petit garçon et d’un renard."
+    ],
+    [
+     "Olena",
+     "f",
+     "А де відбува́ється ді́я?",
+     "Et où se passe l’action ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "На мале́нькій плане́ті.",
+     "Sur une petite planète."
+    ],
+    [
+     "Olena",
+     "f",
+     "Чека́й, це ж «Мале́нький принц»!",
+     "Attends, mais c’est « Le Petit Prince » !"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так. Украї́нською це зо́всім нови́й рома́н!",
+     "Oui. En ukrainien, c’est un roman tout neuf !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Про що цей фільм?",
+    "головни́й геро́й"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Dans ce film, il s’agit d’amitié. »",
+   "r": [
+    "У фі́льмі йде́ться про дру́жбу.",
+    "Фільм йде́ться про дру́жбу.",
+    "У фі́льмі йде́ться дру́жбою.",
+    "Фі́льмом йде́ться про дру́жбу."
+   ],
+   "e": "Йде́ться n’a pas de sujet : у фі́льмі."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : У ___ йде́ться про війну́. (кни́га)",
+   "rep": [
+    "книзі"
+   ],
+   "e": "Locatif : г devient з, кни́зі."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : У фі́льмі йде́ться про ___. (роди́на)",
+   "rep": [
+    "родину"
+   ],
+   "e": "Про + accusatif : роди́ну."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Ді́я відбува́ється у ___. (Ки́їв)",
+   "rep": [
+    "Києві"
+   ],
+   "e": "Locatif : Ки́єві."
+  },
+  {
+   "t": "saisie",
+   "q": "Au féminin : головни́й геро́й, ___ герої́ня",
+   "rep": [
+    "головна"
+   ],
+   "e": "L’adjectif s’accorde : головна́."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Ді́я відбува́ється у мале́нькому селі́.",
+   "r": [
+    "L’action se passe dans un petit village.",
+    "Le héros vit dans une grande ville.",
+    "Le film sort dans un village.",
+    "L’action se passe dans un petit café."
+   ],
+   "e": "Село́ : un village."
+  },
+  {
+   "t": "choix",
+   "q": "Quelle phrase est juste ?",
+   "r": [
+    "Рома́н розповіда́є про мо́ре.",
+    "Рома́н йде́ться про мо́ре.",
+    "У рома́ні розповіда́є мо́ре.",
+    "Рома́н розповіда́є мо́рем."
+   ],
+   "e": "Розповіда́ти accepte un sujet, et про."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « De quoi parle ce livre ? »",
+   "rep": [
+    "Про що ця книга"
+   ],
+   "e": "Про що : sans verbe."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "головни́й геро́й",
+   "rep": [
+    "головний герой"
+   ],
+   "fr": "le héros",
+   "e": "Le même mot que pour un héros de guerre."
+  },
+  {
+   "t": "saisie",
+   "q": "« L’auteur » : Я не зна́ю, хто ___ цьо́го ві́рша.",
+   "rep": [
+    "автор"
+   ],
+   "e": "А́втор + génitif."
+  },
+  {
+   "t": "choix",
+   "q": "« L’intrigue » d’un film :",
+   "r": [
+    "сюже́т",
+    "режисе́р",
+    "квито́к",
+    "екра́н"
+   ],
+   "e": "Сюже́т : ce qui se passe."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "герой",
+   "fr": "un héros",
+   "e": "Г est une petite vague, р descend, й porte une brève au-dessus."
+  }
+ ],
+ "date": "2026-11-11",
+ "version": 1
+}

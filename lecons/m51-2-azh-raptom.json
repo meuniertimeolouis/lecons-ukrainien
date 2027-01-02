@@ -1,0 +1,284 @@
+{
+ "id": "m51-2-azh-raptom",
+ "module": "51. Livres, films, médias",
+ "titre": "Аж ра́птом… : raconter l’intrigue",
+ "but": "Enchaîner les étapes d’une histoire, du début à la fin.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Une histoire tient en quatre temps. Chaque temps a son mot d’ouverture, et le récit reste au présent."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Le temps",
+    "Le mot",
+    "Un exemple"
+   ],
+   "l": [
+    [
+     "le début",
+     "споча́тку, на поча́тку",
+     "На поча́тку вона́ живе́ сама́."
+    ],
+    [
+     "le choc",
+     "одно́го ра́зу, аж ра́птом",
+     "Аж ра́птом зника́є її́ брат."
+    ],
+    [
+     "la suite",
+     "тоді́, по́тім, пі́сля цьо́го",
+     "Тоді́ вона́ ї́де до Оде́си."
+    ],
+    [
+     "la fin",
+     "наре́шті, наприкінці́",
+     "Наприкінці́ вона́ його́ знахо́дить."
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Le présent historique prend l’imperfectif, même pour un geste unique : зника́є, знахо́дить, зако́хується. Le perfectif, conjugué de la même façon, parlerait du futur."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "Він **зник**.",
+     "Він **зника́є**.",
+     "il disparaît"
+    ],
+    [
+     "Вона́ **знайшла́** листа́.",
+     "Вона́ **знахо́дить** листа́.",
+     "elle trouve une lettre"
+    ],
+    [
+     "Він **закоха́вся**.",
+     "Він **зако́хується**.",
+     "il tombe amoureux"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "аж ра́птом",
+     "quand soudain"
+    ],
+    [
+     "одно́го ра́зу",
+     "un jour"
+    ],
+    [
+     "наприкінці́",
+     "à la fin"
+    ],
+    [
+     "несподі́вано",
+     "de façon inattendue"
+    ],
+    [
+     "зника́ти, зни́кнути",
+     "disparaître"
+    ],
+    [
+     "зако́хуватися, закоха́тися",
+     "tomber amoureux (+ у et accusatif)"
+    ],
+    [
+     "виявля́ється, що",
+     "il se trouve que"
+    ],
+    [
+     "кіне́ць",
+     "la fin"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Він знайде́ листа́ ne raconte pas le film au présent : c’est un futur, « il trouvera ». Pour raconter, reste à l’imperfectif : Він знахо́дить листа́."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Quatre mots à poser : споча́тку, аж ра́птом, тоді́, наприкінці́. Remplis ensuite les blancs."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Розкажи́ про фільм, ті́льки без кінця́!",
+     "Raconte le film, mais sans la fin !"
+    ],
+    [
+     "Olena",
+     "f",
+     "Споча́тку вони́ не лю́блять одне́ о́дного.",
+     "Au début, ils ne s’aiment pas."
+    ],
+    [
+     "Luc",
+     "m",
+     "А по́тім зако́хуються?",
+     "Et après, ils tombent amoureux ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Ні. Аж ра́птом виявля́ється, що вони́ сусі́ди.",
+     "Non. Soudain, il se trouve qu’ils sont voisins."
+    ],
+    [
+     "Luc",
+     "m",
+     "І наприкінці́ вони́ ра́зом!",
+     "Et à la fin, ils sont ensemble !"
+    ],
+    [
+     "Olena",
+     "f",
+     "Я ж каза́ла: без кінця́!",
+     "Je t’avais pourtant dit : sans la fin !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "аж ра́птом",
+    "наприкінці́"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Soudain, le frère disparaît. »",
+   "r": [
+    "Аж ра́птом брат зника́є.",
+    "Аж ра́птом брат зни́кне.",
+    "Аж ра́птом бра́та зника́є.",
+    "Аж ра́птом брат зника́ти."
+   ],
+   "e": "Récit au présent : imperfectif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au présent : Вона́ ___ листа́. (знахо́дити)",
+   "rep": [
+    "знаходить"
+   ],
+   "e": "Знахо́дити : -ить."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au présent : Він ___ до Льво́ва. (ї́хати)",
+   "rep": [
+    "їде"
+   ],
+   "e": "Ї́хати : він ї́де."
+  },
+  {
+   "t": "saisie",
+   "q": "« À la fin » : ___ вони́ ра́зом.",
+   "rep": [
+    "Наприкінці",
+    "Нарешті",
+    "Зрештою"
+   ],
+   "e": "Наприкінці́ : vers la fin de l’histoire."
+  },
+  {
+   "t": "saisie",
+   "q": "« Un jour » en deux mots : ___ ___ він зника́є.",
+   "rep": [
+    "одного разу"
+   ],
+   "e": "Génitif : одно́го ра́зу."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Несподі́вано вона́ знахо́дить стари́й лист.",
+   "r": [
+    "Contre toute attente, elle trouve une vieille lettre.",
+    "Elle écrit enfin une longue lettre.",
+    "Soudain, elle perd une vieille lettre.",
+    "Elle attend une lettre depuis longtemps."
+   ],
+   "e": "Несподі́вано : sans qu’on s’y attende."
+  },
+  {
+   "t": "choix",
+   "q": "Він закоха́вся у Марі́ю. Au présent du récit :",
+   "r": [
+    "Він зако́хується у Марі́ю.",
+    "Він закоха́ється у Марі́ю.",
+    "Він зако́ханий Марі́єю.",
+    "Він коха́вся у Марі́ю."
+   ],
+   "e": "Imperfectif : зако́хуватися."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Il se trouve qu’ils sont voisins. »",
+   "rep": [
+    "Виявляється що вони сусіди"
+   ],
+   "e": "Виявля́ється, що : il se trouve que."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "одно́го ра́зу",
+   "rep": [
+    "одного разу"
+   ],
+   "fr": "un jour",
+   "e": "La formule des contes."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec Марі́я : Він зако́хується у ___.",
+   "rep": [
+    "Марію"
+   ],
+   "e": "У + accusatif."
+  },
+  {
+   "t": "choix",
+   "q": "Quel mot annonce le choc ?",
+   "r": [
+    "аж ра́птом",
+    "на поча́тку",
+    "тоді́",
+    "наприкінці́"
+   ],
+   "e": "Ра́птом : soudain."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "раптом",
+   "fr": "soudain",
+   "e": "Р descend, п a deux jambages, т en a trois, м commence par un crochet."
+  }
+ ],
+ "date": "2026-11-12",
+ "version": 1
+}

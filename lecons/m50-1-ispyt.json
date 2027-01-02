@@ -1,0 +1,293 @@
+{
+ "id": "m50-1-ispyt",
+ "module": "50. Études et travail",
+ "titre": "Склада́ти і́спит, скла́сти і́спит : parler de ses études",
+ "but": "Raconter ton année et tes examens sans confondre « passer » et « réussir ».",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Passer un examen et le réussir, c’est le même verbe à deux aspects. L’imperfectif dit que tu y vas, le perfectif que c’est réussi."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Tu dis",
+    "L’ukrainien",
+    "L’aspect"
+   ],
+   "l": [
+    [
+     "je passe un examen",
+     "Я склада́ю і́спит.",
+     "imperfectif"
+    ],
+    [
+     "j’ai réussi l’examen",
+     "Я скла**в** і́спит. Я скла́**ла** і́спит.",
+     "perfectif"
+    ],
+    [
+     "je n’ai pas réussi",
+     "Я не скла**в** і́спит.",
+     "perfectif nié"
+    ],
+    [
+     "je vais le repasser",
+     "Я бу́ду **пере**склада́ти і́спит.",
+     "пере- : à nouveau"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "L’année d’études se dit avec на et le locatif : на пе́ршому ку́рсі, на дру́гому, на тре́тьому. Le за́лік est une épreuve validée ou non ; l’і́спит reçoit une note."
+  },
+  {
+   "t": "decoupe",
+   "fr": "Je suis en troisième année à la faculté de droit.",
+   "l": [
+    [
+     "Я",
+     "je"
+    ],
+    [
+     "на тре́тьому ку́рсі",
+     "en troisième année, locatif"
+    ],
+    [
+     "юриди́чного",
+     "de droit, génitif"
+    ],
+    [
+     "факульте́ту.",
+     "de la faculté"
+    ]
+   ],
+   "son": "Я на тре́тьому ку́рсі юриди́чного факульте́ту."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "скла́сти і́спит",
+     "réussir un examen"
+    ],
+    [
+     "за́лік",
+     "une épreuve sans note, validée ou non"
+    ],
+    [
+     "курсова́ робо́та",
+     "un mémoire d’année"
+    ],
+    [
+     "дипло́м",
+     "un diplôme"
+    ],
+    [
+     "гурто́житок",
+     "une résidence universitaire"
+    ],
+    [
+     "стипе́ндія",
+     "une bourse"
+    ],
+    [
+     "се́сія",
+     "la session d’examens"
+    ],
+    [
+     "готува́тися до і́спиту",
+     "se préparer à un examen"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Я склав і́спит учо́ра veut dire que tu l’as réussi, pas seulement passé. Si tu attends la note, dis Я склада́в і́спит. Здава́ти і́спит s’entend partout, mais beaucoup de manuels y voient un calque du russe : garde склада́ти."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Examen sans résultat connu : склада́в. Examen dans la poche : склав."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Ну що, як і́спит?",
+     "Alors, cet examen ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Я його́ склада́в учо́ра.",
+     "Je l’ai passé hier."
+    ],
+    [
+     "Olena",
+     "f",
+     "Склада́в чи склав?",
+     "Passé ou réussi ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ще не зна́ю. Оці́нка бу́де в понеді́лок.",
+     "Je ne sais pas encore. La note arrive lundi."
+    ],
+    [
+     "Olena",
+     "f",
+     "А готува́вся до́бре?",
+     "Et tu t’étais bien préparé ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ду́же. Усю́ ніч вчив украї́нські дієслова́.",
+     "Très. J’ai révisé les verbes ukrainiens toute la nuit."
+    ],
+    [
+     "Olena",
+     "f",
+     "Але́ ж це був і́спит із пра́ва!",
+     "Mais c’était un examen de droit !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "скла́сти і́спит",
+    "на тре́тьому ку́рсі"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Tu as la note : c’est réussi. Tu dis (un homme)",
+   "r": [
+    "Я склав і́спит.",
+    "Я склада́в і́спит.",
+    "Я склада́ю і́спит.",
+    "Я бу́ду склада́ти і́спит."
+   ],
+   "e": "Perfectif : résultat atteint."
+  },
+  {
+   "t": "choix",
+   "q": "Оле́на склада́ла і́спит. Que sais-tu ?",
+   "r": [
+    "Elle l’a passé, sans dire le résultat.",
+    "Elle l’a réussi.",
+    "Elle l’a raté.",
+    "Elle va le passer."
+   ],
+   "e": "Imperfectif : pas de résultat annoncé."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au féminin : Вона́ ___ і́спит і ду́же ра́да. (скла́сти)",
+   "rep": [
+    "склала"
+   ],
+   "e": "Elle est contente : c’est réussi."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Я на ___ ку́рсі. (дру́гий)",
+   "rep": [
+    "другому"
+   ],
+   "e": "На + locatif : дру́гому."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Він готу́ється до ___. (і́спит)",
+   "rep": [
+    "іспиту"
+   ],
+   "e": "До + génitif : і́спиту."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Я не склав і́спит.",
+   "r": [
+    "Je n’ai pas réussi l’examen.",
+    "Je ne passe pas l’examen.",
+    "J’ai réussi l’examen.",
+    "Je n’ai pas peur de l’examen."
+   ],
+   "e": "Склав est perfectif : le résultat manque."
+  },
+  {
+   "t": "saisie",
+   "q": "« Repasser l’examen » : ___ і́спит (пере-, imperfectif)",
+   "rep": [
+    "перескладати"
+   ],
+   "e": "Пере- et склада́ти."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Je me prépare à l’examen depuis lundi. »",
+   "rep": [
+    "Я готуюся до іспиту з понеділка",
+    "Я з понеділка готуюся до іспиту",
+    "З понеділка я готуюся до іспиту"
+   ],
+   "e": "До + génitif, puis з + génitif."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Я живу́ в гурто́житку.",
+   "rep": [
+    "Я живу в гуртожитку"
+   ],
+   "fr": "j’habite en résidence universitaire",
+   "e": "Locatif en -у : гурто́житку."
+  },
+  {
+   "t": "choix",
+   "q": "Quelle épreuve n’a pas de note ?",
+   "r": [
+    "за́лік",
+    "і́спит",
+    "оці́нка",
+    "дипло́м"
+   ],
+   "e": "За́лік : validé ou non."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Вона́ отри́мує ___. (стипе́ндія)",
+   "rep": [
+    "стипендію"
+   ],
+   "e": "Accusatif : стипе́ндію."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "іспит",
+   "fr": "un examen",
+   "e": "С est un demi-cercle ouvert, п a deux jambages, т en a trois."
+  }
+ ],
+ "date": "2026-11-04",
+ "version": 1
+}

@@ -1,0 +1,277 @@
+{
+ "id": "m52-1-derzhava",
+ "module": "52. La société",
+ "titre": "Президе́нт, Ра́да, у́ряд : qui décide",
+ "but": "Nommer les institutions ukrainiennes et parler d’un vote.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Trois pouvoirs, trois familles de mots. Les noms d’institutions reviennent chaque jour dans les nouvelles."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Le pouvoir",
+    "Qui",
+    "Ce qu’il fait"
+   ],
+   "l": [
+    [
+     "законода́вча вла́да",
+     "Верхо́вна Ра́да, 450 депута́тів",
+     "ухва́лює зако́ни"
+    ],
+    [
+     "викона́вча вла́да",
+     "у́ряд, міні́стри",
+     "вико́нує зако́ни"
+    ],
+    [
+     "судова́ вла́да",
+     "суди́, су́дді",
+     "розгляда́є спра́ви"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "« Voter pour » : голосува́ти за + accusatif. « Élire quelqu’un président » : обра́ти + accusatif + instrumental, le même tour que вважа́ти його́ дру́гом."
+  },
+  {
+   "t": "frise",
+   "l": [
+    [
+     "qui élit",
+     "Громадя́ни",
+     "les citoyens"
+    ],
+    [
+     "élisent",
+     "**обира́ють** президе́нта",
+     "élisent le président, accusatif"
+    ],
+    [
+     "pour combien",
+     "**на** п’ять ро́ків.",
+     "pour cinq ans"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "держа́ва",
+     "un État"
+    ],
+    [
+     "вла́да",
+     "le pouvoir, les autorités"
+    ],
+    [
+     "у́ряд",
+     "le gouvernement"
+    ],
+    [
+     "Верхо́вна Ра́да",
+     "la Rada, le parlement ukrainien"
+    ],
+    [
+     "ви́бори",
+     "les élections"
+    ],
+    [
+     "голосува́ти за",
+     "voter pour (+ accusatif)"
+    ],
+    [
+     "ухвали́ти зако́н",
+     "adopter une loi"
+    ],
+    [
+     "громадя́нин, громадя́нка",
+     "un citoyen, une citoyenne"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Ви́бори n’a pas de singulier pour « une élection » : за́втра ви́бори. Et ви́бір, au singulier, est un choix. Пра́во, lui, a deux sens, « le droit » et « un droit », comme en français."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Dans un article, cherche qui agit : Ра́да ухвали́ла, у́ряд ви́рішив, суд ви́рішив. Le verbe s’accorde avec l’institution."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "А хто ухва́лює зако́ни в Украї́ні?",
+     "Et qui adopte les lois en Ukraine ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Верхо́вна Ра́да. Це наш парла́мент.",
+     "La Verkhovna Rada. C’est notre parlement."
+    ],
+    [
+     "Luc",
+     "m",
+     "Ра́да — це ж «пора́да»?",
+     "Rada, comme « conseil » ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Так, ті слова́ — ро́дичі.",
+     "Oui, ces mots sont parents."
+    ],
+    [
+     "Luc",
+     "m",
+     "А в нас удо́ма парла́мент — це ма́ма.",
+     "Chez nous, à la maison, le parlement, c’est maman."
+    ],
+    [
+     "Olena",
+     "f",
+     "У нас ма́ма — ще й суд!",
+     "Chez nous, maman est aussi le tribunal !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Верхо́вна Ра́да",
+    "голосува́ти за"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Qui adopte les lois en Ukraine ?",
+   "r": [
+    "Верхо́вна Ра́да",
+    "у́ряд",
+    "суд",
+    "мер"
+   ],
+   "e": "Le parlement : Верхо́вна Ра́да."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : голосува́ти ___ нови́й зако́н (pour)",
+   "rep": [
+    "за"
+   ],
+   "e": "За + accusatif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Ра́да ___ зако́н. (ухвали́ти, passé)",
+   "rep": [
+    "ухвалила"
+   ],
+   "e": "Ра́да est féminin."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : У́ряд ___ пробле́му. (ви́рішити, passé)",
+   "rep": [
+    "вирішив"
+   ],
+   "e": "У́ряд est masculin."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Громадя́ни обира́ють ___. (президе́нт)",
+   "rep": [
+    "президента"
+   ],
+   "e": "Accusatif animé : президе́нта."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "За́втра в мі́сті ви́бори.",
+   "r": [
+    "Demain, il y a des élections en ville.",
+    "Demain, il y a une fête en ville.",
+    "Demain, le maire quitte la ville.",
+    "Demain, je choisis une ville."
+   ],
+   "e": "Ви́бори : toujours au pluriel."
+  },
+  {
+   "t": "choix",
+   "q": "« Voter pour la paix »",
+   "r": [
+    "голосува́ти за мир",
+    "голосува́ти для ми́ру",
+    "голосува́ти ми́ром",
+    "голосува́ти про мир"
+   ],
+   "e": "За + accusatif."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Nous avons élu un nouveau maire. »",
+   "rep": [
+    "Ми обрали нового мера"
+   ],
+   "e": "Accusatif animé : ново́го ме́ра."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "держа́ва",
+   "rep": [
+    "держава"
+   ],
+   "fr": "un État",
+   "e": "Держа́вний : public, d’État."
+  },
+  {
+   "t": "saisie",
+   "q": "Au féminin : Він громадя́нин Украї́ни. Вона́ ___ Украї́ни.",
+   "rep": [
+    "громадянка"
+   ],
+   "e": "-анин devient -анка."
+  },
+  {
+   "t": "choix",
+   "q": "Ви́бір et ви́бори :",
+   "r": [
+    "un choix et des élections",
+    "une élection et des choix",
+    "deux formes du même sens",
+    "un maire et des maires"
+   ],
+   "e": "Le pluriel change de sens."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "держава",
+   "fr": "un État",
+   "e": "Д descend, р descend, ж se trace en deux courbes adossées à un trait central, в monte."
+  }
+ ],
+ "date": "2026-11-17",
+ "version": 1
+}

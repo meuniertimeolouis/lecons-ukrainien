@@ -1,0 +1,292 @@
+{
+ "id": "m49-3-idei-mistsia",
+ "module": "49. Deviner un mot nouveau",
+ "titre": "Ра́дість, коха́ння, пека́рня : idées et lieux",
+ "but": "Deviner une idée, une action ou un lieu.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "La fin du mot annonce la catégorie, et souvent le genre."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "La fin",
+    "Elle annonce",
+    "Exemples",
+    "Genre"
+   ],
+   "l": [
+    [
+     "-ість",
+     "une qualité",
+     "ра́д**ість**, шви́дк**ість**, мо́лод**ість**",
+     "féminin"
+    ],
+    [
+     "-ння, -ття",
+     "une action, un résultat",
+     "коха́**ння**, пита́**ння**, жит**тя́**",
+     "neutre"
+    ],
+    [
+     "-ство, -цтво",
+     "un état, un domaine",
+     "дити́н**ство**, мисте́**цтво**",
+     "neutre"
+    ],
+    [
+     "-рня, -льня",
+     "un lieu",
+     "пека́**рня**, книга́**рня**, спа́**льня**",
+     "féminin"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Beaucoup de mots en -ість viennent d’un adjectif et répondent aux mots français en -té : можли́вий, possible, можли́вість, possibilité."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "можли́в**ий**",
+     "можли́в**ість**",
+     "une possibilité"
+    ],
+    [
+     "незале́жн**ий**",
+     "незале́жн**ість**",
+     "l’indépendance"
+    ],
+    [
+     "навча́**ти**",
+     "навча́**ння**",
+     "les études"
+    ],
+    [
+     "коха́**ти**",
+     "коха́**ння**",
+     "l’amour"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "можли́вість",
+     "une possibilité, une occasion"
+    ],
+    [
+     "незале́жність",
+     "l’indépendance"
+    ],
+    [
+     "шви́дкість",
+     "la vitesse"
+    ],
+    [
+     "ра́дість",
+     "la joie"
+    ],
+    [
+     "дити́нство",
+     "l’enfance"
+    ],
+    [
+     "мисте́цтво",
+     "l’art"
+    ],
+    [
+     "спа́льня",
+     "une chambre à coucher"
+    ],
+    [
+     "пека́рня",
+     "une boulangerie"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Les mots en -ість sont féminins, même sans -а : вели́ка ра́дість, et non вели́кий ра́дість. Гість, l’invité, n’est pas un mot en -ість : il est masculin, до́брий гість."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "-ість : pense « -té », au féminin. -ння : pense « le fait de ». -рня, -льня : pense « l’endroit où »."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Сті́льки нови́х слів! Що таке́ «пра́льня»?",
+     "Tant de mots nouveaux ! C’est quoi, « пра́льня » ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Пра́ти — це ми́ти о́дяг. То що таке́ пра́льня?",
+     "Пра́ти, c’est laver les vêtements. Alors, qu’est-ce que пра́льня ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Мі́сце, де перу́ть о́дяг!",
+     "L’endroit où on lave les vêtements !"
+    ],
+    [
+     "Olena",
+     "f",
+     "Чудо́во. А «спа́льня»?",
+     "Parfait. Et « спа́льня » ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Мі́сце, де сплять. Для ме́не це бібліоте́ка.",
+     "L’endroit où on dort. Pour moi, c’est la bibliothèque."
+    ],
+    [
+     "Olena",
+     "f",
+     "Тепе́р я розумі́ю твої́ оці́нки.",
+     "Maintenant je comprends tes notes."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "вели́ка ра́дість",
+    "незале́жність Украї́ни"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Незале́жний : indépendant. Незале́жність :",
+   "r": [
+    "l’indépendance",
+    "un indépendant",
+    "indépendamment",
+    "un pays"
+   ],
+   "e": "-ість : la qualité."
+  },
+  {
+   "t": "saisie",
+   "q": "« La possibilité » : можли́вий donne ___",
+   "rep": [
+    "можливість"
+   ],
+   "e": "-ий devient -ість."
+  },
+  {
+   "t": "saisie",
+   "q": "« La vitesse » : швидки́й donne ___",
+   "rep": [
+    "швидкість"
+   ],
+   "e": "Шви́дкість, accent au début."
+  },
+  {
+   "t": "saisie",
+   "q": "« L’amour » : коха́ти donne ___",
+   "rep": [
+    "кохання"
+   ],
+   "e": "-ти devient -ння."
+  },
+  {
+   "t": "choix",
+   "q": "« Une grande joie »",
+   "r": [
+    "вели́ка ра́дість",
+    "вели́кий ра́дість",
+    "вели́ке ра́дість",
+    "вели́кі ра́дість"
+   ],
+   "e": "-ість : féminin."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Це нова́ пека́рня.",
+   "r": [
+    "C’est une nouvelle boulangerie.",
+    "C’est un nouveau boulanger.",
+    "C’est un nouveau pain.",
+    "C’est une nouvelle librairie."
+   ],
+   "e": "-рня : le lieu."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : ___ дити́нство (мій)",
+   "rep": [
+    "моє"
+   ],
+   "e": "-ство : neutre, моє́."
+  },
+  {
+   "t": "saisie",
+   "q": "« L’endroit où on dort », спа́ти : ___",
+   "rep": [
+    "спальня"
+   ],
+   "e": "-льня : le lieu."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « L’endroit où on lave les vêtements. »",
+   "rep": [
+    "Місце де перуть одяг"
+   ],
+   "e": "Перу́ть : « on lave », pluriel sans sujet."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "мисте́цтво",
+   "rep": [
+    "мистецтво"
+   ],
+   "fr": "l’art",
+   "e": "On entend ц : mot en -цтво."
+  },
+  {
+   "t": "choix",
+   "q": "Quel mot est neutre ?",
+   "r": [
+    "навча́ння",
+    "ра́дість",
+    "книга́рня",
+    "шви́дкість"
+   ],
+   "e": "-ння : neutre."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "незалежність",
+   "fr": "l’indépendance",
+   "e": "З a la forme d’un 3, ж se trace en deux courbes adossées à un trait central, ь finit en boucle au sol."
+  }
+ ],
+ "date": "2026-11-01",
+ "version": 1
+}

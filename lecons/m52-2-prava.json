@@ -1,0 +1,281 @@
+{
+ "id": "m52-2-prava",
+ "module": "52. La société",
+ "titre": "Ма́ти пра́во на… : droits et devoirs",
+ "but": "Dire ce que la loi permet, impose ou interdit.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "« Avoir le droit » se construit de deux façons : avec un nom, pour la chose, ou avec un verbe, pour l’action."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "La construction",
+    "Un exemple",
+    "En français"
+   ],
+   "l": [
+    [
+     "пра́во **на** + accusatif",
+     "Я ма́ю пра́во на відпочи́нок.",
+     "J’ai droit au repos."
+    ],
+    [
+     "пра́во + infinitif",
+     "Я ма́ю пра́во мовча́ти.",
+     "J’ai le droit de me taire."
+    ],
+    [
+     "**зобов’я́заний** + infinitif",
+     "Він зобов’я́заний відповісти́.",
+     "Il est obligé de répondre."
+    ],
+    [
+     "**за зако́ном**",
+     "За зако́ном це заборо́нено.",
+     "D’après la loi, c’est interdit."
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Зобов’я́заний s’accorde comme un adjectif : вона́ зобов’я́зана, вони́ зобов’я́зані. Dans la vie courante, пови́нен et му́сити suffisent ; зобов’я́заний sent le règlement."
+  },
+  {
+   "t": "decoupe",
+   "fr": "Tous les citoyens sont égaux devant la loi.",
+   "l": [
+    [
+     "Усі́ громадя́ни",
+     "tous les citoyens"
+    ],
+    [
+     "рі́вні",
+     "sont égaux"
+    ],
+    [
+     "пе́ред зако́ном.",
+     "devant la loi, instrumental"
+    ]
+   ],
+   "son": "Усі́ громадя́ни рі́вні пе́ред зако́ном."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "пра́во",
+     "un droit, le droit"
+    ],
+    [
+     "права́ люди́ни",
+     "les droits humains"
+    ],
+    [
+     "свобо́да сло́ва",
+     "la liberté d’expression"
+    ],
+    [
+     "рі́вність",
+     "l’égalité"
+    ],
+    [
+     "пору́шити зако́н",
+     "enfreindre la loi"
+    ],
+    [
+     "захища́ти",
+     "défendre, protéger"
+    ],
+    [
+     "зобов’я́заний",
+     "obligé, tenu de"
+    ],
+    [
+     "за зако́ном",
+     "d’après la loi"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "« J’ai le droit de » n’est pas Я ма́ю пра́во для. Devant un nom, на ; devant un verbe, rien. Et Ти пра́вий, entendu pour « tu as raison », vient du russe : dis Ти ма́єш ра́цію."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Un nom ? Пра́во на. Un verbe ? Пра́во, puis l’infinitif."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Я ма́ю пра́во зна́ти, що в цьо́му борщі́?",
+     "Ai-je le droit de savoir ce qu’il y a dans ce bortsch ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Ти ма́єш пра́во його́ ї́сти.",
+     "Tu as le droit de le manger."
+    ],
+    [
+     "Luc",
+     "m",
+     "А пра́во на доба́вку?",
+     "Et droit à du rab ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Ті́льки пі́сля дру́гої тарі́лки.",
+     "Seulement après la deuxième assiette."
+    ],
+    [
+     "Luc",
+     "m",
+     "Це поруша́є мої́ права́!",
+     "C’est une violation de mes droits !"
+    ],
+    [
+     "Olena",
+     "f",
+     "Зверта́йся до ма́ми. Вона́ — Верхо́вний Суд.",
+     "Adresse-toi à maman. Elle est la Cour suprême."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "права́ люди́ни",
+    "Я ма́ю пра́во зна́ти"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« J’ai le droit de me taire. »",
+   "r": [
+    "Я ма́ю пра́во мовча́ти.",
+    "Я ма́ю пра́во на мовча́ти.",
+    "Я ма́ю пра́во для мовча́ти.",
+    "Мені́ є пра́во мовча́ти."
+   ],
+   "e": "Devant un verbe : rien."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Ти ма́єш пра́во ___ відпочи́нок.",
+   "rep": [
+    "на"
+   ],
+   "e": "Devant un nom : на."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : ___ зако́ном, це мо́жна. (d’après)",
+   "rep": [
+    "За"
+   ],
+   "e": "За + instrumental."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au féminin : Вона́ ___ відповісти́. (зобов’я́заний)",
+   "rep": [
+    "зобов’язана"
+   ],
+   "e": "Accord : зобов’я́зана."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au pluriel : Усі́ ___ пе́ред зако́ном. (рі́вний)",
+   "rep": [
+    "рівні"
+   ],
+   "e": "Pluriel : рі́вні."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Він пору́шив зако́н.",
+   "r": [
+    "Il a enfreint la loi.",
+    "Il a adopté la loi.",
+    "Il a étudié la loi.",
+    "Il a défendu la loi."
+   ],
+   "e": "Пору́шити : enfreindre."
+  },
+  {
+   "t": "choix",
+   "q": "« La liberté d’expression »",
+   "r": [
+    "свобо́да сло́ва",
+    "свобо́да сло́во",
+    "сло́во свобо́ди",
+    "ві́льне сло́вом"
+   ],
+   "e": "Mot à mot : liberté du mot, génitif."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « L’avocat défend les droits des gens. »",
+   "rep": [
+    "Адвокат захищає права людей"
+   ],
+   "e": "Génitif pluriel : люде́й."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "права́ люди́ни",
+   "rep": [
+    "права людини"
+   ],
+   "fr": "les droits humains",
+   "e": "Au pluriel, l’accent passe à la fin : права́."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : усі́ рі́вні пе́ред ___ (зако́н)",
+   "rep": [
+    "законом"
+   ],
+   "e": "Пе́ред + instrumental."
+  },
+  {
+   "t": "choix",
+   "q": "« Tu as raison. »",
+   "r": [
+    "Ти ма́єш ра́цію.",
+    "Ти ма́єш пра́во.",
+    "Ти є пра́во.",
+    "У те́бе є пра́вда."
+   ],
+   "e": "Ра́ція : la raison. Пра́во : le droit."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "право",
+   "fr": "le droit",
+   "e": "П a deux jambages, р descend, в monte, о est un rond."
+  }
+ ],
+ "date": "2026-11-18",
+ "version": 1
+}

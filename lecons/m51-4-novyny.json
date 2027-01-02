@@ -1,0 +1,277 @@
+{
+ "id": "m51-4-novyny",
+ "module": "51. Livres, films, médias",
+ "titre": "За слова́ми журналі́ста : lire les nouvelles",
+ "but": "Comprendre qui parle dans un article et vérifier une information.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Un journaliste sérieux dit d’où vient l’information. Repère la formule, et tu sais quel crédit donner à la phrase."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "La source",
+    "La formule",
+    "Un exemple"
+   ],
+   "l": [
+    [
+     "quelqu’un l’a dit",
+     "**за слова́ми** + génitif",
+     "За слова́ми лі́каря, усе́ до́бре."
+    ],
+    [
+     "des chiffres",
+     "**за да́ними** + génitif",
+     "За да́ними газе́ти, ці́ни росту́ть."
+    ],
+    [
+     "sans nom",
+     "**повідомля́ють, що**",
+     "Повідомля́ють, що міст закри́то."
+    ],
+    [
+     "sans preuve",
+     "**ні́бито, на́чебто**",
+     "Він ні́бито пої́хав."
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Ні́бито et на́чебто glissent un doute dans la phrase, comme le conditionnel de presse en français : « il serait parti ». Ne traduis donc pas ce conditionnel par би."
+  },
+  {
+   "t": "frise",
+   "l": [
+    [
+     "la source",
+     "**За слова́ми** полі́ції,",
+     "selon la police"
+    ],
+    [
+     "le fait",
+     "ніхто́ не постражда́в.",
+     "personne n’a été blessé"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "новина́, нови́ни",
+     "une nouvelle, les nouvelles"
+    ],
+    [
+     "стаття́",
+     "un article"
+    ],
+    [
+     "заголо́вок",
+     "un titre de presse"
+    ],
+    [
+     "джерело́",
+     "une source"
+    ],
+    [
+     "переві́рити",
+     "vérifier"
+    ],
+    [
+     "наді́йне джерело́",
+     "une source fiable"
+    ],
+    [
+     "плі́тка",
+     "un ragot, une rumeur"
+    ],
+    [
+     "фейк",
+     "une fausse nouvelle"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "« Selon » n’est pas по слова́м. Dis за слова́ми, avec l’instrumental слова́ми et le génitif de la personne : за слова́ми президе́нта. Et « selon moi » se dit на мою́ ду́мку."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Avant de partager, trois questions : Хто це сказа́в? Де джерело́? Хто ще про це пи́ше?"
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Пи́шуть, що за́втра не бу́де інтерне́ту!",
+     "On lit partout que demain il n’y aura pas d’Internet !"
+    ],
+    [
+     "Olena",
+     "f",
+     "Хто пи́ше? Яке́ джерело́?",
+     "Qui écrit ça ? Quelle source ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Яки́йсь Андрі́й у коментаря́х.",
+     "Un certain Andriy, dans les commentaires."
+    ],
+    [
+     "Olena",
+     "f",
+     "Лю́ку, це не джерело́, це мій сусі́д.",
+     "Luc, ce n’est pas une source, c’est mon voisin."
+    ],
+    [
+     "Luc",
+     "m",
+     "То новина́ неправди́ва?",
+     "Alors la nouvelle est fausse ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Він про́сто забу́в заплати́ти за інтерне́т.",
+     "Il a juste oublié de payer Internet."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "за слова́ми лі́каря",
+    "Яке́ джерело́?"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Selon le médecin »",
+   "r": [
+    "за слова́ми лі́каря",
+    "по слова́м лі́каря",
+    "за слова́ лі́каря",
+    "за слова́ми лі́карем"
+   ],
+   "e": "За + instrumental, puis génitif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : за слова́ми ___ (президе́нт)",
+   "rep": [
+    "президента"
+   ],
+   "e": "Génitif : президе́нта."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : За ___ полі́ції, ніхто́ не постражда́в. (да́ні)",
+   "rep": [
+    "даними"
+   ],
+   "e": "Instrumental pluriel : да́ними."
+  },
+  {
+   "t": "choix",
+   "q": "« Il serait parti. » (on n’est pas sûr)",
+   "r": [
+    "Він ні́бито пої́хав.",
+    "Він пої́хав би.",
+    "Він бу́де пої́хав.",
+    "Він, зві́сно, пої́хав."
+   ],
+   "e": "Le doute : ні́бито, pas би."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Тре́ба ___ джерело́. (vérifier)",
+   "rep": [
+    "перевірити"
+   ],
+   "e": "Переві́рити, perfectif."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Повідомля́ють, що рейс скасо́вано.",
+   "r": [
+    "On annonce que le vol est annulé.",
+    "On demande si le vol est annulé.",
+    "On annonce que le vol est complet.",
+    "Le pilote a annulé son voyage."
+   ],
+   "e": "Повідомля́ють : pluriel sans sujet."
+  },
+  {
+   "t": "saisie",
+   "q": "« Une source » : Яке́ твоє́ ___?",
+   "rep": [
+    "джерело"
+   ],
+   "e": "Neutre : твоє́ джерело́."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « J’ai lu un article intéressant. » (un homme)",
+   "rep": [
+    "Я прочитав цікаву статтю"
+   ],
+   "e": "Accusatif : статтю́."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "стаття́",
+   "rep": [
+    "стаття"
+   ],
+   "fr": "un article",
+   "e": "Deux т : on les entend longs."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris au pluriel : новина́, ___",
+   "rep": [
+    "новини"
+   ],
+   "e": "Нови́ни : aussi le journal télévisé."
+  },
+  {
+   "t": "choix",
+   "q": "« Une source fiable »",
+   "r": [
+    "наді́йне джерело́",
+    "наді́йна джерело́",
+    "наді́йний джерело́",
+    "наді́я джерела́"
+   ],
+   "e": "Джерело́ est neutre : наді́йне."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "джерело",
+   "fr": "une source",
+   "e": "Д descend, ж se trace en deux courbes adossées à un trait central, р descend, л commence par un crochet."
+  }
+ ],
+ "date": "2026-11-14",
+ "version": 1
+}

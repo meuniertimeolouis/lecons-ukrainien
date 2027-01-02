@@ -1,0 +1,291 @@
+{
+ "id": "m52-4-viina-i-myr",
+ "module": "52. La société",
+ "titre": "Війна́ і мир : en parler avec tact",
+ "but": "Comprendre les mots de la guerre et trouver les mots justes.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Le 24 février 2022, la Russie a lancé une invasion à grande échelle de l’Ukraine. Les Ukrainiens comptent souvent le temps à partir de cette date, et beaucoup de phrases s’y réfèrent."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Quand",
+    "L’ukrainien",
+    "Le cas"
+   ],
+   "l": [
+    [
+     "avant la guerre",
+     "**до** війни́",
+     "génitif"
+    ],
+    [
+     "pendant la guerre",
+     "**під час** війни́",
+     "génitif"
+    ],
+    [
+     "depuis le début",
+     "**з поча́тку** вели́кої війни́",
+     "génitif"
+    ],
+    [
+     "après la victoire",
+     "**пі́сля** перемо́ги",
+     "génitif"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Mourir a deux verbes. Поме́рти, c’est mourir de maladie ou de vieillesse. Заги́нути, c’est mourir à la guerre ou dans un accident. Confondre les deux peut blesser."
+  },
+  {
+   "t": "decoupe",
+   "fr": "Il défendait sa ville et il est mort au front.",
+   "l": [
+    [
+     "Він захища́в",
+     "il défendait"
+    ],
+    [
+     "своє́ мі́сто",
+     "sa ville"
+    ],
+    [
+     "і заги́нув",
+     "et il est mort, de mort violente"
+    ],
+    [
+     "на фро́нті.",
+     "au front"
+    ]
+   ],
+   "son": "Він захища́в своє́ мі́сто і заги́нув на фро́нті."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "війна́",
+     "la guerre"
+    ],
+    [
+     "мир",
+     "la paix"
+    ],
+    [
+     "перемо́га",
+     "la victoire"
+    ],
+    [
+     "військо́вий",
+     "un militaire"
+    ],
+    [
+     "захисни́к, захисни́ця",
+     "un défenseur, une défenseuse"
+    ],
+    [
+     "переселе́нець",
+     "une personne déplacée"
+    ],
+    [
+     "волонте́р",
+     "un bénévole"
+    ],
+    [
+     "відбудо́ва",
+     "la reconstruction"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "N’appelle pas la guerre конфлі́кт ni ситуа́ція : pour un Ukrainien, c’est війна́. Et n’offre pas de solution ni de consolation rapide. Écouter et dire Мені́ ду́же шко́да suffit."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Trois phrases sûres : Мені́ ду́же шко́да. Я з тобо́ю. Чим я мо́жу допомогти́?"
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Oksana",
+     "f",
+     "До війни́ ми жили́ бі́ля мо́ря.",
+     "Avant la guerre, nous vivions près de la mer."
+    ],
+    [
+     "Luc",
+     "m",
+     "А тепе́р?",
+     "Et maintenant ?"
+    ],
+    [
+     "Oksana",
+     "f",
+     "Тепе́р ми переселе́нці. Живемо́ у ті́тки.",
+     "Maintenant, nous sommes des personnes déplacées. Nous vivons chez une tante."
+    ],
+    [
+     "Luc",
+     "m",
+     "Мені́ ду́же шко́да. Чим я мо́жу допомогти́?",
+     "Je suis vraiment désolé. Comment puis-je aider ?"
+    ],
+    [
+     "Oksana",
+     "f",
+     "Ти вже допомага́єш: ти вчиш на́шу мо́ву.",
+     "Tu aides déjà : tu apprends notre langue."
+    ],
+    [
+     "Luc",
+     "m",
+     "Пі́сля війни́ пока́жеш мені́ мо́ре?",
+     "Après la guerre, tu me montreras la mer ?"
+    ],
+    [
+     "Oksana",
+     "f",
+     "Обов’язко́во.",
+     "Sans faute."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Мені́ ду́же шко́да",
+    "Чим я мо́жу допомогти́?"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Complète : До ___ вони́ жили́ в Харко́ві. (війна́)",
+   "rep": [
+    "війни"
+   ],
+   "e": "До + génitif : війни́."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Пі́сля ___ ми пої́демо до мо́ря. (перемо́га)",
+   "rep": [
+    "перемоги"
+   ],
+   "e": "Пі́сля + génitif."
+  },
+  {
+   "t": "choix",
+   "q": "Un soldat tué au front :",
+   "r": [
+    "Він заги́нув.",
+    "Він поме́р.",
+    "Він зник.",
+    "Він пішо́в."
+   ],
+   "e": "Заги́нути : mort violente."
+  },
+  {
+   "t": "choix",
+   "q": "Sa grand-mère, à 95 ans, de vieillesse :",
+   "r": [
+    "Вона́ поме́рла.",
+    "Вона́ заги́нула.",
+    "Вона́ поми́лася.",
+    "Вона́ зни́кла."
+   ],
+   "e": "Поме́рти : mort naturelle."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Чим я мо́жу допомогти́?",
+   "r": [
+    "Comment puis-je aider ?",
+    "Qui peut m’aider ?",
+    "Quand puis-je venir ?",
+    "Pourquoi faut-il aider ?"
+   ],
+   "e": "Чим : « avec quoi », instrumental."
+  },
+  {
+   "t": "saisie",
+   "q": "« Je suis vraiment désolé. » Complète : Мені́ ду́же ___.",
+   "rep": [
+    "шкода"
+   ],
+   "e": "Мені́ шко́да : datif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : під час ___ (війна́)",
+   "rep": [
+    "війни"
+   ],
+   "e": "Під час + génitif."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Nous vivons chez une tante. »",
+   "rep": [
+    "Ми живемо у тітки"
+   ],
+   "e": "У + génitif : ті́тки."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Я з тобо́ю.",
+   "rep": [
+    "Я з тобою"
+   ],
+   "fr": "je suis avec toi",
+   "e": "З + instrumental."
+  },
+  {
+   "t": "saisie",
+   "q": "« La reconstruction » : відбудува́ти donne ___",
+   "rep": [
+    "відбудова"
+   ],
+   "e": "Відбудо́ва, féminin."
+  },
+  {
+   "t": "choix",
+   "q": "Переселе́нець :",
+   "r": [
+    "une personne qui a dû quitter sa région",
+    "un soldat",
+    "un touriste",
+    "un bénévole"
+   ],
+   "e": "Пере- : d’un lieu à un autre."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "перемога",
+   "fr": "la victoire",
+   "e": "П a deux jambages, р descend, м commence par un crochet, г est une petite vague."
+  }
+ ],
+ "date": "2026-11-20",
+ "version": 1
+}

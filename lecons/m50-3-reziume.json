@@ -1,0 +1,286 @@
+{
+ "id": "m50-3-reziume",
+ "module": "50. Études et travail",
+ "titre": "Моє́ резюме́ : écrire un CV",
+ "but": "Rédiger un CV court en ukrainien.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Un CV tient sur une page et suit un ordre simple. Pas de phrases : des noms et des dates."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "La rubrique",
+    "Ce que tu écris"
+   ],
+   "l": [
+    [
+     "Конта́кти",
+     "телефо́н, електро́нна по́шта"
+    ],
+    [
+     "Мета́",
+     "отри́мати поса́ду продавця́"
+    ],
+    [
+     "Осві́та",
+     "2024 — дотепе́р: університе́т, пра́во"
+    ],
+    [
+     "До́свід робо́ти",
+     "лі́то 2025: офіціа́нт у кафе́"
+    ],
+    [
+     "Мо́ви",
+     "францу́зька — рі́дна, украї́нська — B1"
+    ],
+    [
+     "На́вички",
+     "робо́та з людьми́, комп’ю́тер"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Pour dire que tu parles une langue, le verbe du CV est володі́ти, « maîtriser », suivi de l’instrumental."
+  },
+  {
+   "t": "frise",
+   "l": [
+    [
+     "la personne",
+     "Я ві́льно",
+     "couramment"
+    ],
+    [
+     "le verbe",
+     "володі́ю",
+     "je maîtrise"
+    ],
+    [
+     "la langue",
+     "францу́зьк**ою**.",
+     "le français, instrumental"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "резюме́",
+     "un CV"
+    ],
+    [
+     "осві́та",
+     "la formation, les études"
+    ],
+    [
+     "на́вички",
+     "les compétences"
+    ],
+    [
+     "рі́дна мо́ва",
+     "la langue maternelle"
+    ],
+    [
+     "ві́льно володі́ти",
+     "parler couramment (+ instrumental)"
+    ],
+    [
+     "відповіда́льний",
+     "responsable, sérieux"
+    ],
+    [
+     "дотепе́р",
+     "jusqu’à maintenant"
+    ],
+    [
+     "електро́нна по́шта",
+     "l’e-mail"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Резюме́ ne se décline jamais : у моє́му резюме́, без резюме́. Il est neutre : моє́ резюме́. Et le mot français « résumé » se dit коро́ткий зміст, pas резюме́."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Une ligne = une date, un lieu, une fonction. Si tu écris un verbe, demande-toi s’il sert."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Покажи́ своє́ резюме́.",
+     "Montre ton CV."
+    ],
+    [
+     "Luc",
+     "m",
+     "Ось. Я написа́в, що володі́ю украї́нською.",
+     "Voilà. J’ai écrit que je maîtrise l’ukrainien."
+    ],
+    [
+     "Olena",
+     "f",
+     "«Ві́льно»? Ти впе́внений?",
+     "« Couramment » ? Tu es sûr ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ну, я ві́льно замовля́ю борщ.",
+     "Eh bien, je commande du bortsch couramment."
+    ],
+    [
+     "Olena",
+     "f",
+     "Напиши́ «рі́вень B1». І прибери́ фо́то з кото́м.",
+     "Écris « niveau B1 ». Et enlève la photo avec le chat."
+    ],
+    [
+     "Luc",
+     "m",
+     "Але́ кіт — це мої́ рекоменда́ції!",
+     "Mais le chat, ce sont mes références !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "моє́ резюме́",
+    "рі́дна мо́ва"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Complète : ___ резюме́ гото́ве. (мій)",
+   "rep": [
+    "Моє"
+   ],
+   "e": "Резюме́ est neutre."
+  },
+  {
+   "t": "choix",
+   "q": "« dans mon CV »",
+   "r": [
+    "у моє́му резюме́",
+    "у моє́му резюме́і",
+    "у мої́й резюме́",
+    "у моє́ резюме́ю"
+   ],
+   "e": "Резюме́ ne se décline pas."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Я володі́ю ___. (англі́йська)",
+   "rep": [
+    "англійською"
+   ],
+   "e": "Володі́ти + instrumental."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Моя́ ___ мо́ва — францу́зька. (maternelle)",
+   "rep": [
+    "рідна"
+   ],
+   "e": "Рі́дний : natal, maternel."
+  },
+  {
+   "t": "choix",
+   "q": "Sous quel titre écris-tu tes diplômes ?",
+   "r": [
+    "Осві́та",
+    "Мета́",
+    "На́вички",
+    "Конта́кти"
+   ],
+   "e": "Осві́та : la formation."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Він ві́льно володі́є украї́нською.",
+   "r": [
+    "Il parle couramment l’ukrainien.",
+    "Il apprend l’ukrainien.",
+    "Il est libre en Ukraine.",
+    "Il parle un peu l’ukrainien."
+   ],
+   "e": "Ві́льно : librement, couramment."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris le titre de la rubrique « expérience professionnelle ».",
+   "rep": [
+    "Досвід роботи"
+   ],
+   "e": "До́свід + génitif."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « J’ai travaillé comme serveur dans un café. »",
+   "rep": [
+    "Я працював офіціантом у кафе",
+    "Я працював у кафе офіціантом"
+   ],
+   "e": "Працюва́ти + instrumental ; кафе́ ne se décline pas."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "осві́та",
+   "rep": [
+    "освіта"
+   ],
+   "fr": "la formation, les études",
+   "e": "Сві́тло, la lumière, est de la même famille."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au féminin : Вона́ ду́же ___. (відповіда́льний)",
+   "rep": [
+    "відповідальна"
+   ],
+   "e": "Féminin : -а."
+  },
+  {
+   "t": "choix",
+   "q": "« 2024 — дотепе́р » veut dire",
+   "r": [
+    "depuis 2024, et ça continue",
+    "jusqu’en 2024",
+    "seulement en 2024",
+    "après 2024"
+   ],
+   "e": "Дотепе́р : jusqu’à maintenant."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "резюме",
+   "fr": "un CV",
+   "e": "Р descend, з a la forme d’un 3, ю relie un trait et un rond, м commence par un crochet."
+  }
+ ],
+ "date": "2026-11-06",
+ "version": 1
+}

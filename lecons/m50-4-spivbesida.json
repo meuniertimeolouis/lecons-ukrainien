@@ -1,0 +1,288 @@
+{
+ "id": "m50-4-spivbesida",
+ "module": "50. Études et travail",
+ "titre": "Розкажі́ть про се́бе : l’entretien",
+ "but": "Répondre aux questions classiques d’un entretien d’embauche.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Quatre questions reviennent toujours. Prépare une réponse de deux phrases pour chacune : un fait, puis ce qu’il apporte."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "La question",
+    "Le début de ta réponse"
+   ],
+   "l": [
+    [
+     "Розкажі́ть про се́бе.",
+     "Я навча́юся… Я працюва́в…"
+    ],
+    [
+     "Чому́ вас ціка́вить ця поса́да?",
+     "Мене́ ціка́вить…, тому́ що…"
+    ],
+    [
+     "Які́ ва́ші си́льні сто́рони?",
+     "Я відповіда́льний і шви́дко вчу́ся."
+    ],
+    [
+     "Коли́ ви мо́жете поча́ти?",
+     "Я мо́жу поча́ти з понеді́лка."
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Une faiblesse se dit avec ще : Я ще пога́но зна́ю…, але́ я вчу́ся. Le mot ще, « encore », annonce que ça va changer."
+  },
+  {
+   "t": "decoupe",
+   "fr": "Ce poste m’intéresse parce que j’aime travailler avec les gens.",
+   "l": [
+    [
+     "Мене́ ціка́вить ця поса́да,",
+     "ce poste m’intéresse"
+    ],
+    [
+     "тому́ що",
+     "parce que"
+    ],
+    [
+     "я люблю́ працюва́ти",
+     "j’aime travailler"
+    ],
+    [
+     "з людьми́.",
+     "avec les gens, instrumental"
+    ]
+   ],
+   "son": "Мене́ ціка́вить ця поса́да, тому́ що я люблю́ працюва́ти з людьми́."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "співбе́сіда",
+     "un entretien d’embauche"
+    ],
+    [
+     "Розкажі́ть про се́бе.",
+     "Parlez-moi de vous."
+    ],
+    [
+     "си́льні сто́рони",
+     "les points forts"
+    ],
+    [
+     "слабкі́ сто́рони",
+     "les points faibles"
+    ],
+    [
+     "Я шви́дко вчу́ся.",
+     "J’apprends vite."
+    ],
+    [
+     "працюва́ти в кома́нді",
+     "travailler en équipe"
+    ],
+    [
+     "Ми вам зателефону́ємо.",
+     "Nous vous appellerons."
+    ],
+    [
+     "хвилюва́тися",
+     "s’inquiéter, être stressé"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Я ціка́вий pour « je suis intéressé » est faux : ціка́вий veut dire « intéressant ». Dis Мене́ ціка́вить ця поса́да. Et un entretien d’embauche est une співбе́сіда ; une розмо́ва est une simple conversation."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Chaque réponse : un fait, puis « тому́ що » ou « тому́ ». Et toujours ви."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "La directrice",
+     "f",
+     "Сіда́йте. Розкажі́ть про се́бе.",
+     "Asseyez-vous. Parlez-moi de vous."
+    ],
+    [
+     "Luc",
+     "m",
+     "Я навча́юся на юриди́чному факульте́ті. Улі́тку працюва́в у кафе́.",
+     "J’étudie à la faculté de droit. L’été, j’ai travaillé dans un café."
+    ],
+    [
+     "La directrice",
+     "f",
+     "Які́ ва́ші си́льні сто́рони?",
+     "Quels sont vos points forts ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Я шви́дко вчу́ся й люблю́ працюва́ти в кома́нді.",
+     "J’apprends vite et j’aime travailler en équipe."
+    ],
+    [
+     "La directrice",
+     "f",
+     "А слабкі́?",
+     "Et les points faibles ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Я хвилю́юся на співбе́сідах.",
+     "Je stresse en entretien."
+    ],
+    [
+     "La directrice",
+     "f",
+     "Не помі́тила! Коли́ ви мо́жете поча́ти?",
+     "Je n’avais pas remarqué ! Quand pouvez-vous commencer ?"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Розкажі́ть про се́бе",
+    "Я шви́дко вчу́ся"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Ce poste m’intéresse. »",
+   "r": [
+    "Мене́ ціка́вить ця поса́да.",
+    "Я ціка́вий ця поса́да.",
+    "Мені́ ціка́вить ця поса́да.",
+    "Я ціка́влю цю поса́ду."
+   ],
+   "e": "Мене́, accusatif ; le poste est sujet."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Розкажі́ть про ___. (vous-même)",
+   "rep": [
+    "себе"
+   ],
+   "e": "Про + accusatif : се́бе."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Я люблю́ працюва́ти в ___. (кома́нда)",
+   "rep": [
+    "команді"
+   ],
+   "e": "В + locatif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Я мо́жу поча́ти з ___. (понеді́лок)",
+   "rep": [
+    "понеділка"
+   ],
+   "e": "З + génitif : à partir de."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Які́ ва́ші си́льні сто́рони?",
+   "r": [
+    "Quels sont vos points forts ?",
+    "Quels sont vos horaires ?",
+    "Quels pays connaissez-vous ?",
+    "Quel est votre salaire ?"
+   ],
+   "e": "Сторона́ : un côté."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris en ukrainien : « J’apprends vite. »",
+   "rep": [
+    "Я швидко вчуся",
+    "Я вчуся швидко",
+    "Швидко вчуся"
+   ],
+   "e": "Вчи́тися : apprendre, étudier."
+  },
+  {
+   "t": "choix",
+   "q": "« Мене́ ціка́вить » est suivi",
+   "r": [
+    "de la chose au nominatif",
+    "de la chose à l’accusatif",
+    "de la chose au datif",
+    "d’un infinitif seul"
+   ],
+   "e": "La chose est le sujet."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Quand pouvez-vous commencer ? »",
+   "rep": [
+    "Коли ви можете почати"
+   ],
+   "e": "Мо́жете + infinitif."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Ми вам зателефону́ємо.",
+   "rep": [
+    "Ми вам зателефонуємо"
+   ],
+   "fr": "nous vous appellerons",
+   "e": "Зателефонува́ти + datif : вам."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Я люблю́ працюва́ти з ___. (лю́ди)",
+   "rep": [
+    "людьми"
+   ],
+   "e": "Instrumental irrégulier : людьми́."
+  },
+  {
+   "t": "choix",
+   "q": "Tu passes un entretien d’embauche. En ukrainien :",
+   "r": [
+    "співбе́сіда",
+    "розмо́ва",
+    "за́лік",
+    "вака́нсія"
+   ],
+   "e": "Розмо́ва : une conversation."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "співбесіда",
+   "fr": "un entretien d’embauche",
+   "e": "П a deux jambages, в et б montent, д descend."
+  }
+ ],
+ "date": "2026-11-07",
+ "version": 1
+}

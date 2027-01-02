@@ -1,0 +1,285 @@
+{
+ "id": "m50-5-dohovir",
+ "module": "50. Études et travail",
+ "titre": "До́говір і зарпла́та : contrat et salaire",
+ "but": "Comprendre un contrat de travail et parler d’argent.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Avant de signer, vérifie quatre lignes du contrat. Elles portent toujours les mêmes mots."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "La ligne",
+    "La question à poser"
+   ],
+   "l": [
+    [
+     "зарпла́та",
+     "Яка́ зарпла́та «на ру́ки»?"
+    ],
+    [
+     "робо́чий час",
+     "Скі́льки годи́н на ти́ждень?"
+    ],
+    [
+     "випро́бувальний те́рмін",
+     "Скі́льки трива́є випро́бувальний те́рмін?"
+    ],
+    [
+     "відпу́стка",
+     "Скі́льки днів відпу́стки?"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "На ру́ки, mot à mot « dans les mains », désigne le salaire net, celui que tu reçois. Pour dire « par », emploie на + accusatif : на годи́ну, на ти́ждень, на мі́сяць."
+  },
+  {
+   "t": "decoupe",
+   "fr": "Il gagne vingt mille hryvnias par mois.",
+   "l": [
+    [
+     "Він",
+     "il"
+    ],
+    [
+     "заробля́є",
+     "gagne"
+    ],
+    [
+     "два́дцять ти́сяч",
+     "vingt mille"
+    ],
+    [
+     "гри́вень",
+     "hryvnias, génitif pluriel"
+    ],
+    [
+     "на мі́сяць.",
+     "par mois"
+    ]
+   ],
+   "son": "Він заробля́є два́дцять ти́сяч гри́вень на мі́сяць."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "трудови́й до́говір",
+     "un contrat de travail"
+    ],
+    [
+     "підписа́ти до́говір",
+     "signer un contrat"
+    ],
+    [
+     "заробля́ти",
+     "gagner (de l’argent)"
+    ],
+    [
+     "отри́мувати зарпла́ту",
+     "toucher un salaire"
+    ],
+    [
+     "на ру́ки",
+     "net (après impôts)"
+    ],
+    [
+     "пода́ток",
+     "un impôt"
+    ],
+    [
+     "випро́бувальний те́рмін",
+     "une période d’essai"
+    ],
+    [
+     "підви́щення",
+     "une augmentation, une promotion"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Gagner a trois verbes. Заробля́ти : de l’argent par le travail. Виграва́ти : un match, au loto. Перемага́ти : vaincre. Я ви́грав зарпла́ту ferait rire ton employeur."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Un chiffre de salaire ? Demande aussitôt : На ру́ки? На мі́сяць чи на годи́ну?"
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "La directrice",
+     "f",
+     "Ось ваш до́говір. Прочита́йте, будь ла́ска.",
+     "Voici votre contrat. Lisez-le, s’il vous plaît."
+    ],
+    [
+     "Luc",
+     "m",
+     "Це зарпла́та на ру́ки?",
+     "C’est le salaire net ?"
+    ],
+    [
+     "La directrice",
+     "f",
+     "Ні, до спла́ти пода́тків.",
+     "Non, avant impôts."
+    ],
+    [
+     "Luc",
+     "m",
+     "А скі́льки трива́є випро́бувальний те́рмін?",
+     "Et combien de temps dure la période d’essai ?"
+    ],
+    [
+     "La directrice",
+     "f",
+     "Оди́н мі́сяць. Ви все так ува́жно чита́єте?",
+     "Un mois. Vous lisez toujours tout aussi attentivement ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Я вивча́ю пра́во. Я чита́ю на́віть дрібни́й шрифт.",
+     "J’étudie le droit. Je lis même les petits caractères."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "трудови́й до́говір",
+    "Це зарпла́та на ру́ки?"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Elle gagne bien sa vie. »",
+   "r": [
+    "Вона́ до́бре заробля́є.",
+    "Вона́ до́бре виграє́.",
+    "Вона́ до́бре перемага́є.",
+    "Вона́ до́бре купу́є."
+   ],
+   "e": "Заробля́ти : par le travail."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Він ___ сто гри́вень на годи́ну. (заробля́ти)",
+   "rep": [
+    "заробляє"
+   ],
+   "e": "Він : -є."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : со́рок годи́н на ___ (semaine)",
+   "rep": [
+    "тиждень"
+   ],
+   "e": "На + accusatif : ти́ждень."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Вона́ підписа́ла ___. (un contrat)",
+   "rep": [
+    "договір"
+   ],
+   "e": "Accusatif inanimé : до́говір."
+  },
+  {
+   "t": "choix",
+   "q": "Зарпла́та «на ру́ки» est",
+   "r": [
+    "le salaire net",
+    "le salaire brut",
+    "le salaire en retard",
+    "le salaire horaire"
+   ],
+   "e": "Ce que tu reçois vraiment."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Скі́льки трива́є випро́бувальний те́рмін?",
+   "r": [
+    "Combien de temps dure la période d’essai ?",
+    "Combien coûte l’essai ?",
+    "Quand commence le contrat ?",
+    "Combien de jours de congé y a-t-il ?"
+   ],
+   "e": "Трива́ти : durer."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Тре́ба плати́ти ___. (пода́ток, pluriel)",
+   "rep": [
+    "податки"
+   ],
+   "e": "Пода́ток, пода́тки : о tombe."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « J’ai signé le contrat hier. » (un homme)",
+   "rep": [
+    "Я підписав договір учора",
+    "Учора я підписав договір"
+   ],
+   "e": "Підписа́ти, perfectif : c’est signé."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "зарпла́та",
+   "rep": [
+    "зарплата"
+   ],
+   "fr": "le salaire",
+   "e": "Abrégé de заробі́тна пла́та."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : п’ять ти́сяч ___ (гри́вня)",
+   "rep": [
+    "гривень"
+   ],
+   "e": "Génitif pluriel : гри́вень."
+  },
+  {
+   "t": "choix",
+   "q": "« par heure »",
+   "r": [
+    "на годи́ну",
+    "в годи́ні",
+    "по годи́ну",
+    "з годи́ни"
+   ],
+   "e": "На + accusatif."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "договір",
+   "fr": "un contrat",
+   "e": "Д descend, г est une petite vague, в monte, р descend."
+  }
+ ],
+ "date": "2026-11-08",
+ "version": 1
+}

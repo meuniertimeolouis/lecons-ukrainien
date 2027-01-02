@@ -1,0 +1,289 @@
+{
+ "id": "m50-2-vakansiia",
+ "module": "50. Études et travail",
+ "titre": "Потрі́бен продаве́ць : lire une offre d’emploi",
+ "but": "Comprendre une annonce et demander les conditions.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Une offre tient en quatre points : le poste, les tâches, les exigences, les conditions. Apprends les titres, tu trouves l’information en quelques secondes."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Le titre",
+    "Ce que tu y trouves",
+    "Un exemple"
+   ],
+   "l": [
+    [
+     "вака́нсія, поса́да",
+     "le poste",
+     "продаве́ць у книга́рню"
+    ],
+    [
+     "обо́в’язки",
+     "les tâches",
+     "допомага́ти покупця́м"
+    ],
+    [
+     "вимо́ги",
+     "les exigences",
+     "до́свід робо́ти — оди́н рік"
+    ],
+    [
+     "умо́ви",
+     "les conditions",
+     "непо́вний робо́чий день"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "« On recherche » se dit avec потрі́бен, qui s’accorde avec la personne recherchée."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "потрі́б**ен**",
+     "продаве́ць",
+     "on recherche un vendeur"
+    ],
+    [
+     "потрі́бн**а**",
+     "переклада́чка",
+     "on recherche une traductrice"
+    ],
+    [
+     "потрі́бн**і**",
+     "офіціа́нти",
+     "on recherche des serveurs"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "вака́нсія",
+     "un poste à pourvoir"
+    ],
+    [
+     "поса́да",
+     "un poste, une fonction"
+    ],
+    [
+     "до́свід робо́ти",
+     "l’expérience professionnelle"
+    ],
+    [
+     "обо́в’язки",
+     "les tâches, les devoirs"
+    ],
+    [
+     "вимо́ги",
+     "les exigences"
+    ],
+    [
+     "умо́ви",
+     "les conditions"
+    ],
+    [
+     "непо́вний робо́чий день",
+     "un temps partiel"
+    ],
+    [
+     "підробі́ток",
+     "un petit boulot"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "До́свід ne veut pas dire « expérience de laboratoire » : celle-là est до́слід. Les deux mots se ressemblent à l’oreille. Un employeur te demande до́свід."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Devant une annonce, cherche d’abord умо́ви : horaires et salaire. Le reste ensuite."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "До́брий день! Я телефону́ю щодо вака́нсії.",
+     "Bonjour ! J’appelle au sujet de l’offre d’emploi."
+    ],
+    [
+     "La libraire",
+     "f",
+     "До́брий день. У вас є до́свід робо́ти?",
+     "Bonjour. Vous avez de l’expérience ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Невели́кий. А яки́й гра́фік?",
+     "Un peu. Et quels sont les horaires ?"
+    ],
+    [
+     "La libraire",
+     "f",
+     "Вечора́ми й у субо́ту. Це непо́вний день.",
+     "Le soir et le samedi. C’est un temps partiel."
+    ],
+    [
+     "Luc",
+     "m",
+     "Чудо́во! А які́ обо́в’язки?",
+     "Parfait ! Et quelles sont les tâches ?"
+    ],
+    [
+     "La libraire",
+     "f",
+     "Продава́ти книжки́, а не чита́ти їх.",
+     "Vendre des livres, pas les lire."
+    ],
+    [
+     "Luc",
+     "m",
+     "Це найва́жча умо́ва!",
+     "C’est la condition la plus dure !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Потрі́бен продаве́ць",
+    "до́свід робо́ти"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« On recherche une traductrice. »",
+   "r": [
+    "Потрі́бна переклада́чка.",
+    "Потрі́бен переклада́чка.",
+    "Потрі́бно переклада́чку.",
+    "Потрі́бні переклада́чка."
+   ],
+   "e": "Féminin : потрі́бна."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : ___ офіціа́нти. (on recherche)",
+   "rep": [
+    "Потрібні"
+   ],
+   "e": "Pluriel : потрі́бні."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : ___ пе́кар. (on recherche, un homme)",
+   "rep": [
+    "Потрібен"
+   ],
+   "e": "Masculin : потрі́бен."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : У ме́не є ___ робо́ти. (expérience)",
+   "rep": [
+    "досвід"
+   ],
+   "e": "До́свід робо́ти."
+  },
+  {
+   "t": "choix",
+   "q": "Dans une annonce, « вимо́ги » annonce",
+   "r": [
+    "ce que l’employeur exige",
+    "le salaire",
+    "les horaires",
+    "l’adresse"
+   ],
+   "e": "Вимага́ти : exiger."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Яки́й у вас гра́фік робо́ти?",
+   "r": [
+    "Quels sont vos horaires de travail ?",
+    "Quel est votre salaire ?",
+    "Quel est votre métier ?",
+    "Où travaillez-vous ?"
+   ],
+   "e": "Гра́фік : l’emploi du temps."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris en ukrainien : « un temps partiel ».",
+   "rep": [
+    "неповний робочий день",
+    "неповний день"
+   ],
+   "e": "Непо́вний : incomplet."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « J’appelle au sujet de l’offre. »",
+   "rep": [
+    "Я телефоную щодо вакансії"
+   ],
+   "e": "Щодо + génitif."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "підробі́ток",
+   "rep": [
+    "підробіток"
+   ],
+   "fr": "un petit boulot",
+   "e": "Un travail à côté des études."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Я шука́ю ___. (робо́та)",
+   "rep": [
+    "роботу"
+   ],
+   "e": "Accusatif : робо́ту."
+  },
+  {
+   "t": "choix",
+   "q": "Непо́вний робо́чий день :",
+   "r": [
+    "un temps partiel",
+    "un jour férié",
+    "un plein temps",
+    "une journée gratuite"
+   ],
+   "e": "По́вний : complet."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "вакансія",
+   "fr": "un poste à pourvoir",
+   "e": "В monte, к et н ont un trait droit, я finit par une boucle."
+  }
+ ],
+ "date": "2026-11-05",
+ "version": 1
+}

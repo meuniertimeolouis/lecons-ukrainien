@@ -1,0 +1,286 @@
+{
+ "id": "m49-1-korin",
+ "module": "49. Deviner un mot nouveau",
+ "titre": "Лі́кар, ліка́рня, лі́ки : la racine",
+ "but": "Reconnaître une famille de mots grâce à sa racine.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Un mot inconnu cache souvent un mot que tu connais. Coupe ce qui change au début et à la fin : ce qui reste est la racine, et elle porte le sens."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "La racine",
+    "Tu connais",
+    "Tu devines"
+   ],
+   "l": [
+    [
+     "лік-",
+     "лі́кар, médecin",
+     "ліка́рня, лі́ки, лікува́ти"
+    ],
+    [
+     "чит-",
+     "чита́ти, lire",
+     "чита́ч, чита́ння"
+    ],
+    [
+     "мов-",
+     "мо́ва, langue",
+     "розмо́ва, розмовля́ти"
+    ],
+    [
+     "роб-",
+     "роби́ти, faire",
+     "робо́та, робітни́к"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "La racine peut changer une lettre. Г devient ж, к devient ч, х devient ш : кни́га et кни́жка, рука́ et ру́чка, сміх et смішни́й. Et о devient і quand la syllabe se ferme : ніч et но́чі."
+  },
+  {
+   "t": "decoupe",
+   "fr": "Soigner un malade à l’hôpital.",
+   "l": [
+    [
+     "лікува́ти",
+     "лік- : soigner"
+    ],
+    [
+     "хво́рого",
+     "хвор- : un malade"
+    ],
+    [
+     "у",
+     "à"
+    ],
+    [
+     "ліка́рні",
+     "лік- et -ня, le lieu"
+    ]
+   ],
+   "son": "лікува́ти хво́рого у ліка́рні"
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "лікува́ти",
+     "soigner"
+    ],
+    [
+     "лікува́ння",
+     "un traitement, des soins"
+    ],
+    [
+     "чита́ч",
+     "un lecteur"
+    ],
+    [
+     "чита́ння",
+     "la lecture"
+    ],
+    [
+     "робітни́к",
+     "un ouvrier"
+    ],
+    [
+     "співа́к",
+     "un chanteur"
+    ],
+    [
+     "співа́чка",
+     "une chanteuse"
+    ],
+    [
+     "дру́жба",
+     "l’amitié"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Une ressemblance peut mentir. Воді́й ne vient pas de вода́, mais de води́ти, conduire : c’est un conducteur. Vérifie que le sens tient dans la phrase."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Mot inconnu : couvre le début, couvre la fin, lis le milieu. Puis teste ton idée dans la phrase."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Що таке́ «лікува́ння»?",
+     "C’est quoi, « лікува́ння » ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "А ти поду́май. Яке́ сло́во ти там ба́чиш?",
+     "Réfléchis. Quel mot vois-tu dedans ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Лі́кар! То це те, що ро́бить лі́кар?",
+     "Médecin ! Alors c’est ce que fait le médecin ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Са́ме так. А «воді́й»?",
+     "Exactement. Et « воді́й » ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Це люди́на, яка́ лю́бить во́ду!",
+     "C’est quelqu’un qui aime l’eau !"
+    ],
+    [
+     "Olena",
+     "f",
+     "Ні, це люди́на, яка́ во́дить авто́бус.",
+     "Non, c’est quelqu’un qui conduit un bus."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "лі́кар, ліка́рня, лі́ки",
+    "Яке́ сло́во ти ба́чиш?"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Лікува́ння : quel sens devines-tu ?",
+   "r": [
+    "des soins",
+    "une ligne",
+    "un livre",
+    "une réponse"
+   ],
+   "e": "Лік- comme dans лі́кар."
+  },
+  {
+   "t": "choix",
+   "q": "Quel mot n’est pas de la famille de мо́ва ?",
+   "r": [
+    "мо́ре",
+    "розмо́ва",
+    "розмовля́ти",
+    "мо́вний"
+   ],
+   "e": "Мо́ре, la mer, a une autre racine."
+  },
+  {
+   "t": "saisie",
+   "q": "Un lecteur lit : чита́ти. « Un lecteur » : ___",
+   "rep": [
+    "читач"
+   ],
+   "e": "Чит- et -ач."
+  },
+  {
+   "t": "saisie",
+   "q": "« Un chanteur » chante : співа́ти. « Un chanteur » : ___",
+   "rep": [
+    "співак"
+   ],
+   "e": "Спів- et -ак."
+  },
+  {
+   "t": "saisie",
+   "q": "Trouve le verbe d’où vient чита́ння.",
+   "rep": [
+    "читати"
+   ],
+   "e": "Чита́ння : la lecture."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Воді́й чека́є на зупи́нці.",
+   "r": [
+    "Le conducteur attend à l’arrêt.",
+    "L’eau manque à l’arrêt.",
+    "Le médecin attend à l’arrêt.",
+    "Le conducteur cherche l’arrêt."
+   ],
+   "e": "Воді́й vient de води́ти, conduire."
+  },
+  {
+   "t": "saisie",
+   "q": "« Le traitement » : Моє́ ___ трива́ло мі́сяць. (лікува́ти)",
+   "rep": [
+    "лікування"
+   ],
+   "e": "Лікува́ти donne лікува́ння."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "дру́жба",
+   "rep": [
+    "дружба"
+   ],
+   "fr": "l’amitié",
+   "e": "Друг : le г devient ж."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Quel mot vois-tu là-dedans ? »",
+   "rep": [
+    "Яке слово ти там бачиш",
+    "Яке слово ти бачиш там"
+   ],
+   "e": "Сло́во est neutre : яке́."
+  },
+  {
+   "t": "choix",
+   "q": "Dans кни́жка et кни́га, la racine change",
+   "r": [
+    "г en ж",
+    "к en ч",
+    "х en ш",
+    "о en і"
+   ],
+   "e": "Г devient ж devant -к-."
+  },
+  {
+   "t": "saisie",
+   "q": "« Un ouvrier » : Він ___ на заво́ді. (робо́та)",
+   "rep": [
+    "робітник"
+   ],
+   "e": "Роб- et -ітни́к : celui qui travaille."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "лікування",
+   "fr": "des soins, un traitement",
+   "e": "Л commence par un petit crochet, к et н ont un trait droit, в monte, я finit par une boucle."
+  }
+ ],
+ "date": "2026-10-30",
+ "version": 1
+}

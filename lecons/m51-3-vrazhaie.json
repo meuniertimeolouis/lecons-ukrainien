@@ -1,0 +1,281 @@
+{
+ "id": "m51-3-vrazhaie",
+ "module": "51. Livres, films, médias",
+ "titre": "Фільм врази́в : donner sa critique",
+ "but": "Dire ce qui t’a plu, ce qui ne va pas, et conseiller ou non.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Une critique donne un avis, une raison et un conseil. L’avis passe par deux tournures que tu connais : мені́ подо́бається et мене́ диву́є."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "L’avis",
+    "Un film",
+    "Une histoire",
+    "Des acteurs"
+   ],
+   "l": [
+    [
+     "m’a plu",
+     "Мені́ сподо́ба**вся** фільм.",
+     "Мені́ сподо́ба**лася** істо́рія.",
+     "Мені́ сподо́ба**лися** акто́ри."
+    ],
+    [
+     "m’a frappé",
+     "Мене́ врази́**в** фільм.",
+     "Мене́ врази́**ла** істо́рія.",
+     "Мене́ врази́**ли** акто́ри."
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "La raison vise un point précis : сюже́т, гра акто́рів, му́зика, діало́ги, кіне́ць. Le conseil : ра́джу + infinitif, ou не ва́рто + infinitif."
+  },
+  {
+   "t": "decoupe",
+   "fr": "Je conseille de regarder ce film à tous ceux qui aiment rire.",
+   "l": [
+    [
+     "Ра́джу",
+     "je conseille"
+    ],
+    [
+     "подиви́тися цей фільм",
+     "de regarder ce film"
+    ],
+    [
+     "усі́м,",
+     "à tous, datif"
+    ],
+    [
+     "хто лю́бить смія́тися.",
+     "qui aime rire"
+    ]
+   ],
+   "son": "Ра́джу подиви́тися цей фільм усі́м, хто лю́бить смія́тися."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "захо́пливий",
+     "captivant"
+    ],
+    [
+     "нудни́й",
+     "ennuyeux"
+    ],
+    [
+     "переко́нливий",
+     "convaincant"
+    ],
+    [
+     "передба́чуваний",
+     "prévisible"
+    ],
+    [
+     "звору́шливий",
+     "émouvant"
+    ],
+    [
+     "гра акто́рів",
+     "le jeu des acteurs"
+    ],
+    [
+     "Не ва́рто диви́тися.",
+     "Ça ne vaut pas la peine de le regarder."
+    ],
+    [
+     "Ра́джу прочита́ти.",
+     "Je conseille de le lire."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Мені́ сподо́бався істо́рія est une faute : le verbe suit la chose, pas toi. Істо́рія сподо́балася, фі́льми сподо́балися. Toi, tu restes au datif."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Ne dis jamais seulement « c’est bien ». Ajoute бо et un point précis : бо акто́ри переко́нливі."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Ну як тобі́ фільм?",
+     "Alors, ce film ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Му́зика чудо́ва, але́ сюже́т передба́чуваний.",
+     "La musique est superbe, mais l’intrigue est prévisible."
+    ],
+    [
+     "Olena",
+     "f",
+     "А мене́ врази́ла гра акто́рів!",
+     "Moi, le jeu des acteurs m’a frappée !"
+    ],
+    [
+     "Luc",
+     "m",
+     "Особли́во кота́.",
+     "Surtout celui du chat."
+    ],
+    [
+     "Olena",
+     "f",
+     "Кіт був комп’ю́терний, Лю́ку.",
+     "Le chat était fait par ordinateur, Luc."
+    ],
+    [
+     "Luc",
+     "m",
+     "Ду́же переко́нливий комп’ю́тер!",
+     "Un ordinateur très convaincant !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "гра акто́рів",
+    "Ра́джу подиви́тися!"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "saisie",
+   "q": "Complète : Мені́ ___ ця кни́га. (сподо́батися)",
+   "rep": [
+    "сподобалася"
+   ],
+   "e": "Le verbe suit кни́га : féminin."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Мене́ ___ му́зика. (врази́ти, passé)",
+   "rep": [
+    "вразила"
+   ],
+   "e": "Му́зика est le sujet : врази́ла."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Мені́ ___ акто́ри. (сподо́батися)",
+   "rep": [
+    "сподобалися"
+   ],
+   "e": "Pluriel : сподо́балися."
+  },
+  {
+   "t": "choix",
+   "q": "« Ça ne vaut pas la peine de le lire. »",
+   "r": [
+    "Не ва́рто чита́ти.",
+    "Не ва́рта чита́ти.",
+    "Не ва́рто чита́ю.",
+    "Неварти́й чита́ти."
+   ],
+   "e": "Ва́рто + infinitif, invariable."
+  },
+  {
+   "t": "choix",
+   "q": "Tu as deviné la fin au bout de dix minutes. Сюже́т…",
+   "r": [
+    "передба́чуваний",
+    "захо́пливий",
+    "несподі́ваний",
+    "переко́нливий"
+   ],
+   "e": "Передба́чити : prévoir."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Ра́джу прочита́ти цей рома́н.",
+   "r": [
+    "Je conseille de lire ce roman.",
+    "Je déconseille ce roman.",
+    "Je relis ce roman.",
+    "J’ai écrit ce roman."
+   ],
+   "e": "Ра́джу + infinitif."
+  },
+  {
+   "t": "saisie",
+   "q": "Contraire de ціка́вий : Фільм був ___.",
+   "rep": [
+    "нудний",
+    "нецікавий"
+   ],
+   "e": "Нудни́й : ennuyeux."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Le jeu des acteurs m’a frappé. »",
+   "rep": [
+    "Мене вразила гра акторів",
+    "Гра акторів мене вразила"
+   ],
+   "e": "Гра est féminin : врази́ла."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "захо́плива істо́рія",
+   "rep": [
+    "захоплива історія"
+   ],
+   "fr": "une histoire captivante",
+   "e": "Захо́пливий, au féminin."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au datif : Ра́джу цей фільм ___. (всі)",
+   "rep": [
+    "всім",
+    "усім"
+   ],
+   "e": "Ра́дити + datif : усі́м."
+  },
+  {
+   "t": "choix",
+   "q": "Qui dirige les acteurs ?",
+   "r": [
+    "режисе́р",
+    "а́втор",
+    "гляда́ч",
+    "геро́й"
+   ],
+   "e": "Гляда́ч : le spectateur."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "сюжет",
+   "fr": "l’intrigue",
+   "e": "Ю relie un trait et un rond, ж se trace en deux courbes adossées à un trait central, т a trois jambages."
+  }
+ ],
+ "date": "2026-11-13",
+ "version": 1
+}

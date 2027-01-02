@@ -1,0 +1,299 @@
+{
+ "id": "m49-4-prefiksy",
+ "module": "49. Deviner un mot nouveau",
+ "titre": "Безпла́тний, міжнаро́дний, водоспа́д : le début du mot",
+ "but": "Lire un préfixe et couper un mot composé.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Le début du mot ajoute une idée courte. Ces six préfixes couvrent beaucoup d’adjectifs et de noms."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Préfixe",
+    "L’idée",
+    "Exemple",
+    "En français"
+   ],
+   "l": [
+    [
+     "без-",
+     "sans",
+     "**без**пла́тний",
+     "gratuit"
+    ],
+    [
+     "не-",
+     "le contraire",
+     "**не**безпе́чний",
+     "dangereux"
+    ],
+    [
+     "між-",
+     "entre",
+     "**між**наро́дний",
+     "international"
+    ],
+    [
+     "під-",
+     "sous",
+     "**під**зе́мний",
+     "souterrain"
+    ],
+    [
+     "спів-",
+     "ensemble",
+     "**спів**робі́тник",
+     "un collègue"
+    ],
+    [
+     "пере-",
+     "à nouveau, à travers",
+     "**пере**чита́ти",
+     "relire"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Un long mot peut contenir deux racines, collées par о, е ou є. Coupe à cette lettre et lis les deux moitiés."
+  },
+  {
+   "t": "frise",
+   "l": [
+    [
+     "la première moitié",
+     "вод**о**-",
+     "вода́, l’eau"
+    ],
+    [
+     "la seconde",
+     "спад",
+     "ce qui tombe"
+    ],
+    [
+     "le tout",
+     "водоспа́д",
+     "une cascade"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "водоспа́д",
+     "une cascade"
+    ],
+    [
+     "снігопа́д",
+     "une chute de neige"
+    ],
+    [
+     "землетру́с",
+     "un tremblement de terre"
+    ],
+    [
+     "хмарочо́с",
+     "un gratte-ciel"
+    ],
+    [
+     "франкомо́вний",
+     "francophone"
+    ],
+    [
+     "міжнаро́дний",
+     "international"
+    ],
+    [
+     "небезпе́чний",
+     "dangereux"
+    ],
+    [
+     "співробі́тник",
+     "un collègue"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Небезпе́чний porte deux préfixes : без- donne безпе́чний, « sûr, sans danger », et не- inverse le tout. Coupe un préfixe à la fois. Et не- se colle à l’adjectif, mais s’écrit séparé du verbe : невели́кий, mais не зна́ю."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Mot très long : cherche le о ou le е du milieu, coupe, et traduis les deux moitiés."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "За́втра бу́де снігопа́д.",
+     "Demain, il y aura une chute de neige."
+    ],
+    [
+     "Luc",
+     "m",
+     "Сніг і… па́дати? Я зрозумі́в без словника́!",
+     "Neige et… tomber ? J’ai compris sans dictionnaire !"
+    ],
+    [
+     "Olena",
+     "f",
+     "А «листопа́д»?",
+     "Et « листопа́д » ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ли́стя па́дає. Це ж мі́сяць!",
+     "Les feuilles tombent. Mais c’est un mois !"
+    ],
+    [
+     "Olena",
+     "f",
+     "Так, листопа́д — ду́же то́чна на́зва.",
+     "Oui, novembre porte un nom très exact."
+    ],
+    [
+     "Luc",
+     "m",
+     "Украї́нський календа́р — це пое́зія!",
+     "Le calendrier ukrainien, c’est de la poésie !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "водоспа́д",
+    "Я зрозумі́в без словника́!"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Сніг, la neige, et па́дати, tomber. Снігопа́д :",
+   "r": [
+    "une chute de neige",
+    "un bonhomme de neige",
+    "un flocon",
+    "une boule de neige"
+   ],
+   "e": "Le о colle les deux moitiés."
+  },
+  {
+   "t": "saisie",
+   "q": "« Gratuit », sans paiement : ___пла́тний. Écris le mot entier.",
+   "rep": [
+    "безплатний"
+   ],
+   "e": "Без- : sans."
+  },
+  {
+   "t": "saisie",
+   "q": "« International », entre les peuples : ___наро́дний. Écris le mot entier.",
+   "rep": [
+    "міжнародний"
+   ],
+   "e": "Між- : entre."
+  },
+  {
+   "t": "saisie",
+   "q": "« Relire » : пере- et чита́ти. ___",
+   "rep": [
+    "перечитати"
+   ],
+   "e": "Пере- : à nouveau."
+  },
+  {
+   "t": "choix",
+   "q": "Небезпе́чний veut dire",
+   "r": [
+    "dangereux",
+    "sûr",
+    "gratuit",
+    "seul"
+   ],
+   "e": "Не- inverse безпе́чний, sûr."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "За́втра бу́де снігопа́д.",
+   "r": [
+    "Demain, il neigera beaucoup.",
+    "Demain, il fera soleil.",
+    "Demain, c’est novembre.",
+    "Demain, il y aura du vent."
+   ],
+   "e": "Снігопа́д : chute de neige."
+  },
+  {
+   "t": "saisie",
+   "q": "« Francophone » : мо́ва, франко-. ___",
+   "rep": [
+    "франкомовний"
+   ],
+   "e": "Франко- et мо́вний."
+  },
+  {
+   "t": "saisie",
+   "q": "« Un collègue », qui travaille avec toi : спів- et робі́тник. ___",
+   "rep": [
+    "співробітник"
+   ],
+   "e": "Спів- : ensemble."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « J’ai compris sans dictionnaire. » (un homme)",
+   "rep": [
+    "Я зрозумів без словника"
+   ],
+   "e": "Без + génitif : словника́."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "водоспа́д",
+   "rep": [
+    "водоспад"
+   ],
+   "fr": "une cascade",
+   "e": "Вода́ et па́дати."
+  },
+  {
+   "t": "choix",
+   "q": "Comment écrire « je ne sais pas » ?",
+   "r": [
+    "не зна́ю",
+    "незна́ю",
+    "не-зна́ю",
+    "нізна́ю"
+   ],
+   "e": "Не est séparé du verbe."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "підземний",
+   "fr": "souterrain",
+   "e": "П a deux jambages, з a la forme d’un 3, д descend, й est un и avec une brève."
+  }
+ ],
+ "date": "2026-11-02",
+ "version": 1
+}

@@ -1,0 +1,292 @@
+{
+ "id": "m52-bilan",
+ "module": "52. La société",
+ "titre": "Bilan du module",
+ "but": "Parler des institutions, des droits, et de la guerre avec justesse.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La fiche"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Le thème",
+    "La phrase"
+   ],
+   "l": [
+    [
+     "les institutions",
+     "Ра́да ухвали́ла зако́н."
+    ],
+    [
+     "le vote",
+     "Я голосу́ю за ме́ра."
+    ],
+    [
+     "un droit",
+     "Я ма́ю пра́во на відпочи́нок."
+    ],
+    [
+     "une obligation",
+     "Він зобов’я́заний відповісти́."
+    ],
+    [
+     "l’alerte",
+     "Ти в укритті́? Я на зв’язку́."
+    ],
+    [
+     "la guerre",
+     "До війни́ вони́ жили́ тут."
+    ],
+    [
+     "le tact",
+     "Мені́ ду́же шко́да."
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "En Ukraine, une minute de silence, хвили́на мовча́ння, est observée chaque matin à neuf heures depuis mars 2022 pour les morts de la guerre. Si tu entends une annonce et que les gens s’arrêtent, arrête-toi aussi."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "хвили́на мовча́ння",
+     "une minute de silence"
+    ],
+    [
+     "па́м’ять",
+     "la mémoire, le souvenir"
+    ],
+    [
+     "День Незале́жності",
+     "la fête de l’Indépendance, le 24 août"
+    ],
+    [
+     "пра́пор",
+     "un drapeau"
+    ],
+    [
+     "гімн",
+     "un hymne"
+    ],
+    [
+     "мі́тинг",
+     "un rassemblement, une manifestation"
+    ],
+    [
+     "суспі́льство",
+     "la société"
+    ],
+    [
+     "наді́я",
+     "l’espoir"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Чому́ всі зупини́лися?",
+     "Pourquoi tout le monde s’est arrêté ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Дев’я́та годи́на. Хвили́на мовча́ння.",
+     "Il est neuf heures. La minute de silence."
+    ],
+    [
+     "Luc",
+     "m",
+     "Щодня́?",
+     "Chaque jour ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Щодня́. За всіх, хто заги́нув.",
+     "Chaque jour. Pour tous ceux qui sont morts."
+    ],
+    [
+     "Luc",
+     "m",
+     "Дя́кую, що поясни́ла.",
+     "Merci de me l’avoir expliqué."
+    ],
+    [
+     "Olena",
+     "f",
+     "Дя́кую, що зупини́вся.",
+     "Merci de t’être arrêté."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "хвили́на мовча́ння",
+    "День Незале́жності"
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À voix haute"
+  },
+  {
+   "t": "texte",
+   "x": "L’appli ne t’entend pas : fais cette partie seul à voix haute, puis avec ton amie."
+  },
+  {
+   "t": "texte",
+   "x": "Explique en une minute qui fait la loi dans ton pays, qui l’applique et qui juge, avec au moins trois mots de la première leçon."
+  },
+  {
+   "t": "texte",
+   "x": "Ton amie t’écrit pendant une alerte. Dis à voix haute les trois messages que tu lui envoies, du premier au dernier."
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Le gouvernement »",
+   "r": [
+    "у́ряд",
+    "суд",
+    "держа́ва",
+    "ви́бори"
+   ],
+   "e": "У́ряд : les ministres."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Суд ___ спра́ву. (розгляда́ти, présent)",
+   "rep": [
+    "розглядає"
+   ],
+   "e": "Суд, singulier : -є."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Я голосу́ю за ___ ме́ра. (нови́й)",
+   "rep": [
+    "нового"
+   ],
+   "e": "Accusatif animé : ново́го."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Вони́ ма́ють пра́во ___ осві́ту.",
+   "rep": [
+    "на"
+   ],
+   "e": "Devant un nom : на."
+  },
+  {
+   "t": "choix",
+   "q": "« D’après la loi, c’est permis. »",
+   "r": [
+    "За зако́ном це дозво́лено.",
+    "По зако́ну це дозво́лено.",
+    "За зако́н це дозво́лено.",
+    "Зако́ном це дозволя́є."
+   ],
+   "e": "За + instrumental."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Відбі́й триво́ги.",
+   "r": [
+    "L’alerte est finie.",
+    "L’alerte commence.",
+    "Il faut aller à l’abri.",
+    "L’alerte dure encore."
+   ],
+   "e": "On peut sortir de l’abri."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Ді́ти вже в ___. (укриття́)",
+   "rep": [
+    "укритті"
+   ],
+   "e": "Locatif : укритті́."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Він ___ на війні́. (mourir, passé)",
+   "rep": [
+    "загинув"
+   ],
+   "e": "Mort violente : заги́нув."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "До війни́ тут була́ шко́ла.",
+   "r": [
+    "Avant la guerre, il y avait une école ici.",
+    "Après la guerre, il y aura une école.",
+    "L’école est fermée depuis hier.",
+    "Pendant la guerre, l’école est ouverte."
+   ],
+   "e": "До + génitif : avant."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Tous les citoyens ont des droits. »",
+   "rep": [
+    "Усі громадяни мають права"
+   ],
+   "e": "Права́ : pluriel, accent final."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "хвили́на мовча́ння",
+   "rep": [
+    "хвилина мовчання"
+   ],
+   "fr": "une minute de silence",
+   "e": "Мовча́ти, se taire, donne мовча́ння."
+  },
+  {
+   "t": "saisie",
+   "q": "Au féminin : захисни́к, ___",
+   "rep": [
+    "захисниця"
+   ],
+   "e": "-ник devient -ниця."
+  },
+  {
+   "t": "choix",
+   "q": "Ton amie te dit que sa maison est détruite.",
+   "r": [
+    "Мені́ ду́же шко́да. Я з тобо́ю.",
+    "Нічо́го, ку́пиш нови́й!",
+    "А скі́льки він кошту́є?",
+    "Не хвилю́йся, це дрібни́ця."
+   ],
+   "e": "Pas de solution facile : d’abord, être là."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "мир",
+   "fr": "la paix",
+   "e": "М commence par un crochet, и a deux jambages, р descend."
+  }
+ ],
+ "date": "2026-11-21",
+ "version": 1
+}

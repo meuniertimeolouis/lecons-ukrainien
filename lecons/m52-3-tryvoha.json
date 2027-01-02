@@ -1,0 +1,277 @@
+{
+ "id": "m52-3-tryvoha",
+ "module": "52. La société",
+ "titre": "Повітря́на триво́га : l’alerte",
+ "but": "Comprendre une alerte aérienne et prendre des nouvelles de quelqu’un.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Pendant la guerre, ces mots font partie du quotidien en Ukraine. Ton amie les emploie peut-être avec sa famille. Tu dois les comprendre vite, et savoir répondre."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Le moment",
+    "Tu entends",
+    "En français"
+   ],
+   "l": [
+    [
+     "ça commence",
+     "**Ува́га! Повітря́на триво́га!**",
+     "Attention ! Alerte aérienne !"
+    ],
+    [
+     "on se protège",
+     "**Пройді́ть в укриття́.**",
+     "Rendez-vous dans un abri."
+    ],
+    [
+     "c’est fini",
+     "**Відбі́й триво́ги.**",
+     "Fin de l’alerte."
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Укриття́ est un nom neutre qui ne change presque pas. Y aller : в укриття́. Y être : в укритті́. Безпе́ка suit le modèle féminin : Ти в безпе́ці?"
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "іти́ в укритт**я́**",
+     "бу́ти в укритт**і́**",
+     "aller à l’abri, être à l’abri"
+    ],
+    [
+     "безпе́к**а**",
+     "бу́ти в безпе́**ці**",
+     "être en sécurité"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "повітря́на триво́га",
+     "une alerte aérienne"
+    ],
+    [
+     "укриття́",
+     "un abri"
+    ],
+    [
+     "відбі́й",
+     "la fin de l’alerte"
+    ],
+    [
+     "Ти в безпе́ці?",
+     "Tu es en sécurité ?"
+    ],
+    [
+     "ви́бух",
+     "une explosion"
+    ],
+    [
+     "Сві́тла нема́є.",
+     "Il n’y a pas d’électricité."
+    ],
+    [
+     "коменда́нтська годи́на",
+     "le couvre-feu"
+    ],
+    [
+     "Напиши́, коли́ змо́жеш.",
+     "Écris-moi quand tu pourras."
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "N’envoie pas dix questions pendant une alerte. Une phrase courte aide plus : Ти в укритті́? puis Я з тобо́ю. Et ne demande ni le lieu touché ni une photo : en temps de guerre, diffuser ces images peut mettre des gens en danger."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Court, calme, sans exiger de réponse : Ти в безпе́ці? Напиши́, коли́ змо́жеш."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Я поба́чив нови́ни. Ти в безпе́ці?",
+     "J’ai vu les nouvelles. Tu es en sécurité ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Так, ми в укритті́. Усі́ ра́зом.",
+     "Oui, nous sommes à l’abri. Tous ensemble."
+    ],
+    [
+     "Luc",
+     "m",
+     "До́бре. Я на зв’язку́.",
+     "Bien. Je reste joignable."
+    ],
+    [
+     "Olena",
+     "f",
+     "Дя́кую. Напишу́ пі́сля відбо́ю.",
+     "Merci. J’écrirai après la fin de l’alerte."
+    ],
+    [
+     "Olena",
+     "f",
+     "Відбі́й. Уже́ вдо́ма.",
+     "Fin de l’alerte. Déjà à la maison."
+    ],
+    [
+     "Luc",
+     "m",
+     "Сла́ва Бо́гу. Відпочи́нь.",
+     "Dieu merci. Repose-toi."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Ти в безпе́ці?",
+    "Я на зв’язку́"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Повітря́на триво́га :",
+   "r": [
+    "une alerte aérienne",
+    "un voyage en avion",
+    "une tempête",
+    "la fin de l’alerte"
+   ],
+   "e": "Пові́тря : l’air. Триво́га : l’alarme, l’inquiétude."
+  },
+  {
+   "t": "choix",
+   "q": "Відбі́й :",
+   "r": [
+    "la fin de l’alerte",
+    "le début de l’alerte",
+    "un abri",
+    "une explosion"
+   ],
+   "e": "Après відбі́й, on peut sortir."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Ми за́раз в ___. (укриття́)",
+   "rep": [
+    "укритті"
+   ],
+   "e": "Y être : locatif, укритті́."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Пройді́ть в ___. (abri)",
+   "rep": [
+    "укриття"
+   ],
+   "e": "Y aller : accusatif, comme le nominatif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Ти в ___? (безпе́ка)",
+   "rep": [
+    "безпеці"
+   ],
+   "e": "Locatif : к devient ц."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Ува́га! Повітря́на триво́га!",
+   "r": [
+    "Attention ! Alerte aérienne !",
+    "Attention ! Fin de l’alerte !",
+    "Attention au départ !",
+    "Attention, l’air est froid !"
+   ],
+   "e": "Le message des sirènes et des applis."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Напишу́ пі́сля відбо́ю.",
+   "r": [
+    "J’écrirai après la fin de l’alerte.",
+    "J’écrirai avant l’alerte.",
+    "J’ai écrit après le dîner.",
+    "Écris-moi dès l’alerte."
+   ],
+   "e": "Відбі́й, génitif відбо́ю."
+  },
+  {
+   "t": "saisie",
+   "q": "« Il n’y a pas d’électricité. » : ___ нема́є.",
+   "rep": [
+    "Світла"
+   ],
+   "e": "Нема́є + génitif : сві́тла."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Écris quand tu pourras. »",
+   "rep": [
+    "Напиши коли зможеш",
+    "Коли зможеш напиши"
+   ],
+   "e": "Змо́жеш est un futur : коли́ змо́жеш."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Я на зв’язку́.",
+   "rep": [
+    "Я на зв’язку"
+   ],
+   "fr": "je suis joignable",
+   "e": "Зв’язо́к : le lien, le réseau."
+  },
+  {
+   "t": "choix",
+   "q": "Ton amie est en alerte. Le meilleur message :",
+   "r": [
+    "Ти в укритті́? Я з тобо́ю.",
+    "Надішли́ фо́то ви́буху!",
+    "Чому́ ти мовчи́ш?",
+    "А де са́ме впа́ло?"
+   ],
+   "e": "Court et calme. Pas de photo, pas de lieu."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "укриття",
+   "fr": "un abri",
+   "e": "У et р descendent, к a un trait droit, т a trois jambages, я finit par une boucle."
+  }
+ ],
+ "date": "2026-11-19",
+ "version": 1
+}

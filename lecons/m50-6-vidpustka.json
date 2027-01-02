@@ -1,0 +1,272 @@
+{
+ "id": "m50-6-vidpustka",
+ "module": "50. Études et travail",
+ "titre": "Піти́ у відпу́стку, звільни́тися : s’absenter, partir",
+ "but": "Demander un congé, prévenir d’un arrêt maladie, annoncer un départ.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Trois absences, trois formules. Y aller demande l’accusatif, y être demande le locatif."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "L’absence",
+    "Je pars en",
+    "Je suis en"
+   ],
+   "l": [
+    [
+     "les vacances",
+     "іду́ у відпу́стк**у**",
+     "я у відпу́стц**і**"
+    ],
+    [
+     "l’arrêt maladie",
+     "іду́ на лікарня́н**ий**",
+     "я на лікарня́н**ому**"
+    ],
+    [
+     "un jour de repos",
+     "беру́ вихідн**и́й**",
+     "у ме́не вихідни́й"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Pour quitter un emploi, tout tient dans -ся. Звільни́ти, c’est renvoyer quelqu’un. Звільни́тися, c’est partir soi-même."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "Дире́ктор **звільни́в** Анто́на.",
+     "Анто́н**а** звільни́ли.",
+     "on l’a renvoyé"
+    ],
+    [
+     "Анто́н **звільни́вся**.",
+     "Він **сам** пішо́в.",
+     "il a démissionné"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "бу́ти у відпу́стці",
+     "être en congé"
+    ],
+    [
+     "піти́ на лікарня́ний",
+     "se mettre en arrêt maladie"
+    ],
+    [
+     "взя́ти вихідни́й",
+     "prendre un jour de repos"
+    ],
+    [
+     "звільни́тися",
+     "démissionner"
+    ],
+    [
+     "звільни́ти",
+     "renvoyer, licencier"
+    ],
+    [
+     "зая́ва",
+     "une demande écrite"
+    ],
+    [
+     "коле́га",
+     "un collègue, une collègue"
+    ],
+    [
+     "попере́дити",
+     "prévenir"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Кані́кули et відпу́стка se traduisent tous deux par « vacances ». Кані́кули : pour les élèves et les étudiants, toujours au pluriel. Відпу́стка : pour celui qui travaille. Un salarié n’a pas de кані́кули."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Tu préviens un chef : bonjour, la raison, la durée, une excuse. Quatre phrases, pas plus."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "До́брий день! На жаль, я захворі́в і не змо́жу прийти́.",
+     "Bonjour ! Malheureusement, je suis tombé malade et je ne pourrai pas venir."
+    ],
+    [
+     "La directrice",
+     "f",
+     "Співчува́ю. Ви йдете́ на лікарня́ний?",
+     "Désolée pour vous. Vous vous mettez en arrêt ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так, на три дні.",
+     "Oui, pour trois jours."
+    ],
+    [
+     "La directrice",
+     "f",
+     "До́бре. Дя́кую, що попере́дили.",
+     "Bien. Merci d’avoir prévenu."
+    ],
+    [
+     "Luc",
+     "m",
+     "А в лю́тому я хо́чу взя́ти відпу́стку.",
+     "Et en février, je voudrais prendre des congés."
+    ],
+    [
+     "La directrice",
+     "f",
+     "Лю́ку, ви працю́єте в нас два ти́жні!",
+     "Luc, vous travaillez chez nous depuis deux semaines !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Я у відпу́стці",
+    "Дя́кую, що попере́дили"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Оле́на звільни́лася. Que s’est-il passé ?",
+   "r": [
+    "Elle a démissionné.",
+    "On l’a renvoyée.",
+    "Elle a été embauchée.",
+    "Elle est en congé."
+   ],
+   "e": "-ся : elle est partie d’elle-même."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Я за́раз у ___. (відпу́стка)",
+   "rep": [
+    "відпустці"
+   ],
+   "e": "Être en : locatif, к devient ц."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Вона́ йде у ___. (відпу́стка)",
+   "rep": [
+    "відпустку"
+   ],
+   "e": "Aller en : accusatif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Він на ___. (лікарня́ний)",
+   "rep": [
+    "лікарняному"
+   ],
+   "e": "На + locatif : -ому."
+  },
+  {
+   "t": "choix",
+   "q": "« On l’a renvoyé. »",
+   "r": [
+    "Його́ звільни́ли.",
+    "Він звільни́вся.",
+    "Його́ звільни́лися.",
+    "Йому́ звільни́ли."
+   ],
+   "e": "Accusatif, pluriel sans sujet, sans -ся."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "За́втра в ме́не вихідни́й.",
+   "r": [
+    "Demain, je ne travaille pas.",
+    "Demain, je sors.",
+    "Demain, je travaille tard.",
+    "Demain, je démissionne."
+   ],
+   "e": "Вихідни́й : jour de repos."
+  },
+  {
+   "t": "saisie",
+   "q": "Un étudiant est en vacances : У ньо́го ___.",
+   "rep": [
+    "канікули"
+   ],
+   "e": "Кані́кули : pour qui étudie."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Merci d’avoir prévenu. »",
+   "rep": [
+    "Дякую що попередили"
+   ],
+   "e": "Дя́кую, що + passé."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Я захворі́в.",
+   "rep": [
+    "Я захворів"
+   ],
+   "fr": "je suis tombé malade",
+   "e": "Perfectif : le début de la maladie."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris au féminin : Він звільни́вся. Вона́ ___.",
+   "rep": [
+    "звільнилася"
+   ],
+   "e": "-вся devient -лася."
+  },
+  {
+   "t": "choix",
+   "q": "Pour demander un congé, tu écris",
+   "r": [
+    "зая́ву",
+    "резюме́",
+    "вака́нсію",
+    "пода́ток"
+   ],
+   "e": "Зая́ва : une demande écrite."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "відпустка",
+   "fr": "un congé",
+   "e": "П a deux jambages, т en a trois, д descend, к a un trait droit."
+  }
+ ],
+ "date": "2026-11-09",
+ "version": 1
+}

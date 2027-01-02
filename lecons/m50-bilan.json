@@ -1,0 +1,295 @@
+{
+ "id": "m50-bilan",
+ "module": "50. Études et travail",
+ "titre": "Bilan du module",
+ "but": "Parler de tes études, chercher un emploi, comprendre un contrat.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La fiche"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Le moment",
+    "La phrase"
+   ],
+   "l": [
+    [
+     "les études",
+     "Я на тре́тьому ку́рсі. Я склав і́спит."
+    ],
+    [
+     "l’annonce",
+     "Потрі́бен продаве́ць. До́свід робо́ти — рік."
+    ],
+    [
+     "le CV",
+     "Ві́льно володі́ю францу́зькою."
+    ],
+    [
+     "l’entretien",
+     "Мене́ ціка́вить ця поса́да, тому́ що…"
+    ],
+    [
+     "le contrat",
+     "Яка́ зарпла́та на ру́ки?"
+    ],
+    [
+     "l’absence",
+     "Я на лікарня́ному. Я у відпу́стці."
+    ],
+    [
+     "le départ",
+     "Я звільни́вся. Його́ звільни́ли."
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "À l’examen oral, parler de ses études est presque sûr de tomber. Prépare six phrases : où, quelle année, quelle matière, pourquoi, ce qui est dur, ce que tu veux faire."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "стажува́ння",
+     "un stage"
+    ],
+    [
+     "юри́ст",
+     "un juriste"
+    ],
+    [
+     "адвока́т",
+     "un avocat"
+    ],
+    [
+     "колекти́в",
+     "une équipe, le personnel"
+    ],
+    [
+     "роботода́вець",
+     "un employeur"
+    ],
+    [
+     "працівни́к",
+     "un salarié"
+    ],
+    [
+     "понаднормо́во",
+     "en heures supplémentaires"
+    ],
+    [
+     "пе́нсія",
+     "la retraite"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Oksana",
+     "f",
+     "Ти знайшо́в стажува́ння?",
+     "Tu as trouvé un stage ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так, в адвока́та. Почина́ю з понеді́лка.",
+     "Oui, chez un avocat. Je commence lundi."
+    ],
+    [
+     "Oksana",
+     "f",
+     "Віта́ю! А зарпла́та?",
+     "Félicitations ! Et le salaire ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Невели́ка. Зате́ до́свід.",
+     "Petit. Mais ça fait de l’expérience."
+    ],
+    [
+     "Oksana",
+     "f",
+     "Працюва́тимеш понаднормо́во?",
+     "Tu feras des heures supplémentaires ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ні. У до́говорі напи́сано: до шо́стої.",
+     "Non. C’est écrit dans le contrat : jusqu’à six heures."
+    ],
+    [
+     "Oksana",
+     "f",
+     "Ти вже спра́вжній юри́ст!",
+     "Te voilà déjà un vrai juriste !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Ти знайшо́в стажува́ння?",
+    "спра́вжній юри́ст"
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À voix haute"
+  },
+  {
+   "t": "texte",
+   "x": "L’appli ne t’entend pas : fais cette partie seul à voix haute, puis avec ton amie."
+  },
+  {
+   "t": "texte",
+   "x": "Passe un faux entretien à voix haute : présente-toi, dis pourquoi le poste t’intéresse, un point fort, un point faible, et quand tu peux commencer."
+  },
+  {
+   "t": "texte",
+   "x": "Parle de tes études en une minute : ton année, ta matière préférée, ton dernier examen et ton projet."
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "La note est tombée, c’est réussi. Оле́на :",
+   "r": [
+    "Я скла́ла і́спит.",
+    "Я склада́ла і́спит.",
+    "Я склада́ю і́спит.",
+    "Я бу́ду склада́ти і́спит."
+   ],
+   "e": "Perfectif au passé."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Я на ___ ку́рсі. (тре́тій)",
+   "rep": [
+    "третьому"
+   ],
+   "e": "Locatif : тре́тьому."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : ___ переклада́чка з до́свідом. (on recherche)",
+   "rep": [
+    "Потрібна"
+   ],
+   "e": "Féminin : потрі́бна."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Я ві́льно володі́ю ___. (францу́зька)",
+   "rep": [
+    "французькою"
+   ],
+   "e": "Володі́ти + instrumental."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : ___ ціка́вить ця поса́да. (я)",
+   "rep": [
+    "Мене"
+   ],
+   "e": "Accusatif : мене́."
+  },
+  {
+   "t": "choix",
+   "q": "« Яка́ зарпла́та на ру́ки? » demande",
+   "r": [
+    "le salaire net",
+    "le mode de paiement",
+    "le jour de paie",
+    "le salaire brut"
+   ],
+   "e": "На ру́ки : ce que tu touches."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Вони́ заробля́ють бага́то ___. (гро́ші)",
+   "rep": [
+    "грошей"
+   ],
+   "e": "Бага́то + génitif pluriel : гро́шей."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Його́ звільни́ли мину́лого ти́жня.",
+   "r": [
+    "On l’a renvoyé la semaine dernière.",
+    "Il a démissionné la semaine dernière.",
+    "On l’a embauché la semaine dernière.",
+    "Il était en congé la semaine dernière."
+   ],
+   "e": "Sans -ся : on l’a renvoyé."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Ми вам зателефону́ємо за́втра.",
+   "r": [
+    "Nous vous appellerons demain.",
+    "Vous nous appellerez demain.",
+    "Nous vous écrirons demain.",
+    "Nous vous avons appelé hier."
+   ],
+   "e": "Ми, nous ; вам, à vous."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Моя́ коле́га у ___. (відпу́стка)",
+   "rep": [
+    "відпустці"
+   ],
+   "e": "Locatif : к devient ц."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Je peux commencer à partir de lundi. »",
+   "rep": [
+    "Я можу почати з понеділка"
+   ],
+   "e": "З + génitif."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "стажува́ння",
+   "rep": [
+    "стажування"
+   ],
+   "fr": "un stage",
+   "e": "Nom neutre en -ння."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris au masculin : Вона́ звільни́лася. Він ___.",
+   "rep": [
+    "звільнився"
+   ],
+   "e": "-лася devient -вся."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "досвід",
+   "fr": "l’expérience",
+   "e": "Д descend, о est un rond, с un demi-cercle ouvert, в monte."
+  }
+ ],
+ "date": "2026-11-10",
+ "version": 1
+}

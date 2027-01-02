@@ -1,0 +1,298 @@
+{
+ "id": "m51-bilan",
+ "module": "51. Livres, films, médias",
+ "titre": "Bilan du module",
+ "but": "Présenter une œuvre, la critiquer, et lire la presse avec méfiance.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La fiche"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "L’étape",
+    "La phrase"
+   ],
+   "l": [
+    [
+     "le sujet",
+     "У рома́ні йде́ться про дру́жбу."
+    ],
+    [
+     "le cadre",
+     "Ді́я відбува́ється у Ки́єві."
+    ],
+    [
+     "le héros",
+     "Головни́й геро́й — студе́нт."
+    ],
+    [
+     "le choc",
+     "Аж ра́птом він зника́є."
+    ],
+    [
+     "l’avis",
+     "Мене́ врази́ла гра акто́рів."
+    ],
+    [
+     "le conseil",
+     "Ра́джу подиви́тися."
+    ],
+    [
+     "la presse",
+     "За слова́ми журналі́ста…"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "L’examen demande une critique de 50 à 70 mots. Six phrases suffisent : une par ligne du tableau, sans la presse."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "вірш",
+     "un poème"
+    ],
+    [
+     "пое́т, поете́са",
+     "un poète, une poétesse"
+    ],
+    [
+     "детекти́в",
+     "un roman ou film policier"
+    ],
+    [
+     "коме́дія",
+     "une comédie"
+    ],
+    [
+     "гляда́ч",
+     "un spectateur"
+    ],
+    [
+     "у головні́й ро́лі",
+     "dans le rôle principal"
+    ],
+    [
+     "головна́ ду́мка",
+     "l’idée principale"
+    ],
+    [
+     "з пе́ршої сторі́нки",
+     "dès la première page"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Oksana",
+     "f",
+     "Що ти за́раз чита́єш?",
+     "Que lis-tu en ce moment ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Детекти́в. Ді́я відбува́ється у по́їзді.",
+     "Un policier. L’action se passe dans un train."
+    ],
+    [
+     "Oksana",
+     "f",
+     "І що там?",
+     "Et qu’est-ce qui s’y passe ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Споча́тку зника́є валі́за, а по́тім провідни́к.",
+     "D’abord une valise disparaît, puis le chef de wagon."
+    ],
+    [
+     "Oksana",
+     "f",
+     "А хто злоді́й?",
+     "Et qui est le voleur ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ще не зна́ю. Залиши́лося де́сять сторіно́к.",
+     "Je ne sais pas encore. Il reste dix pages."
+    ],
+    [
+     "Oksana",
+     "f",
+     "Це провідни́к. Я чита́ла!",
+     "C’est le chef de wagon. Je l’ai lu !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "з пе́ршої сторі́нки",
+    "Ра́джу подиви́тися!"
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À voix haute"
+  },
+  {
+   "t": "texte",
+   "x": "L’appli ne t’entend pas : fais cette partie seul à voix haute, puis avec ton amie."
+  },
+  {
+   "t": "texte",
+   "x": "Présente un film en une minute : sujet, lieu, héros, début, choc, puis ton avis. Ne raconte pas la fin."
+  },
+  {
+   "t": "texte",
+   "x": "Lis le titre d’un article ukrainien à voix haute, puis dis qui parle, quelle est la source et si tu y crois."
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Dans ce livre, il s’agit de la mer. »",
+   "r": [
+    "У кни́зі йде́ться про мо́ре.",
+    "Кни́га йде́ться про мо́ре.",
+    "У кни́зі йде́ться мо́рем.",
+    "Кни́га йде про мо́ре."
+   ],
+   "e": "Йде́ться sans sujet."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Ді́я ___ у Льво́ві. (відбува́тися)",
+   "rep": [
+    "відбувається"
+   ],
+   "e": "Présent : відбува́ється."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au présent : Аж ра́птом він ___. (зника́ти)",
+   "rep": [
+    "зникає"
+   ],
+   "e": "Récit au présent : imperfectif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Мені́ не ___ кіне́ць. (сподо́батися)",
+   "rep": [
+    "сподобався"
+   ],
+   "e": "Кіне́ць est masculin."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Мене́ ___ ця істо́рія. (врази́ти)",
+   "rep": [
+    "вразила"
+   ],
+   "e": "Істо́рія est féminin."
+  },
+  {
+   "t": "choix",
+   "q": "Une histoire qu’on n’arrive pas à lâcher :",
+   "r": [
+    "захо́плива",
+    "нудна́",
+    "передба́чувана",
+    "коро́тка"
+   ],
+   "e": "Захо́пливий : captivant."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Не ва́рто чита́ти цю кни́гу.",
+   "r": [
+    "Ce livre ne vaut pas la peine d’être lu.",
+    "Il faut absolument lire ce livre.",
+    "Je n’ai pas lu ce livre.",
+    "Ce livre est trop cher."
+   ],
+   "e": "Ва́рто : ça vaut la peine."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "За слова́ми полі́ції, доро́гу закри́то.",
+   "r": [
+    "Selon la police, la route est fermée.",
+    "La police va fermer la route.",
+    "La police cherche la route.",
+    "Selon la police, la route est ouverte."
+   ],
+   "e": "За слова́ми + génitif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : За слова́ми ___, усе́ до́бре. (лі́карка)",
+   "rep": [
+    "лікарки"
+   ],
+   "e": "Génitif féminin : лі́карки."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Je conseille de lire ce roman. »",
+   "rep": [
+    "Раджу прочитати цей роман"
+   ],
+   "e": "Ра́джу + infinitif perfectif."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "головна́ герої́ня",
+   "rep": [
+    "головна героїня"
+   ],
+   "fr": "l’héroïne",
+   "e": "Les deux mots au féminin."
+  },
+  {
+   "t": "saisie",
+   "q": "« Un épisode » : Я подиви́вся одну́ ___.",
+   "rep": [
+    "серію"
+   ],
+   "e": "Accusatif : се́рію."
+  },
+  {
+   "t": "choix",
+   "q": "« Il aurait acheté une maison. » (rumeur)",
+   "r": [
+    "Він ні́бито купи́в буди́нок.",
+    "Він купи́в би буди́нок.",
+    "Він ку́пить буди́нок.",
+    "Він ма́є купи́ти буди́нок."
+   ],
+   "e": "Ні́бито : le doute."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "глядач",
+   "fr": "un spectateur",
+   "e": "Г est une petite vague, л commence par un crochet, я finit par une boucle, д descend."
+  }
+ ],
+ "date": "2026-11-16",
+ "version": 1
+}
