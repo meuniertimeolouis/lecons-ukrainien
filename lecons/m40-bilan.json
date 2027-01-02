@@ -1,0 +1,310 @@
+{
+ "id": "m40-bilan",
+ "module": "40. Acheter et réclamer",
+ "titre": "Bilan du module",
+ "but": "Mener un achat jusqu’au bout, réclamation comprise.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La fiche"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Le besoin",
+    "La phrase"
+   ],
+   "l": [
+    [
+     "trop",
+     "Цей светр мені́ завели́кий."
+    ],
+    [
+     "échanger",
+     "обміня́ти на бі́льший ро́змір"
+    ],
+    [
+     "se faire rembourser",
+     "поверну́ти гро́ші"
+    ],
+    [
+     "la mauvaise taille",
+     "не той ро́змір"
+    ],
+    [
+     "commande et résultat",
+     "Я замовля́в чо́рний, а отри́мав сі́рий."
+    ],
+    [
+     "écart de prix",
+     "на сто гри́вень деше́вше"
+    ],
+    [
+     "multiple",
+     "удві́чі доро́жче"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Trois на à ne pas mélanger avec за : обміня́ти на, гара́нтія на рік, на сто гри́вень деше́вше. Le prix seul garde за."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Покли́чте, будь ла́ска, адміністра́тора.",
+     "Appelez le responsable, s’il vous plaît."
+    ],
+    [
+     "Я хо́чу написа́ти ска́ргу.",
+     "Je veux déposer une réclamation."
+    ],
+    [
+     "Дя́кую за розумі́ння.",
+     "Merci de votre compréhension."
+    ],
+    [
+     "Мене́ це не влашто́вує.",
+     "Cela ne me convient pas."
+    ],
+    [
+     "Коли́ бу́де доста́вка?",
+     "Quand la livraison arrivera-t-elle ?"
+    ],
+    [
+     "Дава́йте зна́йдемо рі́шення.",
+     "Trouvons une solution."
+    ],
+    [
+     "рі́шення",
+     "solution, décision"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "До́брий день! Я замовля́ла си́ню су́кню, а отри́мала сі́ру.",
+     "Bonjour ! J’avais commandé une robe bleue, et j’ai reçu une grise."
+    ],
+    [
+     "Le vendeur",
+     "m",
+     "Ви́бачте, ста́лася поми́лка. А ро́змір той?",
+     "Excusez-nous, il y a eu une erreur. Et la taille est la bonne ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Теж ні. Вона́ мені́ завели́ка.",
+     "Non plus. Elle est trop grande pour moi."
+    ],
+    [
+     "Le vendeur",
+     "m",
+     "Мо́жемо обміня́ти її́ на си́ню, але́ че́рез ти́ждень.",
+     "Nous pouvons l’échanger contre une bleue, mais dans une semaine."
+    ],
+    [
+     "Olena",
+     "f",
+     "Мені́ вона́ потрі́бна в субо́ту.",
+     "J’en ai besoin samedi."
+    ],
+    [
+     "Le vendeur",
+     "m",
+     "Тоді́ ми пове́рнемо гро́ші. Чек у вас є?",
+     "Alors nous vous remboursons. Vous avez le ticket ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Так. А ця чо́рна скі́льки ко́штує?",
+     "Oui. Et cette noire, elle coûte combien ?"
+    ],
+    [
+     "Le vendeur",
+     "m",
+     "Вона́ на три́дцять відсо́тків деше́вша. І ваш ро́змір!",
+     "Elle est trente pour cent moins chère. Et c’est votre taille !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Це не той ро́змір",
+    "поверну́ти гро́ші",
+    "на три́дцять відсо́тків деше́вша"
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À voix haute"
+  },
+  {
+   "t": "texte",
+   "x": "L’appli ne t’entend pas : fais cette partie seul à voix haute, puis avec ton amie."
+  },
+  {
+   "t": "texte",
+   "x": "Raconte un achat raté pendant une minute : ce que tu avais commandé, ce que tu as reçu, ce que tu as demandé."
+  },
+  {
+   "t": "texte",
+   "x": "Compare deux magasins ou deux sites : prix, écart, livraison, garantie, puis dis lequel tu choisis."
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Ces bottes sont trop petites pour moi. »",
+   "r": [
+    "Ці чо́боти мені́ замалі́.",
+    "Ці чо́боти ме́не замалі́.",
+    "Ці чо́боти мені́ ду́же малі́.",
+    "Ці чо́боти мені́ замала́."
+   ],
+   "e": "За- : trop. Le datif, et l’accord au pluriel."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot : Я хо́чу обміня́ти чо́рну су́мку ___ бі́лу.",
+   "rep": [
+    "на"
+   ],
+   "e": "Обміня́ти… на + accusatif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Мені́ дали́ не ___ ключ. (pas la bonne)",
+   "rep": [
+    "той"
+   ],
+   "e": "Ключ est masculin : той."
+  },
+  {
+   "t": "choix",
+   "q": "« Vingt pour cent plus cher »",
+   "r": [
+    "на два́дцять відсо́тків доро́жче",
+    "за два́дцять відсо́тків доро́жче",
+    "два́дцять відсо́тків деше́вше",
+    "удві́чі доро́жче"
+   ],
+   "e": "L’écart : на."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « On m’a remboursé hier. »",
+   "rep": [
+    "Мені повернули гроші вчора",
+    "Вчора мені повернули гроші"
+   ],
+   "e": "Datif + pluriel sans sujet."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Ця ку́ртка мені́ задорога́.",
+   "r": [
+    "Cette veste est trop chère pour moi.",
+    "Cette veste est très chère à mes yeux.",
+    "Cette veste est trop grande pour moi.",
+    "Cette veste est moins chère que la mienne."
+   ],
+   "e": "Задорога́ : trop chère."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec ко́лір : Це не той ___.",
+   "rep": [
+    "колір"
+   ],
+   "e": "Не той + nominatif masculin."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "У вас є чек?",
+   "rep": [
+    "У вас є чек"
+   ],
+   "fr": "avez-vous le ticket ?",
+   "e": "Чек : le ticket de caisse, pas le chèque."
+  },
+  {
+   "t": "choix",
+   "q": "« Trois fois moins cher »",
+   "r": [
+    "утри́чі деше́вше",
+    "на три деше́вше",
+    "три́чі на день деше́вше",
+    "утри́чі доро́жче"
+   ],
+   "e": "Un multiple, en un mot."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au passé, Luc parle : Я замовля́в чай, а ___ ка́ву. (отри́мати)",
+   "rep": [
+    "отримав"
+   ],
+   "e": "Un homme : отри́мав."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « une garantie de deux ans ».",
+   "rep": [
+    "гарантія на два роки"
+   ],
+   "e": "Une durée prévue : на."
+  },
+  {
+   "t": "saisie",
+   "q": "« Ça te va très bien. » Complète d’un mot : Тобі́ ду́же ___.",
+   "rep": [
+    "личить",
+    "пасує"
+   ],
+   "e": "Ли́чити + datif."
+  },
+  {
+   "t": "choix",
+   "q": "« Ce n’est pas ce que j’avais commandé. » Une femme parle.",
+   "r": [
+    "Це не те, що я замовля́ла.",
+    "Це не та, що я замовля́ла су́мку.",
+    "Це не так, як я замовля́ла су́мка.",
+    "Це не те, що я замовля́в."
+   ],
+   "e": "Те, що, et le passé au féminin."
+  },
+  {
+   "t": "saisie",
+   "q": "Demande « Est-ce qu’on peut être remboursé ? »",
+   "rep": [
+    "Можна повернути гроші"
+   ],
+   "e": "Поверну́ти гро́ші : rendre l’argent."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "дешевше",
+   "fr": "moins cher",
+   "e": "Д descend, в monte, ш a trois jambages reliés par le bas."
+  }
+ ],
+ "date": "2026-09-17",
+ "version": 1
+}

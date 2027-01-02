@@ -1,0 +1,301 @@
+{
+ "id": "m39-bilan",
+ "module": "39. Chez le médecin",
+ "titre": "Bilan du module",
+ "but": "Tenir une consultation entière, du symptôme à l’ordonnance.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La fiche"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "La question",
+    "Ta réponse ou la sienne"
+   ],
+   "l": [
+    [
+     "Що вас турбу́є?",
+     "Мене́ ну́дить. Мені́ ва́жко ди́хати."
+    ],
+    [
+     "Відко́ли?",
+     "Уже́ тре́тій день. З понеді́лка."
+    ],
+    [
+     "Як прийма́ти?",
+     "По одні́й табле́тці три́чі на день."
+    ],
+    [
+     "Як до́вго?",
+     "Про́тягом ти́жня."
+    ],
+    [
+     "Що мені́ роби́ти?",
+     "Вам ва́рто відпочи́ти."
+    ],
+    [
+     "А ка́ву мо́жна?",
+     "Вам не мо́жна."
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "У ме́не алергі́я на горі́хи.",
+     "Je suis allergique aux noix."
+    ],
+    [
+     "Я вже прийма́ю і́нші лі́ки.",
+     "Je prends déjà d’autres médicaments."
+    ],
+    [
+     "Ви́пишіть реце́пт, будь ла́ска.",
+     "Faites-moi une ordonnance, s’il vous plaît."
+    ],
+    [
+     "Коли́ прийти́ ще раз?",
+     "Quand dois-je revenir ?"
+    ],
+    [
+     "Поясні́ть, будь ла́ска, прості́ше.",
+     "Expliquez plus simplement, s’il vous plaît."
+    ],
+    [
+     "Бажа́ю шви́дко оду́жати!",
+     "Bon rétablissement !"
+    ],
+    [
+     "оду́жати",
+     "guérir"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Le médecin",
+     "m",
+     "Захо́дьте! Що вас турбу́є?",
+     "Entrez ! Qu’est-ce qui vous amène ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Мені́ бо́ляче ковта́ти, і мене́ моро́зить.",
+     "J’ai mal quand j’avale, et j’ai des frissons."
+    ],
+    [
+     "Le médecin",
+     "m",
+     "Відко́ли?",
+     "Depuis quand ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "З середи́. Учо́ра ста́ло гі́рше.",
+     "Depuis mercredi. Hier, ça a empiré."
+    ],
+    [
+     "Le médecin",
+     "m",
+     "Алергі́я на лі́ки є?",
+     "Vous êtes allergique à des médicaments ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Ні. Ті́льки на горі́хи.",
+     "Non. Seulement aux noix."
+    ],
+    [
+     "Le médecin",
+     "m",
+     "Прийма́йте по одні́й табле́тці три́чі на день. І вам не мо́жна вихо́дити на робо́ту.",
+     "Prenez un comprimé trois fois par jour. Et vous ne devez pas aller au travail."
+    ],
+    [
+     "Olena",
+     "f",
+     "Це найкра́щі лі́ки! Дя́кую, лі́карю!",
+     "C’est le meilleur des remèdes ! Merci, docteur !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Що вас турбу́є?",
+    "Мене́ моро́зить",
+    "про́тягом ти́жня"
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À voix haute"
+  },
+  {
+   "t": "texte",
+   "x": "L’appli ne t’entend pas : fais cette partie seul à voix haute, puis avec ton amie."
+  },
+  {
+   "t": "texte",
+   "x": "Raconte ta dernière maladie pendant une minute : les symptômes, depuis quand, le traitement, l’évolution."
+  },
+  {
+   "t": "texte",
+   "x": "Joue le médecin : donne à une amie fatiguée trois conseils et une interdiction."
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« J’ai du mal à respirer. »",
+   "r": [
+    "Мені́ ва́жко ди́хати.",
+    "Мене́ ва́жко ди́хати.",
+    "Я ва́жко ди́хати.",
+    "У ме́не ва́жко ди́хати."
+   ],
+   "e": "Adverbe : le datif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot : ___ ну́дить. (elle)",
+   "rep": [
+    "Її"
+   ],
+   "e": "Ну́дить + accusatif : її́."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec вівто́рок : Він хворі́є з ___.",
+   "rep": [
+    "вівторка"
+   ],
+   "e": "З + génitif : вівто́рка."
+  },
+  {
+   "t": "choix",
+   "q": "« Je tousse depuis une semaine. »",
+   "r": [
+    "Я ка́шляю вже ти́ждень.",
+    "Я ка́шляв ти́ждень тому́.",
+    "Я ка́шляю на ти́ждень.",
+    "Я ка́шляю з ти́ждень."
+   ],
+   "e": "Ça dure : présent + уже́ + accusatif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec ло́жка : по одні́й ___",
+   "rep": [
+    "ложці"
+   ],
+   "e": "Après одні́й : locatif, et к devient ц."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Prenez un comprimé trois fois par jour. »",
+   "rep": [
+    "Приймайте по одній таблетці тричі на день",
+    "Приймайте тричі на день по одній таблетці"
+   ],
+   "e": "Combien, puis combien de fois."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Вам не мо́жна займа́тися спо́ртом.",
+   "r": [
+    "Le sport vous est interdit.",
+    "Vous n’avez pas besoin de faire du sport.",
+    "Vous devriez faire du sport.",
+    "Vous n’aimez pas le sport."
+   ],
+   "e": "Не мо́жна : interdit."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Мені́ вже кра́ще.",
+   "rep": [
+    "Мені вже краще"
+   ],
+   "fr": "je vais déjà mieux",
+   "e": "Un état : мені́ + adverbe."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : У ме́не алергі́я ___ горі́хи.",
+   "rep": [
+    "на"
+   ],
+   "e": "Алергі́я на + accusatif."
+  },
+  {
+   "t": "choix",
+   "q": "« Tu n’as pas besoin d’aller à l’hôpital. »",
+   "r": [
+    "Тобі́ не тре́ба йти в ліка́рню.",
+    "Тобі́ не мо́жна йти в ліка́рню.",
+    "Тебе́ не тре́ба йти в ліка́рню.",
+    "Ти не слід йти в ліка́рню."
+   ],
+   "e": "Не тре́ба : pas besoin."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris au passé : Мене́ моро́зить. Мене́ ___.",
+   "rep": [
+    "морозило"
+   ],
+   "e": "Sans sujet : le neutre."
+  },
+  {
+   "t": "saisie",
+   "q": "« deux fois par jour » Complète d’un mot : ___ на день",
+   "rep": [
+    "двічі"
+   ],
+   "e": "Дві́чі : deux fois."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au passé : Лі́карка ___ мені́ мазь. (призна́чити)",
+   "rep": [
+    "призначила"
+   ],
+   "e": "Une femme : призна́чила."
+  },
+  {
+   "t": "choix",
+   "q": "« Vous devriez arrêter de fumer. » Вам ва́рто ___.",
+   "r": [
+    "ки́нути пали́ти",
+    "ки́нути пали́ли",
+    "ки́нув пали́ти",
+    "ки́нути запали́ти"
+   ],
+   "e": "Ва́рто + infinitif, puis ки́нути + infinitif."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "приймати",
+   "fr": "prendre (un médicament)",
+   "e": "П a deux jambages, р descend, т en a trois."
+  }
+ ],
+ "date": "2026-09-12",
+ "version": 1
+}

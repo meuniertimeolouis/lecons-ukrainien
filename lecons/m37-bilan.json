@@ -1,0 +1,312 @@
+{
+ "id": "m37-bilan",
+ "module": "37. Voyager et gérer l’imprévu",
+ "titre": "Bilan du module",
+ "but": "Te tirer d’affaire en voyage, du départ à l’arrivée.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La fiche"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "La situation",
+    "La phrase"
+   ],
+   "l": [
+    [
+     "interdit",
+     "Тут заборо́нено фотографува́ти."
+    ],
+    [
+     "panne",
+     "У нас злама́лася маши́на."
+    ],
+    [
+     "retard",
+     "По́тяг запі́знюється на годи́ну."
+    ],
+    [
+     "cause",
+     "че́рез него́ду"
+    ],
+    [
+     "annulation",
+     "Рейс скасува́ли."
+    ],
+    [
+     "vol",
+     "У ме́не вкра́ли гамане́ць."
+    ],
+    [
+     "contrainte",
+     "Мені́ довело́ся чека́ти."
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Trois façons de ne pas nommer un responsable : -ся (злама́лася), le pluriel sans sujet (вкра́ли), la forme en -но (заборо́нено)."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Допоможі́ть, будь ла́ска!",
+     "Aidez-moi, s’il vous plaît !"
+    ],
+    [
+     "У ме́не пробле́ма з квитко́м.",
+     "J’ai un problème avec mon billet."
+    ],
+    [
+     "Мій бага́ж не прибу́в.",
+     "Mon bagage n’est pas arrivé."
+    ],
+    [
+     "Куди́ мені́ зверну́тися?",
+     "À qui dois-je m’adresser ?"
+    ],
+    [
+     "Ви мо́жете це написа́ти?",
+     "Pouvez-vous l’écrire ?"
+    ],
+    [
+     "Усе́ бу́де до́бре.",
+     "Tout ira bien."
+    ],
+    [
+     "зверну́тися до",
+     "s’adresser à (+ génitif)"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "До́брий день! У ме́не пробле́ма: рейс скасува́ли.",
+     "Bonjour ! J’ai un problème : mon vol est annulé."
+    ],
+    [
+     "L’employée",
+     "f",
+     "Так, че́рез него́ду. Мені́ ду́же шкода́.",
+     "Oui, à cause du mauvais temps. Je suis vraiment désolée."
+    ],
+    [
+     "Luc",
+     "m",
+     "Що мені́ роби́ти? Є і́нший рейс?",
+     "Qu’est-ce que je dois faire ? Il y a un autre vol ?"
+    ],
+    [
+     "L’employée",
+     "f",
+     "За́втра вра́нці. Вам доведе́ться почека́ти до сьо́мої.",
+     "Demain matin. Il vous faudra attendre jusqu’à sept heures."
+    ],
+    [
+     "Luc",
+     "m",
+     "До́бре, поміня́йте мені́ квито́к, будь ла́ска.",
+     "D’accord, changez-moi le billet, s’il vous plaît."
+    ],
+    [
+     "L’employée",
+     "f",
+     "Ось ваш нови́й квито́к. А за готе́ль пла́тимо ми.",
+     "Voici votre nouveau billet. Et l’hôtel, c’est nous qui le payons."
+    ],
+    [
+     "Luc",
+     "m",
+     "Дя́кую! А мій бага́ж?",
+     "Merci ! Et mon bagage ?"
+    ],
+    [
+     "L’employée",
+     "f",
+     "Він полети́ть ра́зом із ва́ми.",
+     "Il partira avec vous."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Рейс скасува́ли",
+    "У ме́не пробле́ма з квитко́м",
+    "Усе́ бу́де до́бре"
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À voix haute"
+  },
+  {
+   "t": "texte",
+   "x": "L’appli ne t’entend pas : fais cette partie seul à voix haute, puis avec ton amie."
+  },
+  {
+   "t": "texte",
+   "x": "Raconte un voyage raté pendant une minute : le retard, la cause, ce que tu as dû faire."
+  },
+  {
+   "t": "texte",
+   "x": "Joue la scène à la police : dis ce qu’on t’a volé, où, quand, et décris l’objet."
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« On m’a volé mon sac. »",
+   "r": [
+    "У ме́не вкра́ли су́мку.",
+    "Мені́ вкра́ли су́мку.",
+    "У ме́не вкра́ла су́мка.",
+    "Я вкрав су́мку."
+   ],
+   "e": "У + génitif, puis le pluriel sans sujet."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot : По́тяг запі́знюється ___ пів годи́ни.",
+   "rep": [
+    "на"
+   ],
+   "e": "L’écart : на."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : У ме́не ___ маши́на. (злама́тися, au passé)",
+   "rep": [
+    "зламалася",
+    "зламалась"
+   ],
+   "e": "Маши́на est féminin : злама́лася."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot, « interdit » : Тут ___ пали́ти.",
+   "rep": [
+    "заборонено"
+   ],
+   "e": "-но, sans accord."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « J’ai dû changer mon billet. »",
+   "rep": [
+    "Мені довелося поміняти квиток",
+    "Квиток мені довелося поміняти"
+   ],
+   "e": "Datif + довело́ся + infinitif."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Ми запізни́лися на по́тяг че́рез ава́рію.",
+   "r": [
+    "Nous avons raté le train à cause d’un accident.",
+    "Le train a eu un accident et du retard.",
+    "Nous avons raté le train à cause de la neige.",
+    "Nous sommes arrivés à l’heure malgré l’accident."
+   ],
+   "e": "На по́тяг : ce qu’on manque. Че́рез : la cause."
+  },
+  {
+   "t": "choix",
+   "q": "« À cause de la pluie »",
+   "r": [
+    "че́рез дощ",
+    "бо дощ",
+    "тому́ що дощ",
+    "на дощ"
+   ],
+   "e": "Devant un nom : че́рез."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Рейс затри́мується.",
+   "rep": [
+    "Рейс затримується"
+   ],
+   "fr": "le vol est retardé",
+   "e": "-ться se dit avec un ц long : -цця."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au futur : Нам ___ йти пі́шки. (довести́ся)",
+   "rep": [
+    "доведеться"
+   ],
+   "e": "Une contrainte à venir."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris à la pompe « pour mille hryvnias ».",
+   "rep": [
+    "на тисячу гривень",
+    "на одну тисячу гривень"
+   ],
+   "e": "На + somme, à l’accusatif."
+  },
+  {
+   "t": "choix",
+   "q": "« À qui dois-je m’adresser ? »",
+   "r": [
+    "Куди́ мені́ зверну́тися?",
+    "Куди́ я зверну́тися?",
+    "Де ме́не зверну́тися?",
+    "Куди́ мені́ поверну́ти?"
+   ],
+   "e": "Datif + infinitif : мені́ зверну́тися."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot : Оле́на пої́хала ___ ме́не. (à ma place)",
+   "rep": [
+    "замість"
+   ],
+   "e": "За́мість + génitif : ме́не."
+  },
+  {
+   "t": "saisie",
+   "q": "« J’ai oublié les clés dans le taxi. » Luc parle. Complète d’un mot : Я ___ ключі́ в таксі́.",
+   "rep": [
+    "забув",
+    "залишив"
+   ],
+   "e": "Забу́ти + lieu au locatif."
+  },
+  {
+   "t": "choix",
+   "q": "« On m’a dit que c’était interdit. »",
+   "r": [
+    "Мені́ сказа́ли, що це заборо́нено.",
+    "Я сказа́ли, що це заборо́нено.",
+    "Мені́ сказа́ли, що це заборо́нений.",
+    "Мене́ сказа́ли, що це заборо́нено."
+   ],
+   "e": "« On » : le pluriel. Une règle : -но."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "багаж",
+   "fr": "bagage",
+   "e": "Б monte ; ж : deux courbes adossées à un trait central."
+  }
+ ],
+ "date": "2026-09-02",
+ "version": 1
+}

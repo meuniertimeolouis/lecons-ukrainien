@@ -1,0 +1,269 @@
+{
+ "id": "m38-2-komunalka",
+ "module": "38. Louer et entretenir un logement",
+ "titre": "Les charges : плати́ти за, вхо́дити в",
+ "but": "Savoir ce que tu paies, à part ou avec le loyer.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Плати́ти demande за + accusatif pour la chose payée. Ce qui est compris « entre dans » le prix : вхо́дити в + accusatif."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "La charge",
+    "Je paie",
+    "Est-ce compris ?"
+   ],
+   "l": [
+    [
+     "сві́тло",
+     "Я плачу́ за сві́тло.",
+     "Сві́тло вхо́дить у ва́ртість."
+    ],
+    [
+     "вода́",
+     "Я плачу́ за во́ду.",
+     "Вода́ вхо́дить у ва́ртість."
+    ],
+    [
+     "опа́лення",
+     "Я плачу́ за опа́лення.",
+     "Опа́лення окре́мо."
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Le prix varie ? Зале́жить від + génitif, « cela dépend de »."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "раху́нок за сві́тло",
+     "facture d’électricité"
+    ],
+    [
+     "Це вхо́дить у ва́ртість?",
+     "C’est compris dans le prix ?"
+    ],
+    [
+     "Комуна́льні окре́мо.",
+     "Les charges sont en plus."
+    ],
+    [
+     "Взи́мку до́рого, бо опа́лення.",
+     "L’hiver, c’est cher, à cause du chauffage."
+    ],
+    [
+     "Зале́жить від сезо́ну.",
+     "Ça dépend de la saison."
+    ],
+    [
+     "Скі́льки вихо́дить на мі́сяць?",
+     "Combien cela fait-il par mois ?"
+    ],
+    [
+     "сві́тло",
+     "lumière, et électricité dans la vie courante"
+    ],
+    [
+     "опа́лення",
+     "chauffage"
+    ],
+    [
+     "лічи́льник",
+     "compteur"
+    ],
+    [
+     "окре́мо",
+     "à part"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Я плачу́ сві́тло calque le français « payer l’électricité ». Il faut за : плачу́ за сві́тло. Sans за, плати́ти a pour complément une somme : плачу́ ти́сячу гри́вень."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "La somme sans préposition, la chose avec за : плачу́ ти́сячу гри́вень за во́ду."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Оле́но, скі́льки ти пла́тиш за кварти́ру?",
+     "Olena, combien paies-tu pour l’appartement ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Де́сять ти́сяч на мі́сяць, але́ комуна́льні окре́мо.",
+     "Dix mille par mois, mais les charges sont en plus."
+    ],
+    [
+     "Luc",
+     "m",
+     "А скі́льки вихо́дить?",
+     "Et ça fait combien ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Зале́жить від сезо́ну. Взи́мку бага́то, бо опа́лення.",
+     "Ça dépend de la saison. Beaucoup l’hiver, à cause du chauffage."
+    ],
+    [
+     "Luc",
+     "m",
+     "А інтерне́т?",
+     "Et Internet ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Інтерне́т вхо́дить у ва́ртість. Пощасти́ло!",
+     "Internet est compris. J’ai de la chance !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "раху́нок за сві́тло",
+    "Це вхо́дить у ва́ртість?"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Je paie l’électricité. »",
+   "r": [
+    "Я плачу́ за сві́тло.",
+    "Я плачу́ сві́тло.",
+    "Я плачу́ на сві́тло.",
+    "Я плачу́ сві́тлу."
+   ],
+   "e": "La chose payée : за + accusatif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec вода́ : Я плачу́ за ___.",
+   "rep": [
+    "воду"
+   ],
+   "e": "За + accusatif : во́ду."
+  },
+  {
+   "t": "saisie",
+   "q": "Demande « C’est compris dans le prix ? »",
+   "rep": [
+    "Це входить у вартість",
+    "Це входить в вартість",
+    "Це входить у ціну",
+    "Це входить в ціну"
+   ],
+   "e": "Вхо́дити у + accusatif : ва́ртість."
+  },
+  {
+   "t": "choix",
+   "q": "« Ça dépend de la saison. »",
+   "r": [
+    "Зале́жить від сезо́ну.",
+    "Зале́жить на сезо́н.",
+    "Зале́жить з сезо́ну.",
+    "Зале́жить сезо́ном."
+   ],
+   "e": "Від + génitif."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Опа́лення вхо́дить у ва́ртість.",
+   "r": [
+    "Le chauffage est compris dans le prix.",
+    "Le chauffage est payé à part.",
+    "Le chauffage coûte cher.",
+    "Le chauffage ne marche pas."
+   ],
+   "e": "Вхо́дить у ва́ртість : inclus."
+  },
+  {
+   "t": "saisie",
+   "q": "« Les charges sont en plus. » Complète d’un mot : Комуна́льні ___.",
+   "rep": [
+    "окремо"
+   ],
+   "e": "Окре́мо : à part."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Combien paies-tu pour l’appartement ? »",
+   "rep": [
+    "Скільки ти платиш за квартиру"
+   ],
+   "e": "За + accusatif : кварти́ру."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Ось раху́нок за сві́тло.",
+   "rep": [
+    "Ось рахунок за світло"
+   ],
+   "fr": "voici la facture d’électricité",
+   "e": "Раху́нок за + accusatif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au présent : Ми ___ ти́сячу гри́вень. (плати́ти)",
+   "rep": [
+    "платимо",
+    "платим"
+   ],
+   "e": "La somme suit sans préposition."
+  },
+  {
+   "t": "saisie",
+   "q": "« Ça dépend de toi. » Complète : Це зале́жить ___ ___. (deux mots)",
+   "rep": [
+    "від тебе"
+   ],
+   "e": "Від + génitif : те́бе."
+  },
+  {
+   "t": "choix",
+   "q": "L’appareil qui mesure ce que tu consommes :",
+   "r": [
+    "лічи́льник",
+    "раху́нок",
+    "опа́лення",
+    "ва́ртість"
+   ],
+   "e": "Лічи́ти : compter."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "рахунок",
+   "fr": "facture, compte",
+   "e": "Р et у descendent, х : deux courbes dos à dos."
+  }
+ ],
+ "date": "2026-09-04",
+ "version": 1
+}

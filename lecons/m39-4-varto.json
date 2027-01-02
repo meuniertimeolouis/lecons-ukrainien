@@ -1,0 +1,275 @@
+{
+ "id": "m39-4-varto",
+ "module": "39. Chez le médecin",
+ "titre": "Les conseils : ва́рто, слід, не мо́жна",
+ "but": "Mesurer la force d’un conseil et en donner un.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Ces mots se rangent du conseil léger à l’interdiction. Tous se construisent pareil : personne au datif, puis infinitif."
+  },
+  {
+   "t": "frise",
+   "l": [
+    [
+     "ça vaut la peine",
+     "Вам **ва́рто** бі́льше гуля́ти.",
+     "vous devriez marcher plus"
+    ],
+    [
+     "il convient",
+     "Вам **слід** відпочи́ти.",
+     "il faut vous reposer"
+    ],
+    [
+     "il est nécessaire",
+     "Вам **тре́ба** зда́ти ана́ліз.",
+     "vous devez"
+    ],
+    [
+     "interdit",
+     "Вам **не мо́жна** пи́ти алкого́ль.",
+     "il vous est interdit"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "L’aspect suit le sens. Une habitude ou une interdiction prend l’imperfectif : не мо́жна пали́ти. Une action à faire une fois prend le perfectif : тре́ба зда́ти ана́ліз."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "пали́ти",
+     "ки́нути пали́ти",
+     "arrêter de fumer"
+    ],
+    [
+     "ї́сти соло́дке",
+     "**ме́нше** ї́сти соло́дкого",
+     "manger moins sucré"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Вам ва́рто ки́нути пали́ти.",
+     "Vous devriez arrêter de fumer."
+    ],
+    [
+     "Не тре́ба хвилюва́тися.",
+     "Il n’y a pas lieu de s’inquiéter."
+    ],
+    [
+     "лежа́ти в лі́жку",
+     "garder le lit"
+    ],
+    [
+     "зроби́ти ще́плення",
+     "se faire vacciner"
+    ],
+    [
+     "займа́тися спо́ртом",
+     "faire du sport"
+    ],
+    [
+     "Це шкідли́во.",
+     "C’est mauvais pour la santé."
+    ],
+    [
+     "Це ко́рисно.",
+     "C’est bon pour la santé."
+    ],
+    [
+     "до́бре ви́спатися",
+     "bien dormir, dormir son compte"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Не тре́ба et не мо́жна ne se valent pas. Вам не тре́ба йти : « ce n’est pas la peine ». Вам не мо́жна йти : « c’est interdit ». Une erreur ici change l’ordonnance."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Conseil d’ami ? Ва́рто. Ordre du médecin ? Тре́ба. Danger ? Не мо́жна, avec l’imperfectif."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Ну що сказа́в лі́кар?",
+     "Alors, qu’a dit le médecin ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Що мені́ ва́рто бі́льше спа́ти й ме́нше працюва́ти.",
+     "Que je devrais dormir plus et travailler moins."
+    ],
+    [
+     "Olena",
+     "f",
+     "Я тобі́ це кажу́ вже мі́сяць! А спорт?",
+     "Je te le dis depuis un mois ! Et le sport ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ще ти́ждень не мо́жна. Тре́ба лежа́ти в лі́жку.",
+     "Interdit encore une semaine. Je dois garder le lit."
+    ],
+    [
+     "Olena",
+     "f",
+     "А ка́ву мо́жна?",
+     "Et le café, tu as le droit ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Одну́ на день. Це найгі́рше!",
+     "Un par jour. C’est ça le pire !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Вам ва́рто відпочи́ти",
+    "Не мо́жна пали́ти"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Vous devriez dormir plus. » (un conseil)",
+   "r": [
+    "Вам ва́рто бі́льше спа́ти.",
+    "Вас ва́рто бі́льше спа́ти.",
+    "Ви ва́рто бі́льше спа́ти.",
+    "Вам не мо́жна бі́льше спа́ти."
+   ],
+   "e": "Datif + ва́рто + infinitif."
+  },
+  {
+   "t": "choix",
+   "q": "« Ce n’est pas la peine de venir demain. »",
+   "r": [
+    "За́втра не тре́ба прихо́дити.",
+    "За́втра не мо́жна прихо́дити.",
+    "За́втра не прийти́.",
+    "За́втра не слід прийшо́в."
+   ],
+   "e": "Не тре́ба : pas besoin. Не мо́жна : interdit."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot, « interdit » : Вам ___ ___ пали́ти. (deux mots)",
+   "rep": [
+    "не можна"
+   ],
+   "e": "Une interdiction médicale."
+  },
+  {
+   "t": "saisie",
+   "q": "« Tu devrais te reposer. » Complète d’un mot, en six lettres au plus : Тобі́ ___ відпочи́ти.",
+   "rep": [
+    "варто",
+    "слід",
+    "треба"
+   ],
+   "e": "Datif + ва́рто."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Не тре́ба хвилюва́тися.",
+   "r": [
+    "Il n’y a pas lieu de s’inquiéter.",
+    "Il est interdit de s’inquiéter.",
+    "Il faut s’inquiéter un peu.",
+    "Je ne m’inquiète jamais."
+   ],
+   "e": "Не тре́ба : ce n’est pas nécessaire."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Vous devriez arrêter de fumer. »",
+   "rep": [
+    "Вам варто кинути палити"
+   ],
+   "e": "Ки́нути + infinitif imperfectif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec ви : ___ слід лежа́ти в лі́жку.",
+   "rep": [
+    "Вам"
+   ],
+   "e": "La personne est au datif."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Це ду́же ко́рисно.",
+   "rep": [
+    "Це дуже корисно"
+   ],
+   "fr": "c’est très bon pour la santé",
+   "e": "Ко́рисно : accent sur la première syllabe."
+  },
+  {
+   "t": "choix",
+   "q": "« Arrêter de fumer »",
+   "r": [
+    "ки́нути пали́ти",
+    "ки́нути запали́ти",
+    "ки́нути палі́ння сигаре́т",
+    "не ки́нути пали́ти"
+   ],
+   "e": "Après ки́нути : l’imperfectif."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris le contraire de Це ко́рисно. Це ___.",
+   "rep": [
+    "шкідливо",
+    "некорисно"
+   ],
+   "e": "Шкідли́во : nuisible."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec соло́дке : Тре́ба ї́сти ме́нше ___.",
+   "rep": [
+    "солодкого"
+   ],
+   "e": "Ме́нше + génitif."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "варто",
+   "fr": "ça vaut la peine",
+   "e": "В monte, р descend, т a trois jambages."
+  }
+ ],
+ "date": "2026-09-11",
+ "version": 1
+}

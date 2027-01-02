@@ -1,0 +1,278 @@
+{
+ "id": "m40-1-zavelykyi",
+ "module": "40. Acheter et réclamer",
+ "titre": "Essayer : завели́кий, замали́й, задороги́й",
+ "but": "Dire qu’un article ne va pas, et demander le bon.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "« Trop » tient dans un préfixe : за- collé à l’adjectif. Les fins ne changent pas, l’accord non plus. La personne concernée est au datif."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "вели́кий",
+     "**за**вели́кий",
+     "trop grand"
+    ],
+    [
+     "мали́й",
+     "**за**мали́й",
+     "trop petit"
+    ],
+    [
+     "до́вгий",
+     "**за**до́вгий",
+     "trop long"
+    ],
+    [
+     "коро́ткий",
+     "**за**коро́ткий",
+     "trop court"
+    ],
+    [
+     "тісни́й",
+     "**за**тісни́й",
+     "trop serré"
+    ],
+    [
+     "дороги́й",
+     "**за**дороги́й",
+     "trop cher"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Tu peux aussi dire зана́дто en mot séparé : зана́дто вели́кий. Les deux sont justes ; за- est plus court."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Цей светр мені́ завели́кий.",
+     "Ce pull est trop grand pour moi."
+    ],
+    [
+     "Ця су́кня мені́ замала́.",
+     "Cette robe est trop petite pour moi."
+    ],
+    [
+     "Є ме́нший ро́змір?",
+     "Avez-vous une taille plus petite ?"
+    ],
+    [
+     "Вам ду́же ли́чить.",
+     "Ça vous va très bien."
+    ],
+    [
+     "Де тут примі́рочна?",
+     "Où est la cabine d’essayage ?"
+    ],
+    [
+     "Це мені́ задо́рого.",
+     "C’est trop cher pour moi."
+    ],
+    [
+     "тісни́й",
+     "étroit, serré"
+    ],
+    [
+     "череви́ки",
+     "chaussures"
+    ],
+    [
+     "ли́чити",
+     "aller bien à (+ datif)"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Ду́же вели́кий ne veut pas dire « trop grand » mais « très grand » : ce n’est pas un reproche. Et pour un vêtement, « trop grand pour moi » se dit au datif, sans для : мені́ завели́кий."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "« Trop » ? Colle за-. « Pour moi » ? Мені́, avant l’adjectif."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Ви́бачте, цей светр мені́ завели́кий. Є ме́нший?",
+     "Excusez-moi, ce pull est trop grand pour moi. Vous en avez un plus petit ?"
+    ],
+    [
+     "La vendeuse",
+     "f",
+     "Так, ось ме́нший ро́змір. Примі́рочна там.",
+     "Oui, voici la taille en dessous. La cabine est là-bas."
+    ],
+    [
+     "Luc",
+     "m",
+     "Ну як, Оле́но?",
+     "Alors, Olena ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Тобі́ ду́же ли́чить! А череви́ки?",
+     "Ça te va très bien ! Et les chaussures ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Вони́ затісні́. І задорогі́.",
+     "Elles sont trop serrées. Et trop chères."
+    ],
+    [
+     "Olena",
+     "f",
+     "Тоді́ купи́ ті́льки светр.",
+     "Alors achète seulement le pull."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Цей светр мені́ завели́кий",
+    "Вам ду́же ли́чить"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Ce pull est trop grand pour moi. »",
+   "r": [
+    "Цей светр мені́ завели́кий.",
+    "Цей светр ме́не завели́кий.",
+    "Цей светр мені́ ду́же вели́кий.",
+    "Цей светр я завели́кий."
+   ],
+   "e": "За- : trop. Мені́ : pour moi. Ду́же вели́кий veut dire « très grand »."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec мали́й, « trop petite » : Ця су́кня мені́ ___.",
+   "rep": [
+    "замала",
+    "занадто мала",
+    "надто мала"
+   ],
+   "e": "Су́кня est féminin : замала́."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec до́вгий, « trop long » : Це пальто́ мені́ ___.",
+   "rep": [
+    "задовге",
+    "занадто довге",
+    "надто довге"
+   ],
+   "e": "Пальто́ est neutre : задо́вге."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec тісни́й, « trop serrées » : Ці череви́ки мені́ ___.",
+   "rep": [
+    "затісні",
+    "занадто тісні",
+    "надто тісні"
+   ],
+   "e": "Череви́ки est pluriel : затісні́."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Є бі́льший ро́змір?",
+   "r": [
+    "Avez-vous une taille plus grande ?",
+    "Avez-vous une taille plus petite ?",
+    "Quelle taille faites-vous ?",
+    "C’est la plus grande taille ?"
+   ],
+   "e": "Бі́льший : comparatif de вели́кий."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Ça te va très bien. »",
+   "rep": [
+    "Тобі дуже личить"
+   ],
+   "e": "Ли́чити + datif : тобі́."
+  },
+  {
+   "t": "choix",
+   "q": "« C’est une ville très grande. »",
+   "r": [
+    "Це ду́же вели́ке мі́сто.",
+    "Це завели́ке мі́сто.",
+    "Це замале́ мі́сто.",
+    "Це бі́льше мі́сто."
+   ],
+   "e": "« Très » : ду́же. За- ajouterait un reproche."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Це мені́ задо́рого.",
+   "rep": [
+    "Це мені задорого"
+   ],
+   "fr": "c’est trop cher pour moi",
+   "e": "За- se colle aussi à l’adverbe."
+  },
+  {
+   "t": "saisie",
+   "q": "« Ça vous va très bien. » Complète d’un mot : ___ ду́же ли́чить.",
+   "rep": [
+    "Вам"
+   ],
+   "e": "Ли́чити demande le datif."
+  },
+  {
+   "t": "saisie",
+   "q": "Demande « Où est la cabine d’essayage ? » Де тут ___?",
+   "rep": [
+    "примірочна",
+    "примірювальна"
+   ],
+   "e": "Примі́ряти : essayer."
+  },
+  {
+   "t": "choix",
+   "q": "Le pantalon s’arrête au-dessus de la cheville.",
+   "r": [
+    "Вони́ закоро́ткі.",
+    "Вони́ задо́вгі.",
+    "Вони́ завели́кі.",
+    "Вони́ ду́же до́вгі."
+   ],
+   "e": "Штани́ est pluriel : закоро́ткі."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "завеликий",
+   "fr": "trop grand",
+   "e": "З a la forme d’un 3, в monte, л commence par un crochet."
+  }
+ ],
+ "date": "2026-09-13",
+ "version": 1
+}

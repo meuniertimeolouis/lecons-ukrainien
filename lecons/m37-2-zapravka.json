@@ -1,0 +1,261 @@
+{
+ "id": "m37-2-zapravka",
+ "module": "37. Voyager et gérer l’imprévu",
+ "titre": "En voiture : la station-service, la panne",
+ "but": "Faire le plein, dire ce qui est tombé en panne et demander de l’aide.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Une panne arrive toute seule : le verbe porte -ся et l’objet est le sujet. Злама́лася маши́на, « la voiture est tombée en panne »."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "Я злама́в телефо́н.",
+     "Телефо́н злама́**вся**.",
+     "masculin"
+    ],
+    [
+     "Я злама́в маши́ну.",
+     "Маши́на злама́**лася**.",
+     "féminin"
+    ],
+    [
+     "Я розби́в вікно́.",
+     "Вікно́ розби́**лося**.",
+     "neutre"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "À la pompe, dis le carburant puis la quantité : en litres, ou avec на et une somme."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "По́вний бак, будь ла́ска.",
+     "Le plein, s’il vous plaît."
+    ],
+    [
+     "Два́дцять лі́трів бензи́ну.",
+     "Vingt litres d’essence."
+    ],
+    [
+     "на ти́сячу гри́вень",
+     "pour mille hryvnias"
+    ],
+    [
+     "Де тут запра́вка?",
+     "Où y a-t-il une station-service ?"
+    ],
+    [
+     "У нас злама́лася маши́на.",
+     "Notre voiture est en panne."
+    ],
+    [
+     "Ви мо́жете нам допомогти́?",
+     "Pouvez-vous nous aider ?"
+    ],
+    [
+     "воді́йські права́",
+     "permis de conduire (toujours au pluriel)"
+    ],
+    [
+     "ко́лесо",
+     "roue"
+    ],
+    [
+     "запра́вка",
+     "station-service"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "« Ma voiture est cassée » n’est pas Моя́ маши́на зла́мана dans la bouche d’un Ukrainien pressé : il raconte l’événement, У ме́не злама́лася маши́на. Et « permis de conduire » n’a pas de singulier : Ось мої́ права́."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Personne n’est coupable ? Ajoute -ся : злама́вся, розби́вся. Commence par у ме́не pour dire à qui c’est arrivé."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Лю́ку, чому́ ми стоїмо́?",
+     "Luc, pourquoi on est arrêtés ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Здає́ться, у нас злама́лася маши́на.",
+     "On dirait que la voiture est en panne."
+    ],
+    [
+     "Olena",
+     "f",
+     "А бензи́н є?",
+     "Et il y a de l’essence ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так, я вчо́ра запра́вив по́вний бак.",
+     "Oui, j’ai fait le plein hier."
+    ],
+    [
+     "Olena",
+     "f",
+     "Тоді́ попро́симо допомо́ги. Ви́бачте! Ви мо́жете нам допомогти́?",
+     "Alors demandons de l’aide. Excusez-moi ! Pouvez-vous nous aider ?"
+    ],
+    [
+     "Un conducteur",
+     "m",
+     "Звича́йно. О, та у вас ко́лесо спусти́ло!",
+     "Bien sûr. Oh, mais vous avez une roue à plat !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "По́вний бак, будь ла́ска",
+    "У нас злама́лася маши́на"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Notre voiture est en panne. » У нас ___ маши́на.",
+   "r": [
+    "злама́лася",
+    "злама́вся",
+    "злама́ла",
+    "злама́ли"
+   ],
+   "e": "Маши́на est le sujet : féminin, avec -ся."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : У ме́не ___ телефо́н. (злама́тися, au passé)",
+   "rep": [
+    "зламався",
+    "зламавсь"
+   ],
+   "e": "Телефо́н est masculin : злама́вся."
+  },
+  {
+   "t": "saisie",
+   "q": "Demande « Le plein, s’il vous plaît. »",
+   "rep": [
+    "Повний бак будь ласка",
+    "Будь ласка повний бак"
+   ],
+   "e": "По́вний бак, comme une commande au café."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Два́дцять лі́трів бензи́ну, будь ла́ска.",
+   "r": [
+    "Vingt litres d’essence, s’il vous plaît.",
+    "Douze litres d’essence, s’il vous plaît.",
+    "Pour vingt hryvnias d’essence, s’il vous plaît.",
+    "Le plein d’essence, s’il vous plaît."
+   ],
+   "e": "Лі́трів puis le génitif : бензи́ну."
+  },
+  {
+   "t": "choix",
+   "q": "« Pour cinq cents hryvnias »",
+   "r": [
+    "на п’ятсо́т гри́вень",
+    "за п’ятсо́т гри́вень лі́трів",
+    "до п’ятсо́т гри́вень",
+    "у п’ятсо́т гри́вень"
+   ],
+   "e": "На + somme : la quantité que tu prends."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Pouvez-vous nous aider ? »",
+   "rep": [
+    "Ви можете нам допомогти",
+    "Можете ви нам допомогти"
+   ],
+   "e": "Допомогти́ + datif : нам."
+  },
+  {
+   "t": "saisie",
+   "q": "L’agent demande ton permis. Écris « Voici mon permis. » (deux mots après Ось) Ось ___ ___.",
+   "rep": [
+    "мої права",
+    "мої водійські права"
+   ],
+   "e": "Права́ est au pluriel : мої́."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Де тут запра́вка?",
+   "rep": [
+    "Де тут заправка"
+   ],
+   "fr": "où y a-t-il une station-service ?",
+   "e": "В devant к se dit en ou bref."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Вікно́ ___. (розби́тися, au passé)",
+   "rep": [
+    "розбилося"
+   ],
+   "e": "Вікно́ est neutre : розби́лося."
+  },
+  {
+   "t": "choix",
+   "q": "C’est toi le coupable. « J’ai cassé le téléphone. » (un homme)",
+   "r": [
+    "Я злама́в телефо́н.",
+    "Я злама́вся телефо́н.",
+    "У ме́не злама́вся телефо́н.",
+    "Мені́ злама́в телефо́н."
+   ],
+   "e": "Avec un coupable, le verbe perd -ся."
+  },
+  {
+   "t": "saisie",
+   "q": "« Hier, j’ai fait le plein. » Luc parle. Complète d’un mot : Учо́ра я ___ по́вний бак.",
+   "rep": [
+    "заправив",
+    "залив"
+   ],
+   "e": "Запра́вити : mettre du carburant."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "заправка",
+   "fr": "station-service",
+   "e": "З a la forme d’un 3, р descend, в monte."
+  }
+ ],
+ "date": "2026-08-29",
+ "version": 1
+}

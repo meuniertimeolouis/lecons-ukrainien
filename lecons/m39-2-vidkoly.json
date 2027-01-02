@@ -1,0 +1,288 @@
+{
+ "id": "m39-2-vidkoly",
+ "module": "39. Chez le médecin",
+ "titre": "Depuis quand : уже́ тре́тій день, з понеді́лка",
+ "but": "Répondre à « depuis quand ? » et raconter l’évolution.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Ce qui dure encore reste au présent, comme en français. « Depuis » se traduit selon la suite : une durée prend уже́ et l’accusatif, un point de départ prend з + génitif."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Depuis…",
+    "La forme",
+    "Un exemple"
+   ],
+   "l": [
+    [
+     "deux jours",
+     "уже́ два дні",
+     "Голова́ боли́ть уже́ два дні."
+    ],
+    [
+     "trois jours, en comptant",
+     "уже́ тре́тій день",
+     "Я ка́шляю вже тре́тій день."
+    ],
+    [
+     "lundi",
+     "з понеді́лка",
+     "Я хворі́ю з понеді́лка."
+    ],
+    [
+     "ce matin",
+     "з са́мого ра́нку",
+     "Мене́ ну́дить з са́мого ра́нку."
+    ]
+   ]
+  },
+  {
+   "t": "frise",
+   "l": [
+    [
+     "le début",
+     "Усе́ почало́ся в субо́ту.",
+     "ça a commencé samedi"
+    ],
+    [
+     "la suite",
+     "По́тім ста́ло гі́рше.",
+     "puis ça a empiré"
+    ],
+    [
+     "maintenant",
+     "Тепе́р уже́ кра́ще.",
+     "maintenant ça va mieux"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Відко́ли у вас боли́ть го́рло?",
+     "Depuis quand avez-vous mal à la gorge ?"
+    ],
+    [
+     "Як давно́ ви хворі́єте?",
+     "Depuis combien de temps êtes-vous malade ?"
+    ],
+    [
+     "Це почало́ся вчо́ра вве́чері.",
+     "Ça a commencé hier soir."
+    ],
+    [
+     "Біль не прохо́дить.",
+     "La douleur ne passe pas."
+    ],
+    [
+     "Учо́ра було́ гі́рше.",
+     "Hier, c’était pire."
+    ],
+    [
+     "Тако́го ще не було́.",
+     "Ça ne m’était jamais arrivé."
+    ],
+    [
+     "біль",
+     "douleur (masculin)"
+    ],
+    [
+     "відко́ли",
+     "depuis quand"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Голова́ болі́ла два дні parle d’une douleur finie. Si tu as encore mal, garde le présent : Голова́ боли́ть уже́ два дні."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Tu peux répondre avec une date ou un jour ? З + génitif. Avec un nombre ? Уже́ + accusatif."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "La médecin",
+     "f",
+     "Відко́ли ви хворі́єте?",
+     "Depuis quand êtes-vous malade ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "З понеді́лка. Усе́ почало́ся з го́рла.",
+     "Depuis lundi. Tout a commencé par la gorge."
+    ],
+    [
+     "La médecin",
+     "f",
+     "А ка́шель?",
+     "Et la toux ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Уже́ тре́тій день. Уночі́ гі́рше.",
+     "Depuis trois jours. La nuit, c’est pire."
+    ],
+    [
+     "La médecin",
+     "f",
+     "Температу́ру ви мі́ряли?",
+     "Vous avez pris votre température ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так. Учо́ра була́ висо́ка, сього́дні вже норма́льна.",
+     "Oui. Hier elle était élevée, aujourd’hui elle est redevenue normale."
+    ],
+    [
+     "La médecin",
+     "f",
+     "До́бре. Відкри́йте рот, будь ла́ска.",
+     "Bien. Ouvrez la bouche, s’il vous plaît."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "уже́ тре́тій день",
+    "Я хворі́ю з понеді́лка"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« J’ai mal à la tête depuis deux jours. » (et encore maintenant)",
+   "r": [
+    "Голова́ боли́ть уже́ два дні.",
+    "Голова́ болі́ла два дні.",
+    "Голова́ боли́ть з два дні.",
+    "Голова́ боли́ть два дні тому́."
+   ],
+   "e": "Ça dure encore : le présent, avec уже́."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec понеді́лок : Я хворі́ю з ___.",
+   "rep": [
+    "понеділка"
+   ],
+   "e": "Un point de départ : з + génitif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec субо́та : Він ка́шляє з ___.",
+   "rep": [
+    "суботи"
+   ],
+   "e": "Génitif féminin : субо́ти."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Відко́ли у вас боли́ть спи́на?",
+   "r": [
+    "Depuis quand avez-vous mal au dos ?",
+    "Où avez-vous mal au dos ?",
+    "Pourquoi avez-vous mal au dos ?",
+    "Avez-vous souvent mal au dos ?"
+   ],
+   "e": "Відко́ли : depuis quel moment."
+  },
+  {
+   "t": "saisie",
+   "q": "« Ça a commencé hier. » Complète d’un mot : Це ___ вчо́ра.",
+   "rep": [
+    "почалося",
+    "почалось"
+   ],
+   "e": "Це est neutre : почало́ся."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Je tousse depuis trois jours. » (compté en jours)",
+   "rep": [
+    "Я кашляю вже третій день",
+    "Я вже третій день кашляю"
+   ],
+   "e": "Mot à mot : « c’est déjà le troisième jour »."
+  },
+  {
+   "t": "choix",
+   "q": "Il est guéri. « Il a été malade une semaine. »",
+   "r": [
+    "Він хворі́в ти́ждень.",
+    "Він хворі́є вже ти́ждень.",
+    "Він хворі́є з ти́жня.",
+    "Він хворі́в на ти́ждень."
+   ],
+   "e": "C’est fini : le passé, sans préposition."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Уночі́ було́ гі́рше.",
+   "rep": [
+    "Уночі було гірше"
+   ],
+   "fr": "la nuit, c’était pire",
+   "e": "Гі́рше : comparatif de пога́но."
+  },
+  {
+   "t": "saisie",
+   "q": "« La douleur ne passe pas. » Complète d’un mot : Біль не ___.",
+   "rep": [
+    "проходить",
+    "минає"
+   ],
+   "e": "Прохо́дити : passer."
+  },
+  {
+   "t": "saisie",
+   "q": "« depuis ce matin », en commençant par з : ___ ___ ра́нку. (deux mots)",
+   "rep": [
+    "з самого",
+    "із самого"
+   ],
+   "e": "Littéralement : « dès le matin même »."
+  },
+  {
+   "t": "choix",
+   "q": "« Hier, j’allais mieux. »",
+   "r": [
+    "Учо́ра мені́ було́ кра́ще.",
+    "Учо́ра мене́ було́ кра́ще.",
+    "Учо́ра я був кра́ще.",
+    "Учо́ра мені́ бу́де кра́ще."
+   ],
+   "e": "Un état : мені́ + adverbe, було́ au passé."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "відколи",
+   "fr": "depuis quand",
+   "e": "В monte, д descend, л commence par un crochet."
+  }
+ ],
+ "date": "2026-09-09",
+ "version": 1
+}

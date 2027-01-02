@@ -1,0 +1,276 @@
+{
+ "id": "m37-1-dozvoleno",
+ "module": "37. Voyager et gérer l’imprévu",
+ "titre": "À la frontière : дозво́лено, заборо́нено",
+ "but": "Comprendre ce qu’un agent ou un panneau autorise, et répondre.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Дозво́лено, « il est permis », et заборо́нено, « il est interdit », finissent en -но et ne s’accordent jamais. L’action suit à l’infinitif. La personne, si tu la nommes, est au datif."
+  },
+  {
+   "t": "arbre",
+   "q": "Ai-je le droit ?",
+   "l": [
+    [
+     "Oui, à l’oral",
+     "Тут мо́жна фотографува́ти.",
+     "on peut"
+    ],
+    [
+     "Oui, sur un panneau",
+     "Фотографува́ти дозво́лено.",
+     "autorisé"
+    ],
+    [
+     "Non, à l’oral",
+     "Тут не мо́жна фотографува́ти.",
+     "on ne peut pas"
+    ],
+    [
+     "Non, sur un panneau",
+     "Фотографува́ти заборо́нено.",
+     "interdit"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "À la frontière, les questions sont courtes et toujours les mêmes. Réponds par un groupe de mots, pas par une longue phrase."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Що ви везете́?",
+     "Que transportez-vous ?"
+    ],
+    [
+     "Ті́льки особи́сті ре́чі.",
+     "Seulement des affaires personnelles."
+    ],
+    [
+     "Скі́льки ча́су ви бу́дете в Украї́ні?",
+     "Combien de temps serez-vous en Ukraine ?"
+    ],
+    [
+     "Де ви бу́дете жи́ти?",
+     "Où logerez-vous ?"
+    ],
+    [
+     "У по́други.",
+     "Chez une amie."
+    ],
+    [
+     "Ось моє́ запро́шення.",
+     "Voici mon invitation."
+    ],
+    [
+     "перетну́ти кордо́н",
+     "franchir la frontière"
+    ],
+    [
+     "особи́стий",
+     "personnel"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Заборо́нений est un adjectif, « un livre interdit ». Pour une interdiction, il faut la forme en -но : Тут заборо́нено пали́ти, « il est interdit de fumer ici »."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "-но sur un panneau, donc une règle pour tout le monde. Lis le mot, puis cherche l’infinitif : c’est l’action visée."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "L’agente",
+     "f",
+     "До́брий день! Ваш па́спорт, будь ла́ска. Мета́ пої́здки?",
+     "Bonjour ! Votre passeport, s’il vous plaît. Le but du voyage ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Я ї́ду до по́други на два ти́жні.",
+     "Je vais chez une amie pour deux semaines."
+    ],
+    [
+     "L’agente",
+     "f",
+     "Де ви бу́дете жи́ти?",
+     "Où logerez-vous ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "У ново́му готе́лі, у це́нтрі. Ось а́дреса.",
+     "Dans un nouvel hôtel, au centre. Voici l’adresse."
+    ],
+    [
+     "L’agente",
+     "f",
+     "Що ви везете́?",
+     "Que transportez-vous ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ті́льки особи́сті ре́чі й подару́нки.",
+     "Seulement des affaires personnelles et des cadeaux."
+    ],
+    [
+     "L’agente",
+     "f",
+     "До́бре. Тут заборо́нено фотографува́ти. Щасли́вої доро́ги!",
+     "Bien. Il est interdit de photographier ici. Bonne route !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Ті́льки особи́сті ре́чі",
+    "Фотографува́ти заборо́нено"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Sur un panneau : « Il est interdit de photographier. »",
+   "r": [
+    "Фотографува́ти заборо́нено.",
+    "Фотографува́ти заборо́нений.",
+    "Фотографува́ти дозво́лено.",
+    "Фотографува́ти не заборо́нено."
+   ],
+   "e": "Une règle générale : -но, sans accord."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot, « permis » : Тут ___ фотографува́ти.",
+   "rep": [
+    "дозволено",
+    "можна"
+   ],
+   "e": "Дозво́лено + infinitif."
+  },
+  {
+   "t": "saisie",
+   "q": "L’agent demande : Що ви везете́? Réponds « Seulement des affaires personnelles. »",
+   "rep": [
+    "Тільки особисті речі",
+    "Лише особисті речі",
+    "Тільки свої речі",
+    "Я везу тільки особисті речі"
+   ],
+   "e": "Un groupe de mots suffit."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Де ви бу́дете жи́ти?",
+   "r": [
+    "Où logerez-vous ?",
+    "D’où venez-vous ?",
+    "Combien de temps restez-vous ?",
+    "Où habitez-vous d’habitude ?"
+   ],
+   "e": "Бу́дете + infinitif : le futur."
+  },
+  {
+   "t": "choix",
+   "q": "Un agent demande : Скі́льки ча́су ви бу́дете в Украї́ні?",
+   "r": [
+    "Два ти́жні.",
+    "У п’я́тницю.",
+    "До по́други.",
+    "О деся́тій."
+   ],
+   "e": "Скі́льки ча́су : une durée."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Il est interdit de fumer ici. »",
+   "rep": [
+    "Тут заборонено палити",
+    "Палити тут заборонено"
+   ],
+   "e": "Заборо́нено ne s’accorde pas."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Ось моє́ ___. (mon invitation)",
+   "rep": [
+    "запрошення"
+   ],
+   "e": "Запро́шення est neutre : моє́."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Ось моя́ а́дреса.",
+   "rep": [
+    "Ось моя адреса"
+   ],
+   "fr": "voici mon adresse",
+   "e": "А́дреса est féminin en ukrainien."
+  },
+  {
+   "t": "choix",
+   "q": "« Franchir la frontière »",
+   "r": [
+    "перетну́ти кордо́н",
+    "пройти́ повз кордо́н",
+    "дійти́ до кордо́ну",
+    "обійти́ кордо́н"
+   ],
+   "e": "Перетну́ти : couper une ligne d’un côté à l’autre."
+  },
+  {
+   "t": "saisie",
+   "q": "« Chez une amie. » Réponds à : Де ви бу́дете жи́ти?",
+   "rep": [
+    "У подруги",
+    "В подруги",
+    "У моєї подруги",
+    "Я буду жити у подруги",
+    "Я буду жити в подруги"
+   ],
+   "e": "У + génitif : chez quelqu’un."
+  },
+  {
+   "t": "choix",
+   "q": "Choisis la phrase juste.",
+   "r": [
+    "Нам дозво́лено зайти́.",
+    "Ми дозво́лено зайти́.",
+    "Нас дозво́лено зайти́.",
+    "Нам дозво́лені зайти́."
+   ],
+   "e": "La personne est au datif : нам."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "дозволено",
+   "fr": "permis",
+   "e": "Д descend, в monte, з a la forme d’un 3."
+  }
+ ],
+ "date": "2026-08-28",
+ "version": 1
+}

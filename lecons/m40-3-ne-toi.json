@@ -1,0 +1,264 @@
+{
+ "id": "m40-3-ne-toi",
+ "module": "40. Acheter et réclamer",
+ "titre": "Réclamer : це не той ро́змір",
+ "but": "Dire qu’on s’est trompé d’article, et rester poli.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "« Le mauvais », au sens de « pas le bon », se dit не той. Le mot s’accorde et se décline comme той. Il n’accuse personne."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Le nom",
+    "Ce que c’est",
+    "Dans une phrase"
+   ],
+   "l": [
+    [
+     "ро́змір",
+     "не той ро́змір",
+     "Мені́ привезли́ не той ро́змір."
+    ],
+    [
+     "кни́га",
+     "не та кни́га",
+     "Мені́ привезли́ не ту кни́гу."
+    ],
+    [
+     "мі́сце",
+     "не те мі́сце",
+     "Ви сі́ли не на те мі́сце."
+    ],
+    [
+     "череви́ки",
+     "не ті череви́ки",
+     "Мені́ привезли́ не ті череви́ки."
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Oppose ensuite la commande et le résultat avec а : Я замовля́в чо́рний, а отри́мав сі́рий."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Це не те, що я замовля́в.",
+     "Ce n’est pas ce que j’avais commandé. (un homme)"
+    ],
+    [
+     "Ста́лася поми́лка.",
+     "Il y a eu une erreur."
+    ],
+    [
+     "Ви помили́лися.",
+     "Vous vous êtes trompé."
+    ],
+    [
+     "не той ко́лір",
+     "pas la bonne couleur"
+    ],
+    [
+     "Тут ді́рка.",
+     "Il y a un trou ici."
+    ],
+    [
+     "Браку́є одніє́ї дета́лі.",
+     "Il manque une pièce."
+    ],
+    [
+     "Ви мо́жете це ви́правити?",
+     "Pouvez-vous arranger cela ?"
+    ],
+    [
+     "ска́рга",
+     "réclamation, plainte"
+    ],
+    [
+     "отри́мати",
+     "recevoir"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Пога́ний ро́змір voudrait dire que la taille est « de mauvaise qualité ». Pour « la mauvaise taille », c’est не той ро́змір. Même chose au téléphone : Ви не туди́ потра́пили, « vous vous êtes trompé de numéro »."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "« Le mauvais… » ? Demande-toi : mauvais ou pas le bon ? Pas le bon : не той, не та, не те, не ті."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "До́брий день! Мені́ привезли́ не ту ку́ртку.",
+     "Bonjour ! On m’a livré la mauvaise veste."
+    ],
+    [
+     "L’employée",
+     "f",
+     "Ду́же шкода́. А що ви замовля́ли?",
+     "Je suis vraiment désolée. Qu’aviez-vous commandé ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Я замовля́в чо́рну, а отри́мав зеле́ну.",
+     "J’avais commandé la noire, et j’ai reçu la verte."
+    ],
+    [
+     "L’employée",
+     "f",
+     "Ста́лася поми́лка. За́втра привеземо́ чо́рну.",
+     "Il y a eu une erreur. Demain, nous apporterons la noire."
+    ],
+    [
+     "Luc",
+     "m",
+     "А зеле́ну заберете́?",
+     "Et vous reprendrez la verte ?"
+    ],
+    [
+     "L’employée",
+     "f",
+     "Так, кур’є́р її́ забере́. Ви́бачте нам!",
+     "Oui, le livreur la reprendra. Veuillez nous excuser !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Це не той ро́змір",
+    "Ста́лася поми́лка"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« C’est la mauvaise taille. »",
+   "r": [
+    "Це не той ро́змір.",
+    "Це пога́ний ро́змір.",
+    "Це той не ро́змір.",
+    "Це не та ро́змір."
+   ],
+   "e": "« Pas le bon » : не той."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Це не ___ кни́га. (pas le bon livre)",
+   "rep": [
+    "та"
+   ],
+   "e": "Кни́га est féminin : не та."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Мені́ привезли́ не ___ су́мку.",
+   "rep": [
+    "ту"
+   ],
+   "e": "Accusatif féminin : ту."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Це не ___ череви́ки.",
+   "rep": [
+    "ті"
+   ],
+   "e": "Череви́ки est pluriel : ті."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Ми сі́ли не на той по́тяг.",
+   "r": [
+    "Nous sommes montés dans le mauvais train.",
+    "Nous n’avons pas pris le train.",
+    "Nous avons raté le train.",
+    "Nous étions dans un vieux train."
+   ],
+   "e": "Не на той : pas dans le bon."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « J’avais commandé un café, et j’ai reçu un thé. »",
+   "rep": [
+    "Я замовляв каву а отримав чай"
+   ],
+   "e": "А oppose la commande et le résultat."
+  },
+  {
+   "t": "choix",
+   "q": "« Ce n’est pas ce que j’avais commandé. »",
+   "r": [
+    "Це не те, що я замовля́в.",
+    "Це не той, що я замовля́в ка́ву.",
+    "Це не так, що я замовля́в.",
+    "Це нічо́го, що я замовля́в."
+   ],
+   "e": "« Ce que » : те, що."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Ста́лася поми́лка.",
+   "rep": [
+    "Сталася помилка"
+   ],
+   "fr": "il y a eu une erreur",
+   "e": "Поми́лка est féminin : ста́лася."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « pas la bonne couleur ».",
+   "rep": [
+    "не той колір"
+   ],
+   "e": "Ко́лір est masculin."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au passé, Olena parle : Я ___ не той лист. (отри́мати)",
+   "rep": [
+    "отримала"
+   ],
+   "e": "Une femme : отри́мала."
+  },
+  {
+   "t": "saisie",
+   "q": "Demande « Pouvez-vous arranger cela ? » Ви мо́жете це ___?",
+   "rep": [
+    "виправити",
+    "владнати"
+   ],
+   "e": "Ви́правити : corriger, arranger."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "помилка",
+   "fr": "erreur",
+   "e": "П a deux jambages, м et л commencent par un crochet."
+  }
+ ],
+ "date": "2026-09-15",
+ "version": 1
+}

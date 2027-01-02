@@ -1,0 +1,293 @@
+{
+ "id": "m39-3-po-odnii",
+ "module": "39. Chez le médecin",
+ "titre": "Le traitement : по одні́й табле́тці, по дві табле́тки",
+ "but": "Comprendre une ordonnance : combien, quand, pendant combien de temps.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Une dose qui se répète se dit avec по, « à chaque fois ». Le cas dépend du nombre : locatif après 1, accusatif à partir de 2."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "La dose",
+    "Avec по",
+    "Le cas"
+   ],
+   "l": [
+    [
+     "1",
+     "по одні́й табле́тці",
+     "locatif"
+    ],
+    [
+     "2, 3, 4",
+     "по дві табле́тки",
+     "accusatif"
+    ],
+    [
+     "5 et plus",
+     "по де́сять кра́пель",
+     "accusatif, puis génitif pluriel"
+    ]
+   ]
+  },
+  {
+   "t": "frise",
+   "l": [
+    [
+     "combien",
+     "по одні́й табле́тці",
+     "un comprimé"
+    ],
+    [
+     "combien de fois",
+     "три́чі на день",
+     "trois fois par jour"
+    ],
+    [
+     "quand",
+     "пі́сля їди́",
+     "après manger"
+    ],
+    [
+     "combien de temps",
+     "про́тягом ти́жня",
+     "pendant une semaine"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Прийма́йте по одні́й табле́тці.",
+     "Prenez un comprimé à chaque fois."
+    ],
+    [
+     "дві́чі на день",
+     "deux fois par jour"
+    ],
+    [
+     "до їди́, пі́сля їди́",
+     "avant manger, après manger"
+    ],
+    [
+     "зда́ти ана́ліз кро́ві",
+     "faire une prise de sang"
+    ],
+    [
+     "Лі́кар призна́чив антибіо́тик.",
+     "Le médecin a prescrit un antibiotique."
+    ],
+    [
+     "кра́плі в ніс",
+     "gouttes pour le nez"
+    ],
+    [
+     "мазь",
+     "pommade"
+    ],
+    [
+     "сиро́п від ка́шлю",
+     "sirop contre la toux"
+    ],
+    [
+     "прийма́ти лі́ки",
+     "prendre des médicaments"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "« Trois fois par jour » n’est pas три рази́ в день : en ukrainien, на день, три́чі на день. Et « prendre un médicament » n’emploie pas бра́ти : dis прийма́ти ou пи́ти лі́ки. Enfin, « après manger » se dit пі́сля їди́ : їда́ est le fait de manger, ї́жа la nourriture."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Lis l’ordonnance dans l’ordre des quatre questions : combien, combien de fois, quand, jusqu’à quand."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "La médecin",
+     "f",
+     "У вас ангі́на. Я призна́чу вам антибіо́тик.",
+     "Vous avez une angine. Je vais vous prescrire un antibiotique."
+    ],
+    [
+     "Luc",
+     "m",
+     "Як його́ прийма́ти?",
+     "Comment faut-il le prendre ?"
+    ],
+    [
+     "La médecin",
+     "f",
+     "По одні́й табле́тці дві́чі на день, пі́сля їди́.",
+     "Un comprimé deux fois par jour, après manger."
+    ],
+    [
+     "Luc",
+     "m",
+     "Як до́вго?",
+     "Pendant combien de temps ?"
+    ],
+    [
+     "La médecin",
+     "f",
+     "Про́тягом ти́жня, на́віть якщо́ вам ста́не кра́ще.",
+     "Pendant une semaine, même si vous vous sentez mieux."
+    ],
+    [
+     "Luc",
+     "m",
+     "Зрозумі́ло. А сиро́п?",
+     "Compris. Et le sirop ?"
+    ],
+    [
+     "La médecin",
+     "f",
+     "По дві ло́жки, ті́льки вве́чері.",
+     "Deux cuillerées, seulement le soir."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "по одні́й табле́тці",
+    "три́чі на день",
+    "пі́сля їди́"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Un comprimé à chaque fois »",
+   "r": [
+    "по одні́й табле́тці",
+    "по одну́ табле́тку",
+    "по одна́ табле́тка",
+    "по одні́й табле́тки"
+   ],
+   "e": "Après 1 : locatif, nombre et nom."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec табле́тка : по дві ___",
+   "rep": [
+    "таблетки"
+   ],
+   "e": "À partir de 2 : accusatif, comme дві табле́тки."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec кра́пля : по п’ять ___",
+   "rep": [
+    "крапель",
+    "краплин"
+   ],
+   "e": "Après п’ять : génitif pluriel, кра́пель."
+  },
+  {
+   "t": "saisie",
+   "q": "« trois fois par jour » Complète d’un mot : ___ на день",
+   "rep": [
+    "тричі"
+   ],
+   "e": "Три́чі : trois fois."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Прийма́йте сиро́п дві́чі на день до їди́.",
+   "r": [
+    "Prenez le sirop deux fois par jour avant manger.",
+    "Prenez le sirop deux fois par jour après manger.",
+    "Prenez le sirop dix fois par jour avant manger.",
+    "Prenez deux sirops le jour du repas."
+   ],
+   "e": "Дві́чі : deux fois. До : avant."
+  },
+  {
+   "t": "choix",
+   "q": "« Prendre un médicament »",
+   "r": [
+    "прийма́ти лі́ки",
+    "бра́ти лі́ки",
+    "ї́сти лі́ки",
+    "роби́ти лі́ки"
+   ],
+   "e": "Прийма́ти ou пи́ти."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Prenez deux comprimés le soir. »",
+   "rep": [
+    "Приймайте по дві таблетки ввечері",
+    "Приймайте ввечері по дві таблетки",
+    "Ввечері приймайте по дві таблетки"
+   ],
+   "e": "По + дві табле́тки."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec їда́ : пі́сля ___",
+   "rep": [
+    "їди",
+    "їжі"
+   ],
+   "e": "Пі́сля + génitif : їди́."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Лі́кар призна́чив мені́ сиро́п.",
+   "rep": [
+    "Лікар призначив мені сироп"
+   ],
+   "fr": "le médecin m’a prescrit un sirop",
+   "e": "Призна́чити + datif : мені́."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec ти́ждень : про́тягом ___",
+   "rep": [
+    "тижня"
+   ],
+   "e": "Про́тягом + génitif."
+  },
+  {
+   "t": "choix",
+   "q": "Le médecin veut ton sang. Tu dois :",
+   "r": [
+    "зда́ти ана́ліз кро́ві",
+    "прийма́ти ана́ліз кро́ві",
+    "купи́ти ана́ліз кро́ві",
+    "призна́чити ана́ліз кро́ві"
+   ],
+   "e": "Зда́ти ана́ліз : donner un échantillon. Призна́чити, c’est le médecin."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "таблетка",
+   "fr": "comprimé",
+   "e": "Т a trois jambages, б monte, л commence par un crochet."
+  }
+ ],
+ "date": "2026-09-10",
+ "version": 1
+}

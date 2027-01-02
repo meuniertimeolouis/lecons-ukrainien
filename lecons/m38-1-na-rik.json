@@ -1,0 +1,270 @@
+{
+ "id": "m38-1-na-rik",
+ "module": "38. Louer et entretenir un logement",
+ "titre": "Le bail : рік, на рік, за рік",
+ "but": "Lire un contrat de location et ne plus confondre trois durées.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Une même durée se dit de trois façons, toutes à l’accusatif. Sans préposition, elle mesure ce qui a duré. Avec на, elle annonce ce qui est prévu. Avec за, elle dit en combien de temps un résultat arrive."
+  },
+  {
+   "t": "frise",
+   "l": [
+    [
+     "sans préposition",
+     "Я жив там рік.",
+     "pendant un an"
+    ],
+    [
+     "на",
+     "Я орендува́в кварти́ру на рік.",
+     "pour un an, prévu"
+    ],
+    [
+     "за",
+     "Я знайшо́в кварти́ру за ти́ждень.",
+     "en une semaine, résultat"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Un bail fixe trois choses : la durée, le loyer et la somme gardée en garantie, заста́ва, rendue au départ."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "до́говір оре́нди",
+     "contrat de location, bail"
+    ],
+    [
+     "підписа́ти до́говір на рік",
+     "signer un contrat d’un an"
+    ],
+    [
+     "вла́сник, вла́сниця",
+     "propriétaire (homme, femme)"
+    ],
+    [
+     "заста́ва за оди́н мі́сяць",
+     "un mois de caution"
+    ],
+    [
+     "Коли́ мо́жна переї́хати?",
+     "Quand peut-on emménager ?"
+    ],
+    [
+     "Мо́жна з твари́нами?",
+     "Les animaux sont acceptés ?"
+    ],
+    [
+     "попере́дити за мі́сяць",
+     "prévenir un mois à l’avance"
+    ],
+    [
+     "підписа́ти, я підпишу́",
+     "signer, je signerai"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "« J’ai loué l’appartement pour un an » n’est pas за рік : ce serait « en un an ». Une durée prévue demande на. Et « pendant un an » ne prend aucune préposition : Я жив там рік."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Pour ? На. En ? За. Pendant ? Rien. Traduis le petit mot français avant de parler."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "До́брий день! Я хо́чу орендува́ти кімна́ту на пів ро́ку.",
+     "Bonjour ! Je voudrais louer la chambre pour six mois."
+    ],
+    [
+     "La propriétaire",
+     "f",
+     "До́бре. Запла́тите за пе́рший мі́сяць і заста́ву.",
+     "Bien. Vous paierez le premier mois et la caution."
+    ],
+    [
+     "Luc",
+     "m",
+     "А заста́ву ви пове́рнете?",
+     "Et la caution, vous la rendrez ?"
+    ],
+    [
+     "La propriétaire",
+     "f",
+     "Звича́йно, якщо́ все бу́де в поря́дку.",
+     "Bien sûr, si tout est en ordre."
+    ],
+    [
+     "Luc",
+     "m",
+     "До́бре. Коли́ підпи́шемо до́говір?",
+     "Bien. Quand signons-nous le contrat ?"
+    ],
+    [
+     "La propriétaire",
+     "f",
+     "Хоч сього́дні! А чому́ ви так шви́дко?",
+     "Aujourd’hui si vous voulez ! Mais pourquoi si vite ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Бо я шука́в кварти́ру два мі́сяці, а вас знайшо́в за оди́н день!",
+     "Parce que j’ai cherché un appartement pendant deux mois, et vous, je vous ai trouvée en un jour !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "підписа́ти до́говір на рік",
+    "за оди́н ти́ждень"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« J’ai loué l’appartement pour un an. » Я орендува́в кварти́ру ___.",
+   "r": [
+    "на рік",
+    "за рік",
+    "рік тому́",
+    "че́рез рік"
+   ],
+   "e": "Une durée prévue : на."
+  },
+  {
+   "t": "choix",
+   "q": "« J’ai trouvé un appartement en une semaine. » Я знайшо́в кварти́ру ___.",
+   "r": [
+    "за ти́ждень",
+    "на ти́ждень",
+    "ти́ждень",
+    "ти́ждень тому́"
+   ],
+   "e": "Un résultat obtenu en un temps donné : за."
+  },
+  {
+   "t": "choix",
+   "q": "« J’ai vécu là-bas pendant un an. » Я жив там ___.",
+   "r": [
+    "рік",
+    "за рік",
+    "на рік",
+    "у рік"
+   ],
+   "e": "Ce qui a duré : accusatif seul."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot : Ми підписа́ли до́говір ___ два ро́ки.",
+   "rep": [
+    "на"
+   ],
+   "e": "Le contrat vaut pour deux ans : на."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot : Вона́ прочита́ла до́говір ___ де́сять хвили́н.",
+   "rep": [
+    "за"
+   ],
+   "e": "Lu en entier, en dix minutes : за."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Він приї́хав на мі́сяць.",
+   "r": [
+    "Il est venu pour un mois.",
+    "Il est resté un mois.",
+    "Il est venu il y a un mois.",
+    "Il viendra dans un mois."
+   ],
+   "e": "На мі́сяць : la durée prévue du séjour."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Je veux louer une chambre pour six mois. »",
+   "rep": [
+    "Я хочу орендувати кімнату на пів року",
+    "Я хочу на пів року орендувати кімнату"
+   ],
+   "e": "Пів ро́ку : une demi-année."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au passé, Luc parle : Я ___ до́говір. (підписа́ти)",
+   "rep": [
+    "підписав"
+   ],
+   "e": "L’acte est fait : le perfectif підписа́в."
+  },
+  {
+   "t": "saisie",
+   "q": "Demande « Les animaux sont acceptés ? », mot à mot « peut-on avec des animaux ? »",
+   "rep": [
+    "Можна з тваринами"
+   ],
+   "e": "З + instrumental pluriel : твари́нами."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Коли́ мо́жна переї́хати?",
+   "rep": [
+    "Коли можна переїхати"
+   ],
+   "fr": "quand peut-on emménager ?",
+   "e": "Переї́хати : changer de logement."
+  },
+  {
+   "t": "choix",
+   "q": "La somme que le propriétaire garde puis rend :",
+   "r": [
+    "заста́ва",
+    "оре́нда",
+    "до́говір",
+    "комуна́лка"
+   ],
+   "e": "Заста́ва garantit le logement."
+  },
+  {
+   "t": "saisie",
+   "q": "« Prévenir un mois à l’avance » Complète d’un mot : попере́дити ___ мі́сяць.",
+   "rep": [
+    "за"
+   ],
+   "e": "За + durée : aussi « avant », comme за два дні до і́спиту."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "договір",
+   "fr": "contrat",
+   "e": "Д descend, г est une vague, в monte, р descend."
+  }
+ ],
+ "date": "2026-09-03",
+ "version": 1
+}

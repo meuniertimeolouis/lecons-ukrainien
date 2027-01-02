@@ -1,0 +1,283 @@
+{
+ "id": "m37-4-vkraly",
+ "module": "37. Voyager et gérer l’imprévu",
+ "titre": "Perdu, volé : У ме́не вкра́ли телефо́н",
+ "but": "Signaler un vol ou une perte sans savoir qui l’a fait.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Le français dit « on m’a volé ». L’ukrainien met le verbe au pluriel, sans sujet. La victime est avec у + génitif, l’objet à l’accusatif."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "La victime",
+    "« On »",
+    "L’objet"
+   ],
+   "l": [
+    [
+     "У ме́не",
+     "вкра́ли",
+     "телефо́н."
+    ],
+    [
+     "У по́други",
+     "вкра́ли",
+     "су́мку."
+    ],
+    [
+     "",
+     "Мені́ сказа́ли,",
+     "що рейс скасува́ли."
+    ]
+   ]
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "Я загуби́в ключ.",
+     "У ме́не **вкра́ли** ключ.",
+     "perdu ou volé"
+    ],
+    [
+     "Я забу́в ключ **удо́ма**.",
+     "Я забу́в ключ **у таксі́**.",
+     "où tu l’as laissé"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Забу́ти suffit pour « oublier quelque part » : ajoute le lieu au locatif."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "У ме́не вкра́ли гамане́ць.",
+     "On m’a volé mon portefeuille."
+    ],
+    [
+     "Я загуби́в па́спорт.",
+     "J’ai perdu mon passeport. (un homme)"
+    ],
+    [
+     "Я забу́ла су́мку в по́тязі.",
+     "J’ai oublié mon sac dans le train. (une femme)"
+    ],
+    [
+     "бюро́ зна́хідок",
+     "bureau des objets trouvés"
+    ],
+    [
+     "написа́ти зая́ву",
+     "déposer une plainte, une déclaration"
+    ],
+    [
+     "Коли́ це ста́лося?",
+     "Quand est-ce arrivé ?"
+    ],
+    [
+     "Опиші́ть су́мку, будь ла́ска.",
+     "Décrivez le sac, s’il vous plaît."
+    ],
+    [
+     "гамане́ць",
+     "portefeuille"
+    ],
+    [
+     "Що ста́лося?",
+     "Que s’est-il passé ?"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Мені́ вкра́ли телефо́н calque le français. Dis У ме́не вкра́ли. Et Я вкрав телефо́н veut dire que le voleur, c’est toi."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Tu penses « on » ? Verbe au pluriel, aucun sujet : ка́жуть, сказа́ли, вкра́ли, скасува́ли."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Ви́бачте, мені́ потрі́бна допомо́га. У ме́не вкра́ли рюкза́к.",
+     "Excusez-moi, j’ai besoin d’aide. On m’a volé mon sac à dos."
+    ],
+    [
+     "La policière",
+     "f",
+     "Коли́ це ста́лося?",
+     "Quand est-ce arrivé ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Пів годи́ни тому́, у метро́.",
+     "Il y a une demi-heure, dans le métro."
+    ],
+    [
+     "La policière",
+     "f",
+     "Що там було́?",
+     "Qu’y avait-il dedans ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Па́спорт, гамане́ць і ключі́.",
+     "Mon passeport, mon portefeuille et mes clés."
+    ],
+    [
+     "La policière",
+     "f",
+     "Напиші́ть зая́ву. О, зачека́йте: мені́ ка́жуть, що рюкза́к знайшли́!",
+     "Rédigez une déclaration. Oh, attendez : on me dit que le sac a été retrouvé !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "У ме́не вкра́ли гамане́ць",
+    "бюро́ зна́хідок"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« On m’a volé mon téléphone. »",
+   "r": [
+    "У ме́не вкра́ли телефо́н.",
+    "Мені́ вкра́ли телефо́н.",
+    "Я вкрав телефо́н.",
+    "У ме́не вкра́вся телефо́н."
+   ],
+   "e": "У ме́не + verbe au pluriel sans sujet."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au passé : У ме́не ___ гамане́ць. (вкра́сти)",
+   "rep": [
+    "вкрали",
+    "украли"
+   ],
+   "e": "« On » : le pluriel, вкра́ли."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au passé, Olena parle : Я ___ ключі́. (загуби́ти)",
+   "rep": [
+    "загубила"
+   ],
+   "e": "Une femme : загуби́ла."
+  },
+  {
+   "t": "choix",
+   "q": "« J’ai oublié mon sac dans le train. » Я забу́в су́мку ___.",
+   "r": [
+    "в по́тязі",
+    "в по́тяг",
+    "з по́тяга",
+    "до по́тяга"
+   ],
+   "e": "Où ? Le locatif : в по́тязі."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Мені́ сказа́ли, що рейс скасува́ли.",
+   "r": [
+    "On m’a dit que le vol était annulé.",
+    "J’ai dit que le vol était annulé.",
+    "On m’a dit que le vol était retardé.",
+    "Ils ont annulé mon vol hier."
+   ],
+   "e": "Deux « on » : сказа́ли et скасува́ли."
+  },
+  {
+   "t": "saisie",
+   "q": "La policière demande « Quand est-ce arrivé ? » Complète d’un mot : Коли́ це ___?",
+   "rep": [
+    "сталося",
+    "трапилося",
+    "сталось",
+    "трапилось",
+    "відбулося"
+   ],
+   "e": "Це est neutre : ста́лося."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « On a volé son sac à mon amie. »",
+   "rep": [
+    "У моєї подруги вкрали сумку",
+    "Сумку вкрали у моєї подруги",
+    "Вкрали сумку у моєї подруги"
+   ],
+   "e": "La victime avec у + génitif."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Я загуби́в па́спорт.",
+   "rep": [
+    "Я загубив паспорт"
+   ],
+   "fr": "j’ai perdu mon passeport",
+   "e": "Le в final se dit en ou bref."
+  },
+  {
+   "t": "choix",
+   "q": "Où va-t-on chercher un parapluie oublié dans le métro ?",
+   "r": [
+    "у бюро́ зна́хідок",
+    "у бюро́ перекла́дів",
+    "на запра́вку",
+    "на ми́тницю"
+   ],
+   "e": "Зна́хідка : un objet trouvé."
+  },
+  {
+   "t": "saisie",
+   "q": "« On dit que c’est loin. » Complète d’un mot : ___, що це дале́ко.",
+   "rep": [
+    "Кажуть"
+   ],
+   "e": "Un « on » au présent : ка́жуть."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Мені́ тре́ба написа́ти ___. (une déclaration à la police)",
+   "rep": [
+    "заяву"
+   ],
+   "e": "Accusatif féminin : зая́ву."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "гаманець",
+   "fr": "portefeuille",
+   "e": "Г est une vague, ц a une petite queue, puis ь."
+  }
+ ],
+ "date": "2026-08-31",
+ "version": 1
+}

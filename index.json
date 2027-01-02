@@ -956,6 +956,90 @@
   {
    "id": "m36-bilan",
    "version": 1
+  },
+  {
+   "id": "m37-1-dozvoleno",
+   "version": 1
+  },
+  {
+   "id": "m37-2-zapravka",
+   "version": 1
+  },
+  {
+   "id": "m37-3-zapizniuietsia",
+   "version": 1
+  },
+  {
+   "id": "m37-4-vkraly",
+   "version": 1
+  },
+  {
+   "id": "m37-5-dovelosia",
+   "version": 1
+  },
+  {
+   "id": "m37-bilan",
+   "version": 1
+  },
+  {
+   "id": "m38-1-na-rik",
+   "version": 1
+  },
+  {
+   "id": "m38-2-komunalka",
+   "version": 1
+  },
+  {
+   "id": "m38-3-ne-vmykaietsia",
+   "version": 1
+  },
+  {
+   "id": "m38-4-maister",
+   "version": 1
+  },
+  {
+   "id": "m38-bilan",
+   "version": 1
+  },
+  {
+   "id": "m39-1-nudyt",
+   "version": 1
+  },
+  {
+   "id": "m39-2-vidkoly",
+   "version": 1
+  },
+  {
+   "id": "m39-3-po-odnii",
+   "version": 1
+  },
+  {
+   "id": "m39-4-varto",
+   "version": 1
+  },
+  {
+   "id": "m39-bilan",
+   "version": 1
+  },
+  {
+   "id": "m40-1-zavelykyi",
+   "version": 1
+  },
+  {
+   "id": "m40-2-obminiaty",
+   "version": 1
+  },
+  {
+   "id": "m40-3-ne-toi",
+   "version": 1
+  },
+  {
+   "id": "m40-4-na-vidsotkiv",
+   "version": 1
+  },
+  {
+   "id": "m40-bilan",
+   "version": 1
   }
  ]
 }

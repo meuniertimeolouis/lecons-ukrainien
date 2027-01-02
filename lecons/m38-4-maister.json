@@ -1,0 +1,262 @@
+{
+ "id": "m38-4-maister",
+ "module": "38. Louer et entretenir un logement",
+ "titre": "Faire réparer : ви́кликати ма́йстра",
+ "but": "Dire « j’ai fait réparer » sans traduire « faire ».",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "« Faire réparer » n’a pas d’équivalent mot à mot. L’ukrainien choisit selon ce qui compte : l’appel, le résultat ou la personne qui profite du travail."
+  },
+  {
+   "t": "arbre",
+   "q": "Qu’est-ce qui compte ?",
+   "l": [
+    [
+     "J’appelle quelqu’un",
+     "Я ви́кликав ма́йстра.",
+     "l’appel"
+    ],
+    [
+     "On l’a fait pour moi",
+     "Мені́ пола́годили кран.",
+     "datif + pluriel sans sujet"
+    ],
+    [
+     "On le sait tous",
+     "Я підстри́гся.",
+     "-ся : chez le coiffeur"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Ви́кликати, accent sur le préfixe, est perfectif : ви́кличу, « j’appellerai ». Виклика́ти, accent à la fin, est l’imperfectif."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "ви́кликати ма́йстра",
+     "faire venir un réparateur"
+    ],
+    [
+     "Вам уже́ пола́годили кран?",
+     "On vous a déjà réparé le robinet ?"
+    ],
+    [
+     "Мені́ поста́вили нове́ вікно́.",
+     "On m’a posé une nouvelle fenêtre."
+    ],
+    [
+     "зроби́ти ремо́нт",
+     "faire des travaux"
+    ],
+    [
+     "Я підстри́гся.",
+     "Je me suis fait couper les cheveux. (un homme)"
+    ],
+    [
+     "пола́годити",
+     "réparer"
+    ],
+    [
+     "поміня́ти ла́мпочку",
+     "changer une ampoule"
+    ],
+    [
+     "помі́тити",
+     "remarquer"
+    ],
+    [
+     "поприбира́ти",
+     "faire le ménage"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Я зроби́в пола́годити кран ne veut rien dire : зроби́ти ne se met jamais devant un autre infinitif pour « faire faire ». Dis Мені́ пола́годили кран."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "« J’ai fait faire… » ? Transforme en « on m’a fait… » : Мені́ + verbe au pluriel."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "О, у те́бе нова́ ку́хня?",
+     "Oh, tu as une nouvelle cuisine ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ні, мені́ пола́годили стару́. Я ви́кликав ма́йстра.",
+     "Non, on m’a réparé l’ancienne. J’ai fait venir un réparateur."
+    ],
+    [
+     "Olena",
+     "f",
+     "А сті́ни? Вони́ були́ сі́рі!",
+     "Et les murs ? Ils étaient gris !"
+    ],
+    [
+     "Luc",
+     "m",
+     "Сті́ни я пофарбува́в сам.",
+     "Les murs, je les ai peints moi-même."
+    ],
+    [
+     "Olena",
+     "f",
+     "Молоде́ць! І ти підстри́гся!",
+     "Chapeau ! Et tu t’es fait couper les cheveux !"
+    ],
+    [
+     "Luc",
+     "m",
+     "Наре́шті ти помі́тила!",
+     "Tu l’as enfin remarqué !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "ви́кликати ма́йстра",
+    "Мені́ пола́годили кран"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« J’ai fait réparer le robinet. »",
+   "r": [
+    "Мені́ пола́годили кран.",
+    "Я зроби́в пола́годити кран.",
+    "Я пола́годився кран.",
+    "Мене́ пола́годили кран."
+   ],
+   "e": "Datif + pluriel sans sujet."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au passé : Мені́ ___ нове́ вікно́. (поста́вити)",
+   "rep": [
+    "поставили"
+   ],
+   "e": "« On » : le pluriel, поста́вили."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au passé, Luc parle : Я ___ ма́йстра. (ви́кликати)",
+   "rep": [
+    "викликав"
+   ],
+   "e": "Ви́кликати : faire venir."
+  },
+  {
+   "t": "choix",
+   "q": "Il revient de chez le coiffeur.",
+   "r": [
+    "Він підстри́гся.",
+    "Він підстри́г.",
+    "Він зроби́в підстри́гти.",
+    "Йому́ підстри́гся."
+   ],
+   "e": "-ся suffit : on sait qui coupe."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Вам уже́ пола́годили маши́ну?",
+   "r": [
+    "On vous a déjà réparé la voiture ?",
+    "Vous avez déjà vendu la voiture ?",
+    "Vous réparez déjà la voiture ?",
+    "On vous a déjà prêté la voiture ?"
+   ],
+   "e": "Вам + pluriel sans sujet."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « J’ai peint les murs moi-même. » (un homme)",
+   "rep": [
+    "Я сам пофарбував стіни",
+    "Я пофарбував стіни сам",
+    "Стіни я пофарбував сам"
+   ],
+   "e": "Сам : sans aide."
+  },
+  {
+   "t": "saisie",
+   "q": "« Changer une ampoule » Complète d’un mot : ___ ла́мпочку",
+   "rep": [
+    "поміняти",
+    "замінити",
+    "міняти"
+   ],
+   "e": "Поміня́ти : remplacer."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Ми зроби́ли ремо́нт.",
+   "rep": [
+    "Ми зробили ремонт"
+   ],
+   "fr": "nous avons fait des travaux",
+   "e": "Ремо́нт : réparation ou rénovation."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au futur : Я ___ ма́йстра за́втра. (ви́кликати)",
+   "rep": [
+    "викличу"
+   ],
+   "e": "К devient ч : ви́кличу."
+  },
+  {
+   "t": "choix",
+   "q": "« On a réparé le chauffage à mes voisins. »",
+   "r": [
+    "Мої́м сусі́дам пола́годили опа́лення.",
+    "Мої́ сусі́ди пола́годили опа́ленням.",
+    "Мої́х сусі́дів пола́годили опа́лення.",
+    "Мої́ми сусі́дами пола́годили опа́лення."
+   ],
+   "e": "Ceux qui en profitent sont au datif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au passé, Olena parle : Я наре́шті ___. (підстри́гтися)",
+   "rep": [
+    "підстриглася",
+    "підстриглась"
+   ],
+   "e": "Une femme : підстри́глася."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "ремонт",
+   "fr": "réparation, travaux",
+   "e": "Р descend, м commence par un crochet, т a trois jambages."
+  }
+ ],
+ "date": "2026-09-06",
+ "version": 1
+}

@@ -1,0 +1,273 @@
+{
+ "id": "m38-3-ne-vmykaietsia",
+ "module": "38. Louer et entretenir un logement",
+ "titre": "La panne : не вмика́ється, тече́, засміти́лася",
+ "but": "Décrire ce qui ne marche plus chez toi.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Quand un appareil refuse d’obéir, l’ukrainien dit qu’il « ne s’allume pas » : не + présent imperfectif en -ся. Tu agis, toi, avec le même verbe sans -ся."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Tu agis",
+    "L’appareil refuse",
+    "Le sens"
+   ],
+   "l": [
+    [
+     "вмика́ти сві́тло",
+     "Сві́тло не вмика́ється.",
+     "allumer"
+    ],
+    [
+     "вимика́ти телеві́зор",
+     "Телеві́зор не вимика́ється.",
+     "éteindre"
+    ],
+    [
+     "відчиня́ти две́рі",
+     "Две́рі не відчиня́ються.",
+     "ouvrir"
+    ],
+    [
+     "зачиня́ти вікно́",
+     "Вікно́ не зачиня́ється.",
+     "fermer"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Pour l’événement accompli, prends le perfectif : злама́лася, засміти́лася. Une coupure décidée ailleurs se dit au pluriel sans sujet : Сві́тло ви́мкнули."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Пра́льна маши́на не вмика́ється.",
+     "La machine à laver ne s’allume pas."
+    ],
+    [
+     "Кран тече́.",
+     "Le robinet fuit."
+    ],
+    [
+     "Ра́ковина засміти́лася.",
+     "L’évier est bouché."
+    ],
+    [
+     "Батаре́ї холо́дні.",
+     "Les radiateurs sont froids."
+    ],
+    [
+     "Сві́тло ви́мкнули.",
+     "L’électricité est coupée."
+    ],
+    [
+     "Коли́ даду́ть сві́тло?",
+     "Quand le courant revient-il ?"
+    ],
+    [
+     "Увімкни́ сві́тло.",
+     "Allume la lumière."
+    ],
+    [
+     "Ви́мкни телеві́зор.",
+     "Éteins la télé."
+    ],
+    [
+     "пра́льна маши́на",
+     "machine à laver"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "« La lampe ne s’allume pas » n’est pas Ла́мпа не вмика́є : sans -ся, c’est elle qui allumerait quelque chose. Ajoute toujours -ся quand la chose est le sujet."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "La chose d’abord, puis не, puis -ся : Две́рі не зачиня́ються. Ensuite seulement, cherche la cause."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "До́брий день! Це Люк, із тре́тього по́верху.",
+     "Bonjour ! C’est Luc, du deuxième étage."
+    ],
+    [
+     "La propriétaire",
+     "f",
+     "До́брий день! Що ста́лося?",
+     "Bonjour ! Que se passe-t-il ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "На ку́хні тече́ кран, а пра́льна маши́на не вмика́ється.",
+     "Dans la cuisine, le robinet fuit, et la machine à laver ne s’allume pas."
+    ],
+    [
+     "La propriétaire",
+     "f",
+     "А сві́тло є?",
+     "Et il y a du courant ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "О, ні. Ма́буть, сві́тло ви́мкнули.",
+     "Oh, non. L’électricité est sans doute coupée."
+    ],
+    [
+     "La propriétaire",
+     "f",
+     "Тоді́ почека́йте. А до кра́на я ви́кличу ма́йстра.",
+     "Alors attendez. Et pour le robinet, j’appelle un réparateur."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Кран тече́",
+    "Сві́тло не вмика́ється"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« La télé ne s’allume pas. » Телеві́зор не ___.",
+   "r": [
+    "вмика́ється",
+    "вмика́є",
+    "вмика́ти",
+    "ви́мкнули"
+   ],
+   "e": "L’appareil est le sujet : -ся."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au présent : Две́рі не ___. (зачиня́тися)",
+   "rep": [
+    "зачиняються"
+   ],
+   "e": "Две́рі est pluriel : -ються."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au présent : Вікно́ не ___. (відчиня́тися)",
+   "rep": [
+    "відчиняється"
+   ],
+   "e": "Вікно́ est singulier : -ється."
+  },
+  {
+   "t": "choix",
+   "q": "Le courant est coupé dans tout l’immeuble.",
+   "r": [
+    "Сві́тло ви́мкнули.",
+    "Я ви́мкнув сві́тло.",
+    "Сві́тло не вимика́ється.",
+    "Сві́тло ввімкну́ли."
+   ],
+   "e": "« Ils » l’ont coupé : pluriel sans sujet."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Батаре́ї холо́дні.",
+   "r": [
+    "Les radiateurs sont froids.",
+    "Les piles sont vides.",
+    "L’eau est froide.",
+    "La chambre est froide."
+   ],
+   "e": "Батаре́я : radiateur, et aussi pile."
+  },
+  {
+   "t": "saisie",
+   "q": "« Le robinet fuit. »",
+   "rep": [
+    "Кран тече",
+    "Кран протікає",
+    "Тече кран",
+    "Протікає кран",
+    "Кран капає"
+   ],
+   "e": "Текти́, « couler » : тече́."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au passé : Ра́ковина ___. (засміти́тися)",
+   "rep": [
+    "засмітилася",
+    "засмітилась"
+   ],
+   "e": "Un fait accompli, féminin : засміти́лася."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « La machine à laver ne s’allume pas. »",
+   "rep": [
+    "Пральна машина не вмикається"
+   ],
+   "e": "L’appareil, не, puis le verbe en -ся."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Коли́ даду́ть сві́тло?",
+   "rep": [
+    "Коли дадуть світло"
+   ],
+   "fr": "quand le courant revient-il ?",
+   "e": "Mot à mot : « quand donneront-ils la lumière ? »"
+  },
+  {
+   "t": "saisie",
+   "q": "Dis à un ami « Allume la lumière ! »",
+   "rep": [
+    "Увімкни світло",
+    "Ввімкни світло",
+    "Включи світло"
+   ],
+   "e": "Увімкну́ти, sans -ся : c’est lui qui agit."
+  },
+  {
+   "t": "choix",
+   "q": "« Éteins la télé ! »",
+   "r": [
+    "Ви́мкни телеві́зор!",
+    "Увімкни́ телеві́зор!",
+    "Телеві́зор не вимика́ється!",
+    "Ви́мкнися телеві́зор!"
+   ],
+   "e": "Ви- coupe, у- met en marche."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "кран",
+   "fr": "robinet",
+   "e": "К a un trait droit et deux petits crochets, р descend."
+  }
+ ],
+ "date": "2026-09-05",
+ "version": 1
+}

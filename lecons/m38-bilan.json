@@ -1,0 +1,313 @@
+{
+ "id": "m38-bilan",
+ "module": "38. Louer et entretenir un logement",
+ "titre": "Bilan du module",
+ "but": "Louer un logement et y régler un problème.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La fiche"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Le besoin",
+    "La phrase"
+   ],
+   "l": [
+    [
+     "durée prévue",
+     "до́говір на рік"
+    ],
+    [
+     "durée vécue",
+     "Я жив там рік."
+    ],
+    [
+     "délai",
+     "Я знайшо́в за ти́ждень."
+    ],
+    [
+     "payer",
+     "плати́ти за сві́тло"
+    ],
+    [
+     "compris",
+     "Вода́ вхо́дить у ва́ртість."
+    ],
+    [
+     "panne",
+     "Две́рі не зачиня́ються."
+    ],
+    [
+     "coupure",
+     "Сві́тло ви́мкнули."
+    ],
+    [
+     "réparation",
+     "Мені́ пола́годили кран."
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Кварти́ра з ме́блями?",
+     "L’appartement est meublé ?"
+    ],
+    [
+     "Я ба́чу пробле́му.",
+     "Je vois un problème."
+    ],
+    [
+     "Сусі́ди ска́ржаться на шум.",
+     "Les voisins se plaignent du bruit."
+    ],
+    [
+     "Пі́сля деся́тої ма́є бу́ти ти́хо.",
+     "Après dix heures du soir, il faut du silence."
+    ],
+    [
+     "Ма́йстер при́йде за́втра.",
+     "Le réparateur viendra demain."
+    ],
+    [
+     "Усе́ в поря́дку.",
+     "Tout est en ordre."
+    ],
+    [
+     "ска́ржитися на",
+     "se plaindre de (+ accusatif)"
+    ],
+    [
+     "шум",
+     "bruit"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Ну що, як нова́ кварти́ра?",
+     "Alors, ce nouvel appartement ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Га́рна, але́ вчо́ра злама́лася пра́льна маши́на.",
+     "Il est beau, mais hier la machine à laver est tombée en panne."
+    ],
+    [
+     "Olena",
+     "f",
+     "А вла́сниця?",
+     "Et la propriétaire ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Вона́ ви́кликала ма́йстра. Він при́йде за́втра.",
+     "Elle a fait venir un réparateur. Il viendra demain."
+    ],
+    [
+     "Olena",
+     "f",
+     "На скі́льки ти підписа́в до́говір?",
+     "Tu as signé le contrat pour combien de temps ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "На рік. Опа́лення й вода́ вхо́дять у ва́ртість.",
+     "Pour un an. Le chauffage et l’eau sont compris."
+    ],
+    [
+     "Olena",
+     "f",
+     "Пощасти́ло! А сусі́ди не шумля́ть?",
+     "Quelle chance ! Et les voisins ne sont pas bruyants ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ні. Це вони́ ска́ржаться на мене́!",
+     "Non. Ce sont eux qui se plaignent de moi !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "до́говір на рік",
+    "Вода́ вхо́дить у ва́ртість",
+    "Ма́йстер при́йде за́втра"
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À voix haute"
+  },
+  {
+   "t": "texte",
+   "x": "L’appli ne t’entend pas : fais cette partie seul à voix haute, puis avec ton amie."
+  },
+  {
+   "t": "texte",
+   "x": "Décris ton logement idéal et ses conditions : durée du bail, loyer, charges comprises ou non."
+  },
+  {
+   "t": "texte",
+   "x": "Appelle le propriétaire : annonce deux pannes, dis depuis quand, et demande quand viendra le réparateur."
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Un contrat de deux ans »",
+   "r": [
+    "до́говір на два ро́ки",
+    "до́говір за два ро́ки",
+    "до́говір че́рез два ро́ки",
+    "до́говір два ро́ки"
+   ],
+   "e": "Une durée prévue : на."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot : Я прочита́в до́говір ___ годи́ну. (en une heure)",
+   "rep": [
+    "за"
+   ],
+   "e": "Un résultat en un temps donné : за."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec газ : Скі́льки ти пла́тиш за ___?",
+   "rep": [
+    "газ"
+   ],
+   "e": "Une chose, masculin : accusatif égal au nominatif."
+  },
+  {
+   "t": "choix",
+   "q": "« L’eau est comprise dans le prix. »",
+   "r": [
+    "Вода́ вхо́дить у ва́ртість.",
+    "Вода́ вхо́дить у ва́ртості.",
+    "Вода́ вихо́дить у ва́ртість.",
+    "Вода́ прихо́дить у ва́ртість."
+   ],
+   "e": "Вхо́дити у + accusatif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au présent : Телеві́зор не ___. (вмика́тися)",
+   "rep": [
+    "вмикається"
+   ],
+   "e": "L’appareil est le sujet : -ся."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Le réparateur viendra demain. »",
+   "rep": [
+    "Майстер прийде завтра",
+    "Завтра прийде майстер"
+   ],
+   "e": "Le futur de прийти́ : при́йде."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Сусі́ди ска́ржаться на шум.",
+   "r": [
+    "Les voisins se plaignent du bruit.",
+    "Les voisins font trop de bruit.",
+    "Les voisins aiment le silence.",
+    "Nous nous plaignons des voisins."
+   ],
+   "e": "Ска́ржитися на + accusatif."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Сві́тло ви́мкнули.",
+   "rep": [
+    "Світло вимкнули"
+   ],
+   "fr": "l’électricité est coupée",
+   "e": "Accent sur ви́-."
+  },
+  {
+   "t": "choix",
+   "q": "« On m’a réparé la porte. »",
+   "r": [
+    "Мені́ пола́годили две́рі.",
+    "Мене́ пола́годили две́рі.",
+    "Я зроби́в пола́годити две́рі.",
+    "Мені́ пола́годився две́рі."
+   ],
+   "e": "Datif + pluriel sans sujet."
+  },
+  {
+   "t": "saisie",
+   "q": "« Ça dépend de la saison. » Complète d’un mot : Зале́жить ___ сезо́ну.",
+   "rep": [
+    "від"
+   ],
+   "e": "Від + génitif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au passé, Luc parle : Я жив там ___. (pendant un an, un mot)",
+   "rep": [
+    "рік"
+   ],
+   "e": "Ce qui a duré : accusatif seul."
+  },
+  {
+   "t": "saisie",
+   "q": "Demande si l’appartement est meublé. Complète : Кварти́ра з ___?",
+   "rep": [
+    "меблями"
+   ],
+   "e": "Ме́блі est toujours au pluriel : з ме́блями."
+  },
+  {
+   "t": "choix",
+   "q": "La serrure résiste. « La porte ne s’ouvre pas. »",
+   "r": [
+    "Две́рі не відчиня́ються.",
+    "Две́рі не відчиня́ють.",
+    "Две́рі не відчиня́ється.",
+    "Две́рі не відчини́ли."
+   ],
+   "e": "Две́рі est pluriel, et c’est le sujet : -ються."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au passé, Olena parle : Я ___ до́говір. (підписа́ти)",
+   "rep": [
+    "підписала"
+   ],
+   "e": "Une femme : підписа́ла."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "майстер",
+   "fr": "réparateur",
+   "e": "М commence par un crochet, т a trois jambages, р descend."
+  }
+ ],
+ "date": "2026-09-07",
+ "version": 1
+}

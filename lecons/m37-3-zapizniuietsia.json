@@ -1,0 +1,286 @@
+{
+ "id": "m37-3-zapizniuietsia",
+ "module": "37. Voyager et gérer l’imprévu",
+ "titre": "Le retard : на годи́ну, че́рез него́ду",
+ "but": "Dire de combien, et pourquoi, un train ou un avion est en retard.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Deux mots suffisent pour expliquer un retard. На + accusatif donne l’écart. Че́рез + accusatif donne la cause subie."
+  },
+  {
+   "t": "frise",
+   "l": [
+    [
+     "le fait",
+     "По́тяг запі́знюється",
+     "le train a du retard"
+    ],
+    [
+     "de combien",
+     "**на** годи́ну",
+     "d’une heure"
+    ],
+    [
+     "pourquoi",
+     "**че́рез** него́ду",
+     "à cause du mauvais temps"
+    ]
+   ]
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "La cause",
+    "Après че́рез"
+   ],
+   "l": [
+    [
+     "него́да",
+     "че́рез него́ду"
+    ],
+    [
+     "дощ",
+     "че́рез дощ"
+    ],
+    [
+     "ава́рія",
+     "че́рез ава́рію"
+    ],
+    [
+     "снігопа́д",
+     "че́рез снігопа́д"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Quand le transport est annulé, l’ukrainien emploie « ils », sans dire qui : Рейс скасува́ли, « le vol est annulé »."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "На скі́льки запі́знюється по́тяг?",
+     "De combien le train est-il en retard ?"
+    ],
+    [
+     "Рейс затри́мується на дві годи́ни.",
+     "Le vol est retardé de deux heures."
+    ],
+    [
+     "Рейс скасува́ли.",
+     "Le vol est annulé."
+    ],
+    [
+     "Я запізни́вся на по́тяг.",
+     "J’ai raté mon train. (un homme)"
+    ],
+    [
+     "Я ще всти́гну?",
+     "J’ai encore le temps d’y être ?"
+    ],
+    [
+     "Ми не всти́гли.",
+     "Nous ne sommes pas arrivés à temps."
+    ],
+    [
+     "рейс",
+     "vol, trajet numéroté"
+    ],
+    [
+     "него́да",
+     "mauvais temps"
+    ],
+    [
+     "ава́рія",
+     "accident, avarie"
+    ],
+    [
+     "всти́гнути",
+     "arriver à temps"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Запізни́тися на deux fois : на де́сять хвили́н, c’est l’écart ; на по́тяг, c’est ce que tu as manqué. Et « à cause de » n’est pas тому́ що devant un nom : че́рез дощ."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Un nom après « à cause de » ? Че́рез. Une phrase entière ? Тому́ що ou бо."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Оле́но, я ще на вокза́лі. По́тяг запі́знюється.",
+     "Olena, je suis encore à la gare. Le train a du retard."
+    ],
+    [
+     "Olena",
+     "f",
+     "На скі́льки?",
+     "De combien ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "На со́рок хвили́н, че́рез снігопа́д.",
+     "De quarante minutes, à cause de la neige."
+    ],
+    [
+     "Olena",
+     "f",
+     "А переса́дка? Ти всти́гнеш?",
+     "Et la correspondance ? Tu seras à l’heure ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ма́буть, ні. А насту́пний по́тяг уже́ скасува́ли.",
+     "Sans doute que non. Et le train suivant est déjà annulé."
+    ],
+    [
+     "Olena",
+     "f",
+     "Не хвилю́йся! Я приї́ду по те́бе маши́ною.",
+     "Ne t’inquiète pas ! Je viendrai te chercher en voiture."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "По́тяг запі́знюється на годи́ну",
+    "че́рез него́ду"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Le train a une heure de retard. » По́тяг запі́знюється ___.",
+   "r": [
+    "на годи́ну",
+    "за годи́ну",
+    "годи́ною",
+    "о годи́ні"
+   ],
+   "e": "L’écart : на + accusatif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot : Рейс скасува́ли ___ него́ду.",
+   "rep": [
+    "через"
+   ],
+   "e": "Une cause subie, devant un nom : че́рез."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec ава́рія : Ми стоїмо́ че́рез ___.",
+   "rep": [
+    "аварію"
+   ],
+   "e": "Че́рез + accusatif : ава́рію."
+  },
+  {
+   "t": "choix",
+   "q": "« Je suis resté à la maison parce qu’il pleuvait. » Я був удо́ма, ___ йшов дощ.",
+   "r": [
+    "бо",
+    "че́рез",
+    "че́рез те",
+    "на"
+   ],
+   "e": "Une phrase entière suit : бо ou тому́ що."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Рейс затри́мується на дві годи́ни.",
+   "r": [
+    "Le vol est retardé de deux heures.",
+    "Le vol part dans deux heures.",
+    "Le vol dure deux heures.",
+    "Le vol est annulé depuis deux heures."
+   ],
+   "e": "На дві годи́ни : l’écart avec l’horaire."
+  },
+  {
+   "t": "saisie",
+   "q": "Demande « De combien ? » en deux mots.",
+   "rep": [
+    "На скільки"
+   ],
+   "e": "На + скі́льки, comme la réponse : на годи́ну."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Je suis arrivé trop tard pour le train. » (un homme)",
+   "rep": [
+    "Я запізнився на потяг"
+   ],
+   "e": "Запізни́тися на + accusatif : le manquer."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Рейс скасува́ли.",
+   "rep": [
+    "Рейс скасували"
+   ],
+   "fr": "le vol est annulé",
+   "e": "« Ils » ont annulé : on ne dit pas qui."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Я запізни́лася на де́сять ___. (хвили́на)",
+   "rep": [
+    "хвилин"
+   ],
+   "e": "Après де́сять, génitif pluriel : хвили́н."
+  },
+  {
+   "t": "saisie",
+   "q": "« Tu seras à l’heure ? » Complète au futur : Ти ___? (всти́гнути)",
+   "rep": [
+    "встигнеш",
+    "устигнеш"
+   ],
+   "e": "Всти́гнути : avoir le temps, arriver à temps."
+  },
+  {
+   "t": "choix",
+   "q": "« Nous ne sommes pas arrivés à temps. »",
+   "r": [
+    "Ми не всти́гли.",
+    "Ми не запізни́лися.",
+    "Ми не скасува́ли.",
+    "Ми не дійшли́."
+   ],
+   "e": "Всти́гнути au passé : всти́гли."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "через",
+   "fr": "à cause de",
+   "e": "Ч ressemble à un 4 ouvert, р descend, з a la forme d’un 3."
+  }
+ ],
+ "date": "2026-08-30",
+ "version": 1
+}

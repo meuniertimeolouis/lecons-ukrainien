@@ -1,0 +1,263 @@
+{
+ "id": "m40-4-na-vidsotkiv",
+ "module": "40. Acheter et réclamer",
+ "titre": "Comparer les prix : на ти́сячу деше́вше, удві́чі доро́жче",
+ "but": "Chiffrer une différence et choisir en connaissance de cause.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "L’écart entre deux prix se dit avec на + accusatif, comme l’écart d’un retard. Le multiple se dit en un mot : удві́чі, утри́чі."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "L’écart",
+    "L’ukrainien"
+   ],
+   "l": [
+    [
+     "cent hryvnias de moins",
+     "**на** сто гри́вень деше́вше"
+    ],
+    [
+     "vingt pour cent de moins",
+     "**на** два́дцять відсо́тків деше́вше"
+    ],
+    [
+     "deux fois plus cher",
+     "**удві́чі** доро́жче"
+    ],
+    [
+     "trois fois moins cher",
+     "**утри́чі** деше́вше"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Sans comparaison, le taux suit le nom sans préposition ou avec у : зни́жка два́дцять відсо́тків. « Gratuit » se dit безпла́тний ; sur les sites, tu liras aussi безкошто́вний, même sens."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "В інтерне́ті на сто гри́вень деше́вше.",
+     "Sur Internet, c’est cent hryvnias moins cher."
+    ],
+    [
+     "зни́жка три́дцять відсо́тків",
+     "remise de trente pour cent"
+    ],
+    [
+     "Доста́вка безпла́тна?",
+     "La livraison est gratuite ?"
+    ],
+    [
+     "опла́та при отри́манні",
+     "paiement à la réception"
+    ],
+    [
+     "прочита́ти ві́дгуки",
+     "lire les avis"
+    ],
+    [
+     "до́бра я́кість",
+     "bonne qualité"
+    ],
+    [
+     "Воно́ того́ ва́рте.",
+     "Ça les vaut."
+    ],
+    [
+     "ві́дгук",
+     "avis, commentaire"
+    ],
+    [
+     "я́кість",
+     "qualité"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "За сто гри́вень donne le prix, на сто гри́вень donne l’écart : Я купи́в за сто гри́вень, mais Це на сто гри́вень деше́вше. Deux prépositions, deux chiffres différents."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Un prix ? За. Une différence ? На. « Fois » ? Удві́чі, утри́чі, sans préposition."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Оле́но, подиви́ся: в інтерне́ті цей телефо́н на ти́сячу деше́вший!",
+     "Olena, regarde : sur Internet, ce téléphone coûte mille de moins !"
+    ],
+    [
+     "Olena",
+     "f",
+     "А ві́дгуки ти чита́в?",
+     "Et tu as lu les avis ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ще ні. О, пи́шуть, що доста́вка два ти́жні.",
+     "Pas encore. Oh, on écrit que la livraison prend deux semaines."
+    ],
+    [
+     "Olena",
+     "f",
+     "А в магази́ні зни́жка де́сять відсо́тків і гара́нтія.",
+     "Et au magasin, il y a dix pour cent de remise et une garantie."
+    ],
+    [
+     "Luc",
+     "m",
+     "Тоді́ різни́ця невели́ка.",
+     "Alors la différence est petite."
+    ],
+    [
+     "Olena",
+     "f",
+     "Ось ба́чиш! Ході́мо в магази́н.",
+     "Tu vois ! Allons au magasin."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "на сто гри́вень деше́вше",
+    "Доста́вка безпла́тна?"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Cent hryvnias moins cher »",
+   "r": [
+    "на сто гри́вень деше́вше",
+    "за сто гри́вень деше́вше",
+    "сто гри́вень ме́нше деше́вше",
+    "від ста гри́вень деше́вше"
+   ],
+   "e": "Un écart : на."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot, un prix : Я купи́в кни́гу ___ сто гри́вень.",
+   "rep": [
+    "за"
+   ],
+   "e": "Le prix payé : за."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot, une différence : Тут ___ п’ять відсо́тків доро́жче.",
+   "rep": [
+    "на"
+   ],
+   "e": "L’écart : на."
+  },
+  {
+   "t": "saisie",
+   "q": "« deux fois plus cher » Complète d’un mot : ___ доро́жче",
+   "rep": [
+    "удвічі",
+    "вдвічі"
+   ],
+   "e": "Le multiple, en un mot : удві́чі."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Сього́дні зни́жка два́дцять відсо́тків.",
+   "r": [
+    "Aujourd’hui, il y a vingt pour cent de remise.",
+    "Aujourd’hui, il y a douze pour cent de remise.",
+    "Aujourd’hui, tout est à vingt hryvnias.",
+    "Les prix ont augmenté de vingt pour cent."
+   ],
+   "e": "Зни́жка : remise."
+  },
+  {
+   "t": "choix",
+   "q": "Le premier coûte 100, le second 300. Le second est :",
+   "r": [
+    "утри́чі доро́жчий",
+    "на три доро́жчий",
+    "удві́чі доро́жчий",
+    "утри́чі деше́вший"
+   ],
+   "e": "300 = trois fois 100."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Sur Internet, c’est mille moins cher. »",
+   "rep": [
+    "В інтернеті на тисячу дешевше",
+    "На тисячу дешевше в інтернеті"
+   ],
+   "e": "На + accusatif : ти́сячу."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec відсо́ток : зни́жка де́сять ___",
+   "rep": [
+    "відсотків"
+   ],
+   "e": "Après де́сять : génitif pluriel."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Доста́вка безпла́тна.",
+   "rep": [
+    "Доставка безплатна"
+   ],
+   "fr": "la livraison est gratuite",
+   "e": "Доста́вка est féminin."
+  },
+  {
+   "t": "saisie",
+   "q": "« J’ai lu les avis. » Complète d’un mot : Я прочита́в ___.",
+   "rep": [
+    "відгуки"
+   ],
+   "e": "Des choses au pluriel : accusatif égal au nominatif."
+  },
+  {
+   "t": "choix",
+   "q": "Tu paieras au livreur, colis en main.",
+   "r": [
+    "опла́та при отри́манні",
+    "безпла́тна доста́вка",
+    "гара́нтія на рік",
+    "зни́жка на доста́вку"
+   ],
+   "e": "При + locatif : au moment de."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "знижка",
+   "fr": "remise",
+   "e": "З a la forme d’un 3 ; ж : deux courbes adossées à un trait central."
+  }
+ ],
+ "date": "2026-09-16",
+ "version": 1
+}

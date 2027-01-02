@@ -1,0 +1,264 @@
+{
+ "id": "m37-5-dovelosia",
+ "module": "37. Voyager et gérer l’imprévu",
+ "titre": "S’arranger : мені́ довело́ся, доведе́ться",
+ "but": "Dire ce que tu as dû faire malgré toi, et changer de plan.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Тре́ба dit le besoin. Довести́ся dit la contrainte : les événements ont décidé. La personne est au datif, le verbe ne change pas, l’action est à l’infinitif."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Quand",
+    "La forme",
+    "Un exemple"
+   ],
+   "l": [
+    [
+     "hier",
+     "довело́ся",
+     "Мені́ довело́ся чека́ти."
+    ],
+    [
+     "demain",
+     "доведе́ться",
+     "Нам доведе́ться йти пі́шки."
+    ]
+   ]
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "Мені́ **тре́ба** було́ чека́ти.",
+     "Мені́ **довело́ся** чека́ти.",
+     "devoir, puis subir"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "« À la place de » se dit за́мість + génitif : за́мість по́тяга, за́мість ме́не."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Мені́ довело́ся поміня́ти квито́к.",
+     "J’ai dû changer mon billet."
+    ],
+    [
+     "Нам доведе́ться почека́ти.",
+     "Il va falloir attendre."
+    ],
+    [
+     "Є і́нший рейс?",
+     "Y a-t-il un autre vol ?"
+    ],
+    [
+     "Я хо́чу поверну́ти квито́к.",
+     "Je veux me faire rembourser mon billet."
+    ],
+    [
+     "Пої́дьмо авто́бусом за́мість по́тяга.",
+     "Prenons le car à la place du train."
+    ],
+    [
+     "Що мені́ роби́ти?",
+     "Qu’est-ce que je dois faire ?"
+    ],
+    [
+     "Нічо́го страшно́го.",
+     "Ce n’est pas grave."
+    ],
+    [
+     "за́мість",
+     "à la place de (+ génitif)"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Я довело́ся чека́ти copie « j’ai dû ». Le sujet n’existe pas : Мені́ довело́ся. Le verbe reste neutre, même pour une femme ou un groupe : Їй довело́ся, Їм довело́ся."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Tu soupires en le disant ? Мені́ довело́ся. Tu le choisis ? Мені́ тре́ба ou я хо́чу."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Ну що, як доро́га?",
+     "Alors, le voyage ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Це ці́ла істо́рія! Рейс скасува́ли, і мені́ довело́ся ї́хати авто́бусом.",
+     "C’est toute une histoire ! Le vol a été annulé, et j’ai dû prendre le car."
+    ],
+    [
+     "Olena",
+     "f",
+     "Ого́! За́мість літака́?",
+     "Oh là là ! À la place de l’avion ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так, оди́н день і одну́ ніч.",
+     "Oui, un jour et une nuit."
+    ],
+    [
+     "Olena",
+     "f",
+     "А гро́ші за квито́к поверну́ли?",
+     "Et on t’a remboursé le billet ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ще ні. Ма́буть, доведе́ться дзвони́ти ще раз.",
+     "Pas encore. Il va sans doute falloir rappeler."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Мені́ довело́ся чека́ти",
+    "за́мість по́тяга"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« J’ai dû attendre. »",
+   "r": [
+    "Мені́ довело́ся чека́ти.",
+    "Я довело́ся чека́ти.",
+    "Мені́ доводи́вся чека́ти.",
+    "Мене́ довело́ся чека́ти."
+   ],
+   "e": "La personne au datif, le verbe au neutre."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au passé : Нам ___ йти пі́шки. (довести́ся)",
+   "rep": [
+    "довелося",
+    "довелось"
+   ],
+   "e": "Le verbe ne s’accorde pas : довело́ся."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au futur : Тобі́ ___ почека́ти. (довести́ся)",
+   "rep": [
+    "доведеться"
+   ],
+   "e": "Au futur : доведе́ться."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot : Ми пої́хали авто́бусом ___ по́тяга.",
+   "rep": [
+    "замість"
+   ],
+   "e": "За́мість + génitif."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Їй довело́ся поміня́ти квито́к.",
+   "r": [
+    "Elle a dû changer son billet.",
+    "Elle a voulu changer son billet.",
+    "Elle devra changer son billet.",
+    "On lui a changé son billet."
+   ],
+   "e": "Їй довело́ся : elle y a été obligée."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « J’ai dû prendre le car. »",
+   "rep": [
+    "Мені довелося їхати автобусом"
+   ],
+   "e": "Datif, довело́ся, puis l’infinitif."
+  },
+  {
+   "t": "choix",
+   "q": "« À la place de mon frère »",
+   "r": [
+    "за́мість мого́ бра́та",
+    "за́мість мій брат",
+    "за́мість моє́му бра́ту",
+    "за́мість мої́м бра́том"
+   ],
+   "e": "За́мість + génitif."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Що мені́ роби́ти?",
+   "rep": [
+    "Що мені робити"
+   ],
+   "fr": "qu’est-ce que je dois faire ?",
+   "e": "Datif + infinitif : « que dois-je faire »."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « un autre billet » à l’accusatif : Я хо́чу ___ ___.",
+   "rep": [
+    "інший квиток"
+   ],
+   "e": "Квито́к est une chose, masculin : l’accusatif garde і́нший."
+  },
+  {
+   "t": "saisie",
+   "q": "Ton vol est annulé. « Je veux rendre mon billet. » Complète d’un mot : Я хо́чу ___ квито́к.",
+   "rep": [
+    "повернути",
+    "здати"
+   ],
+   "e": "Поверну́ти : rendre, se faire rembourser."
+  },
+  {
+   "t": "choix",
+   "q": "Tu t’es cassé le pied et tu as dû rester. Quelle phrase convient ?",
+   "r": [
+    "Мені́ довело́ся залиши́тися вдо́ма.",
+    "Я захоті́в залиши́тися вдо́ма.",
+    "Мені́ подо́балося залиша́тися вдо́ма.",
+    "Мені́ доведе́ться залиши́тися вдо́ма."
+   ],
+   "e": "Une contrainte, au passé : довело́ся."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "довелося",
+   "fr": "il a fallu",
+   "e": "Д descend, в monte, я finit par une boucle."
+  }
+ ],
+ "date": "2026-09-01",
+ "version": 1
+}

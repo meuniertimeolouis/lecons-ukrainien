@@ -1,0 +1,266 @@
+{
+ "id": "m39-1-nudyt",
+ "module": "39. Chez le médecin",
+ "titre": "Les symptômes : мене́ ну́дить, мені́ ва́жко",
+ "but": "Dire ce que ton corps fait sans toi.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Le corps agit sans que tu le décides : la phrase n’a donc pas de sujet. Trois constructions couvrent presque tout."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "La construction",
+    "Un exemple",
+    "Le sens"
+   ],
+   "l": [
+    [
+     "мене́ + verbe",
+     "Мене́ ну́дить.",
+     "j’ai la nausée"
+    ],
+    [
+     "мене́ + verbe",
+     "Мене́ моро́зить.",
+     "j’ai des frissons"
+    ],
+    [
+     "мені́ + adverbe",
+     "Мені́ ва́жко ди́хати.",
+     "j’ai du mal à respirer"
+    ],
+    [
+     "у ме́не + nom",
+     "У ме́не ви́сип.",
+     "j’ai des boutons, une éruption"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Au passé, tout se met au neutre : Мене́ ну́дило. Мені́ було́ ва́жко."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "У ме́не па́морочиться голова́.",
+     "J’ai la tête qui tourne."
+    ],
+    [
+     "Мені́ бо́ляче ковта́ти.",
+     "J’ai mal quand j’avale."
+    ],
+    [
+     "Мені́ ста́ло кра́ще.",
+     "Je me sens mieux."
+    ],
+    [
+     "Мені́ ста́ло гі́рше.",
+     "Mon état a empiré."
+    ],
+    [
+     "Рука́ набря́кла.",
+     "Mon bras a enflé."
+    ],
+    [
+     "Нема́є апети́ту.",
+     "Je n’ai pas d’appétit."
+    ],
+    [
+     "сла́бкість",
+     "faiblesse"
+    ],
+    [
+     "ковта́ти",
+     "avaler"
+    ],
+    [
+     "ди́хати",
+     "respirer"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Я ну́джу n’a rien à voir avec l’estomac : la nausée vient de мене́ ну́дить. Ne dis pas non plus Мені́ ну́дить : ce verbe veut l’accusatif. Et Мені́ ну́дно veut dire « je m’ennuie »."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Un verbe ? Мене́. Un mot en -о ou -е, comme ва́жко, бо́ляче ? Мені́. Un nom ? У ме́не."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Le médecin",
+     "m",
+     "До́брий день! Що вас турбу́є?",
+     "Bonjour ! Qu’est-ce qui vous amène ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Мене́ ну́дить і ду́же боли́ть живі́т.",
+     "J’ai la nausée et très mal au ventre."
+    ],
+    [
+     "Le médecin",
+     "m",
+     "Температу́ра є?",
+     "Avez-vous de la fièvre ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Так, три́дцять ві́сім. Уночі́ мене́ моро́зило.",
+     "Oui, trente-huit. Cette nuit, j’avais des frissons."
+    ],
+    [
+     "Le médecin",
+     "m",
+     "А голова́ не па́морочиться?",
+     "Et vous n’avez pas la tête qui tourne ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Тро́хи. І нема́є апети́ту.",
+     "Un peu. Et je n’ai pas d’appétit."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Мене́ ну́дить",
+    "Мені́ ва́жко ди́хати"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« J’ai la nausée. »",
+   "r": [
+    "Мене́ ну́дить.",
+    "Мені́ ну́дить.",
+    "Мені́ ну́дно.",
+    "Я ну́дить."
+   ],
+   "e": "Ну́дить + accusatif : мене́."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot : ___ моро́зить. (moi)",
+   "rep": [
+    "Мене"
+   ],
+   "e": "Un verbe : l’accusatif мене́."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot : ___ ва́жко ди́хати. (moi)",
+   "rep": [
+    "Мені"
+   ],
+   "e": "Un mot en -о : le datif мені́."
+  },
+  {
+   "t": "choix",
+   "q": "« Elle a la tête qui tourne. »",
+   "r": [
+    "У не́ї па́морочиться голова́.",
+    "Її́ па́морочиться голова́.",
+    "Вона́ па́морочиться голова́.",
+    "Їй голова́ па́морочить."
+   ],
+   "e": "Голова́ est le sujet, la personne est avec у."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Мені́ бо́ляче ковта́ти.",
+   "r": [
+    "J’ai mal quand j’avale.",
+    "J’ai mal quand je marche.",
+    "J’ai du mal à respirer.",
+    "Je n’ai pas envie de manger."
+   ],
+   "e": "Ковта́ти : avaler."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris au passé : Мене́ ну́дить. Мене́ ___.",
+   "rep": [
+    "нудило"
+   ],
+   "e": "Sans sujet, le passé est au neutre : ну́дило."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « J’avais du mal à respirer. »",
+   "rep": [
+    "Мені було важко дихати"
+   ],
+   "e": "Au passé : було́, toujours neutre."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Мені́ ста́ло кра́ще.",
+   "rep": [
+    "Мені стало краще"
+   ],
+   "fr": "je me sens mieux",
+   "e": "Ста́ло : un changement d’état."
+  },
+  {
+   "t": "choix",
+   "q": "« J’ai des frissons. »",
+   "r": [
+    "Мене́ моро́зить.",
+    "Мені́ хо́лодно.",
+    "Моро́зить на ву́лиці.",
+    "Я моро́жу."
+   ],
+   "e": "Мені́ хо́лодно : il fait froid autour de toi. Моро́зить : c’est la fièvre."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Нема́є ___. (апети́т)",
+   "rep": [
+    "апетиту"
+   ],
+   "e": "Нема́є + génitif : апети́ту."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au passé : Нога́ ___. (набря́кнути)",
+   "rep": [
+    "набрякла"
+   ],
+   "e": "Нога́ est le sujet, féminin : набря́кла."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "болить",
+   "fr": "fait mal",
+   "e": "Б monte, л commence par un crochet, т a trois jambages."
+  }
+ ],
+ "date": "2026-09-08",
+ "version": 1
+}
