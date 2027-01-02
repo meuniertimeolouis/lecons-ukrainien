@@ -1,0 +1,291 @@
+{
+ "id": "m47-2-takyi-iak",
+ "module": "47. Comparer finement",
+ "titre": "Aussi, pas aussi : таки́й са́мий, як",
+ "but": "Mesurer une ressemblance ou un écart.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "L’égalité se dit avec таки́й devant un adjectif, так devant un adverbe ou un verbe, puis як."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Le rapport",
+    "La forme",
+    "Un exemple"
+   ],
+   "l": [
+    [
+     "aussi grand que",
+     "таки́й… як",
+     "Він **таки́й** висо́кий, **як** ба́тько."
+    ],
+    [
+     "aussi bien que",
+     "так… як",
+     "Вона́ співа́є **так** до́бре, **як** ма́ма."
+    ],
+    [
+     "le même que",
+     "таки́й са́мий, як",
+     "У ме́не **таки́й са́мий** телефо́н, **як** у те́бе."
+    ],
+    [
+     "pas aussi… que",
+     "не таки́й… як",
+     "Фільм **не таки́й** ціка́вий, **як** кни́га."
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Devant un comparatif, mesure l’écart : набага́то, зна́чно « bien plus », тро́хи « un peu plus »."
+  },
+  {
+   "t": "frise",
+   "l": [
+    [
+     "un peu",
+     "тро́хи деше́вше",
+     "un peu moins cher"
+    ],
+    [
+     "nettement",
+     "набага́то деше́вше",
+     "bien moins cher"
+    ],
+    [
+     "le double",
+     "удві́чі деше́вше",
+     "deux fois moins cher"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Ми ма́йже одна́кові.",
+     "Nous sommes presque pareils."
+    ],
+    [
+     "Вона́ схо́жа на ма́му.",
+     "Elle ressemble à sa mère."
+    ],
+    [
+     "Це те са́ме.",
+     "C’est la même chose."
+    ],
+    [
+     "Чим вони́ відрізня́ються?",
+     "En quoi sont-ils différents ?"
+    ],
+    [
+     "набага́то кра́ще",
+     "bien mieux"
+    ],
+    [
+     "порі́вняно з мину́лим ро́ком",
+     "par rapport à l’année dernière"
+    ],
+    [
+     "одна́ковий",
+     "identique"
+    ],
+    [
+     "схо́жий на",
+     "semblable à (+ accusatif)"
+    ],
+    [
+     "відрізня́тися",
+     "différer"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Той са́мий et таки́й са́мий se confondent. Той са́мий телефо́н : le même objet, un seul existe. Таки́й са́мий телефо́н : le même modèle, il y en a deux."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Un objet ou deux ? Un : той са́мий. Deux : таки́й са́мий."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "У те́бе таки́й са́мий рюкза́к, як у ме́не!",
+     "Tu as le même sac à dos que moi !"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ма́йже. Мій тро́хи бі́льший.",
+     "Presque. Le mien est un peu plus grand."
+    ],
+    [
+     "Olena",
+     "f",
+     "А чому́ твій набага́то ва́жчий?",
+     "Et pourquoi le tien est-il bien plus lourd ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Там кни́ги. І обі́д.",
+     "Il y a des livres dedans. Et le déjeuner."
+    ],
+    [
+     "Olena",
+     "f",
+     "Обі́д таки́й вели́кий, як у ведме́дя?",
+     "Un déjeuner aussi gros que celui d’un ours ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ні, не таки́й вели́кий. Але́ схо́жий!",
+     "Non, pas aussi gros. Mais ça y ressemble !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "таки́й са́мий, як у те́бе",
+    "набага́то кра́ще"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Vous avez acheté deux téléphones du même modèle.",
+   "r": [
+    "У нас одна́кові телефо́ни.",
+    "У нас той са́мий телефо́н.",
+    "У нас і́нші телефо́ни.",
+    "У нас бі́льші телефо́ни."
+   ],
+   "e": "Deux objets pareils : одна́кові. Той са́мий : un seul objet."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot : Він таки́й висо́кий, ___ ба́тько.",
+   "rep": [
+    "як",
+    "наче",
+    "мов"
+   ],
+   "e": "Таки́й… як…"
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot : Вона́ співа́є ___ до́бре, як ма́ма.",
+   "rep": [
+    "так"
+   ],
+   "e": "До́бре est un adverbe : так."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au féminin : Ця кни́га не ___ ціка́ва, як та.",
+   "rep": [
+    "така"
+   ],
+   "e": "Кни́га : така́."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Фільм не таки́й ціка́вий, як кни́га.",
+   "r": [
+    "Le film n’est pas aussi intéressant que le livre.",
+    "Le film est aussi intéressant que le livre.",
+    "Le livre n’est pas aussi intéressant que le film.",
+    "Le film parle d’un livre intéressant."
+   ],
+   "e": "Не таки́й… як… : pas aussi… que."
+  },
+  {
+   "t": "choix",
+   "q": "« Bien moins cher »",
+   "r": [
+    "набага́то деше́вше",
+    "ду́же деше́вше",
+    "бага́то деше́вше",
+    "більш деше́вше"
+   ],
+   "e": "Devant un comparatif : набага́то ou зна́чно."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Elle ressemble à sa mère. »",
+   "rep": [
+    "Вона схожа на маму"
+   ],
+   "e": "Схо́жий на + accusatif."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Це те са́ме.",
+   "rep": [
+    "Це те саме"
+   ],
+   "fr": "c’est la même chose",
+   "e": "Sans nom : le neutre."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec ба́тько : Він схо́жий на ___.",
+   "rep": [
+    "батька",
+    "тата"
+   ],
+   "e": "На + accusatif ; un homme prend -а."
+  },
+  {
+   "t": "saisie",
+   "q": "« Un peu plus grand » Complète d’un mot : ___ бі́льший",
+   "rep": [
+    "трохи",
+    "трішки",
+    "дещо"
+   ],
+   "e": "Тро́хи + comparatif."
+  },
+  {
+   "t": "choix",
+   "q": "Il roule depuis dix ans dans cette voiture, et aujourd’hui encore.",
+   "r": [
+    "Він ї́здить тіє́ю са́мою маши́ною.",
+    "Він ї́здить тако́ю са́мою маши́ною.",
+    "Він ї́здить схо́жою маши́ною.",
+    "Він ї́здить і́ншою маши́ною."
+   ],
+   "e": "Un seul objet : той са́мий, ici à l’instrumental."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "такий самий",
+   "fr": "le même, pareil",
+   "e": "Т a trois jambages, м commence par un crochet."
+  }
+ ],
+ "date": "2026-10-22",
+ "version": 1
+}

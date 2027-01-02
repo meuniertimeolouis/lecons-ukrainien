@@ -1,0 +1,326 @@
+{
+ "id": "m47-bilan",
+ "module": "47. Comparer finement",
+ "titre": "Bilan du module",
+ "but": "Comparer deux choses avec précision et classer la meilleure.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La fiche"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Le rapport",
+    "La forme",
+    "Un exemple"
+   ],
+   "l": [
+    [
+     "plus… plus…",
+     "чим… тим…",
+     "Чим шви́дше, тим кра́ще."
+    ],
+    [
+     "de plus en plus",
+     "деда́лі, все",
+     "деда́лі бі́льше"
+    ],
+    [
+     "aussi… que",
+     "таки́й… як, так… як",
+     "таки́й висо́кий, як ти"
+    ],
+    [
+     "le même modèle",
+     "таки́й са́мий",
+     "таки́й са́мий светр"
+    ],
+    [
+     "le même objet",
+     "той са́мий",
+     "той са́мий буди́нок"
+    ],
+    [
+     "bien plus",
+     "набага́то, зна́чно",
+     "набага́то ле́гше"
+    ],
+    [
+     "l’un des plus",
+     "оди́н із най-…-их",
+     "оди́н із найкра́щих"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Un comparatif ne se renforce ni par більш ni par ду́же : набага́то le fait pour toi."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Кра́ще пі́зно, ніж ніко́ли.",
+     "Mieux vaut tard que jamais."
+    ],
+    [
+     "Нема́є різни́ці.",
+     "Il n’y a pas de différence."
+    ],
+    [
+     "на відмі́ну від",
+     "contrairement à (+ génitif)"
+    ],
+    [
+     "Вони́ схо́жі, як дві кра́плі води́.",
+     "Ils se ressemblent comme deux gouttes d’eau."
+    ],
+    [
+     "Я порівня́ла ці́ни.",
+     "J’ai comparé les prix. (une femme)"
+    ],
+    [
+     "Що тобі́ бі́льше подо́бається?",
+     "Qu’est-ce qui te plaît le plus ?"
+    ],
+    [
+     "порівня́ти",
+     "comparer"
+    ],
+    [
+     "різни́ця",
+     "différence"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Яки́й готе́ль вибира́ємо?",
+     "Quel hôtel choisissons-nous ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Пе́рший набага́то деше́вший.",
+     "Le premier est bien moins cher."
+    ],
+    [
+     "Olena",
+     "f",
+     "А дру́гий бли́жче до мо́ря.",
+     "Mais le second est plus près de la mer."
+    ],
+    [
+     "Luc",
+     "m",
+     "Чим бли́жче до мо́ря, тим доро́жче.",
+     "Plus on est près de la mer, plus c’est cher."
+    ],
+    [
+     "Olena",
+     "f",
+     "Зате́ це оди́н із найкра́щих готе́лів мі́ста.",
+     "En revanche, c’est l’un des meilleurs hôtels de la ville."
+    ],
+    [
+     "Luc",
+     "m",
+     "А кімна́ти там такі́ са́мі, як у пе́ршому.",
+     "Et les chambres y sont les mêmes que dans le premier."
+    ],
+    [
+     "Olena",
+     "f",
+     "Не зо́всім. Там є балко́н!",
+     "Pas tout à fait. Il y a un balcon !"
+    ],
+    [
+     "Luc",
+     "m",
+     "Гара́зд. Балко́н ва́ртий цих гро́шей.",
+     "D’accord. Le balcon vaut cet argent."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Чим бли́жче, тим доро́жче",
+    "Кра́ще пі́зно, ніж ніко́ли",
+    "Нема́є різни́ці"
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À voix haute"
+  },
+  {
+   "t": "texte",
+   "x": "L’appli ne t’entend pas : fais cette partie seul à voix haute, puis avec ton amie."
+  },
+  {
+   "t": "texte",
+   "x": "Compare deux villes que tu connais en une minute : taille, prix, ambiance, puis dis laquelle tu préfères."
+  },
+  {
+   "t": "texte",
+   "x": "Décris ton meilleur ami et toi : trois ressemblances, trois différences, une phrase avec чим… тим…"
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Plus c’est simple, mieux c’est. »",
+   "r": [
+    "Чим прості́ше, тим кра́ще.",
+    "Чим про́сто, тим до́бре.",
+    "Прості́ше, як кра́ще.",
+    "Тим прості́ше, чим до́бре."
+   ],
+   "e": "Чим… тим… avec deux comparatifs."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot : Чим до́вше я чека́ю, ___ бі́льше хвилю́юся.",
+   "rep": [
+    "тим"
+   ],
+   "e": "Чим appelle тим."
+  },
+  {
+   "t": "saisie",
+   "q": "« De plus en plus souvent » Complète d’un mot : ___ часті́ше",
+   "rep": [
+    "дедалі",
+    "все",
+    "усе",
+    "щораз"
+   ],
+   "e": "Деда́лі + comparatif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au féminin : У ме́не ___ са́ма су́мка, як у те́бе. (le même modèle)",
+   "rep": [
+    "така"
+   ],
+   "e": "Су́мка est féminin : така́ са́ма."
+  },
+  {
+   "t": "choix",
+   "q": "« C’est le même homme ! » (celui d’hier)",
+   "r": [
+    "Це той са́мий чолові́к!",
+    "Це таки́й са́мий чолові́к!",
+    "Це схо́жий чолові́к!",
+    "Це одна́ковий чолові́к!"
+   ],
+   "e": "Une seule personne : той са́мий."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Кра́ще пі́зно, ніж ніко́ли.",
+   "r": [
+    "Mieux vaut tard que jamais.",
+    "Le plus tôt sera le mieux.",
+    "Je ne suis jamais en retard.",
+    "Il est trop tard, hélas."
+   ],
+   "e": "Ніж : « que », après un comparatif."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « C’est l’un des plus vieux immeubles. »",
+   "rep": [
+    "Це один із найстаріших будинків"
+   ],
+   "e": "Буди́нок est masculin : оди́н."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot, « bien plus » : Це ___ ле́гше.",
+   "rep": [
+    "набагато",
+    "значно"
+   ],
+   "e": "Набага́то + comparatif."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Нема́є різни́ці.",
+   "rep": [
+    "Немає різниці"
+   ],
+   "fr": "il n’y a pas de différence",
+   "e": "Нема́є + génitif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec ма́ма : Оле́на схо́жа на ___.",
+   "rep": [
+    "маму",
+    "матір"
+   ],
+   "e": "На + accusatif."
+  },
+  {
+   "t": "choix",
+   "q": "« Contrairement à mon frère »",
+   "r": [
+    "на відмі́ну від бра́та",
+    "на відмі́ну з бра́том",
+    "на відмі́ну бра́том",
+    "від відмі́ни на бра́та"
+   ],
+   "e": "Від + génitif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec фільм : оди́н із найкра́щих ___",
+   "rep": [
+    "фільмів"
+   ],
+   "e": "Génitif pluriel : фі́льмів."
+  },
+  {
+   "t": "saisie",
+   "q": "« Le plus vite possible » en un mot :",
+   "rep": [
+    "якнайшвидше",
+    "щонайшвидше"
+   ],
+   "e": "Якнай- + comparatif."
+  },
+  {
+   "t": "choix",
+   "q": "« Pas aussi cher qu’hier »",
+   "r": [
+    "не так до́рого, як учо́ра",
+    "не таки́й до́рого, як учо́ра",
+    "не так доро́жче, як учо́ра",
+    "не так до́рого, ніж учо́ра"
+   ],
+   "e": "Adverbe : так… як."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "різниця",
+   "fr": "différence",
+   "e": "Р descend, з a la forme d’un 3, ц a une petite queue, я finit par une boucle."
+  }
+ ],
+ "date": "2026-10-24",
+ "version": 1
+}

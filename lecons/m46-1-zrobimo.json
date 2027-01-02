@@ -1,0 +1,277 @@
+{
+ "id": "m46-1-zrobimo",
+ "module": "46. Donner des instructions",
+ "titre": "Faisons : зробі́мо, чита́ймо",
+ "but": "Entraîner quelqu’un avec toi dans l’action.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "« Faisons » est un impératif à part, en -мо. Pars de l’impératif de ти et regarde sa fin."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "L’ordre à ти",
+    "On ajoute",
+    "Faisons"
+   ],
+   "l": [
+    [
+     "зроби́, напиши́ (en -и)",
+     "и devient і + мо",
+     "зробі́мо, напиші́мо"
+    ],
+    [
+     "чита́й, чека́й (en -й)",
+     "+ мо",
+     "чита́ймо, чека́ймо"
+    ],
+    [
+     "сядь, забу́дь (consonne)",
+     "+ мо",
+     "ся́дьмо, забу́дьмо"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Le perfectif propose un geste précis, l’imperfectif une activité : Напиші́мо листа́, mais Чита́ймо щодня́."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "Ходи́!",
+     "Ході́**мо**!",
+     "allons"
+    ],
+    [
+     "Почни́!",
+     "Почні́**мо**!",
+     "commençons"
+    ],
+    [
+     "Допоможи́!",
+     "Допоможі́**мо**!",
+     "aidons"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Почні́мо!",
+     "Commençons !"
+    ],
+    [
+     "Поговорі́мо про це.",
+     "Parlons-en."
+    ],
+    [
+     "Забу́дьмо про це.",
+     "Oublions ça."
+    ],
+    [
+     "Зробі́мо пере́рву.",
+     "Faisons une pause."
+    ],
+    [
+     "Не спереча́ймося.",
+     "Ne nous disputons pas."
+    ],
+    [
+     "Допоможі́мо йому́.",
+     "Aidons-le."
+    ],
+    [
+     "Зустрі́ньмося о шо́стій.",
+     "Retrouvons-nous à six heures."
+    ],
+    [
+     "пере́рва",
+     "pause"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Tu entendras souvent Дава́й зро́бимо. C’est compris partout, mais les manuels recommandent зробі́мо. Et Дава́йте почнемо́ dans une copie sera relevé comme un calque du russe : écris Почні́мо."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Pense à ході́мо, que tu connais. Le même -імо sert à tous les verbes en -и."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Усі́ тут? Почні́мо!",
+     "Tout le monde est là ? Commençons !"
+    ],
+    [
+     "Luc",
+     "m",
+     "Споча́тку зробі́мо ка́ву.",
+     "D’abord, faisons du café."
+    ],
+    [
+     "Olena",
+     "f",
+     "Ні, споча́тку поговорі́мо про план.",
+     "Non, d’abord parlons du plan."
+    ],
+    [
+     "Luc",
+     "m",
+     "Тоді́ поговорі́мо про план із ка́вою.",
+     "Alors parlons du plan avec un café."
+    ],
+    [
+     "Olena",
+     "f",
+     "До́бре. Не спереча́ймося.",
+     "D’accord. Ne nous disputons pas."
+    ],
+    [
+     "Luc",
+     "m",
+     "І купі́мо ті́стечка!",
+     "Et achetons des gâteaux !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Почні́мо!",
+    "Зробі́мо пере́рву"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Commençons ! »",
+   "r": [
+    "Почні́мо!",
+    "Почина́ть!",
+    "Почни́ть ми!",
+    "Почина́ємо би!"
+   ],
+   "e": "Почни́ : и devient і, puis мо."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets au « nous » : Напиши́! ___!",
+   "rep": [
+    "Напишімо"
+   ],
+   "e": "И devient і : напиші́мо."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets au « nous » : Чита́й! ___!",
+   "rep": [
+    "Читаймо"
+   ],
+   "e": "-й + мо : чита́ймо."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets au « nous » : Забу́дь! ___!",
+   "rep": [
+    "Забудьмо"
+   ],
+   "e": "Consonne + мо : забу́дьмо."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Зустрі́ньмося о шо́стій.",
+   "r": [
+    "Retrouvons-nous à six heures.",
+    "Nous nous retrouvons à sept heures.",
+    "Ils se retrouvent à six heures.",
+    "Retrouvez-moi à six heures."
+   ],
+   "e": "-ньмося : « nous », à l’impératif."
+  },
+  {
+   "t": "choix",
+   "q": "« Ne nous disputons pas. »",
+   "r": [
+    "Не спереча́ймося.",
+    "Не спереча́йся.",
+    "Не спереча́йтеся.",
+    "Не спереча́ємося."
+   ],
+   "e": "-ймося : nous."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Parlons de ton idée. »",
+   "rep": [
+    "Поговорімо про твою ідею"
+   ],
+   "e": "Про + accusatif."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Зробі́мо пере́рву.",
+   "rep": [
+    "Зробімо перерву"
+   ],
+   "fr": "faisons une pause",
+   "e": "Пере́рву : accusatif de пере́рва."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets au « nous » : Допоможи́ їй! ___ їй!",
+   "rep": [
+    "Допоможімо"
+   ],
+   "e": "Допоможі́мо + datif."
+  },
+  {
+   "t": "saisie",
+   "q": "« Achetons du pain. » Complète : ___ хліб. (купи́ти)",
+   "rep": [
+    "Купімо"
+   ],
+   "e": "Купи́ donne купі́мо."
+  },
+  {
+   "t": "choix",
+   "q": "Dans une copie, tu écris :",
+   "r": [
+    "Зробі́мо це ра́зом.",
+    "Дава́йте зробі́мо це ра́зом.",
+    "Дава́йте зро́бити це ра́зом.",
+    "Дава́й ми зро́бимо це ра́зом."
+   ],
+   "e": "Une seule forme suffit : зробі́мо."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "почнімо",
+   "fr": "commençons",
+   "e": "П a deux jambages, ч ressemble à un 4 ouvert, м commence par un crochet."
+  }
+ ],
+ "date": "2026-10-17",
+ "version": 1
+}

@@ -1,0 +1,266 @@
+{
+ "id": "m45-3-mabut",
+ "module": "45. Donner son avis",
+ "titre": "Nuancer : ма́буть, навря́д чи, безпере́чно",
+ "but": "Mesurer ta certitude avec le bon mot.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Ces mots se posent dans la phrase sans rien changer d’autre. Classe-les du presque sûr au presque impossible."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Certitude",
+    "Le mot",
+    "Un exemple"
+   ],
+   "l": [
+    [
+     "100 %",
+     "безпере́чно, зві́сно",
+     "Безпере́чно, він при́йде."
+    ],
+    [
+     "80 %",
+     "ма́буть, напе́вно",
+     "Він, ма́буть, при́йде."
+    ],
+    [
+     "50 %",
+     "мо́же, можли́во",
+     "Можли́во, він при́йде."
+    ],
+    [
+     "10 %",
+     "навря́д чи",
+     "Він навря́д чи при́йде."
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "À l’écrit, ма́буть, напе́вно, можли́во, зві́сно se placent entre virgules. Навря́д чи n’en prend pas, et contient déjà la négation."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Він, ма́буть, ще спить.",
+     "Il dort sans doute encore."
+    ],
+    [
+     "Вона́ навря́д чи зрозумі́є.",
+     "Je doute qu’elle comprenne."
+    ],
+    [
+     "Можли́во, ти ма́єш ра́цію.",
+     "Tu as peut-être raison."
+    ],
+    [
+     "Я впе́внена, що все бу́де до́бре.",
+     "Je suis sûre que tout ira bien."
+    ],
+    [
+     "Сумніва́юся, що він зна́є.",
+     "Je doute qu’il sache."
+    ],
+    [
+     "без су́мніву",
+     "sans aucun doute"
+    ],
+    [
+     "навря́д чи",
+     "il est peu probable que"
+    ],
+    [
+     "зві́сно",
+     "bien sûr"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Навря́д чи він не при́йде dit le contraire de ce que tu veux : deux négations. « Je doute qu’il vienne » est Він навря́д чи при́йде. Et напе́вно trompe : en conversation, il vaut le plus souvent ма́буть, « sans doute », plutôt que « certainement »."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Donne un pourcentage à ton idée, puis prends le mot de la ligne."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Іва́н при́йде на день наро́дження?",
+     "Ivan viendra à l’anniversaire ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Навря́д чи. Він працю́є до дев’я́тої.",
+     "J’en doute. Il travaille jusqu’à neuf heures."
+    ],
+    [
+     "Olena",
+     "f",
+     "А Окса́на?",
+     "Et Oksana ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ма́буть, при́йде. Вона́ обіця́ла торт.",
+     "Elle viendra sans doute. Elle a promis un gâteau."
+    ],
+    [
+     "Olena",
+     "f",
+     "А ти?",
+     "Et toi ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Безпере́чно! Я ж чув про торт.",
+     "Évidemment ! J’ai entendu parler du gâteau."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Він навря́д чи при́йде",
+    "Можли́во, ти ма́єш ра́цію"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Je doute qu’il vienne. »",
+   "r": [
+    "Він навря́д чи при́йде.",
+    "Він навря́д чи не при́йде.",
+    "Він, ма́буть, при́йде.",
+    "Він безпере́чно при́йде."
+   ],
+   "e": "Навря́д чи contient déjà la négation."
+  },
+  {
+   "t": "choix",
+   "q": "Quel mot est le plus sûr ?",
+   "r": [
+    "безпере́чно",
+    "ма́буть",
+    "можли́во",
+    "навря́д чи"
+   ],
+   "e": "Безпере́чно : sans discussion possible."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot, « peut-être » : ___, він захворі́в.",
+   "rep": [
+    "Можливо",
+    "Може",
+    "Мабуть"
+   ],
+   "e": "Можли́во : une chance sur deux."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète en deux mots : Вона́ ___ ___ зрозумі́є. (peu probable)",
+   "rep": [
+    "навряд чи"
+   ],
+   "e": "Навря́д чи + verbe sans не."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Він, ма́буть, ще спить.",
+   "r": [
+    "Il dort sans doute encore.",
+    "Il ne dort plus, c’est sûr.",
+    "Il dort peut-être trop.",
+    "Je doute qu’il dorme."
+   ],
+   "e": "Ма́буть : une forte probabilité."
+  },
+  {
+   "t": "saisie",
+   "q": "Olena parle. Complète : Я ___, що він при́йде. (впе́внений)",
+   "rep": [
+    "впевнена"
+   ],
+   "e": "Une femme : впе́внена."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Tu as peut-être raison. »",
+   "rep": [
+    "Можливо ти маєш рацію"
+   ],
+   "e": "Можли́во en tête, suivi d’une virgule."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Навря́д чи він зна́є.",
+   "rep": [
+    "Навряд чи він знає"
+   ],
+   "fr": "je doute qu’il sache",
+   "e": "Deux mots : навря́д et чи."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au présent, « je doute » : Я ___, що це пра́вда. (сумніва́тися)",
+   "rep": [
+    "сумніваюся",
+    "сумніваюсь"
+   ],
+   "e": "Сумніва́тися, що ou у + locatif."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « sans aucun doute » avec без.",
+   "rep": [
+    "без сумніву",
+    "без жодного сумніву"
+   ],
+   "e": "Без + génitif : су́мніву."
+  },
+  {
+   "t": "choix",
+   "q": "Où sont les virgules ?",
+   "r": [
+    "Вона́, ма́буть, удо́ма.",
+    "Вона́ ма́буть, удо́ма.",
+    "Вона́, ма́буть удо́ма.",
+    "Вона́ ма́буть удо́ма."
+   ],
+   "e": "Un mot glissé dans la phrase : deux virgules."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "мабуть",
+   "fr": "sans doute",
+   "e": "М commence par un crochet, б monte, т a trois jambages."
+  }
+ ],
+ "date": "2026-10-13",
+ "version": 1
+}

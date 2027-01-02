@@ -1,0 +1,316 @@
+{
+ "id": "m46-bilan",
+ "module": "46. Donner des instructions",
+ "titre": "Bilan du module",
+ "but": "Proposer, expliquer pas à pas, interdire et prévenir.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La fiche"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "L’intention",
+    "La forme",
+    "Un exemple"
+   ],
+   "l": [
+    [
+     "entraîner",
+     "-імо, -ймо, -ьмо",
+     "Почні́мо! Чита́ймо!"
+    ],
+    [
+     "expliquer",
+     "perfectif, -іть, -те",
+     "Нати́сніть кно́пку."
+    ],
+    [
+     "faire durer",
+     "imperfectif",
+     "Варі́ть де́сять хвили́н."
+    ],
+    [
+     "inviter",
+     "imperfectif",
+     "Сіда́йте!"
+    ],
+    [
+     "interdire",
+     "не + imperfectif",
+     "Не відчиня́й!"
+    ],
+    [
+     "prévenir",
+     "не + perfectif",
+     "Не впади́!"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Un autre doit agir ? Хай ou неха́й + présent ou futur : Неха́й він зачека́є."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Неха́й він зачека́є.",
+     "Qu’il attende."
+    ],
+    [
+     "Поясні́ть мені́ ще раз.",
+     "Expliquez-moi encore une fois."
+    ],
+    [
+     "крок за кро́ком",
+     "pas à pas"
+    ],
+    [
+     "Чита́йте інстру́кцію.",
+     "Lisez la notice."
+    ],
+    [
+     "Усе́ гото́во!",
+     "Tout est prêt !"
+    ],
+    [
+     "Не поспіша́ймо.",
+     "Ne nous pressons pas."
+    ],
+    [
+     "інстру́кція",
+     "notice, mode d’emploi"
+    ],
+    [
+     "крок",
+     "pas, étape"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Оле́но, допоможи́! Телефо́н не вмика́ється.",
+     "Olena, aide-moi ! Le téléphone ne s’allume pas."
+    ],
+    [
+     "Olena",
+     "f",
+     "Не хвилю́йся. Зробі́мо все крок за кро́ком.",
+     "Ne t’inquiète pas. Faisons tout pas à pas."
+    ],
+    [
+     "Luc",
+     "m",
+     "До́бре. Що роби́ти споча́тку?",
+     "D’accord. Que faire d’abord ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Нати́сни кно́пку і зачека́й де́сять секу́нд.",
+     "Appuie sur le bouton et attends dix secondes."
+    ],
+    [
+     "Luc",
+     "m",
+     "Чека́ю… Нічо́го.",
+     "J’attends… Rien."
+    ],
+    [
+     "Olena",
+     "f",
+     "А тепе́р чита́ймо інстру́кцію.",
+     "Maintenant, lisons la notice."
+    ],
+    [
+     "Luc",
+     "m",
+     "«Споча́тку заряді́ть телефо́н».",
+     "« D’abord, chargez le téléphone. »"
+    ],
+    [
+     "Olena",
+     "f",
+     "Лю́ку!",
+     "Luc !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "крок за кро́ком",
+    "Почні́мо!",
+    "Не забу́дь ключі́"
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À voix haute"
+  },
+  {
+   "t": "texte",
+   "x": "L’appli ne t’entend pas : fais cette partie seul à voix haute, puis avec ton amie."
+  },
+  {
+   "t": "texte",
+   "x": "Explique à voix haute ta recette préférée en six étapes, avec споча́тку, по́тім, наре́шті."
+  },
+  {
+   "t": "texte",
+   "x": "Ton amie garde ton logement une semaine. Donne-lui trois consignes, deux interdictions et une mise en garde."
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Parlons-en demain. »",
+   "r": [
+    "Поговорі́мо про це за́втра.",
+    "Поговори́ про це за́втра.",
+    "Поговорі́ть про це за́втра.",
+    "Поговори́ли про це за́втра."
+   ],
+   "e": "-імо : nous."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets au « nous » : Зачека́й! ___!",
+   "rep": [
+    "Зачекаймо"
+   ],
+   "e": "-й + мо."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets au « nous » : Зроби́! ___!",
+   "rep": [
+    "Зробімо"
+   ],
+   "e": "И devient і : зробі́мо."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète à ви : ___ паро́ль. (ввести́)",
+   "rep": [
+    "Введіть",
+    "Уведіть"
+   ],
+   "e": "Un geste : введі́ть."
+  },
+  {
+   "t": "choix",
+   "q": "« Ne tombe pas ! »",
+   "r": [
+    "Не впади́!",
+    "Не впа́сти!",
+    "Не впаде́ш!",
+    "Не впав!"
+   ],
+   "e": "Une mise en garde : не + perfectif."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Неха́й він зачека́є.",
+   "r": [
+    "Qu’il attende.",
+    "Il n’attend pas.",
+    "Attendons-le.",
+    "Il attendra demain."
+   ],
+   "e": "Неха́й : un ordre pour un absent."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « N’oubliez pas d’éteindre la lumière. »",
+   "rep": [
+    "Не забудьте вимкнути світло"
+   ],
+   "e": "Не забу́дьте + infinitif perfectif."
+  },
+  {
+   "t": "saisie",
+   "q": "« Ne prends pas mon téléphone. » Complète : Не ___ мій телефо́н. (бра́ти / взя́ти)",
+   "rep": [
+    "бери"
+   ],
+   "e": "Une interdiction : l’imperfectif."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Не спереча́ймося.",
+   "rep": [
+    "Не сперечаймося"
+   ],
+   "fr": "ne nous disputons pas",
+   "e": "-ймося : nous, avec -ся."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec секу́нда : кі́лька ___",
+   "rep": [
+    "секунд"
+   ],
+   "e": "Génitif pluriel : секу́нд."
+  },
+  {
+   "t": "choix",
+   "q": "À des invités, près de la table :",
+   "r": [
+    "Бері́ть, пригоща́йтеся!",
+    "Візьмі́ть нега́йно!",
+    "Не бері́ть!",
+    "Взяли́!"
+   ],
+   "e": "L’imperfectif invite."
+  },
+  {
+   "t": "saisie",
+   "q": "« pas à pas » Complète d’un mot : крок за ___",
+   "rep": [
+    "кроком"
+   ],
+   "e": "За + instrumental : кро́ком."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète à ви : ___ о́вочі в борщ. (дода́ти)",
+   "rep": [
+    "Додайте"
+   ],
+   "e": "Дода́й + те."
+  },
+  {
+   "t": "choix",
+   "q": "Quelle étape dure ?",
+   "r": [
+    "Варі́ть годи́ну.",
+    "Нати́сніть кно́пку.",
+    "Дода́йте со́лі.",
+    "Ви́мкніть сві́тло."
+   ],
+   "e": "L’imperfectif варі́ть va avec une durée."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "інструкція",
+   "fr": "notice",
+   "e": "Т a trois jambages, р et у descendent, ц a une petite queue."
+  }
+ ],
+ "date": "2026-10-20",
+ "version": 1
+}

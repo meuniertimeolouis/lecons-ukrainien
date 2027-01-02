@@ -1,0 +1,259 @@
+{
+ "id": "m43-1-khochu-shchob",
+ "module": "43. But, cause, concession",
+ "titre": "Vouloir que : хо́чу, щоб ти прийшо́в",
+ "but": "Dire ce que tu attends d’une autre personne.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "« Je veux que tu viennes » met en scène deux personnes. L’ukrainien relie les deux par щоб, et le verbe qui suit prend la forme du passé, même si l’action est à venir."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Une seule personne",
+    "Deux personnes"
+   ],
+   "l": [
+    [
+     "Я хо́чу **прийти́**.",
+     "Я хо́чу, **щоб ти прийшо́в**."
+    ],
+    [
+     "je veux venir",
+     "je veux que tu viennes"
+    ],
+    [
+     "Вона́ хо́че **відпочи́ти**.",
+     "Вона́ хо́че, **щоб ми відпочи́ли**."
+    ],
+    [
+     "elle veut se reposer",
+     "elle veut que nous nous reposions"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Ce passé n’est qu’un déguisement du subjonctif. Il s’accorde avec la seconde personne : щоб він прийшо́в, щоб вона́ прийшла́, щоб вони́ прийшли́."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Я хо́чу, щоб ти знав.",
+     "Je veux que tu saches. (à un homme)"
+    ],
+    [
+     "Ма́ма проси́ла, щоб я купи́в хліб.",
+     "Maman a demandé que j’achète du pain. (un homme parle)"
+    ],
+    [
+     "Головне́, щоб усі́ були́ здоро́ві.",
+     "Le principal, c’est que tout le monde soit en bonne santé."
+    ],
+    [
+     "Тре́ба, щоб він підписа́в.",
+     "Il faut qu’il signe."
+    ],
+    [
+     "Я не хо́чу, щоб ти хвилюва́лася.",
+     "Je ne veux pas que tu t’inquiètes. (à une femme)"
+    ],
+    [
+     "Важли́во, щоб було́ ти́хо.",
+     "Il faut surtout que ce soit calme."
+    ],
+    [
+     "головне́",
+     "le principal, le plus important"
+    ],
+    [
+     "важли́во",
+     "important, il importe"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Я хо́чу, що ти при́йдеш est une faute : après vouloir, demander, falloir, c’est щоб, jamais що. Et l’infinitif ne marche pas avec deux personnes : Я хо́чу ти прийти́ n’existe pas."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Deux personnes ? Щоб + la personne + le passé, accordé avec elle. Une seule ? L’infinitif."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Ма́ма хо́че, щоб ти прийшо́в на обі́д.",
+     "Maman veut que tu viennes déjeuner."
+    ],
+    [
+     "Luc",
+     "m",
+     "Із задово́ленням! Що мені́ принести́?",
+     "Avec plaisir ! Qu’est-ce que j’apporte ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Нічо́го. Вона́ хо́че, щоб ти бага́то їв.",
+     "Rien. Elle veut que tu manges beaucoup."
+    ],
+    [
+     "Luc",
+     "m",
+     "Це я вмі́ю! А що ще?",
+     "Ça, je sais faire ! Et quoi encore ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Тре́ба, щоб ти не запізни́вся.",
+     "Il ne faut pas que tu sois en retard."
+    ],
+    [
+     "Luc",
+     "m",
+     "Скажи́ їй, щоб не хвилюва́лася.",
+     "Dis-lui de ne pas s’inquiéter."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Я хо́чу, щоб ти прийшо́в",
+    "Головне́, щоб усі́ були́ здоро́ві"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Je veux que tu viennes. » (à un homme)",
+   "r": [
+    "Я хо́чу, щоб ти прийшо́в.",
+    "Я хо́чу, що ти при́йдеш.",
+    "Я хо́чу, щоб ти при́йдеш.",
+    "Я хо́чу ти прийти́."
+   ],
+   "e": "Deux personnes : щоб + passé."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot : Вона́ хо́че, ___ ми допомогли́.",
+   "rep": [
+    "щоб",
+    "щоби",
+    "аби"
+   ],
+   "e": "Vouloir que : щоб."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Я хо́чу, щоб вона́ ___. (відпочи́ти)",
+   "rep": [
+    "відпочила"
+   ],
+   "e": "Accord avec вона́ : відпочи́ла."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Тре́ба, щоб вони́ ___ до́говір. (підписа́ти)",
+   "rep": [
+    "підписали"
+   ],
+   "e": "Accord avec вони́ : підписа́ли."
+  },
+  {
+   "t": "choix",
+   "q": "« Je veux me reposer. »",
+   "r": [
+    "Я хо́чу відпочи́ти.",
+    "Я хо́чу, щоб я відпочи́в.",
+    "Я хо́чу, щоб відпочи́в.",
+    "Я хо́чу відпочи́в."
+   ],
+   "e": "La même personne : l’infinitif."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Я не хо́чу, щоб ти хвилюва́лася.",
+   "r": [
+    "Je ne veux pas que tu t’inquiètes.",
+    "Je ne veux pas m’inquiéter.",
+    "Je sais que tu t’inquiètes.",
+    "Tu ne veux pas que je m’inquiète."
+   ],
+   "e": "Щоб ти + passé : l’action est la tienne."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Maman veut que nous venions. »",
+   "rep": [
+    "Мама хоче щоб ми прийшли"
+   ],
+   "e": "Щоб ми + passé au pluriel."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Тре́ба, щоб він знав.",
+   "rep": [
+    "Треба щоб він знав"
+   ],
+   "fr": "il faut qu’il sache",
+   "e": "Тре́ба, щоб + passé."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au passé : Головне́, щоб усе́ ___ до́бре. (бу́ти)",
+   "rep": [
+    "було"
+   ],
+   "e": "Усе́ est neutre : було́."
+  },
+  {
+   "t": "choix",
+   "q": "Olena à Luc : « Je veux que tu saches. »",
+   "r": [
+    "Я хо́чу, щоб ти знав.",
+    "Я хо́чу, щоб ти зна́ла.",
+    "Я хо́чу, щоб ти зна́єш.",
+    "Я хо́чу, щоб я зна́ла."
+   ],
+   "e": "Le verbe s’accorde avec Luc."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot : Я зна́ю, ___ ти при́йдеш.",
+   "rep": [
+    "що"
+   ],
+   "e": "Savoir annonce un fait : що, et le futur normal."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "щоб",
+   "fr": "que, pour que",
+   "e": "Щ a trois jambages et une petite queue, б monte."
+  }
+ ],
+ "date": "2026-09-28",
+ "version": 1
+}

@@ -1,0 +1,277 @@
+{
+ "id": "m48-2-napysano",
+ "module": "48. Participes et gérondifs",
+ "titre": "Кни́гу напи́сано : la forme en -но, -то",
+ "but": "Comprendre les annonces et les nouvelles sans auteur.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Tu connais заборо́нено et зачи́нено. La même fin en -но ou -то sert à tous les verbes perfectifs : elle annonce un résultat sans dire qui. Elle ne s’accorde jamais, et l’objet reste à l’accusatif."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Quelqu’un l’a fait",
+    "C’est fait"
+   ],
+   "l": [
+    [
+     "Ліка́рню **збудува́ли**.",
+     "Ліка́рню **збудо́вано**."
+    ],
+    [
+     "Усі́ квитки́ **продали́**.",
+     "Усі́ квитки́ **про́дано**."
+    ],
+    [
+     "Ви́ставку **відкри́ли**.",
+     "Ви́ставку **відкри́то**."
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Ces phrases remplissent les journaux et les affiches. À l’oral, le pluriel sans sujet, Квитки́ продали́, est plus courant. Le passé s’ajoute avec було́ : Мі́сто було́ засно́вано давно́."
+  },
+  {
+   "t": "decoupe",
+   "fr": "L’école a été construite l’année dernière.",
+   "l": [
+    [
+     "Шко́лу",
+     "l’école, accusatif"
+    ],
+    [
+     "збудо́вано",
+     "construite, sans accord"
+    ],
+    [
+     "мину́лого",
+     "dernière"
+    ],
+    [
+     "ро́ку.",
+     "l’année"
+    ]
+   ],
+   "son": "Шко́лу збудо́вано мину́лого ро́ку."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Усі́ квитки́ про́дано.",
+     "Tous les billets sont vendus."
+    ],
+    [
+     "Рейс скасо́вано.",
+     "Le vol est annulé."
+    ],
+    [
+     "Зна́йдено ключі́.",
+     "Clés trouvées."
+    ],
+    [
+     "Вхід заборо́нено.",
+     "Entrée interdite."
+    ],
+    [
+     "Ви́ставку відкри́то.",
+     "L’exposition est ouverte."
+    ],
+    [
+     "Бага́то зро́блено.",
+     "Beaucoup a été fait."
+    ],
+    [
+     "засно́вано",
+     "fondé, créé"
+    ],
+    [
+     "збудува́ти",
+     "construire"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Кни́га напи́сано mélange deux tours. Soit Кни́гу напи́сано, accusatif et -но ; soit Кни́га напи́сана, nominatif et accord. Les deux sont justes, le mélange ne l’est pas."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "-но ou -то à la fin, pas de sujet : traduis par « on a… » ou « … est fait »."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Що тут напи́сано?",
+     "Qu’est-ce qui est écrit ici ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "«Конце́рт скасо́вано».",
+     "« Concert annulé. »"
+    ],
+    [
+     "Luc",
+     "m",
+     "Як? А на́ші квитки́?",
+     "Comment ? Et nos billets ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Тут напи́сано: «Гро́ші бу́де пове́рнуто».",
+     "Il est écrit : « L’argent sera rendu. »"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ну до́бре. А що це за за́пах?",
+     "Bon. Et c’est quoi, cette odeur ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Там напи́сано: «Сві́жі варе́ники». Вече́рю врято́вано!",
+     "Là, il est écrit : « Varenyky frais ». Le dîner est sauvé !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Усі́ квитки́ про́дано",
+    "Що тут напи́сано?"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Tous les billets sont vendus. »",
+   "r": [
+    "Усі́ квитки́ про́дано.",
+    "Усі́ квитки́ про́даний.",
+    "Усі́ квитка́ми про́дано.",
+    "Усі́ квитки́ продава́ти."
+   ],
+   "e": "-но, sans accord."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec шко́ла : ___ збудо́вано мину́лого ро́ку.",
+   "rep": [
+    "Школу"
+   ],
+   "e": "L’objet reste à l’accusatif : шко́лу."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Рейс ___. (скасува́ти, forme en -но)",
+   "rep": [
+    "скасовано"
+   ],
+   "e": "-ува́ти donne -о́вано."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Ви́ставку ___. (відкри́ти, forme en -то)",
+   "rep": [
+    "відкрито"
+   ],
+   "e": "Відкри́тий donne відкри́то."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Вхід заборо́нено.",
+   "r": [
+    "Entrée interdite.",
+    "Entrée gratuite.",
+    "L’entrée est ici.",
+    "Sortie interdite."
+   ],
+   "e": "Вхід, l’entrée ; ви́хід, la sortie."
+  },
+  {
+   "t": "choix",
+   "q": "Quelle phrase est juste ?",
+   "r": [
+    "Кни́гу напи́сано.",
+    "Кни́га напи́сано.",
+    "Кни́гу напи́сана.",
+    "Кни́гою напи́сано."
+   ],
+   "e": "Accusatif avec -но."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Qu’est-ce qui est écrit ici ? »",
+   "rep": [
+    "Що тут написано"
+   ],
+   "e": "Напи́сано : « c’est écrit »."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Рейс скасо́вано.",
+   "rep": [
+    "Рейс скасовано"
+   ],
+   "fr": "le vol est annulé",
+   "e": "Même sens que Рейс скасува́ли."
+  },
+  {
+   "t": "saisie",
+   "q": "Dis-le à l’oral : Квитки́ про́дано. Квитки́ ___. (прода́ти, « on »)",
+   "rep": [
+    "продали"
+   ],
+   "e": "Le pluriel sans sujet : продали́."
+  },
+  {
+   "t": "choix",
+   "q": "Sur un poteau : Зна́йдено кота́.",
+   "r": [
+    "Quelqu’un a trouvé un chat.",
+    "Quelqu’un a perdu un chat.",
+    "Quelqu’un vend un chat.",
+    "Quelqu’un cherche un chat."
+   ],
+   "e": "Знайти́, trouver ; загуби́ти, perdre."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Тут ___ моє́ ім’я́. (напи́саний, accorde avec ім’я́)",
+   "rep": [
+    "написане",
+    "написано"
+   ],
+   "e": "Ім’я́ est neutre : напи́сане, ou напи́сано sans accord."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "продано",
+   "fr": "vendu",
+   "e": "П a deux jambages, р et д descendent, н a un trait droit."
+  }
+ ],
+ "date": "2026-10-26",
+ "version": 1
+}

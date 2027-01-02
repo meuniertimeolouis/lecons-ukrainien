@@ -1,0 +1,288 @@
+{
+ "id": "m46-3-ne-vidchyniai",
+ "module": "46. Donner des instructions",
+ "titre": "Не відчиня́й, не впади́ : l’aspect dans l’ordre",
+ "but": "Choisir entre interdire, prévenir et inviter.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "À l’impératif, l’aspect change l’intention. Affirmatif : le perfectif demande un résultat, l’imperfectif invite ou parle d’une habitude. Négatif : l’imperfectif interdit, le perfectif met en garde."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "L’intention",
+    "L’aspect",
+    "Un exemple"
+   ],
+   "l": [
+    [
+     "un résultat",
+     "perfectif",
+     "Зачини́ две́рі."
+    ],
+    [
+     "une invitation",
+     "imperfectif",
+     "Сіда́йте, будь ла́ска!"
+    ],
+    [
+     "une habitude",
+     "imperfectif",
+     "Пий бага́то води́."
+    ],
+    [
+     "une interdiction",
+     "не + imperfectif",
+     "Не відчиня́й вікно́."
+    ],
+    [
+     "une mise en garde",
+     "не + perfectif",
+     "Не впади́!"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "La mise en garde concerne un accident : personne ne décide de tomber. Les verbes fréquents tiennent dans une courte liste."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "Не па́дай ду́хом!",
+     "Не **впади́**!",
+     "ne te décourage pas, ne tombe pas"
+    ],
+    [
+     "Не запі́знюйся.",
+     "Не **запізни́ся**!",
+     "habitude, puis cette fois"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Захо́дьте, сіда́йте!",
+     "Entrez, asseyez-vous !"
+    ],
+    [
+     "Не забу́дь парасо́льку!",
+     "N’oublie pas ton parapluie !"
+    ],
+    [
+     "Не впади́, тут сли́зько.",
+     "Ne tombe pas, ça glisse ici."
+    ],
+    [
+     "Не чіпа́й, гаря́че!",
+     "Ne touche pas, c’est chaud !"
+    ],
+    [
+     "Обере́жно!",
+     "Attention !"
+    ],
+    [
+     "Не загуби́ ключі́.",
+     "Ne perds pas les clés."
+    ],
+    [
+     "Пригоща́йтеся!",
+     "Servez-vous !"
+    ],
+    [
+     "сли́зько",
+     "glissant"
+    ],
+    [
+     "чіпа́ти",
+     "toucher"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Ся́дьте! à un invité sonne comme un ordre de policier. Pour inviter, l’imperfectif est plus chaleureux : Сіда́йте, Бері́ть, Захо́дьте."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Accident possible ? Не + perfectif. Comportement interdit ? Не + imperfectif."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Iryna",
+     "f",
+     "Захо́дьте, Лю́ку! Сіда́йте, пригоща́йтеся!",
+     "Entrez, Luc ! Asseyez-vous, servez-vous !"
+    ],
+    [
+     "Luc",
+     "m",
+     "Дя́кую! Ой, гаря́че!",
+     "Merci ! Aïe, c’est chaud !"
+    ],
+    [
+     "Iryna",
+     "f",
+     "Обере́жно! Не обпечі́ться.",
+     "Attention ! Ne vous brûlez pas."
+    ],
+    [
+     "Olena",
+     "f",
+     "Лю́ку, не їж так шви́дко.",
+     "Luc, ne mange pas si vite."
+    ],
+    [
+     "Luc",
+     "m",
+     "Не мо́жу. Ду́же сма́чно!",
+     "Je ne peux pas. C’est trop bon !"
+    ],
+    [
+     "Iryna",
+     "f",
+     "Бері́ть ще! І не забу́дьте про торт.",
+     "Reprenez-en ! Et n’oubliez pas le gâteau."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Не впади́, тут сли́зько",
+    "Захо́дьте, сіда́йте!"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Ton amie marche sur la glace.",
+   "r": [
+    "Не впади́!",
+    "Не па́дай щодня́!",
+    "Не впа́ла!",
+    "Не впаде́ш!"
+   ],
+   "e": "Un accident : не + perfectif."
+  },
+  {
+   "t": "choix",
+   "q": "Tu accueilles une invitée.",
+   "r": [
+    "Сіда́йте, будь ла́ска!",
+    "Ся́дьте!",
+    "Не сіда́йте!",
+    "Сиді́ть!"
+   ],
+   "e": "Inviter : l’imperfectif."
+  },
+  {
+   "t": "saisie",
+   "q": "« N’ouvre pas la fenêtre. » Complète : Не ___ вікно́. (відчиня́ти / відчини́ти)",
+   "rep": [
+    "відчиняй"
+   ],
+   "e": "Une interdiction : l’imperfectif."
+  },
+  {
+   "t": "saisie",
+   "q": "« N’oublie pas les clés ! » Complète : Не ___ ключі́! (забува́ти / забу́ти)",
+   "rep": [
+    "забудь"
+   ],
+   "e": "Une mise en garde : le perfectif забу́дь."
+  },
+  {
+   "t": "saisie",
+   "q": "« Ferme la porte. » Complète : ___ две́рі. (зачиня́ти / зачини́ти)",
+   "rep": [
+    "Зачини"
+   ],
+   "e": "Un résultat attendu : le perfectif."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Не чіпа́й, це гаря́че!",
+   "r": [
+    "Ne touche pas, c’est chaud !",
+    "Touche, c’est encore chaud !",
+    "Ne mange pas, c’est froid !",
+    "Attends, ce n’est pas assez chaud !"
+   ],
+   "e": "Чіпа́ти : toucher."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Ne perds pas ton passeport. »",
+   "rep": [
+    "Не загуби свій паспорт",
+    "Не загуби паспорт свій"
+   ],
+   "e": "Une mise en garde : загуби́, perfectif."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Не забу́дьте квитки́.",
+   "rep": [
+    "Не забудьте квитки"
+   ],
+   "fr": "n’oubliez pas les billets",
+   "e": "Квитки́ : accent à la fin au pluriel."
+  },
+  {
+   "t": "choix",
+   "q": "Un conseil de médecin, pour tous les jours :",
+   "r": [
+    "Пи́йте бага́то води́.",
+    "Ви́пийте бага́то води́ щодня́.",
+    "Не ви́пийте води́.",
+    "Ви́пили води́."
+   ],
+   "e": "Une habitude : l’imperfectif."
+  },
+  {
+   "t": "saisie",
+   "q": "« Servez-vous ! » Écris ce mot d’accueil.",
+   "rep": [
+    "Пригощайтеся",
+    "Пригощайтесь"
+   ],
+   "e": "Пригоща́тися : se servir à table."
+  },
+  {
+   "t": "saisie",
+   "q": "« Ne fume pas ici. » Complète : Не ___ тут. (пали́ти)",
+   "rep": [
+    "пали"
+   ],
+   "e": "Une interdiction : imperfectif пали́."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "обережно",
+   "fr": "attention",
+   "e": "Б monte, р descend ; ж : deux courbes adossées à un trait central."
+  }
+ ],
+ "date": "2026-10-19",
+ "version": 1
+}

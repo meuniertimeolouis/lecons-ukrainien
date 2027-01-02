@@ -1,0 +1,282 @@
+{
+ "id": "m44-5-za-slovamy",
+ "module": "44. Rapporter des paroles",
+ "titre": "D’après lui : за слова́ми, ка́жуть, ні́бито",
+ "but": "Rapporter sans te porter garant.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Tu n’étais pas là, ou tu doutes ? L’ukrainien le montre par de petits mots. Du plus neutre au plus méfiant :"
+  },
+  {
+   "t": "frise",
+   "l": [
+    [
+     "source nommée",
+     "**За слова́ми** Оле́ни, все до́бре.",
+     "d’après Olena"
+    ],
+    [
+     "rumeur",
+     "**Ка́жуть**, що бу́де сніг.",
+     "on dit que"
+    ],
+    [
+     "doute",
+     "Він **ні́бито** захворі́в.",
+     "il serait malade"
+    ]
+   ]
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "L’expression",
+    "Ce qui suit",
+    "Un exemple"
+   ],
+   "l": [
+    [
+     "за слова́ми",
+     "génitif",
+     "за слова́ми лі́каря"
+    ],
+    [
+     "на ду́мку",
+     "génitif",
+     "на ду́мку вчи́теля"
+    ],
+    [
+     "на мою́ ду́мку",
+     "rien",
+     "На мою́ ду́мку, це до́рого."
+    ],
+    [
+     "згі́дно з",
+     "instrumental",
+     "згі́дно з пра́вилами"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Ка́жуть, що тут сма́чно.",
+     "On dit que c’est bon ici."
+    ],
+    [
+     "Я чув, що вони́ одружи́лися.",
+     "J’ai entendu dire qu’ils s’étaient mariés. (un homme)"
+    ],
+    [
+     "За слова́ми полі́ції, ніхто́ не постражда́в.",
+     "D’après la police, il n’y a pas de blessés."
+    ],
+    [
+     "Пи́шуть, що кварти́ри подоро́жчали.",
+     "On écrit que les appartements ont augmenté."
+    ],
+    [
+     "Невже́?",
+     "Vraiment ? Pas possible !"
+    ],
+    [
+     "ні́бито",
+     "soi-disant, apparemment"
+    ],
+    [
+     "згі́дно з",
+     "conformément à (+ instrumental)"
+    ],
+    [
+     "постражда́ти",
+     "être blessé, subir un dommage"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Ні́бито met en doute ce que tu rapportes. Ne l’emploie pas pour une source sérieuse : За слова́ми лі́каря est neutre, Лі́кар ні́бито сказа́в laisse entendre que c’est faux."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Avant de rapporter, demande-toi si tu y crois. Oui : за слова́ми. Tu ne sais pas : ка́жуть. Non : ні́бито."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Ка́жуть, що за́втра не бу́де ле́кцій.",
+     "On dit qu’il n’y aura pas de cours demain."
+    ],
+    [
+     "Luc",
+     "m",
+     "Невже́? Хто це сказа́в?",
+     "Vraiment ? Qui a dit ça ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Окса́на. За її́ слова́ми, виклада́ч захворі́в.",
+     "Oksana. D’après elle, le professeur est malade."
+    ],
+    [
+     "Luc",
+     "m",
+     "Ди́вно. Я що́йно ба́чив його́ в кафе́.",
+     "Bizarre. Je viens de le voir au café."
+    ],
+    [
+     "Olena",
+     "f",
+     "То він ні́бито хво́рий?",
+     "Alors il serait soi-disant malade ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "На мою́ ду́мку, він ду́же здоро́вий і їсть торт.",
+     "À mon avis, il est en pleine forme et il mange du gâteau."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "За слова́ми Оле́ни",
+    "На мою́ ду́мку",
+    "Ка́жуть, що бу́де сніг"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« D’après Olena, tout va bien. »",
+   "r": [
+    "За слова́ми Оле́ни, все до́бре.",
+    "За слова́ми Оле́на, все до́бре.",
+    "Зі слова́ми Оле́ни, все до́бре.",
+    "На слова́ Оле́ни, все до́бре."
+   ],
+   "e": "За слова́ми + génitif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec лі́кар : за слова́ми ___",
+   "rep": [
+    "лікаря"
+   ],
+   "e": "Génitif masculin : лі́каря."
+  },
+  {
+   "t": "saisie",
+   "q": "« On dit que » Complète d’un mot : ___, що бу́де сніг.",
+   "rep": [
+    "Кажуть"
+   ],
+   "e": "« On » : le pluriel sans sujet."
+  },
+  {
+   "t": "saisie",
+   "q": "« À mon avis » Complète en deux mots : На ___ ___, це до́рого.",
+   "rep": [
+    "мою думку"
+   ],
+   "e": "На + accusatif : мою́ ду́мку."
+  },
+  {
+   "t": "choix",
+   "q": "Tu rapportes, mais tu n’y crois pas.",
+   "r": [
+    "Він ні́бито захворі́в.",
+    "За слова́ми лі́каря, він захворі́в.",
+    "Він захворі́в.",
+    "Я зна́ю, що він захворі́в."
+   ],
+   "e": "Ні́бито : la réserve."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Я чув, що вони́ одружи́лися.",
+   "r": [
+    "J’ai entendu dire qu’ils s’étaient mariés.",
+    "J’ai appris qu’ils voulaient se marier.",
+    "Je les ai entendus se disputer.",
+    "On m’a demandé s’ils étaient mariés."
+   ],
+   "e": "Одружи́лися : le mariage a eu lieu."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « D’après le professeur, le livre est intéressant. »",
+   "rep": [
+    "За словами вчителя книга цікава",
+    "Книга за словами вчителя цікава"
+   ],
+   "e": "За слова́ми + génitif."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Ка́жуть, що тут сма́чно.",
+   "rep": [
+    "Кажуть що тут смачно"
+   ],
+   "fr": "on dit que c’est bon ici",
+   "e": "Ка́жуть sans sujet : « on dit »."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec пра́вила : згі́дно з ___",
+   "rep": [
+    "правилами"
+   ],
+   "e": "Згі́дно з + instrumental pluriel."
+  },
+  {
+   "t": "saisie",
+   "q": "Exprime ta surprise en un mot : « Vraiment ? »",
+   "rep": [
+    "Невже",
+    "Справді",
+    "Дійсно"
+   ],
+   "e": "Невже́ marque l’étonnement."
+  },
+  {
+   "t": "choix",
+   "q": "« Selon les experts »",
+   "r": [
+    "на ду́мку експе́ртів",
+    "на ду́мку експе́рти",
+    "на ду́мці експе́ртів",
+    "за ду́мкою експе́рти"
+   ],
+   "e": "На ду́мку + génitif pluriel."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "словами",
+   "fr": "mots, à l’instrumental",
+   "e": "Л et м commencent par un crochet, в monte."
+  }
+ ],
+ "date": "2026-10-09",
+ "version": 1
+}

@@ -1,0 +1,274 @@
+{
+ "id": "m44-4-diieslova",
+ "module": "44. Rapporter des paroles",
+ "titre": "Répondre, ajouter, promettre : les verbes de parole",
+ "but": "Ne plus tout rapporter avec сказа́в.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Les verbes de parole vont par deux. L’imperfectif décrit la parole qui dure ou revient, le perfectif la phrase prononcée une fois."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Ça dure, ça revient",
+    "Une fois",
+    "Le sens"
+   ],
+   "l": [
+    [
+     "каза́ти",
+     "сказа́ти",
+     "dire"
+    ],
+    [
+     "розповіда́ти",
+     "розпові́сти",
+     "raconter"
+    ],
+    [
+     "відповіда́ти",
+     "відпові́сти",
+     "répondre"
+    ],
+    [
+     "поя́снювати",
+     "поясни́ти",
+     "expliquer"
+    ],
+    [
+     "обіця́ти",
+     "пообіця́ти",
+     "promettre"
+    ],
+    [
+     "нага́дувати",
+     "нагада́ти",
+     "rappeler"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Tous acceptent le datif de la personne et що : Він поясни́в **мені́**, що рейс скасува́ли. Відпові́сти prend на devant la question : відпові́сти **на** запита́ння."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Вона́ розповіла́ мені́ все.",
+     "Elle m’a tout raconté."
+    ],
+    [
+     "Він відпові́в, що не зна́є.",
+     "Il a répondu qu’il ne savait pas."
+    ],
+    [
+     "Я нагада́ла йому́ про зу́стріч.",
+     "Je lui ai rappelé le rendez-vous. (une femme)"
+    ],
+    [
+     "Вона́ додала́, що все до́бре.",
+     "Elle a ajouté que tout allait bien."
+    ],
+    [
+     "Він зізна́вся, що запізни́вся.",
+     "Il a avoué qu’il était en retard."
+    ],
+    [
+     "Поясни́ мені́, будь ла́ска.",
+     "Explique-moi, s’il te plaît."
+    ],
+    [
+     "дода́ти",
+     "ajouter"
+    ],
+    [
+     "зізна́тися",
+     "avouer"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Говори́ти, сказа́ти et розпові́сти ne s’échangent pas : говори́ти, parler ; сказа́ти, dire une phrase ; розпові́сти, raconter une histoire. Вона́ говори́ла мені́ істо́рію est une faute : розповіла́."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Une langue ou une conversation ? Говори́ти. Une phrase ? Сказа́ти. Une histoire ? Розпові́сти."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Ти розпові́в Іва́нові про сюрпри́з?",
+     "Tu as parlé de la surprise à Ivan ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ні! Він сам запита́в, а я відпові́в, що нічо́го не зна́ю.",
+     "Non ! C’est lui qui a demandé, et j’ai répondu que je ne savais rien."
+    ],
+    [
+     "Olena",
+     "f",
+     "І що він?",
+     "Et lui ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Дода́в, що ти пога́но хова́єш торт.",
+     "Il a ajouté que tu cachais mal le gâteau."
+    ],
+    [
+     "Olena",
+     "f",
+     "О ні! Ти ж обіця́в мовча́ти.",
+     "Oh non ! Tu avais pourtant promis de te taire."
+    ],
+    [
+     "Luc",
+     "m",
+     "Я мовча́в. Розпові́в торт!",
+     "Je me suis tu. C’est le gâteau qui a tout raconté !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Він відпові́в, що не зна́є",
+    "Поясни́ мені́, будь ла́ска"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Elle m’a raconté une histoire. »",
+   "r": [
+    "Вона́ розповіла́ мені́ істо́рію.",
+    "Вона́ говори́ла мені́ істо́рію.",
+    "Вона́ сказа́ла мені́ істо́рію.",
+    "Вона́ розповіла́ мене́ істо́рію."
+   ],
+   "e": "Une histoire : розпові́сти + datif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au passé : Він ___, що не зна́є. (відпові́сти)",
+   "rep": [
+    "відповів"
+   ],
+   "e": "Відпові́сти, passé masculin : відпові́в."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au passé : Вона́ ___, що все до́бре. (дода́ти)",
+   "rep": [
+    "додала"
+   ],
+   "e": "Féminin, accent à la fin : додала́."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot : Він не відпові́в ___ моє́ запита́ння.",
+   "rep": [
+    "на"
+   ],
+   "e": "Відпові́сти на + accusatif."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Він зізна́вся, що забу́в.",
+   "r": [
+    "Il a avoué qu’il avait oublié.",
+    "Il a promis de ne pas oublier.",
+    "Il a répondu qu’il oublierait.",
+    "Il a rappelé qu’il fallait venir."
+   ],
+   "e": "Зізна́тися : avouer."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec він : Нагада́й ___ про зу́стріч.",
+   "rep": [
+    "йому"
+   ],
+   "e": "Нагада́ти + datif, puis про."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Il m’a tout expliqué. »",
+   "rep": [
+    "Він мені все пояснив",
+    "Він пояснив мені все",
+    "Він все мені пояснив"
+   ],
+   "e": "Поясни́ти + datif."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Вона́ розповіла́ мені́ все.",
+   "rep": [
+    "Вона розповіла мені все"
+   ],
+   "fr": "elle m’a tout raconté",
+   "e": "Accent à la fin : розповіла́."
+  },
+  {
+   "t": "choix",
+   "q": "Chaque soir, grand-mère racontait.",
+   "r": [
+    "Щове́чора бабу́ся розповіда́ла ка́зки.",
+    "Щове́чора бабу́ся розповіла́ ка́зки.",
+    "Щове́чора бабу́ся сказа́ла ка́зки.",
+    "Щове́чора бабу́ся відповіла́ ка́зки."
+   ],
+   "e": "Une habitude : l’imperfectif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au passé, Luc parle : Я ___, що допоможу́. (пообіця́ти)",
+   "rep": [
+    "пообіцяв"
+   ],
+   "e": "Une promesse faite une fois : пообіця́в."
+  },
+  {
+   "t": "choix",
+   "q": "« Elle parle trois langues. »",
+   "r": [
+    "Вона́ гово́рить трьома́ мо́вами.",
+    "Вона́ ка́же трьома́ мо́вами.",
+    "Вона́ розповіда́є трьома́ мо́вами.",
+    "Вона́ ска́же трьома́ мо́вами."
+   ],
+   "e": "Une langue : говори́ти."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "відповів",
+   "fr": "il a répondu",
+   "e": "В monte, д descend, п a deux jambages."
+  }
+ ],
+ "date": "2026-10-08",
+ "version": 1
+}

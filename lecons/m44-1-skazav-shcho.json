@@ -1,0 +1,276 @@
+{
+ "id": "m44-1-skazav-shcho",
+ "module": "44. Rapporter des paroles",
+ "titre": "Він сказа́в, що… : garder le temps",
+ "but": "Répéter ce que quelqu’un a dit, sans changer le temps.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "En français, « je suis malade » devient « il a dit qu’il était malade ». L’ukrainien ne décale rien : le temps prononcé reste le même après що. Seule la personne change."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Ses mots",
+    "Ce que tu rapportes"
+   ],
+   "l": [
+    [
+     "«Я хво́рий».",
+     "Він сказа́в, що він **хво́рий**."
+    ],
+    [
+     "«Я чита́ю».",
+     "Вона́ сказа́ла, що **чита́є**."
+    ],
+    [
+     "«Я прийду́».",
+     "Він сказа́в, що **при́йде**."
+    ],
+    [
+     "«Я вже пої́ла».",
+     "Вона́ сказа́ла, що вже **пої́ла**."
+    ]
+   ]
+  },
+  {
+   "t": "decoupe",
+   "fr": "Il a dit qu’il travaillait.",
+   "l": [
+    [
+     "Він сказа́в,",
+     "il a dit"
+    ],
+    [
+     "що",
+     "que"
+    ],
+    [
+     "працю́є.",
+     "travaille, au présent"
+    ]
+   ],
+   "son": "Він сказа́в, що працю́є."
+  },
+  {
+   "t": "texte",
+   "x": "Le sujet se sous-entend quand c’est la même personne : Він сказа́в, що при́йде."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Вона́ сказа́ла, що за́йнята.",
+     "Elle a dit qu’elle était occupée."
+    ],
+    [
+     "Він сказа́в, що подзво́нить.",
+     "Il a dit qu’il appellerait."
+    ],
+    [
+     "Я ду́мала, що ти вдо́ма.",
+     "Je croyais que tu étais chez toi. (une femme)"
+    ],
+    [
+     "Я не знав, що ви знайо́мі.",
+     "Je ne savais pas que vous vous connaissiez. (un homme)"
+    ],
+    [
+     "Мені́ сказа́ли, що тут зачи́нено.",
+     "On m’a dit que c’était fermé ici."
+    ],
+    [
+     "Він пообіця́в, що допомо́же.",
+     "Il a promis qu’il aiderait."
+    ],
+    [
+     "знайо́мий",
+     "connu ; une connaissance"
+    ],
+    [
+     "пообіця́ти",
+     "promettre"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Він сказа́в, що був хво́рий est correct, mais veut dire autre chose : il avait été malade avant. « Il a dit qu’il viendrait » n’a pas de conditionnel : що при́йде, jamais що прийшо́в би."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Réentends la voix de la personne. Garde son temps, change seulement « je » en « il » ou « elle »."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Ти говори́в з Іва́ном?",
+     "Tu as parlé avec Ivan ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так. Він сказа́в, що приї́де о сьо́мій.",
+     "Oui. Il a dit qu’il arriverait à sept heures."
+    ],
+    [
+     "Olena",
+     "f",
+     "А мені́ він сказа́в, що приї́де о шо́стій!",
+     "Et à moi, il a dit qu’il arriverait à six heures !"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ще він сказа́в, що ду́же голо́дний.",
+     "Il a dit aussi qu’il avait très faim."
+    ],
+    [
+     "Olena",
+     "f",
+     "Я ду́мала, що ми йдемо́ в рестора́н.",
+     "Je croyais que nous allions au restaurant."
+    ],
+    [
+     "Luc",
+     "m",
+     "А він ду́має, що ти готу́єш вече́рю.",
+     "Et lui, il croit que tu prépares le dîner."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Він сказа́в, що при́йде",
+    "Я ду́мала, що ти вдо́ма"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "«Я хво́рий». Il a dit qu’il était malade.",
+   "r": [
+    "Він сказа́в, що він хво́рий.",
+    "Він сказа́в, що він був би хво́рий.",
+    "Він сказа́в, щоб він хво́рий.",
+    "Він сказа́в, чи він хво́рий."
+   ],
+   "e": "Le présent reste au présent, sans verbe « être »."
+  },
+  {
+   "t": "saisie",
+   "q": "«Я прийду́». Complète : Вона́ сказа́ла, що ___.",
+   "rep": [
+    "прийде"
+   ],
+   "e": "Le futur reste au futur : при́йде."
+  },
+  {
+   "t": "saisie",
+   "q": "«Я працю́ю». Complète : Він сказа́в, що ___.",
+   "rep": [
+    "працює"
+   ],
+   "e": "Le présent reste : працю́є."
+  },
+  {
+   "t": "choix",
+   "q": "« Il a dit qu’il viendrait. »",
+   "r": [
+    "Він сказа́в, що при́йде.",
+    "Він сказа́в, що прийшо́в би.",
+    "Він сказа́в, що прийшо́в.",
+    "Він сказа́в прийти́."
+   ],
+   "e": "Il avait dit « je viendrai » : le futur."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Вона́ сказа́ла, що вже пої́ла.",
+   "r": [
+    "Elle a dit qu’elle avait déjà mangé.",
+    "Elle a dit qu’elle mangerait.",
+    "Elle a dit qu’elle mangeait.",
+    "Elle a demandé si on avait mangé."
+   ],
+   "e": "Пої́ла : le passé, comme dans ses mots."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Je croyais que tu étais à la maison. » (une femme)",
+   "rep": [
+    "Я думала що ти вдома"
+   ],
+   "e": "Ти вдо́ма : un présent, sans verbe."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Він сказа́в, що подзво́нить.",
+   "rep": [
+    "Він сказав що подзвонить"
+   ],
+   "fr": "il a dit qu’il appellerait",
+   "e": "Virgule avant що."
+  },
+  {
+   "t": "saisie",
+   "q": "«Я люблю́ борщ». Complète : Іва́н сказа́в, що ___ борщ.",
+   "rep": [
+    "любить"
+   ],
+   "e": "La personne change : лю́бить."
+  },
+  {
+   "t": "saisie",
+   "q": "«Ми за́йняті». Complète : Вони́ сказа́ли, що ___ за́йняті.",
+   "rep": [
+    "вони"
+   ],
+   "e": "Ми devient вони́."
+  },
+  {
+   "t": "choix",
+   "q": "Que disait-il ? Він сказа́в, що був хво́рий.",
+   "r": [
+    "«Я був хво́рий».",
+    "«Я хво́рий».",
+    "«Я бу́ду хво́рий».",
+    "«Я був би хво́рий»."
+   ],
+   "e": "Le passé rapporté était déjà un passé."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot : Я не знав, ___ ви знайо́мі.",
+   "rep": [
+    "що"
+   ],
+   "e": "Un fait : що."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "сказала",
+   "fr": "elle a dit",
+   "e": "К a un trait droit, з la forme d’un 3, л commence par un crochet."
+  }
+ ],
+ "date": "2026-10-05",
+ "version": 1
+}

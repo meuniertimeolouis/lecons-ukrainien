@@ -1,0 +1,277 @@
+{
+ "id": "m41-1-pishov-by",
+ "module": "41. Le conditionnel",
+ "titre": "Я пішо́в би : le passé + би",
+ "but": "Former « j’irais » à partir d’un passé que tu connais.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Le conditionnel se fabrique en deux pièces : la forme du passé et le petit mot би. Le verbe garde son accord au masculin, au féminin ou au pluriel."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "Я пішо́в.",
+     "Я пішо́в **би**.",
+     "un homme : j’irais"
+    ],
+    [
+     "Я пішла́.",
+     "Я пішла́ **б**.",
+     "une femme : j’irais"
+    ],
+    [
+     "Ми пішли́.",
+     "Ми пішли́ **б**.",
+     "nous irions"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Le son qui précède choisit la forme : би après une consonne, б après une voyelle."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Le mot d’avant",
+    "La forme",
+    "Un exemple"
+   ],
+   "l": [
+    [
+     "finit par une consonne",
+     "би",
+     "Він **би** прийшо́в."
+    ],
+    [
+     "finit par une voyelle",
+     "б",
+     "Вона́ **б** прийшла́."
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Би n’a pas de place fixe : après le verbe, ou dès le deuxième mot. Я пішо́в би et Я б пішо́в ont le même sens."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Я б пої́хав.",
+     "Je partirais. (un homme)"
+    ],
+    [
+     "Вона́ допомогла́ б.",
+     "Elle aiderait."
+    ],
+    [
+     "Ми б купи́ли цей буди́нок.",
+     "Nous achèterions cette maison."
+    ],
+    [
+     "Він би не зрозумі́в.",
+     "Il ne comprendrait pas."
+    ],
+    [
+     "Вони́ прийшли́ б.",
+     "Ils viendraient."
+    ],
+    [
+     "Це було́ б до́бре.",
+     "Ce serait bien."
+    ],
+    [
+     "Я б з’їв щось.",
+     "Je mangerais bien quelque chose. (un homme)"
+    ],
+    [
+     "буди́нок",
+     "maison, immeuble"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Jamais de présent ni de futur avec би : Я піду́ би est une faute. Et le temps « passé » ne trompe personne : avec би, Я пішо́в би parle aujourd’hui ou demain."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Pense la phrase au passé, accorde, puis ajoute би. Voyelle juste avant ? Б suffit."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Я б ви́пила ка́ви. А ти?",
+     "Je boirais bien un café. Et toi ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "А я б щось з’їв.",
+     "Et moi, je mangerais bien quelque chose."
+    ],
+    [
+     "Olena",
+     "f",
+     "Окса́на пішла́ б із на́ми.",
+     "Oksana viendrait avec nous."
+    ],
+    [
+     "Luc",
+     "m",
+     "Вона́ б прийшла́, але́ вона́ на робо́ті.",
+     "Elle viendrait, mais elle est au travail."
+    ],
+    [
+     "Olena",
+     "f",
+     "Шкода́. Було́ б ве́село!",
+     "Dommage. Ce serait amusant !"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ході́мо вдвох. А їй ку́пимо ті́стечко.",
+     "Allons-y à deux. Et on lui achètera un gâteau."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Я пішо́в би",
+    "Це було́ б до́бре"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« J’irais. » (un homme parle)",
+   "r": [
+    "Я пішо́в би.",
+    "Я піду́ би.",
+    "Я йду би.",
+    "Я піти́ би."
+   ],
+   "e": "Toujours le passé devant би."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec би ou б : Вона́ допомогла́ ___.",
+   "rep": [
+    "б"
+   ],
+   "e": "Допомогла́ finit par une voyelle : б."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec би ou б : Він ___ не зрозумі́в.",
+   "rep": [
+    "би"
+   ],
+   "e": "Він finit par une consonne : би."
+  },
+  {
+   "t": "saisie",
+   "q": "Olena parle. Complète : Я ___ б у Пари́ж. (пої́хати)",
+   "rep": [
+    "поїхала"
+   ],
+   "e": "Le passé au féminin : пої́хала."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Ми ___ б цю маши́ну. (купи́ти)",
+   "rep": [
+    "купили"
+   ],
+   "e": "Le passé au pluriel : купи́ли."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Вони́ б нам допомогли́.",
+   "r": [
+    "Ils nous aideraient.",
+    "Ils nous ont aidés.",
+    "Ils nous aideront.",
+    "Nous les aiderions."
+   ],
+   "e": "Le petit б change tout : sans lui, c’est le passé."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Ce serait bien. »",
+   "rep": [
+    "Це було б добре"
+   ],
+   "e": "Було́ finit par une voyelle : б."
+  },
+  {
+   "t": "choix",
+   "q": "Quelle phrase veut dire « Elle viendrait » ?",
+   "r": [
+    "Вона́ б прийшла́.",
+    "Вона́ прийшла́.",
+    "Вона́ при́йде.",
+    "Вона́ б при́йде."
+   ],
+   "e": "Passé + б, dans l’ordre que tu veux."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Я б щось з’їв.",
+   "rep": [
+    "Я б щось з’їв"
+   ],
+   "fr": "je mangerais bien quelque chose",
+   "e": "Un б tout seul, collé au mot suivant à l’oreille."
+  },
+  {
+   "t": "saisie",
+   "q": "Mets au conditionnel : Він прийшо́в. Він ___ ___. (deux mots)",
+   "rep": [
+    "прийшов би",
+    "би прийшов"
+   ],
+   "e": "Passé + би, après une consonne."
+  },
+  {
+   "t": "choix",
+   "q": "« Ils ne comprendraient pas. »",
+   "r": [
+    "Вони́ б не зрозумі́ли.",
+    "Вони́ б не зрозумі́ють.",
+    "Вони́ не б зрозумі́ли.",
+    "Вони́ б не зрозумі́в."
+   ],
+   "e": "Не reste collé au verbe."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "пішов би",
+   "fr": "j’irais, il irait",
+   "e": "П a deux jambages, ш trois reliés par le bas, б monte."
+  }
+ ],
+ "date": "2026-09-18",
+ "version": 1
+}

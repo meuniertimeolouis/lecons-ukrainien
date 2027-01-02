@@ -1,0 +1,315 @@
+{
+ "id": "m43-bilan",
+ "module": "43. But, cause, concession",
+ "titre": "Bilan du module",
+ "but": "Relier des faits avec précision, à l’oral et à l’écrit.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La fiche"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Le lien",
+    "Devant un verbe",
+    "Devant un nom"
+   ],
+   "l": [
+    [
+     "cause",
+     "бо, тому́ що, оскі́льки",
+     "че́рез + acc., завдяки́ + datif"
+    ],
+    [
+     "conséquence",
+     "тому́, о́тже",
+     "(aucun)"
+    ],
+    [
+     "but, même personne",
+     "щоб + infinitif",
+     "для, зара́ди + gén."
+    ],
+    [
+     "but, autre personne",
+     "щоб + passé",
+     "(aucun)"
+    ],
+    [
+     "opposition",
+     "хоча́, проте́, зате́",
+     "незважа́ючи на + acc."
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Après хо́чу, прошу́, тре́ба : щоб + passé dès que la personne change."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Я хо́чу, щоб усе́ було́ до́бре.",
+     "Je veux que tout aille bien."
+    ],
+    [
+     "Прошу́, щоб ви відповіли́.",
+     "Je vous demande de répondre."
+    ],
+    [
+     "Це зале́жить від причи́ни.",
+     "Cela dépend de la raison."
+    ],
+    [
+     "че́рез непорозумі́ння",
+     "à cause d’un malentendu"
+    ],
+    [
+     "Ми посвари́лися, проте́ помири́лися.",
+     "Nous nous sommes disputés, mais réconciliés."
+    ],
+    [
+     "непорозумі́ння",
+     "malentendu"
+    ],
+    [
+     "помири́тися",
+     "se réconcilier"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Чому́ ти сумна́?",
+     "Pourquoi es-tu triste ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Бо ми з Окса́ною посвари́лися.",
+     "Parce qu’Oksana et moi, nous nous sommes disputées."
+    ],
+    [
+     "Luc",
+     "m",
+     "Че́рез що?",
+     "À cause de quoi ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Че́рез дурни́цю. Я забу́ла про її́ день наро́дження.",
+     "Pour une bêtise. J’ai oublié son anniversaire."
+    ],
+    [
+     "Luc",
+     "m",
+     "Подзвони́ їй, щоб вона́ не обража́лася.",
+     "Appelle-la pour qu’elle ne soit pas fâchée."
+    ],
+    [
+     "Olena",
+     "f",
+     "Хоча́ я дзвони́ла дві́чі, вона́ не відповіда́є.",
+     "Bien que j’aie appelé deux fois, elle ne répond pas."
+    ],
+    [
+     "Luc",
+     "m",
+     "Тоді́ ході́мо до не́ї з то́ртом.",
+     "Alors allons chez elle avec un gâteau."
+    ],
+    [
+     "Olena",
+     "f",
+     "Завдяки́ тобі́ мені́ вже кра́ще!",
+     "Grâce à toi, je me sens déjà mieux !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "щоб усе́ було́ до́бре",
+    "хоча́ я дзвони́ла",
+    "завдяки́ тобі́"
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À voix haute"
+  },
+  {
+   "t": "texte",
+   "x": "L’appli ne t’entend pas : fais cette partie seul à voix haute, puis avec ton amie."
+  },
+  {
+   "t": "texte",
+   "x": "Raconte une dispute entre amis en une minute : la cause, ce que chacun voulait, comment ça s’est fini."
+  },
+  {
+   "t": "texte",
+   "x": "Défends ta ville : trois avantages, un défaut, et relie-les avec хоча́, зате́, тому́ et завдяки́."
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Elle veut que je vienne. » (Luc parle)",
+   "r": [
+    "Вона́ хо́че, щоб я прийшо́в.",
+    "Вона́ хо́че, щоб я прийду́.",
+    "Вона́ хо́че, що я прийшо́в.",
+    "Вона́ хо́че мене́ прийти́."
+   ],
+   "e": "Щоб + passé, accordé avec я."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Я дзвоню́, щоб ___. (запита́ти, pour demander)",
+   "rep": [
+    "запитати"
+   ],
+   "e": "La même personne : l’infinitif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Я дзвоню́, щоб ви не ___. (хвилюва́тися)",
+   "rep": [
+    "хвилювалися",
+    "хвилювались"
+   ],
+   "e": "Ви suit щоб : le pluriel."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec дру́зі : завдяки́ ___",
+   "rep": [
+    "друзям"
+   ],
+   "e": "Завдяки́ + datif pluriel."
+  },
+  {
+   "t": "choix",
+   "q": "« Malgré la neige »",
+   "r": [
+    "незважа́ючи на сніг",
+    "хоча́ сніг",
+    "незважа́ючи сні́гу",
+    "завдяки́ сні́гу"
+   ],
+   "e": "Devant un nom : незважа́ючи на + accusatif."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Хоча́ він мовчи́ть, він усе́ розумі́є.",
+   "r": [
+    "Bien qu’il se taise, il comprend tout.",
+    "Il se tait parce qu’il comprend tout.",
+    "Il ne se tait que s’il ne comprend pas.",
+    "Il se tait, donc il ne comprend rien."
+   ],
+   "e": "Хоча́ oppose les deux faits."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Il faut que tu le saches. » (à un homme)",
+   "rep": [
+    "Треба щоб ти це знав",
+    "Треба щоб ти знав це"
+   ],
+   "e": "Тре́ба, щоб + passé."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot, « donc » : Я не мав ча́су, ___ не подзвони́в.",
+   "rep": [
+    "тому",
+    "отже",
+    "тож",
+    "то"
+   ],
+   "e": "Le résultat : тому́."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Головне́, щоб ти був по́руч.",
+   "rep": [
+    "Головне щоб ти був поруч"
+   ],
+   "fr": "l’important, c’est que tu sois là",
+   "e": "Щоб ти + passé."
+  },
+  {
+   "t": "choix",
+   "q": "« À cause d’un malentendu »",
+   "r": [
+    "че́рез непорозумі́ння",
+    "завдяки́ непорозумі́нню",
+    "бо непорозумі́ння",
+    "зара́ди непорозумі́ння"
+   ],
+   "e": "Une cause subie, un nom : че́рез."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot : ___ ти вже тут, допоможи́ мені́. (puisque)",
+   "rep": [
+    "Оскільки",
+    "Якщо",
+    "Раз"
+   ],
+   "e": "Оскі́льки ouvre la phrase."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Ма́ма проси́ла, щоб Оле́на ___ хліб. (купи́ти)",
+   "rep": [
+    "купила"
+   ],
+   "e": "Accord avec Оле́на."
+  },
+  {
+   "t": "choix",
+   "q": "Мале́ мі́сто, ___ ти́хе. (le bon côté compense)",
+   "r": [
+    "зате́",
+    "бо",
+    "тому́",
+    "щоб"
+   ],
+   "e": "Зате́ : en revanche."
+  },
+  {
+   "t": "saisie",
+   "q": "« Je l’ai fait pour toi, malgré l’effort. » Complète d’un mot : Я зроби́в це ___ те́бе.",
+   "rep": [
+    "заради",
+    "для",
+    "задля"
+   ],
+   "e": "Зара́ди + génitif."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "причина",
+   "fr": "cause",
+   "e": "П a deux jambages, р descend, ч ressemble à un 4 ouvert."
+  }
+ ],
+ "date": "2026-10-04",
+ "version": 1
+}

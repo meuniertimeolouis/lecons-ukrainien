@@ -1,0 +1,293 @@
+{
+ "id": "m41-3-na-tvoiemu-mistsi",
+ "module": "41. Le conditionnel",
+ "titre": "Conseiller : на твоє́му мі́сці я б…",
+ "but": "Donner un conseil sans donner d’ordre.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Un impératif peut blesser. Trois formules le remplacent, toutes au conditionnel."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "La formule",
+    "Un exemple",
+    "Le ton"
+   ],
+   "l": [
+    [
+     "На твоє́му мі́сці я б + passé",
+     "На твоє́му мі́сці я б відпочи́в.",
+     "à ta place, je…"
+    ],
+    [
+     "Ти міг би + infinitif",
+     "Ти міг би подзвони́ти ма́мі.",
+     "tu pourrais…"
+    ],
+    [
+     "Тобі́ ва́рто було́ б + infinitif",
+     "Тобі́ ва́рто було́ б поспа́ти.",
+     "tu devrais…"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Dans la première formule, le verbe s’accorde avec toi, qui parles, et non avec ton ami."
+  },
+  {
+   "t": "decoupe",
+   "fr": "À ta place, je dirais la vérité.",
+   "l": [
+    [
+     "На",
+     "à"
+    ],
+    [
+     "твоє́му",
+     "ta"
+    ],
+    [
+     "мі́сці",
+     "place"
+    ],
+    [
+     "я б",
+     "je, conditionnel"
+    ],
+    [
+     "сказа́в",
+     "dit, un homme"
+    ],
+    [
+     "пра́вду",
+     "la vérité"
+    ]
+   ],
+   "son": "На твоє́му мі́сці я б сказа́в пра́вду."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "На ва́шому мі́сці я б почека́в.",
+     "À votre place, j’attendrais. (un homme)"
+    ],
+    [
+     "Я б тобі́ не ра́дила.",
+     "Je ne te le conseillerais pas. (une femme)"
+    ],
+    [
+     "Кра́ще б ти запита́в.",
+     "Tu ferais mieux de demander. (à un homme)"
+    ],
+    [
+     "Що б ти мені́ пора́див?",
+     "Que me conseillerais-tu ? (à un homme)"
+    ],
+    [
+     "Я б не поспіша́ла.",
+     "Je ne me presserais pas. (une femme)"
+    ],
+    [
+     "пора́дитися з",
+     "demander conseil à (+ instrumental)"
+    ],
+    [
+     "пра́вда",
+     "vérité"
+    ],
+    [
+     "поспіша́ти",
+     "se presser"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "« À ta place » n’est pas за́мість те́бе : за́мість те́бе veut dire que tu n’y vas pas et que j’y vais. Le conseil se dit на твоє́му мі́сці."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Un ami hésite ? На твоє́му мі́сці я б, puis ton verbe au passé, accordé avec toi."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Мені́ пропону́ють робо́ту у Льво́ві. Що б ти зроби́в?",
+     "On me propose un travail à Lviv. Que ferais-tu ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "На твоє́му мі́сці я б пої́хав!",
+     "À ta place, j’irais !"
+    ],
+    [
+     "Olena",
+     "f",
+     "А ма́ма ка́же, що не ва́рто поспіша́ти.",
+     "Et maman dit qu’il ne faut pas se presser."
+    ],
+    [
+     "Luc",
+     "m",
+     "Ти могла́ б пої́хати туди́ на ти́ждень і подиви́тися.",
+     "Tu pourrais y aller une semaine et voir."
+    ],
+    [
+     "Olena",
+     "f",
+     "Га́рна іде́я. Я б пожила́ в по́други.",
+     "Bonne idée. Je logerais chez une amie."
+    ],
+    [
+     "Luc",
+     "m",
+     "А я б приї́хав у го́сті.",
+     "Et moi, je viendrais te rendre visite."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "На твоє́му мі́сці",
+    "Що б ти зроби́в?"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Luc conseille Olena : « À ta place, j’irais. »",
+   "r": [
+    "На твоє́му мі́сці я б пої́хав.",
+    "На твоє́му мі́сці я б пої́хала.",
+    "За́мість те́бе я пої́ду.",
+    "На твоє́му мі́сці я б пої́ду."
+   ],
+   "e": "Luc parle de lui : le masculin."
+  },
+  {
+   "t": "saisie",
+   "q": "Olena parle. Complète : На твоє́му мі́сці я б ___. (відпочи́ти)",
+   "rep": [
+    "відпочила"
+   ],
+   "e": "C’est elle qui parle : le féminin."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot : На ___ мі́сці я б почека́в. (votre)",
+   "rep": [
+    "вашому"
+   ],
+   "e": "На + locatif : ва́шому."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Tu pourrais appeler maman. » (à un homme)",
+   "rep": [
+    "Ти міг би подзвонити мамі"
+   ],
+   "e": "Міг би + infinitif ; дзвони́ти + datif."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Що б ти зроби́в?",
+   "r": [
+    "Que ferais-tu ?",
+    "Qu’as-tu fait ?",
+    "Que feras-tu ?",
+    "Que fais-tu ?"
+   ],
+   "e": "Sans б, ce serait « qu’as-tu fait ? »."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot : Тобі́ ___ було́ б поспа́ти. (tu devrais)",
+   "rep": [
+    "варто",
+    "треба",
+    "слід",
+    "добре"
+   ],
+   "e": "Datif + ва́рто було́ б + infinitif."
+  },
+  {
+   "t": "choix",
+   "q": "« Je ne te le conseillerais pas. » (une femme)",
+   "r": [
+    "Я б тобі́ не ра́дила.",
+    "Я б тебе́ не ра́дила.",
+    "Я б тобі́ не ра́джу.",
+    "Я тобі́ б не ра́дити."
+   ],
+   "e": "Ра́дити + datif, au passé avec б."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "На твоє́му мі́сці я б почека́в.",
+   "rep": [
+    "На твоєму місці я б почекав"
+   ],
+   "fr": "à ta place, j’attendrais",
+   "e": "Un homme parle : почека́в."
+  },
+  {
+   "t": "saisie",
+   "q": "Demande à un ami « Que me conseillerais-tu ? » Що б ти мені́ ___?",
+   "rep": [
+    "порадив",
+    "радив"
+   ],
+   "e": "Conditionnel, masculin : пора́див."
+  },
+  {
+   "t": "choix",
+   "q": "Ton amie est malade, tu vas au rendez-vous pour elle.",
+   "r": [
+    "Я піду́ за́мість те́бе.",
+    "На твоє́му мі́сці я б пішо́в.",
+    "Я піду́ на твоє́му мі́сці б.",
+    "Ти б пішла́ за́мість ме́не."
+   ],
+   "e": "Un remplacement réel : за́мість + génitif."
+  },
+  {
+   "t": "saisie",
+   "q": "« Tu ferais mieux de demander. » (à un homme) Complète d’un mot : ___ б ти запита́в.",
+   "rep": [
+    "Краще",
+    "Ліпше"
+   ],
+   "e": "Кра́ще б + sujet + passé."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "порадив би",
+   "fr": "conseillerait",
+   "e": "П a deux jambages, р descend, д descend, в monte."
+  }
+ ],
+ "date": "2026-09-20",
+ "version": 1
+}

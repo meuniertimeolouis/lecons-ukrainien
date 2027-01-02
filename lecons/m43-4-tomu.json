@@ -1,0 +1,271 @@
+{
+ "id": "m43-4-tomu",
+ "module": "43. But, cause, concession",
+ "titre": "La conséquence : тому́, о́тже, так що",
+ "but": "Tirer une conclusion sans confondre тому́ et тому́ що.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Тому́ seul annonce la conséquence : « donc, c’est pourquoi ». Тому́ що annonce la cause. Un petit що inverse l’ordre des faits."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "La cause d’abord",
+    "La conséquence d’abord"
+   ],
+   "l": [
+    [
+     "Йшов дощ, **тому́** я взяв парасо́льку.",
+     "Я взяв парасо́льку, **тому́ що** йшов дощ."
+    ],
+    [
+     "il pleuvait, donc j’ai pris un parapluie",
+     "j’ai pris un parapluie parce qu’il pleuvait"
+    ]
+   ]
+  },
+  {
+   "t": "frise",
+   "l": [
+    [
+     "à l’oral",
+     "**То** ході́мо!",
+     "alors, bon"
+    ],
+    [
+     "partout",
+     "**Тому́** я тут.",
+     "c’est pourquoi"
+    ],
+    [
+     "pour conclure",
+     "**О́тже**, ми зго́дні.",
+     "donc, en conclusion"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Я був хво́рий, тому́ не прийшо́в.",
+     "J’étais malade, donc je ne suis pas venu. (un homme)"
+    ],
+    [
+     "О́тже, домо́вилися.",
+     "Donc, c’est entendu."
+    ],
+    [
+     "Він не відповіда́є, тому́ я хвилю́юся.",
+     "Il ne répond pas, c’est pourquoi je m’inquiète."
+    ],
+    [
+     "Ось чому́ я тут.",
+     "Voilà pourquoi je suis là."
+    ],
+    [
+     "Тож почні́мо.",
+     "Alors commençons."
+    ],
+    [
+     "Зна́чить, ти зго́ден?",
+     "Donc tu es d’accord ? (à un homme)"
+    ],
+    [
+     "о́тже",
+     "donc, par conséquent"
+    ],
+    [
+     "домо́витися",
+     "se mettre d’accord"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Trois тому́ se ressemblent : рік тому́ « il y a un an », тому́ « donc », тому́ що « parce que ». Regarde ce qui l’entoure : une durée devant, une virgule devant, ou що derrière."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Essaie « donc ». Si la phrase tient, écris тому́ sans що."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Я ви́вчив усі́ слова́, тому́ тепе́р мо́жу говори́ти!",
+     "J’ai appris tous les mots, donc maintenant je peux parler !"
+    ],
+    [
+     "Olena",
+     "f",
+     "О́тже, сього́дні жо́дного сло́ва францу́зькою.",
+     "Donc, aujourd’hui, pas un mot de français."
+    ],
+    [
+     "Luc",
+     "m",
+     "Я ще не посні́дав, тому́ говорю́ пові́льно.",
+     "Je n’ai pas encore déjeuné, donc je parle lentement."
+    ],
+    [
+     "Olena",
+     "f",
+     "То ході́мо в кафе́.",
+     "Alors allons au café."
+    ],
+    [
+     "Luc",
+     "m",
+     "Чудо́во! Я хо́чу ка́ву й кекс, бо я голо́дний.",
+     "Parfait ! Je veux un café et un cake, parce que j’ai faim."
+    ],
+    [
+     "Olena",
+     "f",
+     "Ось чому́ ти вчиш украї́нську!",
+     "Voilà pourquoi tu apprends l’ukrainien !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "тому́ я не прийшо́в",
+    "О́тже, домо́вилися"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Il pleuvait, donc je suis resté. »",
+   "r": [
+    "Йшов дощ, тому́ я залиши́вся.",
+    "Йшов дощ, тому́ що я залиши́вся.",
+    "Йшов дощ, бо я залиши́вся.",
+    "Йшов дощ, щоб я залиши́вся."
+   ],
+   "e": "La conséquence : тому́ seul."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète, « donc » : Я захворі́ла, ___ не пішла́ на робо́ту.",
+   "rep": [
+    "тому",
+    "отже",
+    "тож",
+    "то"
+   ],
+   "e": "Le résultat suit : тому́."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète en deux mots, « parce que » : Я не пішла́, ___ ___ захворі́ла.",
+   "rep": [
+    "тому що",
+    "через те що"
+   ],
+   "e": "La cause suit : тому́ що."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "О́тже, домо́вилися.",
+   "r": [
+    "Donc, c’est entendu.",
+    "Nous n’avons rien décidé.",
+    "Alors, tu es d’accord ?",
+    "Parce que nous sommes d’accord."
+   ],
+   "e": "О́тже conclut."
+  },
+  {
+   "t": "choix",
+   "q": "Que veut dire два дні тому́ ?",
+   "r": [
+    "il y a deux jours",
+    "donc deux jours",
+    "parce que deux jours",
+    "dans deux jours"
+   ],
+   "e": "Une durée devant тому́ : « il y a »."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « J’étais malade, donc je ne suis pas venu. »",
+   "rep": [
+    "Я був хворий тому не прийшов"
+   ],
+   "e": "Тому́ relie la cause à son résultat."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Ось чому́ я тут.",
+   "rep": [
+    "Ось чому я тут"
+   ],
+   "fr": "voilà pourquoi je suis là",
+   "e": "Ось чому́ : une explication qui arrive."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot : Ось ___ я вчу украї́нську. (voilà pourquoi)",
+   "rep": [
+    "чому"
+   ],
+   "e": "Ось чому́ : « voilà pourquoi »."
+  },
+  {
+   "t": "choix",
+   "q": "« Je suis fatigué parce que je n’ai pas dormi. »",
+   "r": [
+    "Я втоми́вся, тому́ що не спав.",
+    "Я втоми́вся, тому́ не спав.",
+    "Я втоми́вся, о́тже не спав.",
+    "Я втоми́вся, ось чому́ не спав."
+   ],
+   "e": "La cause suit : тому́ що ou бо."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « donc », le mot qui ouvre une conclusion à l’écrit.",
+   "rep": [
+    "отже"
+   ],
+   "e": "О́тже, accent sur la première syllabe, suivi d’une virgule en tête."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot : Він не відповіда́є, ___ я хвилю́юся.",
+   "rep": [
+    "тому",
+    "отже",
+    "тож"
+   ],
+   "e": "L’inquiétude est le résultat : тому́."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "отже",
+   "fr": "donc",
+   "e": "Т a trois jambages ; ж : deux courbes adossées à un trait central."
+  }
+ ],
+ "date": "2026-10-01",
+ "version": 1
+}

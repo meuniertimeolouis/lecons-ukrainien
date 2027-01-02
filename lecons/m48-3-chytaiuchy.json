@@ -1,0 +1,273 @@
+{
+ "id": "m48-3-chytaiuchy",
+ "module": "48. Participes et gérondifs",
+ "titre": "Чита́ючи : pendant qu’on fait",
+ "but": "Reconnaître le gérondif du geste en cours.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "« En lisant » tient en un mot invariable. Prends вони́ au présent, remplace -ть par -чи."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "вони́ чита́ю**ть**",
+     "чита́ю**чи**",
+     "en lisant"
+    ],
+    [
+     "вони́ слу́хаю**ть**",
+     "слу́хаю**чи**",
+     "en écoutant"
+    ],
+    [
+     "вони́ сидя́**ть**",
+     "си́дя**чи**",
+     "assis, en étant assis"
+    ],
+    [
+     "вони́ посміха́ють**ся**",
+     "посміха́ючи**сь**",
+     "en souriant"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Le gérondif décrit une seconde action de la même personne, au même moment. Une virgule l’isole avec ses compléments."
+  },
+  {
+   "t": "frise",
+   "l": [
+    [
+     "action principale",
+     "Я готу́ю вече́рю,",
+     "je prépare le dîner"
+    ],
+    [
+     "en même temps",
+     "**слу́хаючи** му́зику.",
+     "en écoutant de la musique"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Ї́дучи додо́му, я чита́ю.",
+     "En rentrant chez moi, je lis."
+    ],
+    [
+     "че́сно ка́жучи",
+     "honnêtement"
+    ],
+    [
+     "не зна́ючи",
+     "sans savoir"
+    ],
+    [
+     "Вона́ сиді́ла мо́вчки.",
+     "Elle était assise en silence."
+    ],
+    [
+     "не ка́жучи ні сло́ва",
+     "sans dire un mot"
+    ],
+    [
+     "Він працю́є сто́ячи.",
+     "Il travaille debout."
+    ],
+    [
+     "мо́вчки",
+     "en silence"
+    ],
+    [
+     "ле́жачи",
+     "allongé, en étant allongé"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "« Sans dire » n’est pas без сказа́ти. Le gérondif nié suffit : не ка́жучи. Et les deux actions ont un seul auteur : Чита́ючи, задзвони́в телефо́н voudrait dire que le téléphone lisait."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "-чи ou -чись à la fin ? Traduis par « en …ant ». Avec не devant : « sans … »."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Як ти вчиш слова́?",
+     "Comment apprends-tu les mots ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ї́дучи в метро́. А ти як вчи́ла францу́зьку?",
+     "Dans le métro, pendant le trajet. Et toi, comment as-tu appris le français ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Слу́хаючи пісні́ й нічо́го не розумі́ючи.",
+     "En écoutant des chansons et en n’y comprenant rien."
+    ],
+    [
+     "Luc",
+     "m",
+     "І це допомогло́?",
+     "Et ça a aidé ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Так! Тепе́р я співа́ю, готу́ючи вече́рю.",
+     "Oui ! Maintenant je chante en préparant le dîner."
+    ],
+    [
+     "Luc",
+     "m",
+     "Сусі́ди, ма́буть, ра́ді.",
+     "Les voisins sont sûrement contents."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "че́сно ка́жучи",
+    "слу́хаючи му́зику"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« En écoutant de la musique »",
+   "r": [
+    "слу́хаючи му́зику",
+    "слу́хати му́зику",
+    "в слу́хаючи му́зику",
+    "слу́хає му́зику"
+   ],
+   "e": "-чи suffit, sans préposition."
+  },
+  {
+   "t": "saisie",
+   "q": "Вони́ чита́ють. « En lisant » : ___",
+   "rep": [
+    "читаючи"
+   ],
+   "e": "-ть devient -чи."
+  },
+  {
+   "t": "saisie",
+   "q": "Вони́ ду́мають. « En pensant » : ___",
+   "rep": [
+    "думаючи"
+   ],
+   "e": "-ть devient -чи."
+  },
+  {
+   "t": "saisie",
+   "q": "« Sans savoir » : не ___ (зна́ти)",
+   "rep": [
+    "знаючи"
+   ],
+   "e": "Не + gérondif : « sans »."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Він пішо́в, не ка́жучи ні сло́ва.",
+   "r": [
+    "Il est parti sans dire un mot.",
+    "Il est parti en disant un mot.",
+    "Il n’est pas parti, il n’a rien dit.",
+    "On lui a dit de partir."
+   ],
+   "e": "Не ка́жучи : sans dire."
+  },
+  {
+   "t": "choix",
+   "q": "« Honnêtement »",
+   "r": [
+    "че́сно ка́жучи",
+    "че́сний ка́же",
+    "че́сно сказа́ти би",
+    "без че́сно"
+   ],
+   "e": "Mot à mot : « en parlant honnêtement »."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Je prépare le dîner en écoutant la radio. »",
+   "rep": [
+    "Я готую вечерю слухаючи радіо",
+    "Слухаючи радіо я готую вечерю"
+   ],
+   "e": "Le gérondif suit ou précède, avec une virgule."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Він чита́є ле́жачи.",
+   "rep": [
+    "Він читає лежачи"
+   ],
+   "fr": "il lit allongé",
+   "e": "Ле́жачи : accent sur la première syllabe."
+  },
+  {
+   "t": "saisie",
+   "q": "Вони́ посміха́ються. « En souriant » : ___",
+   "rep": [
+    "посміхаючись"
+   ],
+   "e": "Avec -ся : -чись."
+  },
+  {
+   "t": "choix",
+   "q": "Qui lit ? Чита́ючи лист, Оле́на пла́кала.",
+   "r": [
+    "Olena",
+    "la lettre",
+    "une autre personne",
+    "personne ne lit"
+   ],
+   "e": "Le gérondif a le même auteur que le verbe."
+  },
+  {
+   "t": "saisie",
+   "q": "« Il travaille debout. » Complète : Він працю́є ___. (стоя́ти)",
+   "rep": [
+    "стоячи"
+   ],
+   "e": "Вони́ стоя́ть donne сто́ячи."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "слухаючи",
+   "fr": "en écoutant",
+   "e": "Л commence par un crochet, у descend, х : deux courbes dos à dos."
+  }
+ ],
+ "date": "2026-10-27",
+ "version": 1
+}

@@ -1,0 +1,288 @@
+{
+ "id": "m48-1-napysanyi",
+ "module": "48. Participes et gérondifs",
+ "titre": "Напи́саний, відкри́тий : le participe en -ний, -тий",
+ "but": "Reconnaître « écrit, ouvert, fermé » et les accorder.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Le participe passé ukrainien est un adjectif : il finit en -ний ou -тий et s’accorde en genre, en nombre et en cas. Retire la fin, tu retrouves le verbe."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Le verbe",
+    "Le participe",
+    "Un exemple"
+   ],
+   "l": [
+    [
+     "написа́ти",
+     "напи́са**ний**",
+     "лист, напи́саний украї́нською"
+    ],
+    [
+     "зроби́ти",
+     "зро́бле**ний**",
+     "зро́блений в Украї́ні"
+    ],
+    [
+     "відкри́ти",
+     "відкри́**тий**",
+     "відкри́та кни́га"
+    ],
+    [
+     "забу́ти",
+     "забу́**тий**",
+     "забу́та пі́сня"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "L’accent recule souvent d’une syllabe : написа́ти, mais напи́саний. Celui qui a fait l’action se met à l’instrumental, sans préposition."
+  },
+  {
+   "t": "decoupe",
+   "fr": "Un roman écrit par une jeune femme.",
+   "l": [
+    [
+     "Рома́н,",
+     "un roman"
+    ],
+    [
+     "напи́саний",
+     "écrit"
+    ],
+    [
+     "молодо́ю",
+     "jeune, instrumental"
+    ],
+    [
+     "жі́нкою.",
+     "femme, instrumental"
+    ]
+   ],
+   "son": "Рома́н, напи́саний молодо́ю жі́нкою."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Магази́н зачи́нений.",
+     "Le magasin est fermé."
+    ],
+    [
+     "Вони́ одру́жені.",
+     "Ils sont mariés."
+    ],
+    [
+     "загу́блений ключ",
+     "une clé perdue"
+    ],
+    [
+     "ку́плений учо́ра хліб",
+     "le pain acheté hier"
+    ],
+    [
+     "зро́блено в Украї́ні",
+     "fabriqué en Ukraine"
+    ],
+    [
+     "Я ду́же вто́млена.",
+     "Je suis très fatiguée."
+    ],
+    [
+     "запро́шений",
+     "invité"
+    ],
+    [
+     "зако́ханий у",
+     "amoureux de (+ accusatif)"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Напи́саний від Оле́ни calque le français « par ». L’auteur est à l’instrumental : напи́саний Оле́ною. Et le participe ne sert pas à former un passé : « j’ai écrit » reste Я написа́в."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Un mot en -ний ou -тий après un nom ? Cherche le verbe caché, puis traduis par un participe français."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Магази́н зачи́нений?",
+     "Le magasin est fermé ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Ні, две́рі про́сто важкі́.",
+     "Non, la porte est juste lourde."
+    ],
+    [
+     "Luc",
+     "m",
+     "О, ді́йсно. Диви́сь, светр «зро́блено в Украї́ні»!",
+     "Ah oui, c’est vrai. Regarde, un pull « fabriqué en Ukraine » !"
+    ],
+    [
+     "Olena",
+     "f",
+     "Га́рний! А чому́ він по́рваний?",
+     "Joli ! Mais pourquoi est-il déchiré ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Це таки́й стиль.",
+     "C’est le style."
+    ],
+    [
+     "Olena",
+     "f",
+     "Це ді́рка, Лю́ку.",
+     "C’est un trou, Luc."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "зро́блено в Украї́ні",
+    "Магази́н зачи́нений"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "De quel verbe vient напи́саний ?",
+   "r": [
+    "написа́ти",
+    "напи́ти",
+    "напи́тися",
+    "спита́ти"
+   ],
+   "e": "-аний vient de -ати."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au féminin : Ця пі́сня ___. (забу́тий)",
+   "rep": [
+    "забута"
+   ],
+   "e": "Le participe s’accorde : забу́та."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au pluriel : Вони́ ___. (одру́жений)",
+   "rep": [
+    "одружені"
+   ],
+   "e": "Pluriel : одру́жені."
+  },
+  {
+   "t": "choix",
+   "q": "« Un roman écrit par Olena »",
+   "r": [
+    "рома́н, напи́саний Оле́ною",
+    "рома́н, напи́саний від Оле́ни",
+    "рома́н, напи́саний Оле́на",
+    "рома́н, написа́в Оле́ною"
+   ],
+   "e": "L’auteur : instrumental, sans préposition."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Магази́н зачи́нений.",
+   "r": [
+    "Le magasin est fermé.",
+    "Le magasin ferme bientôt.",
+    "On ferme le magasin.",
+    "Le magasin est ouvert."
+   ],
+   "e": "Зачи́нений : fermé, de зачини́ти."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au féminin : Вона́ ду́же ___. (вто́млений)",
+   "rep": [
+    "втомлена"
+   ],
+   "e": "Féminin : вто́млена."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « J’ai trouvé une clé perdue. » (un homme)",
+   "rep": [
+    "Я знайшов загублений ключ"
+   ],
+   "e": "Le participe se place comme un adjectif."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Вікно́ відчи́нене.",
+   "rep": [
+    "Вікно відчинене"
+   ],
+   "fr": "la fenêtre est ouverte",
+   "e": "Вікно́ est neutre : -не. Відчи́нений pour une porte ou une fenêtre, відкри́тий pour un livre."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris l’infinitif d’où vient зро́блений.",
+   "rep": [
+    "зробити"
+   ],
+   "e": "Б gagne un л : зроби́ти, зро́блений."
+  },
+  {
+   "t": "choix",
+   "q": "« J’ai écrit une lettre. » (un homme)",
+   "r": [
+    "Я написа́в листа́.",
+    "Я напи́саний листа́.",
+    "Я ма́ю напи́саний листа́.",
+    "Я є напи́саний лист."
+   ],
+   "e": "Le passé normal ; le participe n’y sert pas."
+  },
+  {
+   "t": "choix",
+   "q": "Sur une étiquette : зро́блено в Украї́ні.",
+   "r": [
+    "fabriqué en Ukraine",
+    "fait pour l’Ukraine",
+    "travaille en Ukraine",
+    "vendu en Ukraine"
+   ],
+   "e": "Зроби́ти : faire, fabriquer."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "зачинено",
+   "fr": "fermé",
+   "e": "З a la forme d’un 3, ч ressemble à un 4 ouvert, н a un trait droit."
+  }
+ ],
+ "date": "2026-10-25",
+ "version": 1
+}

@@ -1,0 +1,283 @@
+{
+ "id": "m46-2-natysnit",
+ "module": "46. Donner des instructions",
+ "titre": "Mode d’emploi et recette",
+ "but": "Comprendre et donner des étapes dans l’ordre.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Une notice ukrainienne parle de trois façons. Le sens est le même, seul le ton varie."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "La forme",
+    "Où la lire",
+    "Un exemple"
+   ],
+   "l": [
+    [
+     "impératif en -іть, -те",
+     "appli, notice, recette",
+     "**Нати́сніть** кно́пку."
+    ],
+    [
+     "infinitif",
+     "emballage, règlement",
+     "**Нати́снути** кно́пку."
+    ],
+    [
+     "тре́ба + infinitif",
+     "à l’oral",
+     "**Тре́ба нати́снути** кно́пку."
+    ]
+   ]
+  },
+  {
+   "t": "frise",
+   "l": [
+    [
+     "d’abord",
+     "**Споча́тку** нарі́жте цибу́лю.",
+     "coupez l’oignon"
+    ],
+    [
+     "puis",
+     "**По́тім** дода́йте буря́к.",
+     "ajoutez la betterave"
+    ],
+    [
+     "enfin",
+     "**Наре́шті** посолі́ть.",
+     "salez"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Chaque étape faite une fois est au perfectif : нарі́жте, дода́йте. Ce qui dure reste à l’imperfectif : варі́ть де́сять хвили́н."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Нати́сніть кно́пку.",
+     "Appuyez sur le bouton."
+    ],
+    [
+     "Введі́ть паро́ль.",
+     "Entrez le mot de passe."
+    ],
+    [
+     "Дода́йте со́лі.",
+     "Ajoutez du sel."
+    ],
+    [
+     "Варі́ть де́сять хвили́н.",
+     "Faites cuire dix minutes."
+    ],
+    [
+     "Зміша́йте все ра́зом.",
+     "Mélangez le tout."
+    ],
+    [
+     "Зачека́йте кі́лька секу́нд.",
+     "Patientez quelques secondes."
+    ],
+    [
+     "кно́пка",
+     "bouton"
+    ],
+    [
+     "паро́ль",
+     "mot de passe"
+    ],
+    [
+     "кі́лька",
+     "quelques (+ génitif pluriel)"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Дода́йте сіль, « ajoutez le sel », tout le sel prévu ; Дода́йте со́лі, « ajoutez du sel », une partie. Le génitif joue le rôle de notre « du »."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Lis les verbes d’abord : ils te donnent l’ordre des gestes. Cherche ensuite les noms."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Па́ні Іри́но, як вари́ти борщ?",
+     "Madame Iryna, comment fait-on le bortsch ?"
+    ],
+    [
+     "Iryna",
+     "f",
+     "Споча́тку нарі́жте буря́к і мо́ркву.",
+     "D’abord, coupez la betterave et la carotte."
+    ],
+    [
+     "Luc",
+     "m",
+     "Так. А по́тім?",
+     "Oui. Et ensuite ?"
+    ],
+    [
+     "Iryna",
+     "f",
+     "Варі́ть м’я́со дві годи́ни, по́тім дода́йте о́вочі.",
+     "Faites cuire la viande deux heures, puis ajoutez les légumes."
+    ],
+    [
+     "Luc",
+     "m",
+     "А скі́льки со́лі?",
+     "Et combien de sel ?"
+    ],
+    [
+     "Iryna",
+     "f",
+     "Скі́льки тре́ба!",
+     "Ce qu’il faut !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Нати́сніть кно́пку",
+    "Дода́йте со́лі"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Sur un écran : « Entrez le mot de passe. »",
+   "r": [
+    "Введі́ть паро́ль.",
+    "Введете́ паро́ль.",
+    "Введі́ть паро́лю.",
+    "Введи́ли паро́ль."
+   ],
+   "e": "Impératif de ви : -іть."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : ___ кно́пку. (нати́снути, à ви)",
+   "rep": [
+    "Натисніть"
+   ],
+   "e": "Нати́сніть : un seul geste, perfectif."
+  },
+  {
+   "t": "saisie",
+   "q": "« Ajoutez du sel. » Complète avec сіль : Дода́йте ___.",
+   "rep": [
+    "солі"
+   ],
+   "e": "« Du » : le génitif со́лі."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Варі́ть двана́дцять хвили́н.",
+   "r": [
+    "Faites cuire douze minutes.",
+    "Faites cuire deux minutes.",
+    "Faites cuire vingt minutes.",
+    "Attendez douze minutes."
+   ],
+   "e": "Варі́ть : ça dure, l’imperfectif."
+  },
+  {
+   "t": "choix",
+   "q": "Quelle phrase lis-tu dans un règlement ?",
+   "r": [
+    "Зачиня́ти две́рі.",
+    "Зачи́ниш две́рі?",
+    "Я зачиня́ю две́рі.",
+    "Две́рі зачиня́ються."
+   ],
+   "e": "L’infinitif seul donne une consigne générale."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot, « d’abord » : ___ нарі́жте мо́ркву.",
+   "rep": [
+    "Спочатку",
+    "Спершу"
+   ],
+   "e": "Споча́тку ouvre la recette."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Ajoutez la betterave et la carotte. »",
+   "rep": [
+    "Додайте буряк і моркву",
+    "Додайте моркву і буряк"
+   ],
+   "e": "Accusatif : буря́к, мо́ркву."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Зачека́йте кі́лька секу́нд.",
+   "rep": [
+    "Зачекайте кілька секунд"
+   ],
+   "fr": "patientez quelques secondes",
+   "e": "Кі́лька + génitif pluriel."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec хвили́на : кі́лька ___",
+   "rep": [
+    "хвилин"
+   ],
+   "e": "Кі́лька + génitif pluriel : хвили́н."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète à ви : ___ все ра́зом. (зміша́ти)",
+   "rep": [
+    "Змішайте"
+   ],
+   "e": "-ай + те : зміша́йте."
+  },
+  {
+   "t": "choix",
+   "q": "« Il faut appuyer sur le bouton. »",
+   "r": [
+    "Тре́ба нати́снути кно́пку.",
+    "Тре́ба нати́сніть кно́пку.",
+    "Тре́ба нати́сне кно́пку.",
+    "Тре́ба нати́снув кно́пку."
+   ],
+   "e": "Тре́ба + infinitif."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "кнопка",
+   "fr": "bouton",
+   "e": "К a un trait droit, н aussi, п a deux jambages."
+  }
+ ],
+ "date": "2026-10-18",
+ "version": 1
+}

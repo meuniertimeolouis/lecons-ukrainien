@@ -1,0 +1,285 @@
+{
+ "id": "m47-3-odyn-z",
+ "module": "47. Comparer finement",
+ "titre": "Le superlatif : оди́н із найкра́щих",
+ "but": "Situer une chose au sommet, ou presque.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Най- suffit pour « le plus ». Le groupe auquel tu compares suit се́ред ou з + génitif."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Le sens",
+    "La forme",
+    "Un exemple"
+   ],
+   "l": [
+    [
+     "le plus… de",
+     "най- + з, се́ред + génitif",
+     "найви́ща **з** гір"
+    ],
+    [
+     "l’un des plus",
+     "оди́н із + génitif pluriel",
+     "**оди́н із найкра́щих** фі́льмів"
+    ],
+    [
+     "le plus… possible",
+     "якнай-",
+     "**якнайшви́дше**"
+    ],
+    [
+     "le deuxième",
+     "дру́гий за + nom",
+     "дру́ге за величино́ю мі́сто"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Оди́н s’accorde avec la chose, le reste passe au génitif pluriel."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Genre",
+    "L’un des plus…"
+   ],
+   "l": [
+    [
+     "masculin",
+     "**оди́н** із найстарі́ших буди́нків"
+    ],
+    [
+     "féminin",
+     "**одна́** з найстарі́ших ву́лиць"
+    ],
+    [
+     "neutre",
+     "**одне́** з найстарі́ших міст"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Це одне́ з найгарні́ших міст.",
+     "C’est l’une des plus belles villes."
+    ],
+    [
+     "Приї́дь якнайшви́дше.",
+     "Viens le plus vite possible."
+    ],
+    [
+     "щонайме́нше годи́на",
+     "au moins une heure"
+    ],
+    [
+     "Вона́ найрозумні́ша в гру́пі.",
+     "C’est la plus intelligente du groupe."
+    ],
+    [
+     "найбі́льше мі́сто краї́ни",
+     "la plus grande ville du pays"
+    ],
+    [
+     "Найва́жче поза́ду.",
+     "Le plus dur est derrière nous."
+    ],
+    [
+     "се́ред",
+     "parmi (+ génitif)"
+    ],
+    [
+     "щонайме́нше",
+     "au moins"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Са́мий кра́щий est un russisme tenace. En ukrainien, най- fait tout le travail : найкра́щий."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "« L’un des… » : оди́н, одна́ ou одне́ selon la chose, puis з et tout le reste au génitif pluriel."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Яке́ мі́сто найбі́льше в Украї́ні?",
+     "Quelle est la plus grande ville d’Ukraine ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Ки́їв. А Ха́рків дру́гий.",
+     "Kyiv. Et Kharkiv est la deuxième."
+    ],
+    [
+     "Luc",
+     "m",
+     "А яке́ найгарні́ше?",
+     "Et la plus belle ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Одне́ з найгарні́ших міст: моє́!",
+     "L’une des plus belles villes : la mienne !"
+    ],
+    [
+     "Luc",
+     "m",
+     "Тоді́ тре́ба приї́хати якнайшви́дше.",
+     "Alors il faut venir le plus vite possible."
+    ],
+    [
+     "Olena",
+     "f",
+     "Щонайме́нше на ти́ждень!",
+     "Pour une semaine au moins !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "оди́н із найкра́щих",
+    "якнайшви́дше"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« L’un des meilleurs films »",
+   "r": [
+    "оди́н із найкра́щих фі́льмів",
+    "оди́н із найкра́щі фі́льми",
+    "оди́н найкра́щий фі́льмів",
+    "одне́ з найкра́щих фі́льмів"
+   ],
+   "e": "Фільм est masculin : оди́н, puis génitif pluriel."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot : ___ з найкра́щих книг",
+   "rep": [
+    "одна"
+   ],
+   "e": "Кни́га est féminin : одна́."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot : ___ з найбі́льших міст",
+   "rep": [
+    "одне"
+   ],
+   "e": "Мі́сто est neutre : одне́."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec найкра́щий : оди́н із ___ студе́нтів",
+   "rep": [
+    "найкращих"
+   ],
+   "e": "Génitif pluriel : найкра́щих."
+  },
+  {
+   "t": "choix",
+   "q": "« Le meilleur café »",
+   "r": [
+    "найкра́ща ка́ва",
+    "са́ма кра́ща ка́ва",
+    "більш найкра́ща ка́ва",
+    "найкра́ще ка́ва"
+   ],
+   "e": "Най- + comparatif, accordé."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Приї́дь якнайшви́дше.",
+   "r": [
+    "Viens le plus vite possible.",
+    "Viens si tu le peux.",
+    "Tu es arrivé le plus vite.",
+    "Viens plus vite que lui."
+   ],
+   "e": "Якнай- : le plus possible."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « C’est l’une des plus vieilles rues. »",
+   "rep": [
+    "Це одна з найстаріших вулиць"
+   ],
+   "e": "Одна́ з + génitif pluriel."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Найва́жче поза́ду.",
+   "rep": [
+    "Найважче позаду"
+   ],
+   "fr": "le plus dur est derrière nous",
+   "e": "Поза́ду : derrière."
+  },
+  {
+   "t": "saisie",
+   "q": "« Au moins » Complète d’un mot : ___ дві годи́ни",
+   "rep": [
+    "щонайменше",
+    "принаймні",
+    "мінімум"
+   ],
+   "e": "Щонайме́нше : au moins."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec мі́сто, au génitif pluriel : одне́ з найгарні́ших ___",
+   "rep": [
+    "міст"
+   ],
+   "e": "Neutre : la fin tombe, міст."
+  },
+  {
+   "t": "choix",
+   "q": "« Parmi mes amis »",
+   "r": [
+    "се́ред мої́х дру́зів",
+    "се́ред мої́ми дру́зями",
+    "се́ред мої́ дру́зі",
+    "се́ред мої́м дру́зям"
+   ],
+   "e": "Се́ред + génitif."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "найкращий",
+   "fr": "le meilleur",
+   "e": "Щ a trois jambages et une petite queue, р descend, к a un trait droit."
+  }
+ ],
+ "date": "2026-10-23",
+ "version": 1
+}

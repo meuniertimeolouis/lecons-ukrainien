@@ -1,0 +1,274 @@
+{
+ "id": "m48-4-prochytavshy",
+ "module": "48. Participes et gérondifs",
+ "titre": "Прочита́вши : après avoir fait",
+ "but": "Reconnaître le gérondif de l’action finie, et les participes devenus adjectifs.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Une action finie avant l’autre : prends le passé masculin perfectif et ajoute -ши. « Après avoir lu » tient en un mot."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "Він прочита́в.",
+     "прочита́в**ши**",
+     "après avoir lu"
+    ],
+    [
+     "Він поба́чив.",
+     "поба́чив**ши**",
+     "ayant vu"
+    ],
+    [
+     "Він прийшо́в.",
+     "прийшо́в**ши**",
+     "étant arrivé"
+    ],
+    [
+     "Він поверну́вся.",
+     "поверну́вш**ись**",
+     "étant revenu"
+    ]
+   ]
+  },
+  {
+   "t": "frise",
+   "l": [
+    [
+     "d’abord",
+     "**Прочита́вши** лист,",
+     "après avoir lu la lettre"
+    ],
+    [
+     "ensuite",
+     "вона́ подзвони́ла.",
+     "elle a appelé"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Tu liras surtout ces formes dans les livres. À l’oral, on dit Коли́ вона́ прочита́ла лист. D’autres mots en -лий viennent aussi de verbes : мину́лий « passé », заме́рзлий « gelé »."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Закі́нчивши робо́ту, він пішо́в додо́му.",
+     "Son travail fini, il est rentré chez lui."
+    ],
+    [
+     "не сказа́вши до поба́чення",
+     "sans dire au revoir"
+    ],
+    [
+     "Почу́вши це, вона́ засмія́лася.",
+     "En entendant cela, elle a éclaté de rire."
+    ],
+    [
+     "Поверну́вшись, подзвони́.",
+     "À ton retour, appelle."
+    ],
+    [
+     "не поду́мавши",
+     "sans réfléchir"
+    ],
+    [
+     "мину́лий ти́ждень",
+     "la semaine passée"
+    ],
+    [
+     "заме́рзлий",
+     "gelé"
+    ],
+    [
+     "почу́ти",
+     "entendre"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Чита́ючи et прочита́вши ne se remplacent pas. Чита́ючи лист, вона́ пла́кала : en même temps. Прочита́вши лист, вона́ пла́кала : après."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "-чи : pendant. -ши : après. Deux lettres donnent l’ordre des faits."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Послу́хай, як почина́ється рома́н: «Проки́нувшись, вона́ поба́чила сніг».",
+     "Écoute comment commence le roman : « En se réveillant, elle vit la neige. »"
+    ],
+    [
+     "Olena",
+     "f",
+     "Га́рно! А да́лі?",
+     "C’est beau ! Et ensuite ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "«Ви́пивши ка́ву, вона́ ви́йшла на ву́лицю».",
+     "« Après avoir bu son café, elle sortit dans la rue. »"
+    ],
+    [
+     "Olena",
+     "f",
+     "А по́тім?",
+     "Et après ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "«Забу́вши ключі́ вдо́ма».",
+     "« En ayant oublié ses clés chez elle. »"
+    ],
+    [
+     "Olena",
+     "f",
+     "О! Це рома́н про те́бе!",
+     "Oh ! C’est un roman sur toi !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Прочита́вши лист",
+    "не поду́мавши"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Après avoir lu la lettre, elle a appelé. »",
+   "r": [
+    "Прочита́вши лист, вона́ подзвони́ла.",
+    "Чита́ючи лист, вона́ подзвони́ла.",
+    "Прочита́ти лист, вона́ подзвони́ла.",
+    "Пі́сля прочита́вши лист, вона́ подзвони́ла."
+   ],
+   "e": "-вши : l’action est finie avant l’autre."
+  },
+  {
+   "t": "saisie",
+   "q": "Він поба́чив. « Ayant vu » : ___",
+   "rep": [
+    "побачивши"
+   ],
+   "e": "Passé masculin + ши."
+  },
+  {
+   "t": "saisie",
+   "q": "Він закі́нчив. « Après avoir fini » : ___",
+   "rep": [
+    "закінчивши"
+   ],
+   "e": "Passé masculin + ши."
+  },
+  {
+   "t": "saisie",
+   "q": "Він поверну́вся. « Étant revenu » : ___",
+   "rep": [
+    "повернувшись"
+   ],
+   "e": "-вся devient -вшись."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Він пішо́в, не сказа́вши до поба́чення.",
+   "r": [
+    "Il est parti sans dire au revoir.",
+    "Il est parti après avoir dit au revoir.",
+    "Il n’est pas parti, il a dit bonjour.",
+    "Il a dit qu’il partait."
+   ],
+   "e": "Не + -вши : sans avoir fait."
+  },
+  {
+   "t": "choix",
+   "q": "Чита́ючи, вона́ пла́кала. Quand pleurait-elle ?",
+   "r": [
+    "pendant la lecture",
+    "après la lecture",
+    "avant la lecture",
+    "sans lire"
+   ],
+   "e": "-чи : en même temps."
+  },
+  {
+   "t": "choix",
+   "q": "Прочита́вши, вона́ пла́кала. Quand pleurait-elle ?",
+   "r": [
+    "après la lecture",
+    "pendant la lecture",
+    "avant la lecture",
+    "sans lire"
+   ],
+   "e": "-ши : après."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « En entendant cela, il a éclaté de rire. »",
+   "rep": [
+    "Почувши це він засміявся",
+    "Він засміявся почувши це"
+   ],
+   "e": "Почу́ти est perfectif : почу́вши."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Не поду́мавши, він сказа́в «так».",
+   "rep": [
+    "Не подумавши він сказав так"
+   ],
+   "fr": "sans réfléchir, il a dit oui",
+   "e": "Le gérondif nié : « sans »."
+  },
+  {
+   "t": "saisie",
+   "q": "Dis-le à l’oral : Прочита́вши лист, вона́… = ___ вона́ прочита́ла лист… (un mot)",
+   "rep": [
+    "Коли",
+    "Щойно"
+   ],
+   "e": "À l’oral : коли́ + passé."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec мину́лий : ___ ти́жня (la semaine dernière)",
+   "rep": [
+    "минулого"
+   ],
+   "e": "Un participe devenu adjectif : мину́лого."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "прочитавши",
+   "fr": "après avoir lu",
+   "e": "П a deux jambages, р descend, ш en a trois reliés par le bas."
+  }
+ ],
+ "date": "2026-10-28",
+ "version": 1
+}

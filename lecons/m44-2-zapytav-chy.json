@@ -1,0 +1,263 @@
+{
+ "id": "m44-2-zapytav-chy",
+ "module": "44. Rapporter des paroles",
+ "titre": "Він запита́в, чи… : rapporter une question",
+ "but": "Transformer une question en phrase, sans changer l’ordre des mots.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Une question par oui ou non se rapporte avec чи. Une question qui a déjà son mot, де, коли́, чому́, скі́льки, le garde tel quel."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "La question",
+    "Rapportée"
+   ],
+   "l": [
+    [
+     "«Ти при́йдеш?»",
+     "Вона́ запита́ла, **чи** я прийду́."
+    ],
+    [
+     "«Де ти живе́ш?»",
+     "Вона́ запита́ла, **де** я живу́."
+    ],
+    [
+     "«Скі́льки це ко́штує?»",
+     "Він запита́в, **скі́льки** це ко́штує."
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Le temps ne bouge pas, et la personne interrogée se met à l’accusatif : запита́ти **Оле́ну**. Avec пита́ти в Оле́ни, même sens, le génitif suit в ou у."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "«Ти за́йнятий?»",
+     "Вона́ запита́ла, чи я за́йнятий.",
+     "elle a demandé si j’étais occupé"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Запита́й її́, чи вона́ голо́дна.",
+     "Demande-lui si elle a faim."
+    ],
+    [
+     "Мене́ запита́ли, зві́дки я.",
+     "On m’a demandé d’où je venais."
+    ],
+    [
+     "Він спита́в, котра́ годи́на.",
+     "Il a demandé l’heure."
+    ],
+    [
+     "Ціка́во, чи бу́де сніг.",
+     "Je me demande s’il neigera."
+    ],
+    [
+     "Мо́жна запита́ти?",
+     "Je peux poser une question ?"
+    ],
+    [
+     "поста́вити запита́ння",
+     "poser une question"
+    ],
+    [
+     "запита́ння",
+     "question"
+    ],
+    [
+     "спита́ти",
+     "demander, poser une question"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Запита́ти et попроси́ти se traduisent tous deux par « demander ». Запита́ти attend une réponse, попроси́ти attend une chose ou un geste. Вона́ запита́ла ка́ву est donc une faute."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Une réponse ? Запита́ти. Un service ? Попроси́ти. Oui ou non ? Чи."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Твоя́ ма́ма дзвони́ла. Вона́ запита́ла, чи ти вдо́ма.",
+     "Ta mère a appelé. Elle a demandé si tu étais à la maison."
+    ],
+    [
+     "Olena",
+     "f",
+     "А що ти сказа́в?",
+     "Et qu’as-tu dit ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Що ти в магази́ні. Ще вона́ запита́ла, чи я їм борщ.",
+     "Que tu étais au magasin. Elle a aussi demandé si je mangeais du bortsch."
+    ],
+    [
+     "Olena",
+     "f",
+     "І все?",
+     "C’est tout ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ні. Вона́ запита́ла, коли́ ми приї́демо.",
+     "Non. Elle a demandé quand nous viendrions."
+    ],
+    [
+     "Olena",
+     "f",
+     "Зрозумі́ло. Вона́ вже готу́є варе́ники!",
+     "Je vois. Elle prépare déjà des varenyky !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Вона́ запита́ла, чи я прийду́",
+    "Мо́жна запита́ти?"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "«Ти при́йдеш?» Elle m’a demandé si je viendrais.",
+   "r": [
+    "Вона́ запита́ла, чи я прийду́.",
+    "Вона́ запита́ла, якщо́ я прийду́.",
+    "Вона́ запита́ла, що я прийду́.",
+    "Вона́ запита́ла, чи я прийшо́в би."
+   ],
+   "e": "« Si » d’une question : чи, et le futur reste."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot : Він запита́в, ___ я голо́дний.",
+   "rep": [
+    "чи"
+   ],
+   "e": "Oui ou non : чи."
+  },
+  {
+   "t": "saisie",
+   "q": "«Де ти живе́ш?» Complète : Він запита́в, ___ я живу́.",
+   "rep": [
+    "де"
+   ],
+   "e": "Le mot interrogatif reste."
+  },
+  {
+   "t": "saisie",
+   "q": "«Ти працю́єш?» Complète : Вона́ запита́ла, чи я ___.",
+   "rep": [
+    "працюю"
+   ],
+   "e": "Ти devient я : працю́ю."
+  },
+  {
+   "t": "choix",
+   "q": "« Il a demandé un café. »",
+   "r": [
+    "Він попроси́в ка́ву.",
+    "Він запита́в ка́ву.",
+    "Він спита́в ка́ву.",
+    "Він запита́в, чи ка́ва."
+   ],
+   "e": "Une chose : попроси́ти."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Мене́ запита́ли, зві́дки я.",
+   "r": [
+    "On m’a demandé d’où je venais.",
+    "On m’a demandé où j’allais.",
+    "J’ai demandé d’où ils venaient.",
+    "On m’a demandé qui j’étais."
+   ],
+   "e": "Зві́дки : d’où."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Elle a demandé quand nous viendrions. »",
+   "rep": [
+    "Вона запитала коли ми приїдемо"
+   ],
+   "e": "Коли́ reste, le futur aussi."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Він запита́в, чи я вдо́ма.",
+   "rep": [
+    "Він запитав чи я вдома"
+   ],
+   "fr": "il a demandé si j’étais chez moi",
+   "e": "Virgule avant чи."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec Оле́на : Запита́й ___, чи вона́ при́йде.",
+   "rep": [
+    "Олену"
+   ],
+   "e": "Запита́ти + accusatif : Оле́ну."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot, « je me demande » : ___, чи бу́де сніг.",
+   "rep": [
+    "Цікаво"
+   ],
+   "e": "Mot à mot : « intéressant, si… »."
+  },
+  {
+   "t": "choix",
+   "q": "«Скі́льки це ко́штує?»",
+   "r": [
+    "Він запита́в, скі́льки це ко́штує.",
+    "Він запита́в, чи скі́льки це ко́штує.",
+    "Він запита́в, що скі́льки це ко́штує.",
+    "Він попроси́в, скі́льки це ко́штує."
+   ],
+   "e": "Un seul mot de liaison : скі́льки suffit."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "запитання",
+   "fr": "question",
+   "e": "З a la forme d’un 3, п a deux jambages, т trois."
+  }
+ ],
+ "date": "2026-10-06",
+ "version": 1
+}

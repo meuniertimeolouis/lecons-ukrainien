@@ -1,0 +1,272 @@
+{
+ "id": "m42-3-yakby-ja-znav",
+ "module": "42. Si : якщо́ et якби́",
+ "titre": "Regretter : якби́ я тоді́ знав",
+ "but": "Parler de ce qui n’est pas arrivé, sans temps nouveau.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "« Si j’avais su, je serais venu » n’a pas de forme à part. Ce sont les mêmes passés, avec un mot qui situe la scène : тоді́, учо́ра, рані́ше."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Maintenant",
+    "Dans le passé"
+   ],
+   "l": [
+    [
+     "Якби́ я **за́раз** мав час, я б прийшо́в.",
+     "Якби́ я **вчо́ра** мав час, я б прийшо́в."
+    ],
+    [
+     "si j’avais le temps, je viendrais",
+     "si j’avais eu le temps, je serais venu"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Pour dire le regret : шкода́, що + passé, ou шкодува́ти, що. Pour un reproche léger : Тре́ба було́ + infinitif."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "Я не подзвони́в.",
+     "Шкода́, що я не подзвони́в.",
+     "dommage que je n’aie pas appelé"
+    ],
+    [
+     "Ти не запита́ла.",
+     "**Тре́ба було́** запита́ти.",
+     "il fallait demander"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Якби́ я тоді́ послу́хав ма́му!",
+     "Si j’avais écouté maman ! (un homme)"
+    ],
+    [
+     "Шкода́, що тебе́ не було́.",
+     "Dommage que tu n’aies pas été là."
+    ],
+    [
+     "Тре́ба було́ сказа́ти рані́ше.",
+     "Il fallait le dire plus tôt."
+    ],
+    [
+     "Я шкоду́ю, що не пої́хала.",
+     "Je regrette de ne pas être partie. (une femme)"
+    ],
+    [
+     "Я ма́йже встиг.",
+     "J’ai presque réussi à temps. (un homme)"
+    ],
+    [
+     "Уже́ пі́зно.",
+     "C’est trop tard."
+    ],
+    [
+     "шкодува́ти",
+     "regretter"
+    ],
+    [
+     "рані́ше",
+     "plus tôt, avant"
+    ],
+    [
+     "послу́хати",
+     "écouter"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "« Je regrette de ne pas être venu » n’a pas d’infinitif en ukrainien : Я шкоду́ю, що не прийшо́в, avec що et le passé."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Un regret ? Шкода́, що. Un reproche ? Тре́ба було́. Une autre fin de l’histoire ? Якби́… б."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Ну, як учо́ра був конце́рт?",
+     "Alors, comment était le concert hier ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Чудо́вий! Шкода́, що тебе́ не було́.",
+     "Magnifique ! Dommage que tu n’aies pas été là."
+    ],
+    [
+     "Luc",
+     "m",
+     "Якби́ я знав, я б прийшо́в!",
+     "Si j’avais su, je serais venu !"
+    ],
+    [
+     "Olena",
+     "f",
+     "Я ж тобі́ писа́ла в п’я́тницю.",
+     "Mais je t’ai écrit vendredi."
+    ],
+    [
+     "Luc",
+     "m",
+     "О ні… Тре́ба було́ перевіря́ти повідо́млення.",
+     "Oh non… J’aurais dû vérifier mes messages."
+    ],
+    [
+     "Olena",
+     "f",
+     "Нічо́го. Насту́пний конце́рт у субо́ту.",
+     "Ce n’est rien. Le prochain concert est samedi."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Якби́ я тоді́ знав",
+    "Шкода́, що тебе́ не було́"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Si j’avais su, je serais venu. » (un homme)",
+   "r": [
+    "Якби́ я знав, я б прийшо́в.",
+    "Якщо́ я знав, я прийшо́в.",
+    "Якби́ я зна́ю, я б прийшо́в.",
+    "Якби́ я знав, я прийду́."
+   ],
+   "e": "La même phrase vaut pour le présent et le passé."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Шкода́, що ти не ___. (à un homme, прийти́)",
+   "rep": [
+    "прийшов"
+   ],
+   "e": "Шкода́, що + passé."
+  },
+  {
+   "t": "saisie",
+   "q": "« Il fallait demander. » Complète en deux mots : ___ ___ запита́ти.",
+   "rep": [
+    "Треба було",
+    "Варто було",
+    "Потрібно було",
+    "Слід було"
+   ],
+   "e": "Un reproche : тре́ба було́ + infinitif."
+  },
+  {
+   "t": "saisie",
+   "q": "Olena parle. Complète : Якби́ я вчо́ра ___ час, я б прийшла́. (ма́ти)",
+   "rep": [
+    "мала"
+   ],
+   "e": "Passé au féminin : ма́ла."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Шкода́, що ви не прийшли́.",
+   "r": [
+    "Dommage que vous ne soyez pas venus.",
+    "C’est bien que vous soyez venus.",
+    "Dommage que vous ne veniez pas demain.",
+    "Pardon de ne pas être venu."
+   ],
+   "e": "Прийшли́ : le passé."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Il fallait le dire plus tôt. »",
+   "rep": [
+    "Треба було сказати раніше",
+    "Раніше треба було сказати"
+   ],
+   "e": "Тре́ба було́ + infinitif."
+  },
+  {
+   "t": "choix",
+   "q": "« Je regrette de ne pas être partie. »",
+   "r": [
+    "Я шкоду́ю, що не пої́хала.",
+    "Я шкоду́ю не пої́хати.",
+    "Я шкоду́ю, щоб не пої́хала.",
+    "Я шкоду́ю, якщо́ не пої́хала."
+   ],
+   "e": "Шкодува́ти, що + passé."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Шкода́, що тебе́ не було́.",
+   "rep": [
+    "Шкода що тебе не було"
+   ],
+   "fr": "dommage que tu n’aies pas été là",
+   "e": "Не було́ + génitif : тебе́."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot : Якби́ ти мене́ послу́хав, усе́ було́ ___ до́бре.",
+   "rep": [
+    "б"
+   ],
+   "e": "Було́ finit par une voyelle : б."
+  },
+  {
+   "t": "saisie",
+   "q": "« Je regrette » Complète au présent : Я ___, що не подзвони́в. (шкодува́ти)",
+   "rep": [
+    "шкодую"
+   ],
+   "e": "-ува́ти donne -у́ю."
+  },
+  {
+   "t": "choix",
+   "q": "Quelle phrase parle d’hier ?",
+   "r": [
+    "Якби́ я вчо́ра не захворі́в, я б пішо́в на робо́ту.",
+    "Якби́ я за́раз не був хво́рий, я б пішо́в на робо́ту.",
+    "Якщо́ я за́втра оду́жаю, піду́ на робо́ту.",
+    "Якщо́ я хво́рий, я не йду на робо́ту."
+   ],
+   "e": "Le mot вчо́ра situe la scène."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "шкода",
+   "fr": "dommage",
+   "e": "Ш a trois jambages reliés par le bas, к un trait droit, д descend."
+  }
+ ],
+ "date": "2026-09-25",
+ "version": 1
+}

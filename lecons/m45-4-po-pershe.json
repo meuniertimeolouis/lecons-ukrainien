@@ -1,0 +1,293 @@
+{
+ "id": "m45-4-po-pershe",
+ "module": "45. Donner son avis",
+ "titre": "Argumenter : по-пе́рше, з одно́го бо́ку",
+ "but": "Ranger trois idées pour convaincre.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Un avis sans ordre ne convainc pas. Suis toujours le même plan : avis, raisons comptées, exemple, conclusion."
+  },
+  {
+   "t": "frise",
+   "l": [
+    [
+     "avis",
+     "Я вважа́ю, що…",
+     "j’estime que"
+    ],
+    [
+     "raison 1",
+     "**По-пе́рше**, це деше́вше.",
+     "premièrement"
+    ],
+    [
+     "raison 2",
+     "**По-дру́ге**, це шви́дше.",
+     "deuxièmement"
+    ],
+    [
+     "conclusion",
+     "**О́тже**, я за.",
+     "donc, je suis pour"
+    ]
+   ]
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Pour peser",
+    "L’ukrainien"
+   ],
+   "l": [
+    [
+     "d’un côté",
+     "з одно́го бо́ку"
+    ],
+    [
+     "de l’autre",
+     "з і́ншого бо́ку"
+    ],
+    [
+     "et surtout",
+     "а головне́"
+    ],
+    [
+     "en plus",
+     "крім то́го"
+    ],
+    [
+     "par exemple",
+     "напри́клад"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Крім demande le génitif : крім то́го, « en plus de cela »."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Я за.",
+     "Je suis pour."
+    ],
+    [
+     "Я про́ти.",
+     "Je suis contre."
+    ],
+    [
+     "З одно́го бо́ку, це зру́чно.",
+     "D’un côté, c’est pratique."
+    ],
+    [
+     "А головне́, це безпла́тно.",
+     "Et surtout, c’est gratuit."
+    ],
+    [
+     "Є плю́си й мі́нуси.",
+     "Il y a du pour et du contre."
+    ],
+    [
+     "Ти мене́ перекона́в.",
+     "Tu m’as convaincu. (à un homme)"
+    ],
+    [
+     "перекона́ти",
+     "convaincre"
+    ],
+    [
+     "зру́чно",
+     "pratique"
+    ],
+    [
+     "крім то́го",
+     "en plus"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "По-пе́рше prend un trait d’union et une virgule. Sans trait d’union, le mot n’existe pas. Et ne confonds pas споча́тку, « d’abord » dans le temps, avec по-пе́рше, « d’abord » dans un raisonnement."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Trois idées, trois doigts : по-пе́рше, по-дру́ге, а головне́. La meilleure pour la fin."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Я вважа́ю, що нам потрі́бен кіт.",
+     "J’estime qu’il nous faut un chat."
+    ],
+    [
+     "Olena",
+     "f",
+     "Чому́?",
+     "Pourquoi ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "По-пе́рше, він ти́хий. По-дру́ге, він ма́ло їсть.",
+     "Premièrement, il est calme. Deuxièmement, il mange peu."
+    ],
+    [
+     "Olena",
+     "f",
+     "З і́ншого бо́ку, хто бу́де за ним прибира́ти?",
+     "D’un autre côté, qui nettoiera derrière lui ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Я! А головне́, я вже ви́брав ім’я́.",
+     "Moi ! Et surtout, j’ai déjà choisi un nom."
+    ],
+    [
+     "Olena",
+     "f",
+     "Ти мене́ перекона́в.",
+     "Tu m’as convaincue."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "По-пе́рше, це деше́вше",
+    "з і́ншого бо́ку"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« D’un côté… de l’autre… »",
+   "r": [
+    "з одно́го бо́ку… з і́ншого бо́ку…",
+    "на одно́му бо́ці… на і́ншому…",
+    "з оди́н бік… з і́нший бік…",
+    "по-пе́рше… по́тім…"
+   ],
+   "e": "З + génitif : бо́ку."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot, « premièrement » : ___, це деше́вше.",
+   "rep": [
+    "По-перше"
+   ],
+   "e": "Avec un trait d’union, puis une virgule."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot, « deuxièmement » : ___, це шви́дше.",
+   "rep": [
+    "По-друге"
+   ],
+   "e": "Même modèle : по-дру́ге."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : крім ___ (en plus de cela)",
+   "rep": [
+    "того",
+    "цього"
+   ],
+   "e": "Крім + génitif."
+  },
+  {
+   "t": "choix",
+   "q": "Tu refuses une idée.",
+   "r": [
+    "Я про́ти.",
+    "Я за.",
+    "Я по́руч.",
+    "Я че́рез."
+   ],
+   "e": "За, pour ; про́ти, contre."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Є плю́си й мі́нуси.",
+   "r": [
+    "Il y a du pour et du contre.",
+    "Il y en a plus ou moins.",
+    "Il n’y a que des avantages.",
+    "Il fait moins dix."
+   ],
+   "e": "Плю́си, les avantages ; мі́нуси, les défauts."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Et surtout, c’est gratuit. »",
+   "rep": [
+    "А головне це безплатно"
+   ],
+   "e": "А головне́ : la raison la plus forte."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "З одно́го бо́ку, це зру́чно.",
+   "rep": [
+    "З одного боку це зручно"
+   ],
+   "fr": "d’un côté, c’est pratique",
+   "e": "Бік donne бо́ку."
+  },
+  {
+   "t": "saisie",
+   "q": "« Tu m’as convaincue. » Olena parle à Luc. Complète : Ти мене́ ___. (перекона́ти)",
+   "rep": [
+    "переконав"
+   ],
+   "e": "Accord avec Luc : перекона́в."
+  },
+  {
+   "t": "choix",
+   "q": "Quel mot parle du temps, pas du raisonnement ?",
+   "r": [
+    "споча́тку",
+    "по-пе́рше",
+    "а головне́",
+    "крім то́го"
+   ],
+   "e": "Споча́тку : d’abord, avant le reste."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot, la conclusion : ___, я за.",
+   "rep": [
+    "Отже",
+    "Тому",
+    "Тож"
+   ],
+   "e": "О́тже ouvre la conclusion."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "зручно",
+   "fr": "pratique",
+   "e": "З a la forme d’un 3, р et у descendent, ч ressemble à un 4 ouvert."
+  }
+ ],
+ "date": "2026-10-14",
+ "version": 1
+}

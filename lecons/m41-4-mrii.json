@@ -1,0 +1,271 @@
+{
+ "id": "m41-4-mrii",
+ "module": "41. Le conditionnel",
+ "titre": "Rêver et imaginer : де б ти жив?",
+ "but": "Parler de ce qui n’existe pas, ou de ce qui aurait pu être.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Une question sur un rêve se construit avec le mot interrogatif, puis б ou би."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Le réel",
+    "L’imaginaire"
+   ],
+   "l": [
+    [
+     "Де ти живе́ш?",
+     "Де **б** ти жив?"
+    ],
+    [
+     "Що ти ро́биш?",
+     "Що **б** ти роби́в?"
+    ],
+    [
+     "Ким ти працю́єш?",
+     "Ким **би** ти працюва́в?"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "L’ukrainien n’a qu’un conditionnel. « Je dirais » et « j’aurais dit » s’écrivent pareil ; un mot de temps ou la situation décide."
+  },
+  {
+   "t": "frise",
+   "l": [
+    [
+     "hier",
+     "Учо́ра я б сказа́в «так».",
+     "hier, j’aurais dit oui"
+    ],
+    [
+     "maintenant",
+     "За́раз я б сказа́в «ні».",
+     "maintenant, je dirais non"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Де б ти хоті́ла жи́ти?",
+     "Où voudrais-tu vivre ? (à une femme)"
+    ],
+    [
+     "Я б жив бі́ля мо́ря.",
+     "Je vivrais près de la mer. (un homme)"
+    ],
+    [
+     "Кого́ б ти запроси́в?",
+     "Qui inviterais-tu ? (à un homme)"
+    ],
+    [
+     "Я ні за що б не пого́дився.",
+     "Je n’accepterais pour rien au monde. (un homme)"
+    ],
+    [
+     "Я б ніко́ли так не зроби́ла.",
+     "Je ne ferais jamais ça. (une femme)"
+    ],
+    [
+     "мрі́я",
+     "rêve, souhait"
+    ],
+    [
+     "мрі́яти про",
+     "rêver de (+ accusatif)"
+    ],
+    [
+     "пого́дитися",
+     "accepter, être d’accord"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Ne cherche pas un « conditionnel passé » avec був : Я був би сказа́в n’est pas nécessaire. Ajoute вчо́ра ou тоді́, et Я б сказа́в parle du passé. Deuxième piège : мрі́я est le rêve qu’on espère, сон celui de la nuit."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Un mot en question, б, puis le sujet : Де б ти, Що б ти, Кого́ б ти. Ким finit par une consonne : Ким би ти."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Про що ти мрі́єш?",
+     "De quoi rêves-tu ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Я б хоті́ла ма́ти буди́нок у Карпа́тах.",
+     "Je voudrais avoir une maison dans les Carpates."
+    ],
+    [
+     "Luc",
+     "m",
+     "І що б ти там роби́ла?",
+     "Et qu’y ferais-tu ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Чита́ла б, гуля́ла б у лі́сі. А ти?",
+     "Je lirais, je me promènerais dans la forêt. Et toi ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Я б об’ї́здив весь світ!",
+     "Je parcourrais le monde entier !"
+    ],
+    [
+     "Olena",
+     "f",
+     "А хто б годува́в твого́ кота́?",
+     "Et qui nourrirait ton chat ?"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Де б ти хоті́в жи́ти?",
+    "Я б жив бі́ля мо́ря"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Où vivrais-tu ? » (à un homme)",
+   "r": [
+    "Де б ти жив?",
+    "Де ти жив?",
+    "Де ти живе́ш би?",
+    "Де б ти живе́ш?"
+   ],
+   "e": "Mot interrogatif + б + passé."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec би ou б : Ким ___ ти працюва́в?",
+   "rep": [
+    "би"
+   ],
+   "e": "Ким finit par une consonne : би."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec би ou б : Що ___ ви зроби́ли?",
+   "rep": [
+    "б"
+   ],
+   "e": "Що finit par une voyelle : б."
+  },
+  {
+   "t": "saisie",
+   "q": "Olena parle. Complète : Я б ___ бі́ля мо́ря. (жи́ти)",
+   "rep": [
+    "жила"
+   ],
+   "e": "Une femme : жила́."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Кого́ б ти запроси́ла?",
+   "r": [
+    "Qui inviterais-tu ?",
+    "Qui as-tu invité ?",
+    "Qui t’inviterait ?",
+    "Qui vas-tu inviter ?"
+   ],
+   "e": "Кого́ est l’invité ; б fait le conditionnel."
+  },
+  {
+   "t": "choix",
+   "q": "« Hier, j’aurais dit oui. » (un homme)",
+   "r": [
+    "Учо́ра я б сказа́в «так».",
+    "Учо́ра я сказа́в «так».",
+    "Учо́ра я б скажу́ «так».",
+    "Учо́ра я сказа́ти б «так»."
+   ],
+   "e": "Le même conditionnel ; учо́ра donne le temps."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Où voudrais-tu vivre ? » (à un homme)",
+   "rep": [
+    "Де б ти хотів жити",
+    "Де б ти жити хотів"
+   ],
+   "e": "Де б ти, puis хоті́в et l’infinitif."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Що б ти роби́ла?",
+   "rep": [
+    "Що б ти робила"
+   ],
+   "fr": "que ferais-tu ?",
+   "e": "La question s’adresse à une femme : роби́ла."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec мо́ре : Він мрі́є про ___.",
+   "rep": [
+    "море"
+   ],
+   "e": "Про + accusatif ; neutre, sans changement."
+  },
+  {
+   "t": "saisie",
+   "q": "« Je ne ferais jamais ça. » Luc parle. Complète d’un mot : Я б ніко́ли так не ___.",
+   "rep": [
+    "зробив",
+    "робив",
+    "вчинив"
+   ],
+   "e": "Conditionnel, masculin : зроби́в."
+  },
+  {
+   "t": "choix",
+   "q": "« J’ai fait un rêve étrange cette nuit. » Quel mot choisis-tu ?",
+   "r": [
+    "сон",
+    "мрі́я",
+    "ду́мка",
+    "ніч"
+   ],
+   "e": "Мрі́я : ce que tu espères. Сон : ce que tu vois en dormant."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "мрія",
+   "fr": "rêve, souhait",
+   "e": "М commence par un crochet, р descend, я finit par une boucle."
+  }
+ ],
+ "date": "2026-09-21",
+ "version": 1
+}

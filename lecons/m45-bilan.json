@@ -1,0 +1,312 @@
+{
+ "id": "m45-bilan",
+ "module": "45. Donner son avis",
+ "titre": "Bilan du module",
+ "but": "Défendre une opinion, l’ajuster et répondre à celle d’un autre.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La fiche"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Le geste",
+    "La phrase"
+   ],
+   "l": [
+    [
+     "donner un avis",
+     "На мою́ ду́мку, … / Я вважа́ю, що…"
+    ],
+    [
+     "juger quelqu’un",
+     "Я вважа́ю його́ дру́гом."
+    ],
+    [
+     "approuver",
+     "Ти ма́єш ра́цію. Я зго́ден, зго́дна."
+    ],
+    [
+     "contredire",
+     "Можли́во, але́ я ду́маю іна́кше."
+    ],
+    [
+     "douter",
+     "Навря́д чи він при́йде."
+    ],
+    [
+     "argumenter",
+     "По-пе́рше… По-дру́ге… А головне́…"
+    ],
+    [
+     "réagir",
+     "Мене́ диву́є… Мені́ набри́дло…"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "À l’examen oral, prépare toujours deux raisons et un exemple avant d’ouvrir la bouche."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Че́сно ка́жучи, я не зна́ю.",
+     "Honnêtement, je ne sais pas."
+    ],
+    [
+     "Ва́жко сказа́ти.",
+     "Difficile à dire."
+    ],
+    [
+     "Це спра́ва сма́ку.",
+     "C’est une affaire de goût."
+    ],
+    [
+     "Я ніко́ли про це не ду́мав.",
+     "Je n’y ai jamais pensé. (un homme)"
+    ],
+    [
+     "Ціка́ва ду́мка!",
+     "Idée intéressante !"
+    ],
+    [
+     "Про смаки́ не спереча́ються.",
+     "Des goûts et des couleurs, on ne discute pas."
+    ],
+    [
+     "смак",
+     "goût"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Мі́сто чи село́: де кра́ще жи́ти?",
+     "La ville ou la campagne : où vit-on le mieux ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "На мою́ ду́мку, у мі́сті. По-пе́рше, там є робо́та.",
+     "À mon avis, en ville. Premièrement, il y a du travail."
+    ],
+    [
+     "Olena",
+     "f",
+     "Ти ма́єш ра́цію. Але́ мене́ драту́є шум.",
+     "Tu as raison. Mais le bruit m’agace."
+    ],
+    [
+     "Luc",
+     "m",
+     "Зате́ є теа́три, музе́ї, кафе́.",
+     "En revanche, il y a des théâtres, des musées, des cafés."
+    ],
+    [
+     "Olena",
+     "f",
+     "А в селі́ є ліс і чи́сте пові́тря.",
+     "Et à la campagne, il y a la forêt et l’air pur."
+    ],
+    [
+     "Luc",
+     "m",
+     "І навря́д чи є інтерне́т.",
+     "Et je doute qu’il y ait Internet."
+    ],
+    [
+     "Olena",
+     "f",
+     "А головне́, там живе́ моя́ бабу́ся!",
+     "Et surtout, ma grand-mère y vit !"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ти мене́ перекона́ла. Коли́ ї́демо?",
+     "Tu m’as convaincu. Quand partons-nous ?"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "На мою́ ду́мку",
+    "Ти ма́єш ра́цію",
+    "Це спра́ва сма́ку"
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À voix haute"
+  },
+  {
+   "t": "texte",
+   "x": "L’appli ne t’entend pas : fais cette partie seul à voix haute, puis avec ton amie."
+  },
+  {
+   "t": "texte",
+   "x": "Pour ou contre les téléphones en cours ? Donne deux raisons, un exemple et une conclusion, en une minute."
+  },
+  {
+   "t": "texte",
+   "x": "Ton amie préfère la campagne, toi la ville, ou l’inverse. Réponds-lui en commençant par Ти ма́єш ра́цію, але́…"
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« J’estime que c’est important. »",
+   "r": [
+    "Я вважа́ю, що це важли́во.",
+    "Я раху́ю, що це важли́во.",
+    "Мені́ вважа́ю, що це важли́во.",
+    "Я вважа́ю це важли́во."
+   ],
+   "e": "Вважа́ти, що + phrase."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec ви : Я пого́джуюся з ___.",
+   "rep": [
+    "вами"
+   ],
+   "e": "З + instrumental."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec геро́й : Її́ вважа́ють ___. (un héros, au masculin)",
+   "rep": [
+    "героєм"
+   ],
+   "e": "Instrumental : геро́єм."
+  },
+  {
+   "t": "choix",
+   "q": "« Il ne viendra sans doute pas. »",
+   "r": [
+    "Він, ма́буть, не при́йде.",
+    "Він навря́д чи не при́йде.",
+    "Він безпере́чно при́йде.",
+    "Він, ма́буть, при́йде."
+   ],
+   "e": "Ма́буть + не : une probabilité négative."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « À mon avis, tu te trompes. »",
+   "rep": [
+    "На мою думку ти помиляєшся",
+    "Ти на мою думку помиляєшся"
+   ],
+   "e": "Помиля́тися : se tromper."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Це спра́ва сма́ку.",
+   "r": [
+    "C’est une affaire de goût.",
+    "Ce plat a bon goût.",
+    "Cette affaire me plaît.",
+    "C’est le goût du café."
+   ],
+   "e": "Смак, génitif сма́ку."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot : ___ драту́є ця му́зика. (nous)",
+   "rep": [
+    "Нас"
+   ],
+   "e": "Дратува́ти + accusatif : нас."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot : ___ набри́дла ця му́зика. (nous)",
+   "rep": [
+    "Нам"
+   ],
+   "e": "Набри́днути + datif : нам."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Ти ма́єш ра́цію.",
+   "rep": [
+    "Ти маєш рацію"
+   ],
+   "fr": "tu as raison",
+   "e": "Ра́цію : accusatif de ра́ція."
+  },
+  {
+   "t": "choix",
+   "q": "Range tes raisons.",
+   "r": [
+    "По-пе́рше… По-дру́ге… А головне́…",
+    "Споча́тку… Учо́ра… Ма́буть…",
+    "Навря́д чи… Про́ти… За…",
+    "По-дру́ге… По-пе́рше… Споча́тку…"
+   ],
+   "e": "Deux raisons comptées, puis la plus forte."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot : З ___ бо́ку, це до́рого. (d’un autre côté)",
+   "rep": [
+    "іншого",
+    "другого"
+   ],
+   "e": "З + génitif : і́ншого."
+  },
+  {
+   "t": "saisie",
+   "q": "Luc parle. Complète : Я не ___ з тобо́ю. (d’accord)",
+   "rep": [
+    "згоден",
+    "погоджуюся",
+    "згідний"
+   ],
+   "e": "Un homme : зго́ден."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « à mon avis ».",
+   "rep": [
+    "на мою думку"
+   ],
+   "e": "На + accusatif."
+  },
+  {
+   "t": "choix",
+   "q": "« Je me suis trompée. » (une femme)",
+   "r": [
+    "Я помили́лася.",
+    "Я помиля́юся.",
+    "Я помили́вся.",
+    "Мене́ помили́ло."
+   ],
+   "e": "L’erreur est faite : perfectif, féminin."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "смак",
+   "fr": "goût",
+   "e": "М commence par un crochet, к a un trait droit."
+  }
+ ],
+ "date": "2026-10-16",
+ "version": 1
+}

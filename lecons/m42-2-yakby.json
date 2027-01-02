@@ -1,0 +1,261 @@
+{
+ "id": "m42-2-yakby",
+ "module": "42. Si : якщо́ et якби́",
+ "titre": "Якби́ : si c’était le cas",
+ "but": "Imaginer une situation qui n’existe pas.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Якби́ contient déjà би : il ouvre une condition imaginaire. Après lui vient le passé, et l’autre partie prend б ou би."
+  },
+  {
+   "t": "frise",
+   "l": [
+    [
+     "imaginaire",
+     "**Якби́** я **мав** час,",
+     "si j’avais le temps"
+    ],
+    [
+     "conséquence",
+     "я **б** **допомі́г**.",
+     "j’aiderais"
+    ]
+   ]
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Possible",
+    "Imaginaire"
+   ],
+   "l": [
+    [
+     "Якщо́ я **ма́тиму** час, я **допоможу́**.",
+     "Якби́ я **мав** час, я б **допомі́г**."
+    ],
+    [
+     "Якщо́ вона́ **при́йде**, ми **погово́римо**.",
+     "Якби́ вона́ **прийшла́**, ми б **поговори́ли**."
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Якби́ я знав!",
+     "Si je savais ! Si j’avais su ! (un homme)"
+    ],
+    [
+     "якби́ я була́ ві́льна",
+     "si j’étais libre (une femme)"
+    ],
+    [
+     "Якби́ не ти, я б не впо́рався.",
+     "Sans toi, je n’y serais pas arrivé. (un homme)"
+    ],
+    [
+     "Що б ти зроби́ла, якби́ ви́грала мільйо́н?",
+     "Que ferais-tu si tu gagnais un million ? (à une femme)"
+    ],
+    [
+     "Якби́ в ме́не були́ гро́ші…",
+     "Si j’avais de l’argent…"
+    ],
+    [
+     "ви́грати",
+     "gagner"
+    ],
+    [
+     "впо́ратися",
+     "y arriver, s’en sortir"
+    ],
+    [
+     "ві́льний",
+     "libre"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Un seul би par partie : Якби́ я мав би час est fautif, car якби́ l’a déjà. Et якби́, en un mot, veut dire « si » ; як би, en deux mots, pose la question « comment » : Як би ти це зроби́в?"
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "En français, « si » + imparfait ? Якби́ + passé. Puis n’oublie pas б dans l’autre moitié."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Що б ти зроби́в, якби́ ви́грав мільйо́н?",
+     "Que ferais-tu si tu gagnais un million ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Купи́в би ха́ту в Карпа́тах. А ти?",
+     "J’achèterais une maison dans les Carpates. Et toi ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Якби́ я ма́ла сті́льки гро́шей, я б не працюва́ла.",
+     "Si j’avais autant d’argent, je ne travaillerais pas."
+    ],
+    [
+     "Luc",
+     "m",
+     "І не нудьгува́ла б?",
+     "Et tu ne t’ennuierais pas ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Якби́ нудьгува́ла, приї́хала б до те́бе.",
+     "Si je m’ennuyais, je viendrais chez toi."
+    ],
+    [
+     "Luc",
+     "m",
+     "Тоді́ тре́ба купи́ти лотере́йний біле́т!",
+     "Alors il faut acheter un billet de loterie !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Якби́ я мав час",
+    "Якби́ я знав!"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Si j’avais le temps, j’aiderais. » (un homme)",
+   "r": [
+    "Якби́ я мав час, я б допомі́г.",
+    "Якщо́ я мав час, я допоможу́.",
+    "Якби́ я ма́ю час, я б допомі́г.",
+    "Якби́ я мав би час, я допомі́г."
+   ],
+   "e": "Якби́ + passé, puis б + passé."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot : Якби́ ти прийшо́в, я ___ був ра́дий.",
+   "rep": [
+    "б"
+   ],
+   "e": "La seconde partie demande б, après я."
+  },
+  {
+   "t": "saisie",
+   "q": "Olena parle. Complète : Якби́ я ___ ві́льна, я б прийшла́. (бу́ти)",
+   "rep": [
+    "була"
+   ],
+   "e": "Le passé au féminin : була́."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Якби́ ми ___ маши́ну, ми б пої́хали до мо́ря. (ма́ти)",
+   "rep": [
+    "мали"
+   ],
+   "e": "Le passé au pluriel : ма́ли."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Якби́ вона́ зна́ла, вона́ б сказа́ла.",
+   "r": [
+    "Si elle savait, elle le dirait.",
+    "Si elle sait, elle le dira.",
+    "Elle savait et elle l’a dit.",
+    "Quand elle saura, elle le dira."
+   ],
+   "e": "Якби́ … б : rien n’est réel."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Si j’avais de l’argent, j’achèterais une maison. » (un homme)",
+   "rep": [
+    "Якби я мав гроші я б купив будинок",
+    "Я б купив будинок якби я мав гроші"
+   ],
+   "e": "Якби́ + мав, puis б + купи́в."
+  },
+  {
+   "t": "choix",
+   "q": "Quelle condition est impossible ?",
+   "r": [
+    "Якби́ я був кото́м, я б спав весь день.",
+    "Якщо́ я прийду́ ра́но, приготу́ю вече́рю.",
+    "Якщо́ хо́чеш, я допоможу́.",
+    "Якщо́ бу́де час, подзвоню́."
+   ],
+   "e": "Якби́ : on imagine. Якщо́ : ça peut arriver."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot, « si » : ___ не ти, я б не впо́рався.",
+   "rep": [
+    "Якби"
+   ],
+   "e": "Якби́ не + nominatif : « sans… »."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Якби́ я знав!",
+   "rep": [
+    "Якби я знав"
+   ],
+   "fr": "si j’avais su !",
+   "e": "Accent sur la fin de якби́."
+  },
+  {
+   "t": "choix",
+   "q": "« Comment ferais-tu cela ? » (à un homme)",
+   "r": [
+    "Як би ти це зроби́в?",
+    "Якби́ ти це зроби́в?",
+    "Якщо́ ти це зро́биш?",
+    "Як ти це зроби́в?"
+   ],
+   "e": "Deux mots : як, « comment », puis би."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Якби́ не дощ, ми б ___ гуля́ти. (піти́)",
+   "rep": [
+    "пішли"
+   ],
+   "e": "Б + passé au pluriel : пішли́."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "якби",
+   "fr": "si (imaginaire)",
+   "e": "Я finit par une boucle, к a un trait droit, б monte."
+  }
+ ],
+ "date": "2026-09-24",
+ "version": 1
+}

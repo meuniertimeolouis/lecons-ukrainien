@@ -1,0 +1,285 @@
+{
+ "id": "m45-2-zhoden",
+ "module": "45. Donner son avis",
+ "titre": "D’accord ou non : я пого́джуюся, ти ма́єш ра́цію",
+ "but": "Approuver, et contredire sans vexer.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "« Tu as raison » se dit avec le verbe avoir, comme en français : Ти ма́єш ра́цію. « Être d’accord » s’accorde avec qui parle, ou passe par un verbe suivi de з + instrumental."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Un homme",
+    "Une femme",
+    "Avec qui"
+   ],
+   "l": [
+    [
+     "Я зго́ден.",
+     "Я зго́дна.",
+     "з тобо́ю"
+    ],
+    [
+     "Я не зго́ден.",
+     "Я не зго́дна.",
+     "з цим"
+    ],
+    [
+     "Я пого́джуюся.",
+     "Я пого́джуюся.",
+     "з Оле́ною"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Pour contredire, commence par ce que tu acceptes, puis ajoute але́. La phrase devient une discussion, plus une dispute."
+  },
+  {
+   "t": "frise",
+   "l": [
+    [
+     "j’accepte",
+     "Ти ма́єш ра́цію,",
+     "tu as raison"
+    ],
+    [
+     "je nuance",
+     "але́ є і́нша причи́на.",
+     "mais il y a une autre raison"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Ти ма́єш ра́цію.",
+     "Tu as raison."
+    ],
+    [
+     "Цілко́м зго́ден.",
+     "Tout à fait d’accord. (un homme)"
+    ],
+    [
+     "Бою́ся, що ні.",
+     "Je crains que non."
+    ],
+    [
+     "Ти помиля́єшся.",
+     "Tu te trompes."
+    ],
+    [
+     "Я ду́маю іна́кше.",
+     "Je pense autrement."
+    ],
+    [
+     "Дава́й не бу́демо спереча́тися.",
+     "Ne nous disputons pas."
+    ],
+    [
+     "Зале́жить від ситуа́ції.",
+     "Cela dépend de la situation."
+    ],
+    [
+     "ра́ція",
+     "raison, bon sens"
+    ],
+    [
+     "спереча́тися",
+     "discuter, se disputer"
+    ],
+    [
+     "цілко́м",
+     "tout à fait"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Я пого́джуюся тобі́ et Я зго́ден тобі́ sont des fautes : il faut з тобо́ю. Et Ти помиля́єшся est juste mais sec ; entre amis, préfère Я ду́маю іна́кше."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Contredire en deux temps : Ти ма́єш ра́цію, але́… Puis donne un fait, pas un jugement."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Я вважа́ю, що метро́ кра́ще, ніж авто́бус.",
+     "J’estime que le métro est mieux que le bus."
+    ],
+    [
+     "Olena",
+     "f",
+     "Не зго́дна. З авто́буса ви́дно мі́сто.",
+     "Pas d’accord. Du bus, on voit la ville."
+    ],
+    [
+     "Luc",
+     "m",
+     "Ти ма́єш ра́цію, але́ метро́ шви́дше.",
+     "Tu as raison, mais le métro est plus rapide."
+    ],
+    [
+     "Olena",
+     "f",
+     "Зале́жить від годи́ни.",
+     "Cela dépend de l’heure."
+    ],
+    [
+     "Luc",
+     "m",
+     "До́бре. Тоді́ ході́мо пі́шки!",
+     "Bon. Alors allons-y à pied !"
+    ],
+    [
+     "Olena",
+     "f",
+     "Оце́ я підтри́мую!",
+     "Ça, je suis pour !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Ти ма́єш ра́цію",
+    "Я з тобо́ю не зго́ден"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Tu as raison. »",
+   "r": [
+    "Ти ма́єш ра́цію.",
+    "Ти ма́єш пра́вду.",
+    "Ти є ра́ція.",
+    "У те́бе пра́во."
+   ],
+   "e": "Ма́ти ра́цію : avoir raison."
+  },
+  {
+   "t": "saisie",
+   "q": "Olena parle. Complète d’un mot : Я не ___ з тобо́ю. (d’accord)",
+   "rep": [
+    "згодна",
+    "погоджуюся"
+   ],
+   "e": "Une femme : зго́дна."
+  },
+  {
+   "t": "saisie",
+   "q": "Luc parle. Complète d’un mot : Я ___ з тобо́ю. (d’accord)",
+   "rep": [
+    "згоден",
+    "погоджуюся",
+    "згідний"
+   ],
+   "e": "Un homme : зго́ден."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec ти : Я пого́джуюся з ___.",
+   "rep": [
+    "тобою"
+   ],
+   "e": "З + instrumental : тобо́ю."
+  },
+  {
+   "t": "choix",
+   "q": "Tu n’es pas d’accord avec une amie. La réponse la plus douce :",
+   "r": [
+    "Ти ма́єш ра́цію, але́ я ду́маю іна́кше.",
+    "Ти помиля́єшся.",
+    "Це непра́вда!",
+    "Ні, і все."
+   ],
+   "e": "Accepter d’abord, nuancer ensuite."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Бою́ся, що ти помиля́єшся.",
+   "r": [
+    "Je crains que tu ne te trompes.",
+    "Je crois que tu as raison.",
+    "Tu as peur de te tromper.",
+    "J’ai peur de me tromper."
+   ],
+   "e": "Помиля́тися : se tromper."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Je suis d’accord avec Olena. »",
+   "rep": [
+    "Я погоджуюся з Оленою",
+    "Я з Оленою погоджуюся"
+   ],
+   "e": "З + instrumental : Оле́ною."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Я ду́маю іна́кше.",
+   "rep": [
+    "Я думаю інакше"
+   ],
+   "fr": "je pense autrement",
+   "e": "Іна́кше : autrement, et aussi « sinon »."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec ситуа́ція : Зале́жить від ___.",
+   "rep": [
+    "ситуації"
+   ],
+   "e": "Від + génitif : ситуа́ції."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au présent : Ви ___, па́не Іва́не. (помиля́тися)",
+   "rep": [
+    "помиляєтеся",
+    "помиляєтесь"
+   ],
+   "e": "Ви + -єтеся."
+  },
+  {
+   "t": "choix",
+   "q": "« Tout à fait d’accord. » (une femme)",
+   "r": [
+    "Цілко́м зго́дна.",
+    "Цілко́м зго́ден.",
+    "Ці́ла зго́да.",
+    "Цілко́м пого́джуся."
+   ],
+   "e": "L’adjectif s’accorde : зго́дна."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "рація",
+   "fr": "raison",
+   "e": "Р descend, ц a une petite queue, я finit par une boucle."
+  }
+ ],
+ "date": "2026-10-12",
+ "version": 1
+}

@@ -1,0 +1,259 @@
+{
+ "id": "m42-4-vybir",
+ "module": "42. Si : якщо́ et якби́",
+ "titre": "Якщо́, якби́, чи, коли́ : choisir son « si »",
+ "but": "Ne plus traduire tous les « si » par le même mot.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Le « si » français couvre trois sens. Pose une question et le mot ukrainien tombe tout seul."
+  },
+  {
+   "t": "arbre",
+   "q": "Quel « si » ?",
+   "l": [
+    [
+     "C’est possible",
+     "Якщо́ він при́йде, скажи́ мені́.",
+     "condition"
+    ],
+    [
+     "C’est imaginé",
+     "Якби́ він прийшо́в, я б зраді́в.",
+     "irréel"
+    ],
+    [
+     "« Oui ou non ? »",
+     "Я не зна́ю, **чи** він при́йде.",
+     "question"
+    ],
+    [
+     "C’est sûr, reste le moment",
+     "**Коли́** він при́йде, скажи́ мені́.",
+     "quand"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Si la condition n’est pas remplie, dis іна́кше, « sinon ». Pour une seule exception, dis хіба́ що, « sauf si, à moins que »."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Я не зна́ю, чи він удо́ма.",
+     "Je ne sais pas s’il est chez lui."
+    ],
+    [
+     "Поспіша́й, іна́кше запізни́шся.",
+     "Dépêche-toi, sinon tu seras en retard."
+    ],
+    [
+     "Ми пі́демо, хіба́ що бу́де дощ.",
+     "Nous irons, sauf s’il pleut."
+    ],
+    [
+     "Спита́й, чи є ві́льні місця́.",
+     "Demande s’il y a des places libres."
+    ],
+    [
+     "Коли́ приї́деш, подзвони́.",
+     "Quand tu arriveras, appelle."
+    ],
+    [
+     "у тако́му ра́зі",
+     "dans ce cas"
+    ],
+    [
+     "іна́кше",
+     "sinon, autrement"
+    ],
+    [
+     "хіба́ що",
+     "sauf si"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Я не зна́ю, якщо́ він при́йде est la faute la plus fréquente des francophones. Après зна́ти, запита́ти, переві́рити, le « si » est une question : чи."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Remplace « si » par « oui ou non ». La phrase tient ? Чи. Sinon, demande-toi : possible ou imaginé ?"
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Ти не зна́єш, чи Окса́на при́йде?",
+     "Tu ne sais pas si Oksana viendra ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Якщо́ закі́нчить робо́ту, то при́йде.",
+     "Si elle finit son travail, elle viendra."
+    ],
+    [
+     "Luc",
+     "m",
+     "А якби́ ми зайшли́ по не́ї?",
+     "Et si nous passions la chercher ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "До́бра ду́мка! Коли́ бу́демо бі́ля о́фісу, я їй напишу́.",
+     "Bonne idée ! Quand nous serons près du bureau, je lui écrirai."
+    ],
+    [
+     "Luc",
+     "m",
+     "Поспіші́мо, іна́кше запізнимо́ся.",
+     "Dépêchons-nous, sinon nous serons en retard."
+    ],
+    [
+     "Olena",
+     "f",
+     "Це ти ще не взу́вся, Лю́ку!",
+     "C’est toi qui n’as pas encore mis tes chaussures, Luc !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Я не зна́ю, чи він при́йде",
+    "Поспіша́й, іна́кше запізни́шся"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Je ne sais pas s’il viendra. »",
+   "r": [
+    "Я не зна́ю, чи він при́йде.",
+    "Я не зна́ю, якщо́ він при́йде.",
+    "Я не зна́ю, якби́ він при́йде.",
+    "Я не зна́ю, коли́ він при́йде."
+   ],
+   "e": "« Oui ou non ? » : чи."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot : Запита́й, ___ є ві́льні місця́.",
+   "rep": [
+    "чи"
+   ],
+   "e": "Une question rapportée : чи."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot : ___ бу́де дощ, ми зали́шимося вдо́ма.",
+   "rep": [
+    "Якщо",
+    "Коли"
+   ],
+   "e": "Possible, au futur : якщо́."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot : ___ я був пта́хом, я б літа́в.",
+   "rep": [
+    "Якби"
+   ],
+   "e": "Imaginé : якби́ + passé."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Поспіша́й, іна́кше запізни́шся.",
+   "r": [
+    "Dépêche-toi, sinon tu seras en retard.",
+    "Dépêche-toi, tu es déjà en retard.",
+    "Si tu es en retard, appelle.",
+    "Ne te presse pas, nous avons le temps."
+   ],
+   "e": "Іна́кше : sinon."
+  },
+  {
+   "t": "choix",
+   "q": "Tu es sûr qu’Olena arrive ce soir. « Quand elle arrivera… »",
+   "r": [
+    "Коли́ вона́ приї́де, ми повече́ряємо.",
+    "Якби́ вона́ приї́хала, ми б повече́ряли.",
+    "Чи вона́ приї́де, ми повече́ряємо.",
+    "Якщо́ б вона́ приї́де, ми повече́ряємо."
+   ],
+   "e": "Le fait est sûr : коли́, et le futur."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Je ne sais pas s’il est chez lui. »",
+   "rep": [
+    "Я не знаю чи він удома"
+   ],
+   "e": "Чи, puis la phrase normale."
+  },
+  {
+   "t": "saisie",
+   "q": "« Nous irons, sauf s’il pleut. » Complète en deux mots : Ми пі́демо, ___ ___ бу́де дощ.",
+   "rep": [
+    "хіба що"
+   ],
+   "e": "Хіба́ що : une seule exception."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Спита́й, чи він удо́ма.",
+   "rep": [
+    "Спитай чи він удома"
+   ],
+   "fr": "demande s’il est chez lui",
+   "e": "Чи se lie au mot suivant."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot : Переві́р, ___ две́рі зачи́нені.",
+   "rep": [
+    "чи"
+   ],
+   "e": "Vérifier : oui ou non ? Чи."
+  },
+  {
+   "t": "choix",
+   "q": "« Et si nous allions au cinéma ? » (une proposition rêveuse)",
+   "r": [
+    "А якби́ ми пішли́ в кіно́?",
+    "А чи ми пішли́ в кіно́?",
+    "А якщо́ ми ходи́ли в кіно́?",
+    "А коли́ ми пішли́ в кіно́?"
+   ],
+   "e": "Proposer doucement : якби́ + passé."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "інакше",
+   "fr": "sinon",
+   "e": "Н et к ont un trait droit, ш a trois jambages reliés par le bas."
+  }
+ ],
+ "date": "2026-09-26",
+ "version": 1
+}

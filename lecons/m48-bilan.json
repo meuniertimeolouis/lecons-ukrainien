@@ -1,0 +1,315 @@
+{
+ "id": "m48-bilan",
+ "module": "48. Participes et gérondifs",
+ "titre": "Bilan du module",
+ "but": "Lire un texte écrit sans buter sur -ний, -но, -чи et -ши.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La fiche"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "La fin",
+    "Le sens",
+    "Un exemple",
+    "Plus simple"
+   ],
+   "l": [
+    [
+     "-ний, -тий",
+     "fait, écrit",
+     "напи́саний лист",
+     "лист, яки́й написа́ли"
+    ],
+    [
+     "-но, -то",
+     "on a fait",
+     "Квитки́ про́дано.",
+     "Квитки́ продали́."
+    ],
+    [
+     "-чи",
+     "en faisant",
+     "чита́ючи",
+     "коли́ чита́ю"
+    ],
+    [
+     "-ши",
+     "après avoir fait",
+     "прочита́вши",
+     "коли́ прочита́в"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Ton but est de reconnaître ces formes. Pour parler, la colonne de droite suffit."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "До́бре ска́зано!",
+     "Bien dit !"
+    ],
+    [
+     "Усе́ ви́рішено.",
+     "Tout est décidé."
+    ],
+    [
+     "не поспіша́ючи",
+     "sans se presser"
+    ],
+    [
+     "відве́рто ка́жучи",
+     "à franchement parler"
+    ],
+    [
+     "Запро́шені вже тут.",
+     "Les invités sont déjà là."
+    ],
+    [
+     "Зроби́вши одне́, почина́й дру́ге.",
+     "Une chose faite, commence l’autre."
+    ],
+    [
+     "відве́ртий",
+     "franc"
+    ],
+    [
+     "ви́рішити",
+     "décider, résoudre"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Що напи́сано в газе́ті?",
+     "Qu’est-ce qui est écrit dans le journal ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "«У мі́сті збудо́вано нову́ бібліоте́ку».",
+     "« Une nouvelle bibliothèque a été construite en ville. »"
+    ],
+    [
+     "Olena",
+     "f",
+     "Чудо́во! А да́лі?",
+     "Formidable ! Et ensuite ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "«Відкрива́ючи її́, мер ви́голосив до́вгу промо́ву».",
+     "« En l’inaugurant, le maire a prononcé un long discours. »"
+    ],
+    [
+     "Olena",
+     "f",
+     "А лю́ди?",
+     "Et les gens ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "«Послу́хавши де́сять хвили́н, усі́ пішли́ пи́ти ка́ву».",
+     "« Après avoir écouté dix minutes, tout le monde est allé boire un café. »"
+    ],
+    [
+     "Olena",
+     "f",
+     "Це спра́вді напи́сано?",
+     "C’est vraiment écrit ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ні, це я, че́сно ка́жучи, приду́мав.",
+     "Non, ça, honnêtement, je l’ai inventé."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "До́бре ска́зано!",
+    "не поспіша́ючи",
+    "Усе́ ви́рішено"
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À voix haute"
+  },
+  {
+   "t": "texte",
+   "x": "L’appli ne t’entend pas : fais cette partie seul à voix haute, puis avec ton amie."
+  },
+  {
+   "t": "texte",
+   "x": "Ouvre un article en ukrainien : relève cinq formes en -ний, -но, -чи ou -ши, puis redis-les avec un verbe simple."
+  },
+  {
+   "t": "texte",
+   "x": "Raconte ta matinée en phrases simples, puis remplace deux « коли́ » par une forme en -вши."
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Чита́ючи",
+   "r": [
+    "en lisant",
+    "après avoir lu",
+    "lu, qui est lu",
+    "on a lu"
+   ],
+   "e": "-чи : en même temps."
+  },
+  {
+   "t": "choix",
+   "q": "Прочита́вши",
+   "r": [
+    "après avoir lu",
+    "en lisant",
+    "qui lit",
+    "il faut lire"
+   ],
+   "e": "-ши : avant l’action principale."
+  },
+  {
+   "t": "choix",
+   "q": "Прочи́тана кни́га",
+   "r": [
+    "un livre lu",
+    "lire un livre",
+    "en lisant un livre",
+    "après avoir lu un livre"
+   ],
+   "e": "-ний : un adjectif, accordé avec кни́га."
+  },
+  {
+   "t": "saisie",
+   "q": "Dis-le à l’oral : Шко́лу збудо́вано. Шко́лу ___. (збудува́ти, « on »)",
+   "rep": [
+    "збудували"
+   ],
+   "e": "Le pluriel sans sujet."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au neutre : Вікно́ ___. (зачи́нений)",
+   "rep": [
+    "зачинене",
+    "зачинено"
+   ],
+   "e": "Вікно́ est neutre : зачи́нене."
+  },
+  {
+   "t": "saisie",
+   "q": "« En riant » : Вони́ смію́ться. ___",
+   "rep": [
+    "сміючись"
+   ],
+   "e": "Avec -ся : -чись."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Усе́ ви́рішено.",
+   "r": [
+    "Tout est décidé.",
+    "Rien n’est décidé.",
+    "Décidons tout.",
+    "Tout le monde décide."
+   ],
+   "e": "-но : le résultat, sans auteur."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Après avoir fini son travail, elle se repose. »",
+   "rep": [
+    "Закінчивши роботу вона відпочиває",
+    "Вона відпочиває закінчивши роботу"
+   ],
+   "e": "-вши, puis l’action principale."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "До́бре ска́зано!",
+   "rep": [
+    "Добре сказано"
+   ],
+   "fr": "bien dit !",
+   "e": "Ска́зано : accent sur la première syllabe."
+  },
+  {
+   "t": "saisie",
+   "q": "« Sans se presser » : не ___ (поспіша́ти)",
+   "rep": [
+    "поспішаючи"
+   ],
+   "e": "Не + gérondif."
+  },
+  {
+   "t": "choix",
+   "q": "« Une chanson écrite par mon frère »",
+   "r": [
+    "пі́сня, напи́сана мої́м бра́том",
+    "пі́сня, напи́сана від мого́ бра́та",
+    "пі́сня, напи́сано мої́м бра́том",
+    "пі́сня, напи́сана мій брат"
+   ],
+   "e": "Accord au féminin, auteur à l’instrumental."
+  },
+  {
+   "t": "saisie",
+   "q": "Remplace par un mot : коли́ я чита́ю = ___",
+   "rep": [
+    "читаючи"
+   ],
+   "e": "Вони́ чита́ють donne чита́ючи."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec маши́на : ___ зна́йдено. (on l’a retrouvée)",
+   "rep": [
+    "Машину"
+   ],
+   "e": "Accusatif avec -но."
+  },
+  {
+   "t": "choix",
+   "q": "Sur une porte : Зачи́нено.",
+   "r": [
+    "C’est fermé.",
+    "Fermez la porte.",
+    "Je ferme.",
+    "En fermant."
+   ],
+   "e": "-но : un état annoncé."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "написано",
+   "fr": "c’est écrit",
+   "e": "П a deux jambages, н un trait droit, с est ouvert à droite."
+  }
+ ],
+ "date": "2026-10-29",
+ "version": 1
+}

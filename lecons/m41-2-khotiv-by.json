@@ -1,0 +1,292 @@
+{
+ "id": "m41-2-khotiv-by",
+ "module": "41. Le conditionnel",
+ "titre": "Demander poliment : я хоті́в би, ви могли́ б",
+ "but": "Passer de « je veux » à « je voudrais ».",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Я хо́чу est direct. Le conditionnel met la même distance qu’en français, sans changer le reste de la phrase."
+  },
+  {
+   "t": "frise",
+   "l": [
+    [
+     "direct",
+     "Я хо́чу запита́ти.",
+     "je veux demander"
+    ],
+    [
+     "poli",
+     "Я **хоті́в би** запита́ти.",
+     "je voudrais demander"
+    ],
+    [
+     "très poli",
+     "**Чи не могли́ б ви** мені́ допомогти́?",
+     "pourriez-vous m’aider ?"
+    ]
+   ]
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Qui parle, à qui",
+    "Vouloir",
+    "Pouvoir"
+   ],
+   "l": [
+    [
+     "un homme",
+     "я хоті́в би",
+     "я міг би"
+    ],
+    [
+     "une femme",
+     "я хоті́ла б",
+     "я могла́ б"
+    ],
+    [
+     "à un ami",
+     "ти хоті́в би",
+     "ти міг би"
+    ],
+    [
+     "à une amie",
+     "ти хоті́ла б",
+     "ти могла́ б"
+    ],
+    [
+     "à « vous »",
+     "ви хоті́ли б",
+     "ви могли́ б"
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "« J’aimerais » se dit aussi sans sujet, au datif : Мені́ хоті́лося б."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Я хоті́в би замо́вити сто́лик.",
+     "Je voudrais réserver une table. (un homme)"
+    ],
+    [
+     "Я хоті́ла б поговори́ти з ва́ми.",
+     "Je voudrais vous parler. (une femme)"
+    ],
+    [
+     "Чи не могли́ б ви повтори́ти?",
+     "Pourriez-vous répéter ?"
+    ],
+    [
+     "Ти не міг би мені́ допомогти́?",
+     "Tu ne pourrais pas m’aider ? (à un homme)"
+    ],
+    [
+     "Мені́ хоті́лося б поба́чити мо́ре.",
+     "J’aimerais voir la mer."
+    ],
+    [
+     "Я був би ду́же вдя́чний.",
+     "Je serais très reconnaissant. (un homme)"
+    ],
+    [
+     "Я була́ б ду́же вдя́чна.",
+     "Je serais très reconnaissante. (une femme)"
+    ],
+    [
+     "вдя́чний",
+     "reconnaissant"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Ви est toujours pluriel, même pour une seule personne : Ви могли́ б, jamais Ви міг би. Et le не de Чи не могли́ б ви n’est pas un refus : il adoucit la demande."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "À un inconnu, commence par Чи не могли́ б ви, puis un infinitif. Tu as le temps de trouver ton verbe."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "До́брий день! Я хоті́в би записа́тися на ку́рси.",
+     "Bonjour ! Je voudrais m’inscrire aux cours."
+    ],
+    [
+     "L’employée",
+     "f",
+     "Звича́йно. Яки́й день вам підхо́дить?",
+     "Bien sûr. Quel jour vous convient ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ви́бачте, чи не могли́ б ви говори́ти пові́льніше?",
+     "Excusez-moi, pourriez-vous parler plus lentement ?"
+    ],
+    [
+     "L’employée",
+     "f",
+     "О, ви́бачте! Ви хоті́ли б прихо́дити вве́чері?",
+     "Oh, pardon ! Vous voudriez venir le soir ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так, у вівто́рок. Я був би ду́же вдя́чний.",
+     "Oui, le mardi. Je vous serais très reconnaissant."
+    ],
+    [
+     "L’employée",
+     "f",
+     "А ви вже до́бре гово́рите!",
+     "Mais vous parlez déjà bien !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Я хоті́в би запита́ти",
+    "Чи не могли́ б ви"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "Luc, à l’accueil : « Je voudrais demander. »",
+   "r": [
+    "Я хоті́в би запита́ти.",
+    "Я хоті́ла б запита́ти.",
+    "Я хо́чу би запита́ти.",
+    "Я хоті́в би запита́ю."
+   ],
+   "e": "Un homme : хоті́в би, puis l’infinitif."
+  },
+  {
+   "t": "saisie",
+   "q": "Olena parle. Complète en deux mots, « je voudrais » : Я ___ ___ замо́вити сто́лик.",
+   "rep": [
+    "хотіла б",
+    "б хотіла"
+   ],
+   "e": "Une femme : хоті́ла б."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète en deux mots, « pourriez » : Ви ___ ___ повтори́ти?",
+   "rep": [
+    "могли б",
+    "б могли"
+   ],
+   "e": "Ви + pluriel : могли́ б."
+  },
+  {
+   "t": "choix",
+   "q": "Tu demandes de l’aide à une inconnue.",
+   "r": [
+    "Чи не могли́ б ви мені́ допомогти́?",
+    "Чи не міг би ви мені́ допомогти́?",
+    "Чи не могла́ б ви мені́ допомогти́?",
+    "Ви не допомо́жете би?"
+   ],
+   "e": "Ви garde le pluriel, même pour une femme seule."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Ти не могла́ б подзвони́ти за́втра?",
+   "r": [
+    "Tu ne pourrais pas appeler demain ?",
+    "Tu ne pouvais pas appeler hier ?",
+    "Tu n’appelleras pas demain ?",
+    "Vous pourriez appeler demain ?"
+   ],
+   "e": "Могла́ б : la demande s’adresse à une femme, à ти."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Je voudrais vous parler. » (un homme)",
+   "rep": [
+    "Я хотів би поговорити з вами",
+    "Я хотів би з вами поговорити"
+   ],
+   "e": "Хоті́в би + infinitif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot : ___ хоті́лося б поба́чити мо́ре. (moi)",
+   "rep": [
+    "Мені"
+   ],
+   "e": "Хоті́лося б demande le datif."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Я хоті́ла б запита́ти.",
+   "rep": [
+    "Я хотіла б запитати"
+   ],
+   "fr": "je voudrais demander",
+   "e": "Une femme parle : хоті́ла б."
+  },
+  {
+   "t": "saisie",
+   "q": "Luc remercie d’avance. Complète : Я ___ ___ ду́же вдя́чний. (je serais)",
+   "rep": [
+    "був би",
+    "би був"
+   ],
+   "e": "Був finit par une consonne : би."
+  },
+  {
+   "t": "saisie",
+   "q": "Rends la phrase polie, Luc parle : Я хо́чу ка́ву. Я ___ ___ ка́ву. (deux mots)",
+   "rep": [
+    "хотів би",
+    "би хотів"
+   ],
+   "e": "Хо́чу devient хоті́в би."
+  },
+  {
+   "t": "choix",
+   "q": "À un ami : « Tu pourrais venir ? »",
+   "r": [
+    "Ти міг би прийти́?",
+    "Ти могла́ б прийти́?",
+    "Ти міг би прийшо́в?",
+    "Ти мо́жеш би прийти́?"
+   ],
+   "e": "Un ami : міг би + infinitif."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "хотіла б",
+   "fr": "elle voudrait, je voudrais",
+   "e": "Х : deux courbes dos à dos, т a trois jambages, б monte."
+  }
+ ],
+ "date": "2026-09-19",
+ "version": 1
+}

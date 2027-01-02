@@ -1,0 +1,276 @@
+{
+ "id": "m47-1-chym-tym",
+ "module": "47. Comparer finement",
+ "titre": "Plus… plus… : чим бі́льше, тим кра́ще",
+ "but": "Lier deux évolutions, et dire que tout change peu à peu.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "« Plus je lis, plus je comprends » emploie deux comparatifs, un dans chaque moitié : чим + comparatif, тим + comparatif."
+  },
+  {
+   "t": "frise",
+   "l": [
+    [
+     "la cause avance",
+     "**Чим бі́льше** я чита́ю,",
+     "plus je lis"
+    ],
+    [
+     "l’effet suit",
+     "**тим кра́ще** розумі́ю.",
+     "mieux je comprends"
+    ]
+   ]
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "L’évolution",
+    "La forme",
+    "Un exemple"
+   ],
+   "l": [
+    [
+     "les deux ensemble",
+     "чим… тим…",
+     "Чим шви́дше, тим кра́ще."
+    ],
+    [
+     "de plus en plus",
+     "деда́лі + comparatif",
+     "Деда́лі холодні́ше."
+    ],
+    [
+     "de mieux en mieux",
+     "все + comparatif",
+     "Ти гово́риш усе́ кра́ще."
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Une virgule sépare toujours чим de тим."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Чим рані́ше, тим кра́ще.",
+     "Le plus tôt sera le mieux."
+    ],
+    [
+     "Чим до́вше я тут, тим бі́льше люблю́ це мі́сто.",
+     "Plus je reste ici, plus j’aime cette ville."
+    ],
+    [
+     "Дні стаю́ть деда́лі до́вші.",
+     "Les jours deviennent de plus en plus longs."
+    ],
+    [
+     "Мені́ все ле́гше розумі́ти.",
+     "J’ai de moins en moins de mal à comprendre."
+    ],
+    [
+     "Ста́ло набага́то ти́хше.",
+     "C’est devenu bien plus calme."
+    ],
+    [
+     "деда́лі бі́льше",
+     "de plus en plus"
+    ],
+    [
+     "деда́лі ме́нше",
+     "de moins en moins"
+    ],
+    [
+     "ти́хше",
+     "plus calmement, moins fort"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Бі́льше і бі́льше calque le français. Dis деда́лі бі́льше ou все бі́льше. Et n’ajoute pas більш devant un comparatif déjà fait : більш кра́ще est une faute."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "« Plus… plus… » : deux comparatifs, чим puis тим. « De plus en plus » : un seul, après деда́лі."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Ти гово́риш украї́нською все кра́ще!",
+     "Tu parles ukrainien de mieux en mieux !"
+    ],
+    [
+     "Luc",
+     "m",
+     "Чим бі́льше ми розмовля́ємо, тим ле́гше.",
+     "Plus nous discutons, plus c’est facile."
+    ],
+    [
+     "Olena",
+     "f",
+     "А грама́тика?",
+     "Et la grammaire ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Чим бі́льше вчу, тим ме́нше зна́ю!",
+     "Plus j’apprends, moins j’en sais !"
+    ],
+    [
+     "Olena",
+     "f",
+     "Це норма́льно. За́втра бу́де ле́гше.",
+     "C’est normal. Demain, ce sera plus facile."
+    ],
+    [
+     "Luc",
+     "m",
+     "Ти це ка́жеш деда́лі часті́ше.",
+     "Tu dis ça de plus en plus souvent."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Чим шви́дше, тим кра́ще",
+    "деда́лі ле́гше"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Plus je lis, mieux je comprends. »",
+   "r": [
+    "Чим бі́льше я чита́ю, тим кра́ще розумі́ю.",
+    "Бі́льше я чита́ю, кра́ще я розумі́ю.",
+    "Чим бага́то я чита́ю, тим до́бре розумі́ю.",
+    "Чим бі́льше я чита́ю, чим кра́ще розумі́ю."
+   ],
+   "e": "Чим… тим…, chacun avec un comparatif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot : Чим шви́дше, ___ кра́ще.",
+   "rep": [
+    "тим"
+   ],
+   "e": "La seconde moitié commence par тим."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot : ___ бі́льше я сплю, тим кра́ще працю́ю.",
+   "rep": [
+    "Чим",
+    "Що"
+   ],
+   "e": "La première moitié commence par чим."
+  },
+  {
+   "t": "saisie",
+   "q": "« De plus en plus difficile » Complète d’un mot : ___ ва́жче",
+   "rep": [
+    "дедалі",
+    "все",
+    "усе",
+    "щораз"
+   ],
+   "e": "Деда́лі + comparatif."
+  },
+  {
+   "t": "choix",
+   "q": "« Il parle de mieux en mieux. »",
+   "r": [
+    "Він гово́рить усе́ кра́ще.",
+    "Він гово́рить кра́ще і до́бре.",
+    "Він гово́рить більш кра́ще.",
+    "Він гово́рить найкра́ще."
+   ],
+   "e": "Усе́ + comparatif."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Чим рані́ше, тим кра́ще.",
+   "r": [
+    "Le plus tôt sera le mieux.",
+    "Mieux vaut tard que jamais.",
+    "Plus c’est tard, mieux c’est.",
+    "C’était mieux avant."
+   ],
+   "e": "Рані́ше : plus tôt."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Les jours deviennent de plus en plus longs. »",
+   "rep": [
+    "Дні стають дедалі довші"
+   ],
+   "e": "Дні est pluriel : до́вші."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Деда́лі холодні́ше.",
+   "rep": [
+    "Дедалі холодніше"
+   ],
+   "fr": "il fait de plus en plus froid",
+   "e": "Холодні́ше : comparatif de хо́лодно."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec le comparatif de ма́ло : Чим бі́льше ка́ви, тим ___ сну.",
+   "rep": [
+    "менше"
+   ],
+   "e": "Ма́ло donne ме́нше."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec le comparatif de ле́гко : Мені́ все ___ говори́ти.",
+   "rep": [
+    "легше"
+   ],
+   "e": "Ле́гко donne ле́гше."
+  },
+  {
+   "t": "choix",
+   "q": "Quelle phrase est juste ?",
+   "r": [
+    "Це ще ціка́віше.",
+    "Це більш ціка́віше.",
+    "Це са́мий ціка́віше.",
+    "Це деда́лі ціка́во."
+   ],
+   "e": "Un seul signe de comparaison : -іше suffit."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "дедалі",
+   "fr": "de plus en plus",
+   "e": "Д descend, л commence par un crochet."
+  }
+ ],
+ "date": "2026-10-21",
+ "version": 1
+}

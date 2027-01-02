@@ -1,0 +1,269 @@
+{
+ "id": "m43-5-khocha",
+ "module": "43. But, cause, concession",
+ "titre": "Bien que : хоча́, незважа́ючи на, про́те",
+ "but": "Dire deux choses qui s’opposent.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Хоча́, « bien que », se construit comme en conversation : aucun subjonctif, le temps normal. Devant un nom, prends незважа́ючи на + accusatif, « malgré »."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Ce qui suit",
+    "Le mot",
+    "Un exemple"
+   ],
+   "l": [
+    [
+     "une phrase",
+     "хоча́",
+     "Хоча́ йшов дощ, ми гуля́ли."
+    ],
+    [
+     "un nom",
+     "незважа́ючи на + accusatif",
+     "Незважа́ючи на дощ, ми гуля́ли."
+    ],
+    [
+     "la suite inattendue",
+     "проте́, одна́к",
+     "Йшов дощ, проте́ ми гуля́ли."
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Все одно́, « quand même », renforce la seconde partie : Хоча́ йшов дощ, ми все одно́ гуля́ли."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Хоча́ я втоми́вся, я прийду́.",
+     "Bien que je sois fatigué, je viendrai. (un homme)"
+    ],
+    [
+     "незважа́ючи на пого́ду",
+     "malgré le temps"
+    ],
+    [
+     "Він бага́тий, але́ нещасли́вий.",
+     "Il est riche, mais malheureux."
+    ],
+    [
+     "Мале́ мі́сто, зате́ ти́хе.",
+     "Une petite ville, mais calme au moins."
+    ],
+    [
+     "Я все одно́ піду́.",
+     "J’irai quand même."
+    ],
+    [
+     "Це до́рого, проте́ я́кісно.",
+     "C’est cher, mais de qualité."
+    ],
+    [
+     "по́при дощ",
+     "malgré la pluie (même sens, plus court)"
+    ],
+    [
+     "хоча́",
+     "bien que"
+    ],
+    [
+     "зате́",
+     "mais en revanche"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "N’emploie pas хоча́ avec але́ dans la même phrase : le français ne dit pas non plus « bien que…, mais ». Et pas de щоб ni de passé obligatoire : « bien que je sache » est Хоча́ я зна́ю."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Un nom derrière ? Незважа́ючи на. Un verbe ? Хоча́. Un bon côté qui compense ? Зате́."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Хоча́ кварти́ра мала́, мені́ тут до́бре.",
+     "Bien que l’appartement soit petit, je m’y sens bien."
+    ],
+    [
+     "Luc",
+     "m",
+     "Мала́, зате́ в це́нтрі!",
+     "Petit, mais au centre !"
+    ],
+    [
+     "Olena",
+     "f",
+     "А лі́фта нема́є, хоча́ це сьо́мий по́верх.",
+     "Et il n’y a pas d’ascenseur, alors que c’est le sixième étage."
+    ],
+    [
+     "Luc",
+     "m",
+     "Незважа́ючи на це, я прихо́джу щоти́жня.",
+     "Malgré cela, je viens chaque semaine."
+    ],
+    [
+     "Olena",
+     "f",
+     "Бо ти лю́биш мій борщ!",
+     "Parce que tu aimes mon bortsch !"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так. Але́ я все одно́ прийшо́в би!",
+     "Oui. Mais je viendrais quand même !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Хоча́ йшов дощ",
+    "незважа́ючи на пого́ду",
+    "Я все одно́ піду́"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Bien qu’il pleuve, nous nous promenons. »",
+   "r": [
+    "Хоча́ йде дощ, ми гуля́ємо.",
+    "Хоча́ йшов би дощ, ми гуля́ємо.",
+    "Незважа́ючи йде дощ, ми гуля́ємо.",
+    "Щоб йде дощ, ми гуля́ємо."
+   ],
+   "e": "Хоча́ + le temps normal."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec пого́да : незважа́ючи на ___",
+   "rep": [
+    "погоду"
+   ],
+   "e": "На + accusatif : пого́ду."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot : ___ я втоми́лася, я працю́ю.",
+   "rep": [
+    "Хоча",
+    "Хоч"
+   ],
+   "e": "Une phrase suit : хоча́."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Незважа́ючи на дощ, вони́ прийшли́.",
+   "r": [
+    "Malgré la pluie, ils sont venus.",
+    "À cause de la pluie, ils ne sont pas venus.",
+    "Ils sont venus avant la pluie.",
+    "S’il pleut, ils viendront."
+   ],
+   "e": "Незважа́ючи на : malgré."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « J’irai quand même. »",
+   "rep": [
+    "Я все одно піду"
+   ],
+   "e": "Все одно́ : quand même."
+  },
+  {
+   "t": "choix",
+   "q": "« Petite, mais au centre ! » (le bon côté compense)",
+   "r": [
+    "Мала́, зате́ в це́нтрі!",
+    "Мала́, бо в це́нтрі!",
+    "Мала́, щоб у це́нтрі!",
+    "Мала́, якщо́ в це́нтрі!"
+   ],
+   "e": "Зате́ : un avantage en échange."
+  },
+  {
+   "t": "saisie",
+   "q": "« Je viendrai quand même. » Complète en deux mots : Я ___ ___ прийду́.",
+   "rep": [
+    "все одно",
+    "все ж",
+    "все-таки"
+   ],
+   "e": "Все одно́ : rien ne changera ma décision."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Хоча́ я хво́рий, я працю́ю.",
+   "rep": [
+    "Хоча я хворий я працюю"
+   ],
+   "fr": "bien que je sois malade, je travaille",
+   "e": "Virgule entre les deux parties."
+  },
+  {
+   "t": "saisie",
+   "q": "Transforme : Хоча́ був моро́з, ми гуля́ли. ___ на моро́з, ми гуля́ли. (un mot)",
+   "rep": [
+    "Незважаючи",
+    "Не зважаючи"
+   ],
+   "e": "Devant un nom : незважа́ючи на."
+  },
+  {
+   "t": "choix",
+   "q": "Quelle phrase est juste ?",
+   "r": [
+    "Хоча́ я зна́ю ві́дповідь, я мовчу́.",
+    "Хоча́ я знав ві́дповідь, я мовчу́.",
+    "Хоча́ щоб я знав, я мовчу́.",
+    "Незважа́ючи на я зна́ю, я мовчу́."
+   ],
+   "e": "Le fait est présent : le présent, sans subjonctif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot, « cependant » : Це до́рого, ___ я́кісно.",
+   "rep": [
+    "проте",
+    "однак",
+    "але",
+    "зате"
+   ],
+   "e": "Проте́ : un « mais » plus soigné."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "хоча",
+   "fr": "bien que",
+   "e": "Х : deux courbes dos à dos, ч comme un 4 ouvert."
+  }
+ ],
+ "date": "2026-10-02",
+ "version": 1
+}

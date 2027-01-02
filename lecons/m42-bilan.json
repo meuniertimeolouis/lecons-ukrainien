@@ -1,0 +1,321 @@
+{
+ "id": "m42-bilan",
+ "module": "42. Si : якщо́ et якби́",
+ "titre": "Bilan du module",
+ "but": "Poser une condition réelle, en imaginer une autre, regretter.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La fiche"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Le sens",
+    "Le mot",
+    "La phrase"
+   ],
+   "l": [
+    [
+     "possible",
+     "якщо́ + futur",
+     "Якщо́ при́йдеш, погово́римо."
+    ],
+    [
+     "habitude",
+     "якщо́ + présent",
+     "Якщо́ йде дощ, я беру́ парасо́льку."
+    ],
+    [
+     "imaginé",
+     "якби́ + passé, б",
+     "Якби́ я мав час, я б прийшо́в."
+    ],
+    [
+     "raté",
+     "якби́ + passé, б",
+     "Якби́ я вчо́ра знав, я б прийшо́в."
+    ],
+    [
+     "oui ou non",
+     "чи",
+     "Не зна́ю, чи він при́йде."
+    ],
+    [
+     "sinon",
+     "іна́кше",
+     "Іди́, іна́кше запізни́шся."
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Deux interdits : якби́ avec un présent, якщо́ après « je ne sais pas »."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Якщо́ не помиля́юся…",
+     "Si je ne me trompe pas…"
+    ],
+    [
+     "Якщо́ ти не про́ти…",
+     "Si tu n’as rien contre…"
+    ],
+    [
+     "Якби́ ж то!",
+     "Si seulement !"
+    ],
+    [
+     "про всяк ви́падок",
+     "au cas où"
+    ],
+    [
+     "У кра́йньому ра́зі поду́маємо.",
+     "Au pire, nous aviserons."
+    ],
+    [
+     "Усе́ зале́жить від пого́ди.",
+     "Tout dépend du temps qu’il fait."
+    ],
+    [
+     "парасо́лька",
+     "parapluie"
+    ],
+    [
+     "ви́падок",
+     "cas, occasion"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Якщо́ ти не про́ти, пої́дьмо за́втра в го́ри.",
+     "Si tu n’as rien contre, partons demain à la montagne."
+    ],
+    [
+     "Luc",
+     "m",
+     "Якби́ ж то! За́втра в ме́не і́спит.",
+     "Si seulement ! Demain, j’ai un examen."
+    ],
+    [
+     "Olena",
+     "f",
+     "А якби́ не і́спит, ти б пої́хав?",
+     "Et sans l’examen, tu viendrais ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Звича́йно! Ти не зна́єш, чи в неді́лю бу́де га́рна пого́да?",
+     "Bien sûr ! Tu ne sais pas s’il fera beau dimanche ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "Якщо́ не помиля́юся, бу́де со́нце.",
+     "Si je ne me trompe pas, il y aura du soleil."
+    ],
+    [
+     "Luc",
+     "m",
+     "Тоді́ пої́демо в неді́лю!",
+     "Alors partons dimanche !"
+    ],
+    [
+     "Olena",
+     "f",
+     "До́бре. Візьми́ парасо́льку про всяк ви́падок.",
+     "D’accord. Prends un parapluie au cas où."
+    ],
+    [
+     "Luc",
+     "m",
+     "А ти ляга́й спа́ти, іна́кше не вста́неш.",
+     "Et toi, va te coucher, sinon tu ne te lèveras pas."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Якщо́ ти не про́ти",
+    "Якби́ ж то!",
+    "про всяк ви́падок"
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À voix haute"
+  },
+  {
+   "t": "texte",
+   "x": "L’appli ne t’entend pas : fais cette partie seul à voix haute, puis avec ton amie."
+  },
+  {
+   "t": "texte",
+   "x": "Dis ce que tu feras samedi s’il fait beau, puis s’il pleut, puis ce que tu ferais si tu étais riche."
+  },
+  {
+   "t": "texte",
+   "x": "Raconte une occasion manquée : ce qui est arrivé, ce que tu regrettes, ce que tu aurais fait si tu avais su."
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Si tu viens demain, je serai content. »",
+   "r": [
+    "Якщо́ ти за́втра при́йдеш, я бу́ду ра́дий.",
+    "Якщо́ ти за́втра прихо́диш, я ра́дий.",
+    "Якби́ ти за́втра при́йдеш, я бу́ду ра́дий.",
+    "Чи ти за́втра при́йдеш, я бу́ду ра́дий."
+   ],
+   "e": "Possible, à venir : deux futurs."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Якби́ я ___ украї́нську кра́ще, я б чита́в Шевче́нка. (зна́ти, un homme)",
+   "rep": [
+    "знав"
+   ],
+   "e": "Якби́ + passé."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au futur : Якщо́ вони́ не ___, ми почнемо́ самі́. (прийти́)",
+   "rep": [
+    "прийдуть"
+   ],
+   "e": "Якщо́ + futur : при́йдуть."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot : Я не впе́внений, ___ це пра́вда.",
+   "rep": [
+    "чи"
+   ],
+   "e": "« Oui ou non ? » : чи."
+  },
+  {
+   "t": "choix",
+   "q": "« Si j’étais toi… » (une femme)",
+   "r": [
+    "Якби́ я була́ тобо́ю…",
+    "Якщо́ я бу́ду тобо́ю…",
+    "Якби́ я є тобо́ю…",
+    "Чи я була́ тобо́ю…"
+   ],
+   "e": "Imaginé : якби́ + passé, puis l’instrumental."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Si j’avais le temps, je viendrais. » (un homme)",
+   "rep": [
+    "Якби я мав час я б прийшов",
+    "Я б прийшов якби я мав час"
+   ],
+   "e": "Якби́ d’un côté, б de l’autre."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Якщо́ не помиля́юся, він юри́ст.",
+   "r": [
+    "Si je ne me trompe pas, il est juriste.",
+    "S’il ne se trompe pas, il sera juriste.",
+    "S’il était juriste, il ne se tromperait pas.",
+    "Je ne sais pas s’il est juriste."
+   ],
+   "e": "Помиля́тися : se tromper."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Не зна́ю, чи він при́йде.",
+   "rep": [
+    "Не знаю чи він прийде"
+   ],
+   "fr": "je ne sais pas s’il viendra",
+   "e": "Après не зна́ю : чи."
+  },
+  {
+   "t": "saisie",
+   "q": "« Prends une veste, sinon tu auras froid. » Complète d’un mot : Візьми́ ку́ртку, ___ бу́де хо́лодно.",
+   "rep": [
+    "інакше",
+    "бо"
+   ],
+   "e": "Іна́кше : sinon."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot : Якби́ не ти, я ___ не впо́рався.",
+   "rep": [
+    "б"
+   ],
+   "e": "L’autre partie demande б."
+  },
+  {
+   "t": "choix",
+   "q": "« Dommage que je n’aie pas demandé. » (une femme)",
+   "r": [
+    "Шкода́, що я не запита́ла.",
+    "Шкода́, якщо́ я не запита́ла.",
+    "Шкода́, що я не запита́ю.",
+    "Шкода́ не запита́ти мене́."
+   ],
+   "e": "Шкода́, що + passé."
+  },
+  {
+   "t": "saisie",
+   "q": "« Il fallait appeler. » Complète en deux mots : ___ ___ подзвони́ти.",
+   "rep": [
+    "Треба було",
+    "Варто було",
+    "Потрібно було",
+    "Слід було"
+   ],
+   "e": "Un reproche léger."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « au cas où ».",
+   "rep": [
+    "про всяк випадок",
+    "на всякий випадок"
+   ],
+   "e": "Про + accusatif. На вся́кий ви́падок s’entend aussi, mais les manuels le déconseillent."
+  },
+  {
+   "t": "choix",
+   "q": "Chaque matin, c’est pareil. « S’il pleut, je prends le bus. »",
+   "r": [
+    "Якщо́ йде дощ, я ї́ду авто́бусом.",
+    "Якщо́ пішо́в дощ, я б ї́хав авто́бусом.",
+    "Якби́ йшов дощ, я ї́ду авто́бусом.",
+    "Чи йде дощ, я ї́ду авто́бусом."
+   ],
+   "e": "Une habitude : présent des deux côtés."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "випадок",
+   "fr": "cas, occasion",
+   "e": "В monte, п a deux jambages, д descend, к a un trait droit."
+  }
+ ],
+ "date": "2026-09-27",
+ "version": 1
+}

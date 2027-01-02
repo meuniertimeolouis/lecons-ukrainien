@@ -1,0 +1,311 @@
+{
+ "id": "m44-bilan",
+ "module": "44. Rapporter des paroles",
+ "titre": "Bilan du module",
+ "but": "Rapporter une conversation entière sans perdre qui dit quoi.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La fiche"
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Ses mots",
+    "Le lien",
+    "Rapporté"
+   ],
+   "l": [
+    [
+     "«Я прийду́».",
+     "що",
+     "Він сказа́в, що при́йде."
+    ],
+    [
+     "«Ти вдо́ма?»",
+     "чи",
+     "Він запита́в, чи я вдо́ма."
+    ],
+    [
+     "«Де ти?»",
+     "де",
+     "Він запита́в, де я."
+    ],
+    [
+     "«Подзвони́!»",
+     "щоб + passé",
+     "Він сказа́в, щоб я подзвони́в."
+    ],
+    [
+     "«Не пали́!»",
+     "infinitif",
+     "Він заборони́в мені́ пали́ти."
+    ],
+    [
+     "un doute",
+     "ні́бито",
+     "Він ні́бито був вдо́ма."
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Le temps ne change jamais. Les personnes changent toujours."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Переда́й ма́мі приві́т!",
+     "Dis bonjour à ta mère !"
+    ],
+    [
+     "Тобі́ передали́ листа́.",
+     "On t’a transmis une lettre."
+    ],
+    [
+     "Сло́во че́сті!",
+     "Parole d’honneur !"
+    ],
+    [
+     "Че́сно ка́жучи…",
+     "Honnêtement…"
+    ],
+    [
+     "Про що ви говори́ли?",
+     "De quoi parliez-vous ?"
+    ],
+    [
+     "Не розповіда́й ніко́му.",
+     "Ne le raconte à personne."
+    ],
+    [
+     "переда́ти приві́т",
+     "transmettre le bonjour"
+    ]
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Про що ви з ма́мою говори́ли?",
+     "De quoi avez-vous parlé, maman et toi ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Вона́ запита́ла, чи я люблю́ Украї́ну.",
+     "Elle a demandé si j’aimais l’Ukraine."
+    ],
+    [
+     "Olena",
+     "f",
+     "А ти що?",
+     "Et toi ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Я відпові́в, що ду́же люблю́.",
+     "J’ai répondu que je l’aimais beaucoup."
+    ],
+    [
+     "Olena",
+     "f",
+     "А да́лі?",
+     "Et ensuite ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "По́тім вона́ сказа́ла, щоб я бі́льше їв.",
+     "Puis elle a dit que je devais manger plus."
+    ],
+    [
+     "Olena",
+     "f",
+     "Це вона́ всім ка́же!",
+     "Ça, elle le dit à tout le monde !"
+    ],
+    [
+     "Luc",
+     "m",
+     "А ще проси́ла переда́ти, щоб ти подзвони́ла.",
+     "Et elle m’a chargé de te dire d’appeler."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Він запита́в, чи я вдо́ма",
+    "Переда́й ма́мі приві́т",
+    "Че́сно ка́жучи"
+   ]
+  },
+  {
+   "t": "titre",
+   "x": "À voix haute"
+  },
+  {
+   "t": "texte",
+   "x": "L’appli ne t’entend pas : fais cette partie seul à voix haute, puis avec ton amie."
+  },
+  {
+   "t": "texte",
+   "x": "Rapporte pendant une minute une conversation d’aujourd’hui : deux informations, une question, une consigne."
+  },
+  {
+   "t": "texte",
+   "x": "Un ami absent te demande ce que le professeur a dit. Raconte, puis précise ce dont tu n’es pas sûr."
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "«Я втоми́лася». Elle a dit qu’elle était fatiguée.",
+   "r": [
+    "Вона́ сказа́ла, що втоми́лася.",
+    "Вона́ сказа́ла, щоб втоми́лася.",
+    "Вона́ сказа́ла, чи втоми́лася.",
+    "Вона́ сказа́ла, що втоми́лася б."
+   ],
+   "e": "Un fait : що, et le même temps."
+  },
+  {
+   "t": "saisie",
+   "q": "«Ти голо́дний?» Complète d’un mot : Вона́ запита́ла, ___ я голо́дний.",
+   "rep": [
+    "чи"
+   ],
+   "e": "Oui ou non : чи."
+  },
+  {
+   "t": "saisie",
+   "q": "«Почека́й!» Complète : Він сказа́в, щоб я ___. (un homme parle)",
+   "rep": [
+    "почекав"
+   ],
+   "e": "Щоб + passé, accordé avec я."
+  },
+  {
+   "t": "saisie",
+   "q": "«Я ї́ду». Complète : Він сказа́в, що ___.",
+   "rep": [
+    "їде"
+   ],
+   "e": "La personne change, le temps reste : ї́де."
+  },
+  {
+   "t": "choix",
+   "q": "« Elle m’a demandé de l’aider. »",
+   "r": [
+    "Вона́ попроси́ла мене́ допомогти́.",
+    "Вона́ запита́ла мене́ допомогти́.",
+    "Вона́ попроси́ла мені́ допомогти́.",
+    "Вона́ попроси́ла, чи допомогти́."
+   ],
+   "e": "Un service : попроси́ти + accusatif."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Він пообіця́в, що не запізни́ться.",
+   "r": [
+    "Il a promis de ne pas être en retard.",
+    "Il a avoué qu’il était en retard.",
+    "Il a demandé si nous étions en retard.",
+    "Il a dit de ne pas être en retard."
+   ],
+   "e": "Пообіця́ти, що + futur."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Il a demandé où j’habitais. »",
+   "rep": [
+    "Він запитав де я живу"
+   ],
+   "e": "Де reste, le présent aussi."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Переда́й ма́мі приві́т!",
+   "rep": [
+    "Передай мамі привіт"
+   ],
+   "fr": "dis bonjour à ta mère",
+   "e": "Переда́ти + datif + accusatif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec сестра́ : за слова́ми ___",
+   "rep": [
+    "сестри"
+   ],
+   "e": "За слова́ми + génitif : сестри́."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec ми : Лі́кар заборони́в ___ пали́ти.",
+   "rep": [
+    "нам"
+   ],
+   "e": "Заборони́ти + datif."
+  },
+  {
+   "t": "choix",
+   "q": "«Не хвилю́йся!»",
+   "r": [
+    "Вона́ сказа́ла, щоб я не хвилюва́вся.",
+    "Вона́ сказа́ла, що я не хвилю́юся.",
+    "Вона́ запита́ла, чи я хвилю́юся.",
+    "Вона́ сказа́ла, щоб я не хвилю́юся."
+   ],
+   "e": "Un impératif devient щоб + passé."
+  },
+  {
+   "t": "saisie",
+   "q": "« On dit que » Complète d’un mot : ___, що він юри́ст.",
+   "rep": [
+    "Кажуть"
+   ],
+   "e": "Le pluriel sans sujet."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au passé : Окса́на ___ мені́ всю істо́рію. (розпові́сти)",
+   "rep": [
+    "розповіла"
+   ],
+   "e": "Une histoire racontée une fois : розповіла́."
+  },
+  {
+   "t": "choix",
+   "q": "« Honnêtement, je ne sais pas. »",
+   "r": [
+    "Че́сно ка́жучи, я не зна́ю.",
+    "Сло́во че́сті, я зна́ю.",
+    "За слова́ми, я не зна́ю.",
+    "Ні́бито я не зна́ю."
+   ],
+   "e": "Че́сно ка́жучи : « à parler honnêtement »."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "розповісти",
+   "fr": "raconter",
+   "e": "Р descend, з a la forme d’un 3, п a deux jambages, в monte."
+  }
+ ],
+ "date": "2026-10-10",
+ "version": 1
+}

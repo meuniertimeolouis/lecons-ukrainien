@@ -1,0 +1,274 @@
+{
+ "id": "m42-1-yakshcho",
+ "module": "42. Si : якщо́ et якби́",
+ "titre": "Якщо́ : une condition possible",
+ "but": "Dire ce que tu feras si quelque chose arrive.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Якщо́ ouvre une condition que tu crois possible. Le piège vient du temps : si l’action est à venir, l’ukrainien met le futur des deux côtés."
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Le français",
+    "L’ukrainien"
+   ],
+   "l": [
+    [
+     "S’il **pleut** demain, nous resterons.",
+     "Якщо́ за́втра **бу́де** дощ, ми **зали́шимося**."
+    ],
+    [
+     "Si tu **viens**, j’achèterai un gâteau.",
+     "Якщо́ ти **при́йдеш**, я **куплю́** торт."
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Une vérité générale garde le présent : Якщо́ йде дощ, я ї́ду авто́бусом. Une virgule sépare toujours les deux parties, et то peut ouvrir la seconde."
+  },
+  {
+   "t": "frise",
+   "l": [
+    [
+     "la condition",
+     "Якщо́ бу́де час,",
+     "si j’ai le temps"
+    ],
+    [
+     "то, facultatif",
+     "то",
+     "alors"
+    ],
+    [
+     "la suite",
+     "я подзвоню́.",
+     "j’appellerai"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Якщо́ хо́чеш, ході́мо ра́зом.",
+     "Si tu veux, allons-y ensemble."
+    ],
+    [
+     "Якщо́ всти́гну, подзвоню́.",
+     "Si j’ai le temps, j’appellerai."
+    ],
+    [
+     "Якщо́ щось ста́неться, напиши́.",
+     "S’il arrive quelque chose, écris."
+    ],
+    [
+     "якщо́ мо́жна",
+     "si c’est possible"
+    ],
+    [
+     "якщо́ че́сно",
+     "pour être honnête"
+    ],
+    [
+     "Бері́ть, якщо́ тре́ба.",
+     "Prenez-en, s’il le faut."
+    ],
+    [
+     "ста́тися",
+     "arriver, se produire"
+    ],
+    [
+     "всти́гнути",
+     "avoir le temps, arriver à temps"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Якщо́ за́втра йде дощ calque le présent du français. Demain n’est pas là : Якщо́ за́втра бу́де дощ, ou Якщо́ за́втра пі́де дощ."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Ajoute « demain » à ta phrase française. Si elle reste juste, mets le futur après якщо́."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Які́ пла́ни на субо́ту?",
+     "Quels sont les plans pour samedi ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Якщо́ бу́де со́нце, пої́демо на о́зеро.",
+     "S’il y a du soleil, nous irons au lac."
+    ],
+    [
+     "Olena",
+     "f",
+     "А якщо́ бу́де дощ?",
+     "Et s’il pleut ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Тоді́ зали́шимося вдо́ма і поди́вимося фільм.",
+     "Alors nous resterons à la maison et regarderons un film."
+    ],
+    [
+     "Olena",
+     "f",
+     "Якщо́ ти вибира́єш фільм, я беру́ ка́ву. Бага́то ка́ви!",
+     "Si c’est toi qui choisis le film, je prends du café. Beaucoup de café !"
+    ],
+    [
+     "Luc",
+     "m",
+     "Ду́же смі́шно!",
+     "Très drôle !"
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "Якщо́ бу́де час",
+    "Якщо́ хо́чеш, ході́мо ра́зом"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« S’il pleut demain, je resterai à la maison. »",
+   "r": [
+    "Якщо́ за́втра бу́де дощ, я залишу́ся вдо́ма.",
+    "Якщо́ за́втра йде дощ, я залиша́юся вдо́ма.",
+    "Якщо́ за́втра був дощ, я залишу́ся вдо́ма.",
+    "Що за́втра бу́де дощ, я залишу́ся вдо́ма."
+   ],
+   "e": "Une condition à venir : le futur des deux côtés."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au futur : Якщо́ ти ___, я куплю́ торт. (прийти́)",
+   "rep": [
+    "прийдеш"
+   ],
+   "e": "Le futur après якщо́ : при́йдеш."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au futur : Якщо́ ми ___ час, за́йдемо до Оле́ни. (ма́ти)",
+   "rep": [
+    "матимемо",
+    "будемо мати"
+   ],
+   "e": "Une condition à venir : ма́тимемо ou бу́демо ма́ти."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Якщо́ всти́гну, подзвоню́.",
+   "r": [
+    "Si j’ai le temps, j’appellerai.",
+    "Quand j’aurai fini, j’appellerai.",
+    "Je n’ai pas eu le temps d’appeler.",
+    "Si tu as le temps, appelle."
+   ],
+   "e": "Deux futurs à la première personne."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Si tu veux, allons-y ensemble. »",
+   "rep": [
+    "Якщо хочеш ходімо разом",
+    "Ходімо разом якщо хочеш"
+   ],
+   "e": "Virgule entre les deux parties."
+  },
+  {
+   "t": "choix",
+   "q": "« Si je bois du café le soir, je ne dors pas. » (c’est toujours ainsi)",
+   "r": [
+    "Якщо́ я п’ю ка́ву вве́чері, я не сплю.",
+    "Якщо́ я ви́п’ю ка́ву вве́чері, я не спав.",
+    "Якщо́ я пив ка́ву вве́чері, я не сплю.",
+    "Якщо́ я ви́пити ка́ву вве́чері, я не сплю."
+   ],
+   "e": "Une habitude : le présent, comme en français."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot : Напиши́ мені́, ___ щось ста́неться.",
+   "rep": [
+    "якщо",
+    "коли",
+    "як"
+   ],
+   "e": "« Si » devant un fait possible : якщо́."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Якщо́ хо́чеш, залиша́йся.",
+   "rep": [
+    "Якщо хочеш залишайся"
+   ],
+   "fr": "si tu veux, reste",
+   "e": "Accent à la fin de якщо́."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète au futur : Якщо́ він не ___, ми не чека́тимемо. (подзвони́ти)",
+   "rep": [
+    "подзвонить"
+   ],
+   "e": "Le futur, même après не."
+  },
+  {
+   "t": "choix",
+   "q": "Où manque-t-il une virgule ?",
+   "r": [
+    "Якщо́ бу́де дощ ми не пі́демо.",
+    "Якщо́ бу́де дощ, ми не пі́демо.",
+    "Ми не пі́демо, якщо́ бу́де дощ.",
+    "Якщо́ хо́чеш, ході́мо."
+   ],
+   "e": "La virgule sépare toujours la condition et la suite."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « si c’est possible » en deux mots.",
+   "rep": [
+    "якщо можна",
+    "якщо можливо"
+   ],
+   "e": "Якщо́ мо́жна adoucit une demande."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "якщо",
+   "fr": "si",
+   "e": "Я finit par une boucle, щ a une petite queue, к un trait droit."
+  }
+ ],
+ "date": "2026-09-23",
+ "version": 1
+}

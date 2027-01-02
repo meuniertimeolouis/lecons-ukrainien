@@ -1,0 +1,279 @@
+{
+ "id": "m43-3-tomu-shcho",
+ "module": "43. But, cause, concession",
+ "titre": "La cause : бо, тому́ що, че́рез те що",
+ "but": "Expliquer pourquoi, à l’oral comme à l’écrit.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Trois mots introduisent une cause entière, avec un verbe. Ils ont le même sens, pas le même niveau de langue."
+  },
+  {
+   "t": "frise",
+   "l": [
+    [
+     "à l’oral",
+     "Я втоми́вся, **бо** бага́то працюва́в.",
+     "court, courant"
+    ],
+    [
+     "partout",
+     "Я втоми́вся, **тому́ що** бага́то працюва́в.",
+     "neutre"
+    ],
+    [
+     "à l’écrit",
+     "**Оскі́льки** я бага́то працюва́в, я втоми́вся.",
+     "« comme », « puisque »"
+    ]
+   ]
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "La cause est…",
+    "Le mot",
+    "Un exemple"
+   ],
+   "l": [
+    [
+     "un nom, subi",
+     "че́рез + accusatif",
+     "че́рез дощ"
+    ],
+    [
+     "un nom, heureux",
+     "завдяки́ + datif",
+     "завдяки́ дру́зям"
+    ],
+    [
+     "une phrase",
+     "бо, тому́ що",
+     "бо йде дощ"
+    ],
+    [
+     "une phrase, subie",
+     "че́рез те, що",
+     "че́рез те, що йшов дощ"
+    ]
+   ]
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Я не прийшо́в, бо захворі́в.",
+     "Je ne suis pas venu parce que je suis tombé malade. (un homme)"
+    ],
+    [
+     "Оскі́льки всі тут, почні́мо.",
+     "Puisque tout le monde est là, commençons."
+    ],
+    [
+     "завдяки́ твої́й допомо́зі",
+     "grâce à ton aide"
+    ],
+    [
+     "Завдяки́ тобі́ я все зрозумі́ла.",
+     "Grâce à toi, j’ai tout compris. (une femme)"
+    ],
+    [
+     "че́рез те, що не було́ сві́тла",
+     "parce qu’il n’y avait pas de courant"
+    ],
+    [
+     "Чому́ так ста́лося?",
+     "Pourquoi est-ce arrivé ?"
+    ],
+    [
+     "причи́на",
+     "cause, raison"
+    ],
+    [
+     "оскі́льки",
+     "puisque, comme"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Бо peut ouvrir une réponse, mais pas une phrase dont la suite vient après : « Comme il pleut, je reste » se dit Оскі́льки йде дощ, я залиша́юся. Et « grâce à » demande le datif, завдяки́ дру́зям, alors que че́рез demande l’accusatif."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Bonne nouvelle ? Завдяки́. Mauvaise ? Че́рез. Une phrase avec un verbe ? Бо."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Olena",
+     "f",
+     "Чому́ ти не прийшо́в на заня́ття?",
+     "Pourquoi n’es-tu pas venu en cours ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Бо мій по́тяг зупини́вся че́рез снігопа́д.",
+     "Parce que mon train s’est arrêté à cause de la neige."
+    ],
+    [
+     "Olena",
+     "f",
+     "А дома́шнє завда́ння зроби́в?",
+     "Et tu as fait tes devoirs ?"
+    ],
+    [
+     "Luc",
+     "m",
+     "Так, завдяки́ тобі́! Твої́ нота́тки чудо́ві.",
+     "Oui, grâce à toi ! Tes notes sont formidables."
+    ],
+    [
+     "Olena",
+     "f",
+     "Оскі́льки ти все зроби́в, ході́мо гуля́ти.",
+     "Puisque tu as tout fait, allons nous promener."
+    ],
+    [
+     "Luc",
+     "m",
+     "Не мо́жу, бо ще не посні́дав.",
+     "Je ne peux pas, parce que je n’ai pas encore pris mon petit déjeuner."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "бо я захворі́в",
+    "завдяки́ твої́й допомо́зі"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Grâce à mes amis »",
+   "r": [
+    "завдяки́ мої́м дру́зям",
+    "завдяки́ мої́х дру́зів",
+    "че́рез мої́м дру́зям",
+    "бо мої́ дру́зі"
+   ],
+   "e": "Завдяки́ + datif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot : Ми не пішли́ гуля́ти ___ дощ.",
+   "rep": [
+    "через"
+   ],
+   "e": "Un nom, une cause subie : че́рез."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot : Ми не пішли́ гуля́ти, ___ йшов дощ.",
+   "rep": [
+    "бо",
+    "оскільки"
+   ],
+   "e": "Une phrase avec un verbe : бо."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec ти : Завдяки́ ___ я склав і́спит.",
+   "rep": [
+    "тобі"
+   ],
+   "e": "Завдяки́ + datif : тобі́."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Оскі́льки всі тут, почні́мо.",
+   "r": [
+    "Puisque tout le monde est là, commençons.",
+    "Quand tout le monde sera là, nous commencerons.",
+    "Nous avons commencé avec tout le monde.",
+    "Si tout le monde est là, attendons."
+   ],
+   "e": "Оскі́льки : puisque."
+  },
+  {
+   "t": "choix",
+   "q": "« Comme il pleut, je reste à la maison. »",
+   "r": [
+    "Оскі́льки йде дощ, я залиша́юся вдо́ма.",
+    "Бо йде дощ, я залиша́юся вдо́ма.",
+    "Че́рез йде дощ, я залиша́юся вдо́ма.",
+    "Завдяки́ йде дощ, я залиша́юся вдо́ма."
+   ],
+   "e": "En tête de phrase : оскі́льки."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « Je ne suis pas venue parce que j’étais malade. »",
+   "rep": [
+    "Я не прийшла бо була хвора"
+   ],
+   "e": "La cause vient après бо."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Я втоми́вся, бо бага́то працюва́в.",
+   "rep": [
+    "Я втомився бо багато працював"
+   ],
+   "fr": "je suis fatigué parce que j’ai beaucoup travaillé",
+   "e": "Virgule avant бо."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète avec допомо́га : завдяки́ твої́й ___",
+   "rep": [
+    "допомозі"
+   ],
+   "e": "Datif : г devient з, допомо́зі."
+  },
+  {
+   "t": "choix",
+   "q": "« À cause de toi, nous sommes en retard. »",
+   "r": [
+    "Че́рез те́бе ми запізни́лися.",
+    "Завдяки́ тобі́ ми запізни́лися.",
+    "Бо ти ми запізни́лися.",
+    "Че́рез тобі́ ми запізни́лися."
+   ],
+   "e": "Un reproche : че́рез + accusatif."
+  },
+  {
+   "t": "saisie",
+   "q": "Écris « la cause » en un mot.",
+   "rep": [
+    "причина"
+   ],
+   "e": "Причи́на est féminin."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "завдяки",
+   "fr": "grâce à",
+   "e": "З a la forme d’un 3, в monte, д descend, я finit par une boucle."
+  }
+ ],
+ "date": "2026-09-30",
+ "version": 1
+}

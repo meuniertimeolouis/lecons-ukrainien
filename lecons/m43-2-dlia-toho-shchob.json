@@ -1,0 +1,268 @@
+{
+ "id": "m43-2-dlia-toho-shchob",
+ "module": "43. But, cause, concession",
+ "titre": "Pour que : щоб + passé",
+ "but": "Séparer ton but de celui que tu as pour un autre.",
+ "cours": [
+  {
+   "t": "titre",
+   "x": "La règle"
+  },
+  {
+   "t": "texte",
+   "x": "Tu connais щоб + infinitif, « pour faire ». Dès que le but concerne une autre personne, le verbe passe au passé, comme après « vouloir que »."
+  },
+  {
+   "t": "transfo",
+   "l": [
+    [
+     "Я подзвони́в, щоб **запита́ти**.",
+     "Я подзвони́в, щоб **ти не хвилюва́вся**.",
+     "pour demander, pour que tu ne t’inquiètes pas"
+    ]
+   ]
+  },
+  {
+   "t": "tableau",
+   "tete": [
+    "Qui agit ensuite ?",
+    "La forme",
+    "Un exemple"
+   ],
+   "l": [
+    [
+     "moi",
+     "щоб + infinitif",
+     "Я пишу́, щоб не забу́ти."
+    ],
+    [
+     "un autre",
+     "щоб + lui + passé",
+     "Я пишу́, щоб ти не забу́в."
+    ],
+    [
+     "une chose",
+     "щоб + elle + passé",
+     "Зачини́ вікно́, щоб не було́ хо́лодно."
+    ]
+   ]
+  },
+  {
+   "t": "texte",
+   "x": "Для то́го щоб est la version lourde de щоб : même sens, surtout à l’écrit."
+  },
+  {
+   "t": "mots",
+   "l": [
+    [
+     "Говори́ пові́льно, щоб я зрозумі́в.",
+     "Parle lentement pour que je comprenne. (un homme)"
+    ],
+    [
+     "Я принесла́ словни́к, щоб ти перекла́в.",
+     "J’ai apporté un dictionnaire pour que tu traduises."
+    ],
+    [
+     "Запиши́, щоб ми не забу́ли.",
+     "Note-le pour que nous n’oubliions pas."
+    ],
+    [
+     "щоб ніхто́ не чув",
+     "pour que personne n’entende"
+    ],
+    [
+     "З тако́ю мето́ю…",
+     "Dans ce but…"
+    ],
+    [
+     "Моя́ мета́ — ви́вчити мо́ву.",
+     "Mon but est d’apprendre la langue."
+    ],
+    [
+     "мета́",
+     "but, objectif"
+    ],
+    [
+     "словни́к",
+     "dictionnaire"
+    ]
+   ]
+  },
+  {
+   "t": "attention",
+   "x": "Щоб я зрозумі́ти mélange les deux constructions. Une personne après щоб ? Le verbe est au passé : щоб я зрозумі́в, щоб я зрозумі́ла."
+  },
+  {
+   "t": "culture",
+   "titre": "Le réflexe",
+   "x": "Y a-t-il quelqu’un juste après щоб ? Oui : passé. Non : infinitif."
+  },
+  {
+   "t": "titre",
+   "x": "Dialogue"
+  },
+  {
+   "t": "dialogue",
+   "l": [
+    [
+     "Luc",
+     "m",
+     "Говори́ пові́льніше, щоб я все зрозумі́в.",
+     "Parle plus lentement pour que je comprenne tout."
+    ],
+    [
+     "Olena",
+     "f",
+     "До́бре. Я запишу́ нові́ слова́, щоб ти не забу́в.",
+     "D’accord. Je noterai les mots nouveaux pour que tu n’oublies pas."
+    ],
+    [
+     "Luc",
+     "m",
+     "А по́тім?",
+     "Et ensuite ?"
+    ],
+    [
+     "Olena",
+     "f",
+     "По́тім подзво́нимо Іва́нові, щоб він тебе́ переві́рив.",
+     "Ensuite, nous appellerons Ivan pour qu’il te fasse réciter."
+    ],
+    [
+     "Luc",
+     "m",
+     "Ой! Тоді́ мені́ тре́ба час, щоб усе́ ви́вчити.",
+     "Aïe ! Alors il me faut du temps pour tout apprendre."
+    ],
+    [
+     "Olena",
+     "f",
+     "У те́бе є п’ять хвили́н.",
+     "Tu as cinq minutes."
+    ]
+   ]
+  },
+  {
+   "t": "manuscrit",
+   "l": [
+    "щоб я зрозумі́в",
+    "щоб ти не забу́в"
+   ]
+  }
+ ],
+ "test": [
+  {
+   "t": "choix",
+   "q": "« Parle lentement pour que je comprenne. » (un homme)",
+   "r": [
+    "Говори́ пові́льно, щоб я зрозумі́в.",
+    "Говори́ пові́льно, щоб я зрозумі́ти.",
+    "Говори́ пові́льно, щоб зрозумі́ти.",
+    "Говори́ пові́льно, що я зрозумі́ю."
+   ],
+   "e": "Я suit щоб : le passé."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Я вчу́ся, щоб ___ юри́стом. (ста́ти)",
+   "rep": [
+    "стати"
+   ],
+   "e": "Personne après щоб : l’infinitif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Він пи́ше, щоб ми не ___. (забу́ти)",
+   "rep": [
+    "забули"
+   ],
+   "e": "Ми suit щоб : забу́ли."
+  },
+  {
+   "t": "saisie",
+   "q": "Olena parle. Complète : Поясни́ ще раз, щоб я ___. (зрозумі́ти)",
+   "rep": [
+    "зрозуміла"
+   ],
+   "e": "Une femme : зрозумі́ла."
+  },
+  {
+   "t": "ecoute",
+   "q": "Écoute, puis choisis le sens.",
+   "son": "Зачини́ две́рі, щоб ніхто́ не чув.",
+   "r": [
+    "Ferme la porte pour que personne n’entende.",
+    "Ferme la porte pour ne pas entendre.",
+    "La porte est fermée, personne n’entend.",
+    "Ouvre la porte pour que tout le monde entende."
+   ],
+   "e": "Ніхто́ après щоб : чув."
+  },
+  {
+   "t": "ordre",
+   "q": "Remets dans l’ordre : « J’ai appelé pour que tu ne t’inquiètes pas. » (un homme, à un homme)",
+   "rep": [
+    "Я подзвонив щоб ти не хвилювався"
+   ],
+   "e": "Deux personnes : щоб ти + passé."
+  },
+  {
+   "t": "choix",
+   "q": "« J’ai appelé pour demander. » (une femme)",
+   "r": [
+    "Я подзвони́ла, щоб запита́ти.",
+    "Я подзвони́ла, щоб запита́ла.",
+    "Я подзвони́ла для запита́ти.",
+    "Я подзвони́ла, щоб я запита́ла."
+   ],
+   "e": "La même personne : l’infinitif seul."
+  },
+  {
+   "t": "dictee",
+   "q": "Écoute et écris ce que tu entends.",
+   "son": "Запиши́, щоб не забу́ти.",
+   "rep": [
+    "Запиши щоб не забути"
+   ],
+   "fr": "note-le pour ne pas oublier",
+   "e": "Personne après щоб : infinitif."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète : Увімкни́ сві́тло, щоб ___ ви́дно. (бу́ти)",
+   "rep": [
+    "було"
+   ],
+   "e": "« Pour qu’il fasse clair » : le neutre."
+  },
+  {
+   "t": "saisie",
+   "q": "Complète d’un mot : Моя́ ___ — ви́вчити мо́ву. (but)",
+   "rep": [
+    "мета",
+    "ціль"
+   ],
+   "e": "Мета́ : le but, féminin."
+  },
+  {
+   "t": "choix",
+   "q": "« Maman a préparé le déjeuner pour que les enfants mangent. »",
+   "r": [
+    "Ма́ма приготува́ла обі́д, щоб ді́ти пої́ли.",
+    "Ма́ма приготува́ла обі́д, щоб ді́ти пої́сти.",
+    "Ма́ма приготува́ла обі́д, щоб пої́сти.",
+    "Ма́ма приготува́ла обі́д, щоб ді́ти поїдя́ть."
+   ],
+   "e": "Ді́ти suit щоб : le passé au pluriel."
+  },
+  {
+   "t": "manuscrit",
+   "q": "Recopie ce mot manuscrit en caractères imprimés.",
+   "mot": "мета",
+   "fr": "but",
+   "e": "М commence par un crochet, т a trois jambages."
+  }
+ ],
+ "date": "2026-09-29",
+ "version": 1
+}
